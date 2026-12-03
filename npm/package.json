@@ -5,7 +5,7 @@
   "license": "MIT OR Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/datphalm/upgrade-anything"
+    "url": "git+https://github.com/datphalm/upgrade-anything.git"
   },
   "keywords": ["upgrade", "dependencies", "dependency-upgrade", "migration", "regression", "python", "node", "npm", "pypi", "dependabot", "renovate", "coding-agent", "ai-agent", "claude-code", "codex", "mcp", "cli"],
   "engines": { "node": ">=22" },
