@@ -4,7 +4,7 @@ All notable changes are listed here. The project follows
 [Semantic Versioning](https://semver.org/); until 1.0, minor versions may change
 command-line flags and file formats.
 
-## 0.1.0 (unreleased)
+## 0.1.0 (2026-12-03)
 
 First public release.
 
