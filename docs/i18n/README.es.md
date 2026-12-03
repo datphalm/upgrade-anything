@@ -104,12 +104,14 @@ comunes, y por eso una compuerta debe estar callada el resto del tiempo
 ## Inicio rápido
 
 Requisitos: Git, una copia limpia con los tests pasando y las dependencias actuales del proyecto
-instaladas. Instala la CLI desde una copia de este repositorio (los binarios precompilados,
-`pipx install upgrade-anything`, `uvx upgrade-anything` y `npx upgrade-anything` llegan con la
-primera versión):
+instaladas. Instala la CLI con pipx, npm o Cargo, o descarga un binario precompilado desde la
+[página de versiones](https://github.com/datphalm/upgrade-anything/releases); `uvx
+upgrade-anything` y `npx upgrade-anything` lo ejecutan sin instalar nada:
 
 ```sh
-cargo install --locked --path .
+pipx install upgrade-anything
+npm install --global upgrade-anything
+cargo install --locked upgrade-anything
 ```
 
 Primero, mira cómo detecta una actualización en verde que cambia el comportamiento:

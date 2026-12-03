@@ -80,10 +80,12 @@ upgrade-anything は Python または Node の依存関係をバージョンの�
 
 ## クイックスタート
 
-必要なもの：Git、テストが通るクリーンなチェックアウト、プロジェクトの現在の依存関係がインストール済みであること。このリポジトリのチェックアウトから CLI をインストールします（ビルド済みバイナリ、`pipx install upgrade-anything`、`uvx upgrade-anything`、`npx upgrade-anything` は最初のリリースから使えます）：
+必要なもの：Git、テストが通るクリーンなチェックアウト、プロジェクトの現在の依存関係がインストール済みであること。CLI は pipx、npm、Cargo でインストールするか、[リリースページ](https://github.com/datphalm/upgrade-anything/releases)からビルド済みバイナリをダウンロードします。`uvx upgrade-anything` や `npx upgrade-anything` ならインストールせずに実行できます：
 
 ```sh
-cargo install --locked --path .
+pipx install upgrade-anything
+npm install --global upgrade-anything
+cargo install --locked upgrade-anything
 ```
 
 まずは「テストは緑なのに振る舞いが変わった」アップグレードを検出する様子を見てみましょう：

@@ -105,12 +105,15 @@ deshalb muss ein Gate den Rest der Zeit ruhig bleiben
 ## Schnellstart
 
 Voraussetzungen: Git, ein sauberer Checkout mit bestehenden Tests und die aktuell installierten
-Abhängigkeiten des Projekts. Installiere die CLI aus einem Checkout dieses Repositorys (vorgefertigte
-Binaries, `pipx install upgrade-anything`, `uvx upgrade-anything` und `npx upgrade-anything` kommen mit
-dem ersten Release):
+Abhängigkeiten des Projekts. Installiere die CLI mit pipx, npm oder Cargo oder lade ein
+vorgefertigtes Binary von der
+[Releases-Seite](https://github.com/datphalm/upgrade-anything/releases) herunter; `uvx
+upgrade-anything` und `npx upgrade-anything` führen es ohne Installation aus:
 
 ```sh
-cargo install --locked --path .
+pipx install upgrade-anything
+npm install --global upgrade-anything
+cargo install --locked upgrade-anything
 ```
 
 Sieh dir zuerst an, wie es ein grünes Upgrade mit geändertem Verhalten erwischt:

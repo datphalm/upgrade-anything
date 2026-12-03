@@ -103,12 +103,15 @@ uncommon, which is why a gate has to be quiet the rest of the time
 ## Quick start
 
 Requirements: Git, a clean checkout with passing tests, and the project's
-current dependencies installed. Install the CLI from a checkout of this
-repository (prebuilt binaries, `pipx install upgrade-anything`, `uvx
-upgrade-anything` and `npx upgrade-anything` arrive with the first release):
+current dependencies installed. Install the CLI with pipx, npm or Cargo, or
+download a prebuilt binary from the [releases
+page](https://github.com/datphalm/upgrade-anything/releases); `uvx
+upgrade-anything` and `npx upgrade-anything` run it without installing:
 
 ```sh
-cargo install --locked --path .
+pipx install upgrade-anything
+npm install --global upgrade-anything
+cargo install --locked upgrade-anything
 ```
 
 See it catch a green-but-changed upgrade first:

@@ -98,12 +98,16 @@ ua-parser 0.18)은 표시되었습니다. 위의 네 사례 같은 조용한 변
 
 ## 빠른 시작
 
-필요한 것: Git, 테스트가 통과하는 깨끗한 체크아웃, 프로젝트의 현재 의존성 설치. 이 저장소의
-체크아웃에서 CLI를 설치합니다(미리 빌드된 바이너리, `pipx install upgrade-anything`,
-`uvx upgrade-anything`, `npx upgrade-anything`은 첫 릴리스부터 제공됩니다):
+필요한 것: Git, 테스트가 통과하는 깨끗한 체크아웃, 프로젝트의 현재 의존성 설치. CLI는 pipx,
+npm 또는 Cargo로 설치하거나 [릴리스
+페이지](https://github.com/datphalm/upgrade-anything/releases)에서
+미리 빌드된 바이너리를 내려받으세요. `uvx upgrade-anything`이나 `npx
+upgrade-anything`으로 설치 없이 실행할 수도 있습니다:
 
 ```sh
-cargo install --locked --path .
+pipx install upgrade-anything
+npm install --global upgrade-anything
+cargo install --locked upgrade-anything
 ```
 
 먼저 "테스트는 초록색인데 동작이 바뀐" 업그레이드를 잡아내는 모습을 보세요:

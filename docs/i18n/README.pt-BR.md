@@ -103,12 +103,14 @@ incomuns, e é por isso que um portão precisa ficar quieto no resto do tempo
 ## Início rápido
 
 Requisitos: Git, um checkout limpo com os testes passando e as dependências atuais do projeto
-instaladas. Instale a CLI a partir de um checkout deste repositório (binários pré-compilados,
-`pipx install upgrade-anything`, `uvx upgrade-anything` e `npx upgrade-anything` chegam com a
-primeira versão):
+instaladas. Instale a CLI com pipx, npm ou Cargo, ou baixe um binário pré-compilado na [página de
+versões](https://github.com/datphalm/upgrade-anything/releases); `uvx upgrade-anything` e `npx
+upgrade-anything` o executam sem instalar:
 
 ```sh
-cargo install --locked --path .
+pipx install upgrade-anything
+npm install --global upgrade-anything
+cargo install --locked upgrade-anything
 ```
 
 Primeiro, veja-o pegar uma atualização verde que muda o comportamento:

@@ -80,10 +80,12 @@ upgrade-anything 依照版本階梯逐級升級 Python 或 Node 相依套件，�
 
 ## 快速開始
 
-需求：Git、一個測試通過的乾淨 checkout，並已安裝專案目前的相依套件。從本儲存庫的 checkout 安裝 CLI（預先建置的執行檔、`pipx install upgrade-anything`、`uvx upgrade-anything` 和`npx upgrade-anything` 會隨第一個正式版本提供）：
+需求：Git、一個測試通過的乾淨 checkout，並已安裝專案目前的相依套件。用 pipx、npm 或 Cargo 安裝 CLI，或從[發布頁面](https://github.com/datphalm/upgrade-anything/releases)下載預先建置的執行檔；`uvx upgrade-anything` 和 `npx upgrade-anything` 不需安裝即可執行：
 
 ```sh
-cargo install --locked --path .
+pipx install upgrade-anything
+npm install --global upgrade-anything
+cargo install --locked upgrade-anything
 ```
 
 先看看它如何抓到一次「測試通過但行為改變」的升級：

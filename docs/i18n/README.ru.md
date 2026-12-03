@@ -104,12 +104,14 @@ ua-parser 0.18), были помечены. Тихие изменения вро
 ## Быстрый старт
 
 Требования: Git, чистая рабочая копия с проходящими тестами и установленные текущие зависимости
-проекта. Установите CLI из рабочей копии этого репозитория (готовые бинарники,
-`pipx install upgrade-anything`, `uvx upgrade-anything` и `npx upgrade-anything` появятся с первым
-выпуском):
+проекта. Установите CLI через pipx, npm или Cargo либо скачайте готовый бинарник со [страницы
+выпусков](https://github.com/datphalm/upgrade-anything/releases); `uvx upgrade-anything` и `npx
+upgrade-anything` запускают его без установки:
 
 ```sh
-cargo install --locked --path .
+pipx install upgrade-anything
+npm install --global upgrade-anything
+cargo install --locked upgrade-anything
 ```
 
 Сначала посмотрите, как он ловит «зелёное», но изменившее поведение обновление:

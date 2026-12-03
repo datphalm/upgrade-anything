@@ -104,12 +104,14 @@ sont rares, c'est pourquoi une porte doit rester silencieuse le reste du temps
 ## Démarrage rapide
 
 Prérequis : Git, une copie de travail propre dont les tests passent, et les dépendances actuelles du
-projet installées. Installez la CLI depuis une copie de ce dépôt (les binaires précompilés,
-`pipx install upgrade-anything`, `uvx upgrade-anything` et `npx upgrade-anything` arrivent avec la
-première version) :
+projet installées. Installez la CLI avec pipx, npm ou Cargo, ou téléchargez un binaire précompilé
+depuis la [page des versions](https://github.com/datphalm/upgrade-anything/releases) ; `uvx
+upgrade-anything` et `npx upgrade-anything` l'exécutent sans installation :
 
 ```sh
-cargo install --locked --path .
+pipx install upgrade-anything
+npm install --global upgrade-anything
+cargo install --locked upgrade-anything
 ```
 
 Voyez d'abord comment il repère une mise à jour au vert qui change le comportement :

@@ -104,12 +104,14 @@ test (pyotp 2.12, ua-parser 0.18) đều bị gắn cờ. Những thay đổi â
 ## Bắt đầu nhanh
 
 Yêu cầu: Git, một bản checkout sạch có test đang qua, và các dependency hiện tại của dự án
-đã được cài. Cài CLI từ bản checkout của repository này (binary dựng sẵn,
-`pipx install upgrade-anything`, `uvx upgrade-anything` và `npx upgrade-anything` sẽ có từ
-bản phát hành đầu tiên):
+đã được cài. Cài CLI bằng pipx, npm hoặc Cargo, hoặc tải binary dựng sẵn ở [trang phát
+hành](https://github.com/datphalm/upgrade-anything/releases); `uvx upgrade-anything` và `npx
+upgrade-anything` chạy được mà không cần cài:
 
 ```sh
-cargo install --locked --path .
+pipx install upgrade-anything
+npm install --global upgrade-anything
+cargo install --locked upgrade-anything
 ```
 
 Xem nó bắt một bản nâng cấp "test xanh nhưng hành vi đổi" trước:

@@ -6,16 +6,17 @@ checks the result before committing a verified upgrade.
 
 ## Start here
 
-Install from a checkout of this repository with a Rust toolchain supporting edition
-2024:
+Install the CLI with any of these, or download a prebuilt binary from the [releases page](https://github.com/datphalm/upgrade-anything/releases):
 
 ```sh
-cargo install --locked --path .
+pipx install upgrade-anything
+npm install --global upgrade-anything
+cargo install --locked upgrade-anything
 upgrade-anything --help
 ```
 
-Nothing has been published to the Cargo, npm or PyPI registries yet. See the [packaging notes](releasing.md)
-for local npm tarballs and release installation.
+To build from a checkout instead, run `cargo install --locked --path .` with a Rust toolchain
+that supports edition 2024. The [packaging notes](releasing.md) describe how releases are built.
 
 In a committed Git project with its dependencies and test runner installed:
 
