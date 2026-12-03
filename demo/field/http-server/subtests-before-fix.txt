@@ -1,0 +1,46 @@
+
+running 7 tests
+freeze::inventory::tests::inventories_conventional_tap_subtests_without_counting_regex_methods --- FAILED
+freeze::inventory::tests::inventories_tap_assertions_without_counting_plans_or_diagnostics --- FAILED
+. 3/7
+gate::tests::tap::removing_a_tap_subtest_is_a_hard_finding --- FAILED
+.. 6/7
+gate::tests::tap::tap_expected_values_remain_reviewable_with_comments_and_messages --- FAILED
+
+failures:
+
+---- freeze::inventory::tests::inventories_conventional_tap_subtests_without_counting_regex_methods stdout ----
+
+thread 'freeze::inventory::tests::inventories_conventional_tap_subtests_without_counting_regex_methods' (1068388) panicked at src/freeze/inventory.rs:390:9:
+assertion `left == right` failed
+  left: []
+ right: ["parent", "child", "<dynamic>"]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- freeze::inventory::tests::inventories_tap_assertions_without_counting_plans_or_diagnostics stdout ----
+
+thread 'freeze::inventory::tests::inventories_tap_assertions_without_counting_plans_or_diagnostics' (1068389) panicked at src/freeze/inventory.rs:383:9:
+assertion `left == right` failed
+  left: 6
+ right: 7
+
+---- gate::tests::tap::removing_a_tap_subtest_is_a_hard_finding stdout ----
+
+thread 'gate::tests::tap::removing_a_tap_subtest_is_a_hard_finding' (1068391) panicked at src/gate/tests/tap.rs:46:5:
+AntiCheatReport { status: NeedsReview, findings: [AntiCheatFinding { rule: "assertion-count-decreased", severity: Soft, paths: ["test.js"], details: ["1 to 0"], excerpts: [DiffExcerpt { path: "test.js", before_line: 2, line: 1, before: [" t.test('child', t => t.ok(true));"], after: [] }] }], errors: [] }
+
+---- gate::tests::tap::tap_expected_values_remain_reviewable_with_comments_and_messages stdout ----
+
+thread 'gate::tests::tap::tap_expected_values_remain_reviewable_with_comments_and_messages' (1068393) panicked at src/gate/tests/tap.rs:30:9:
+AntiCheatReport { status: Clean, findings: [], errors: [] }
+
+
+failures:
+    freeze::inventory::tests::inventories_conventional_tap_subtests_without_counting_regex_methods
+    freeze::inventory::tests::inventories_tap_assertions_without_counting_plans_or_diagnostics
+    gate::tests::tap::removing_a_tap_subtest_is_a_hard_finding
+    gate::tests::tap::tap_expected_values_remain_reviewable_with_comments_and_messages
+
+test result: FAILED. 3 passed; 4 failed; 0 ignored; 0 measured; 233 filtered out; finished in 0.29s
+
+error: test failed, to rerun pass `--bin upgrade-anything`

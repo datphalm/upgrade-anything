@@ -1,0 +1,23 @@
+Using Python 3.10.19 environment at: .field/yamllint/.venv
+Resolved 13 packages in 829ms
+   Building yamllint @ file:///work/upgrade-anything/.field/yamllint
+Downloading pygments (1.2MiB)
+Downloading pip (2.0MiB)
+ Downloaded pygments
+ Downloaded pip
+      Built yamllint @ file:///work/upgrade-anything/.field/yamllint
+Prepared 6 packages in 235ms
+Installed 13 packages in 13ms
+ + exceptiongroup==1.3.2
+ + iniconfig==2.3.1
+ + packaging==26.4
+ + pathspec==0.12.1
+ + pip==24.0
+ + pluggy==1.7.0
+ + pygments==2.21.0
+ + pytest==8.4.2
+ + pyyaml==6.0.3
+ + setuptools==84.2.1
+ + tomli==2.5.0
+ + typing-extensions==4.16.0
+ + yamllint==1.36.0 (from file:///work/upgrade-anything/.field/yamllint)

@@ -1,0 +1,2363 @@
+{
+  "schema": "upgrade-anything/baseline@1",
+  "test": {
+    "command": "npm exec --offline -- jest --runInBand && npm run check:type:ts && npm run test-esm",
+    "exit_code": 0,
+    "outcomes": [],
+    "output_tail": [
+      "PASS tests/help.commandTerm.test.js",
+      "PASS tests/help.visibleGlobalOptions.test.js",
+      "PASS tests/help.commandUsage.test.js",
+      "PASS tests/command.error.test.js",
+      "PASS tests/options.registerClash.test.js",
+      "PASS tests/program.test.js",
+      "PASS tests/command.addHelpOption.test.js",
+      "PASS tests/command.showSuggestionAfterError.test.js",
+      "PASS tests/option.chain.test.js",
+      "PASS tests/command.registerClash.test.js",
+      "PASS tests/help.subcommandDescription.test.js",
+      "PASS tests/command.createOption.test.js",
+      "PASS tests/deprecated.test.js",
+      "PASS tests/command.onCommand.test.js",
+      "PASS tests/command.createArgument.test.js",
+      "PASS tests/help.visibleCommands.test.js",
+      "PASS tests/ts-imports.test.ts",
+      "PASS tests/args.literal.test.js",
+      "PASS tests/help.longestOptionTermLength.test.js",
+      "PASS tests/command.configureHelp.test.js",
+      "PASS tests/help.longestArgumentTermLength.test.js",
+      "PASS tests/help.optionTerm.test.js",
+      "PASS tests/help.sortCommands.test.js",
+      "PASS tests/argument.required.test.js",
+      "PASS tests/argument.chain.test.js",
+      "PASS tests/createCommand.test.js",
+      "PASS tests/command.executableSubcommand.test.js",
+      "PASS tests/command.option-misuse.test.js",
+      "PASS tests/command.commandHelp.test.js",
+      "PASS tests/command.createHelp.test.js",
+      "PASS tests/options.bool.small.combined.test.js",
+      "PASS tests/command.nested.test.js",
+      "PASS tests/command.description.test.js",
+      "PASS tests/command.summary.test.js",
+      "\u001b[999D\u001b[K",
+      "Test Suites: 102 passed, 102 total",
+      "Tests:       1112 passed, 1112 total",
+      "Snapshots:   0 total",
+      "Time:        9.736 s",
+      "Ran all test suites."
+    ]
+  },
+  "test_inventory": {
+    "files": [
+      {
+        "path": "tests/args.literal.test.js",
+        "sha256": "b72a429585f88614020fd120a8580ddd810a9068f1d758ab68f0d9cb659a66f8",
+        "test_functions": 2,
+        "assertions": 4,
+        "language": "javascript",
+        "tests": [
+          "when arguments includes -- then stop processing options",
+          "when arguments include -- then more literals are passed-through as args"
+        ]
+      },
+      {
+        "path": "tests/args.variadic.test.js",
+        "sha256": "c3a6ee8c715eff81baf3bd2dece4581c01b0d96ff608f916e42ce1636e795e02",
+        "test_functions": 7,
+        "assertions": 7,
+        "language": "javascript",
+        "tests": [
+          "when no extra arguments specified for program then variadic arg is empty array",
+          "when extra arguments specified for program then variadic arg is array of values",
+          "when no extra arguments specified for command then variadic arg is empty array",
+          "when extra arguments specified for command then variadic arg is array of values",
+          "when program variadic argument not last then error",
+          "when command variadic argument not last then error",
+          "when variadic argument then usage shows variadic"
+        ]
+      },
+      {
+        "path": "tests/argument.chain.test.js",
+        "sha256": "ef31da929735ce091d6b6d8de35404677e5430a04b19ef6f415d72ebc3ebf8f2",
+        "test_functions": 5,
+        "assertions": 5,
+        "language": "javascript",
+        "tests": [
+          "when call .default() then returns this",
+          "when call .argParser() then returns this",
+          "when call .choices() then returns this",
+          "when call .argRequired() then returns this",
+          "when call .argOptional() then returns this"
+        ]
+      },
+      {
+        "path": "tests/argument.choices.test.js",
+        "sha256": "c32c8a16557255f2b8c5952db6f495ee64f14c062d432f23d30de1f268c6e027",
+        "test_functions": 5,
+        "assertions": 5,
+        "language": "javascript",
+        "tests": [
+          "when command argument in choices then argument set",
+          "when command argument is not in choices then error",
+          "when choices called then parameter does not change",
+          "when choices called and argChoices later changed then parameter does not change",
+          "when choices called and parameter changed the choices does not change"
+        ]
+      },
+      {
+        "path": "tests/argument.custom-processing.test.js",
+        "sha256": "ede36bd0000b5838514c06567c1eedad51cba416571ccd488e47910dff5049c4",
+        "test_functions": 17,
+        "assertions": 24,
+        "language": "javascript",
+        "tests": [
+          "when argument not specified then callback not called",
+          "when argument not specified then action argument undefined",
+          "when custom with starting value and argument not specified then callback not called",
+          "when custom with starting value and argument not specified with action handler then action argument is starting value",
+          "when custom with starting value and argument not specified without action handler then .processedArgs has starting value",
+          "when default value is defined (without custom processing) and argument not specified with action handler then action argument is default value",
+          "when default value is defined (without custom processing) and argument not specified without action handler then .processedArgs is default value",
+          "when argument specified then callback called with value",
+          "when argument specified with action handler then action value is as returned from callback",
+          "when argument specified without action handler then .processedArgs is as returned from callback",
+          "when argument specified then program.args has original rather than custom",
+          "when custom with starting value and argument specified then callback called with value and starting value",
+          "when variadic argument specified multiple times then callback called with value and previousValue",
+          "when variadic argument without action handler then .processedArg has array",
+          "when parseFloat \"1e2\" then action argument is 100",
+          "when defined default value for required argument then throw",
+          "when custom processing for argument throws plain error then not CommanderError caught"
+        ]
+      },
+      {
+        "path": "tests/argument.required.test.js",
+        "sha256": "bbeb8c9cb09c44991180bb6dd8421a484e8ef3ba370f38dc91d4e3934d209371",
+        "test_functions": 5,
+        "assertions": 5,
+        "language": "javascript",
+        "tests": [
+          "when name with surrounding <> then argument required",
+          "when name with surrounding [] then argument optional",
+          "when name without surrounding brackets then argument required",
+          "when call .argRequired() then argument required",
+          "when call .argOptional() then argument optional"
+        ]
+      },
+      {
+        "path": "tests/argument.variadic.test.js",
+        "sha256": "d65a6094f5fc533b2e4e81a30183570bc8a44e82a56581269ea345b4fc61cd6d",
+        "test_functions": 9,
+        "assertions": 9,
+        "language": "javascript",
+        "tests": [
+          "when no extra arguments specified for program then variadic arg is empty array",
+          "when extra arguments specified for program then variadic arg is array of values",
+          "when no extra arguments specified for command then variadic arg is empty array",
+          "when extra arguments specified for command then variadic arg is array of values",
+          "when program variadic argument not last then error",
+          "when command variadic argument not last then error",
+          "when variadic argument then usage shows variadic",
+          "when variadic used with choices and one value then set in array",
+          "when variadic used with choices and two values then set in array"
+        ]
+      },
+      {
+        "path": "tests/command.action.test.js",
+        "sha256": "85d2d71a2946f49d2dbaefe3dfcf2cd9f81a11dbf1feacc96d48e3ff99b60c04",
+        "test_functions": 11,
+        "assertions": 13,
+        "language": "javascript",
+        "tests": [
+          "when .action called then command passed to action",
+          "when .action called then this is set to command",
+          "when .action called then program.args only contains args",
+          "<each>",
+          "<each>",
+          "when .action on program and no arguments then action called",
+          "<each>",
+          "<each>",
+          "<each>",
+          "<each>",
+          "when action is async then can await parseAsync"
+        ]
+      },
+      {
+        "path": "tests/command.addCommand.test.js",
+        "sha256": "a203a10d844e3897b7651ec3430fa111e4de8f32599ad07346f8b9f663360d43",
+        "test_functions": 4,
+        "assertions": 6,
+        "language": "javascript",
+        "tests": [
+          "when addCommand and specify subcommand then called",
+          "when commands added using .addCommand and .command then internals similar",
+          "when command without name passed to .addCommand then throw",
+          "when executable command with custom executableFile passed to .addCommand then ok"
+        ]
+      },
+      {
+        "path": "tests/command.addHelpOption.test.js",
+        "sha256": "2e407bdbeb9f5bc46578b68f7a3e8b5f55c0ac44166c8ee4c0f29f157618d4db",
+        "test_functions": 3,
+        "assertions": 3,
+        "language": "javascript",
+        "tests": [
+          "when addHelpOption has custom flags then custom short flag invokes help",
+          "when addHelpOption has custom flags then custom long flag invokes help",
+          "when addHelpOption with hidden help option then help does not include help option"
+        ]
+      },
+      {
+        "path": "tests/command.addHelpText.test.js",
+        "sha256": "018d2e0a25e7db73a56343e66d2434e09d7e28634a315db393a4567c8489df59",
+        "test_functions": 19,
+        "assertions": 35,
+        "language": "javascript",
+        "tests": [
+          "when \"before\" string then string before built-in help",
+          "when \"before\" function then function result before built-in help",
+          "when \"before\" function returns nothing then no effect",
+          "when \"beforeAll\" string then string before built-in help",
+          "when \"after\" string then string after built-in help",
+          "when \"afterAll\" string then string after built-in help",
+          "when all the simple positions then strings in order",
+          "when \"silly\" position then throw",
+          "when \"before\" on program then not called on subcommand",
+          "when \"beforeAll\" on program then is called on subcommand",
+          "when \"after\" on program then not called on subcommand",
+          "when \"afterAll\" on program then is called on subcommand",
+          "when help requested then text is on stdout",
+          "when help for error then text is on stderr",
+          "when help requested then context.error is false",
+          "when help for error then context.error is true",
+          "when help on program then context.command is program",
+          "when help on subcommand and \"before\" subcommand then context.command is subcommand",
+          "when help on subcommand and \"beforeAll\" on program then context.command is subcommand"
+        ]
+      },
+      {
+        "path": "tests/command.alias.test.js",
+        "sha256": "a8a359f4223f6385cd5418f71a1a72387f19e082de474d414ab709f38e0c7dfb",
+        "test_functions": 13,
+        "assertions": 13,
+        "language": "javascript",
+        "tests": [
+          "when command has alias then appears in help",
+          "when command has aliases added separately then only first appears in help",
+          "when command has aliases then only first appears in help",
+          "when command name = alias then error",
+          "when use alias then action handler called",
+          "when use second alias added separately then action handler called",
+          "when use second of aliases then action handler called",
+          "when set alias then can get alias",
+          "when set aliases then can get aliases",
+          "when set alias on executable then can get alias",
+          "when aliases called then parameter does not change",
+          "when aliases called and aliases later changed then parameter does not change",
+          "when aliases called and parameter later changed then aliases does not change"
+        ]
+      },
+      {
+        "path": "tests/command.allowExcessArguments.test.js",
+        "sha256": "2f0698539175b665b568b38f16fb3f902878dc11b2f27df3bc130cb6f567e420",
+        "test_functions": 10,
+        "assertions": 10,
+        "language": "javascript",
+        "tests": [
+          "when specify excess program argument then no error by default",
+          "when specify excess program argument and allowExcessArguments(false) then error",
+          "when specify excess program argument and allowExcessArguments() then no error",
+          "when specify excess program argument and allowExcessArguments(true) then no error",
+          "when specify excess command argument then no error (by default)",
+          "when specify excess command argument and allowExcessArguments(false) then error",
+          "when specify expected arg and allowExcessArguments(false) then no error",
+          "when specify excess after <arg> and allowExcessArguments(false) then error",
+          "when specify excess after [arg] and allowExcessArguments(false) then error",
+          "when specify args for [args...] and allowExcessArguments(false) then no error"
+        ]
+      },
+      {
+        "path": "tests/command.allowUnknownOption.test.js",
+        "sha256": "760d36df787cd6188a244ad065ca9bda658c6347b729b5081d3dbec1500f3341",
+        "test_functions": 6,
+        "assertions": 6,
+        "language": "javascript",
+        "tests": [
+          "when specify unknown program option then error",
+          "when specify unknown program option and allowUnknownOption(false) then error",
+          "when specify unknown program option and allowUnknownOption() then no error",
+          "when specify unknown program option and allowUnknownOption(true) then no error",
+          "when specify unknown command option then error",
+          "when specify unknown command option and allowUnknownOption then no error"
+        ]
+      },
+      {
+        "path": "tests/command.argumentVariations.test.js",
+        "sha256": "3f0e9bc39cc980712a17a5eb89d99a930b73e77cb6522d68d1e169b3c4e75bd1",
+        "test_functions": 8,
+        "assertions": 9,
+        "language": "javascript",
+        "tests": [
+          "<each>",
+          "<each>",
+          "<each>",
+          "<each>",
+          "<each>",
+          "<each>",
+          "<each>",
+          "when add arguments using multiple methods then all added"
+        ]
+      },
+      {
+        "path": "tests/command.asterisk.test.js",
+        "sha256": "4b9197b3ee95bb46188731fbf1821e7c3ff02f5ae502d3b22ed5a2445fa8e99b",
+        "test_functions": 11,
+        "assertions": 12,
+        "language": "javascript",
+        "tests": [
+          "when no arguments then asterisk action not called",
+          "when unrecognised argument then asterisk action called",
+          "when recognised command then asterisk action not called",
+          "when unrecognised command/argument then asterisk action called",
+          "when unrecognised argument and known option then asterisk action called",
+          "when non-command argument and unknown option then error for unknown option",
+          "when no arguments then listener not called",
+          "when unrecognised argument then listener called",
+          "when recognised command then listener not called",
+          "when unrecognised command/argument then listener called",
+          "when unrecognised command/argument and unknown option then listener called"
+        ]
+      },
+      {
+        "path": "tests/command.chain.test.js",
+        "sha256": "ef0bb7271124a7f102c78415593b55f5b8c97d4ec9508724523123abc64931b7",
+        "test_functions": 41,
+        "assertions": 44,
+        "language": "javascript",
+        "tests": [
+          "when call .command() with description for stand-alone executable then returns this",
+          "when call .addCommand() then returns this",
+          "when call .argument() then returns this",
+          "when call .addArgument() then returns this",
+          "when set .arguments() then returns this",
+          "when call .addHelpCommand(cmd) then returns this",
+          "when call deprecated .addHelpCommand() then returns this",
+          "when call deprecated .addHelpCommand(boolean) then returns this",
+          "when call deprecated .addHelpCommand(string[, string]) then returns this",
+          "when call .helpCommand(name) then returns this",
+          "when call .helpCommand(name, description) then returns this",
+          "when call .helpCommand(boolean) then returns this",
+          "when call .exitOverride() then returns this",
+          "when call .action() then returns this",
+          "when call .addOption() then returns this",
+          "when call .option() then returns this",
+          "when call .requiredOption() then returns this",
+          "when call .combineFlagAndOptionalValue() then returns this",
+          "when call .allowUnknownOption() then returns this",
+          "when call .allowExcessArguments() then returns this",
+          "when call .storeOptionsAsProperties() then returns this",
+          "when call .version() then returns this",
+          "when set .description() then returns this",
+          "when set .alias() then returns this",
+          "when set .aliases() then returns this",
+          "when set .usage() then returns this",
+          "when set .name() then returns this",
+          "when call .helpOption(flags) then returns this",
+          "when call .addHelpOption() then returns this",
+          "when call .addHelpText() then returns this",
+          "when call .configureHelp() then returns this",
+          "when call .configureOutput() then returns this",
+          "when call .passThroughOptions() then returns this",
+          "when call .enablePositionalOptions() then returns this",
+          "when call .hook() then returns this",
+          "when call .setOptionValue() then returns this",
+          "when call .setOptionValueWithSource() then returns this",
+          "when call .showHelpAfterError() then returns this",
+          "when call .showSuggestionAfterError() then returns this",
+          "when call .copyInheritedSettings() then returns this",
+          "when set .nameFromFilename() then returns this"
+        ]
+      },
+      {
+        "path": "tests/command.commandHelp.test.js",
+        "sha256": "4714734e6a38f3ccc2740402b8abe373452ded2265e41f30bf1dfd3e7c23b7cd",
+        "test_functions": 2,
+        "assertions": 2,
+        "language": "javascript",
+        "tests": [
+          "when program has command then appears in help",
+          "when program has command with optional arg then appears in help"
+        ]
+      },
+      {
+        "path": "tests/command.configureHelp.test.js",
+        "sha256": "fde86411a31ec8454ad47f51218c9e4ed71f3fcd5acd6013ca3f2a779d8633f5",
+        "test_functions": 4,
+        "assertions": 4,
+        "language": "javascript",
+        "tests": [
+          "when configure program then affects program helpInformation",
+          "when configure program then affects subcommand helpInformation",
+          "when configure with unknown property then createHelp has unknown property",
+          "when configure with unknown property then helper passed to formatHelp has unknown property"
+        ]
+      },
+      {
+        "path": "tests/command.configureOutput.test.js",
+        "sha256": "076bed87b586dac71e2a5e62a338c07dfc0ef06dba65c53e992fc0b2c08aaaa6",
+        "test_functions": 17,
+        "assertions": 25,
+        "language": "javascript",
+        "tests": [
+          "when default writeErr() then error on stderr",
+          "when custom writeErr() then error on custom output",
+          "when default write() then version on stdout",
+          "when custom write() then version on custom output",
+          "when default write() then help on stdout",
+          "when custom write() then help error on custom output",
+          "when default writeErr then help error on stderr",
+          "when custom writeErr then help error on custom output",
+          "when default getOutHelpWidth then help helpWidth from stdout",
+          "when custom getOutHelpWidth then help helpWidth custom",
+          "when default getErrHelpWidth then help error helpWidth from stderr",
+          "when custom getErrHelpWidth then help error helpWidth custom",
+          "when custom getOutHelpWidth and configureHelp:helpWidth then help helpWidth from configureHelp",
+          "when custom getErrHelpWidth and configureHelp:helpWidth then help error helpWidth from configureHelp",
+          "when set configureOutput then get configureOutput",
+          "when custom outputErr and error then outputErr called",
+          "when custom outputErr and writeErr and error then outputErr passed writeErr"
+        ]
+      },
+      {
+        "path": "tests/command.copySettings.test.js",
+        "sha256": "67fcc85ca630bb204c896213ec13a75d37f35401dc961f2478115e75a4fa2f7f",
+        "test_functions": 13,
+        "assertions": 21,
+        "language": "javascript",
+        "tests": [
+          "when add subcommand with .command() then calls copyInheritedSettings from parent",
+          "when copyInheritedSettings then copies outputConfiguration(config)",
+          "when copyInheritedSettings then copies helpOption(false)",
+          "when copyInheritedSettings then copies helpOption(flags, description)",
+          "when copyInheritedSettings then copies custom help command",
+          "when copyInheritedSettings then does not copy help enable override",
+          "when copyInheritedSettings then copies configureHelp(config)",
+          "when copyInheritedSettings then copies exitOverride()",
+          "when copyInheritedSettings then copies storeOptionsAsProperties()",
+          "when copyInheritedSettings then copies combineFlagAndOptionalValue()",
+          "when copyInheritedSettings then copies allowExcessArguments()",
+          "when copyInheritedSettings then copies enablePositionalOptions()",
+          "when copyInheritedSettings then copies showHelpAfterError()"
+        ]
+      },
+      {
+        "path": "tests/command.createArgument.test.js",
+        "sha256": "59b11b330550ab0db10c8fe0911e3fca0c18faea974ffb8d3bb518576a595b1c",
+        "test_functions": 3,
+        "assertions": 6,
+        "language": "javascript",
+        "tests": [
+          "when override createArgument then used for argument()",
+          "when override createArgument then used for arguments()",
+          "when override createArgument and createCommand then used for argument of command()"
+        ]
+      },
+      {
+        "path": "tests/command.createHelp.test.js",
+        "sha256": "bd24b95c97cff302d78b51123edd3ac7946d22757e242d39e47379efc66bc465",
+        "test_functions": 1,
+        "assertions": 1,
+        "language": "javascript",
+        "tests": [
+          "when override createCommand then affects help"
+        ]
+      },
+      {
+        "path": "tests/command.createOption.test.js",
+        "sha256": "1aee2e5ea88c35c0f4ce3e7393a168a0ee579df2932b744fcfe168b038297cbd",
+        "test_functions": 4,
+        "assertions": 8,
+        "language": "javascript",
+        "tests": [
+          "when override createOption then used for option()",
+          "when override createOption then used for requiredOption()",
+          "when override createOption then used for version()",
+          "when override createOption then used for help option in visibleOptions"
+        ]
+      },
+      {
+        "path": "tests/command.default.test.js",
+        "sha256": "3c3f09e761a723c713219fad06d8645496c7bfedf31d774e2a7645f6d511e3f9",
+        "test_functions": 9,
+        "assertions": 9,
+        "language": "javascript",
+        "tests": [
+          "when default subcommand and no command then call default",
+          "when default subcommand and unrecognised argument then call default with argument",
+          "when default subcommand and unrecognised option then call default with option",
+          "when default subcommand and no command then call default",
+          "when default subcommand and unrecognised argument then call default",
+          "when default subcommand and unrecognised option then call default",
+          "when default subcommand and no command then call default",
+          "when default subcommand and unrecognised argument then call default",
+          "when default subcommand and unrecognised option then call default"
+        ]
+      },
+      {
+        "path": "tests/command.description.test.js",
+        "sha256": "bf5c6b359f5489e2821f8dbcb18c21e87f309c5a453838ed218aa8dc4a703423",
+        "test_functions": 1,
+        "assertions": 1,
+        "language": "javascript",
+        "tests": [
+          "when set description then get description"
+        ]
+      },
+      {
+        "path": "tests/command.error.test.js",
+        "sha256": "c3186ad27658ebca6396d339c189301315890606bb2a2cf61ea42bf4bd783d32",
+        "test_functions": 4,
+        "assertions": 5,
+        "language": "javascript",
+        "tests": [
+          "when error called with message then message displayed on stderr",
+          "when error called with no exitCode then process.exit(1)",
+          "when error called with exitCode 2 then process.exit(2)",
+          "when error called with code and exitOverride then throws with code"
+        ]
+      },
+      {
+        "path": "tests/command.executableSubcommand.inspect.test.js",
+        "sha256": "932df17df91e59f1ba83890cb179f0017549d6043cfd39d6595478373ed8e50b",
+        "test_functions": 8,
+        "assertions": 8,
+        "language": "javascript",
+        "tests": [
+          "when execArgv empty then spawn execArgs empty",
+          "when execArgv --harmony then spawn execArgs --harmony",
+          "when execArgv --inspect then spawn execArgs using port 9230",
+          "when execArgv --inspect=9240 then spawn execArgs using port 9241",
+          "when execArgv --inspect=0 then spawn execArgs --inspect=0",
+          "when execArgv --inspect=127.0.0.1:9250 then spawn execArgs --inspect=127.0.0.1:9251",
+          "when execArgv --inspect=localhost:9260 then spawn execArgs --inspect=localhost:9261",
+          "when execArgv --inspect-port=9270 then spawn execArgs --inspect-port=127.0.0.1:9271"
+        ]
+      },
+      {
+        "path": "tests/command.executableSubcommand.lookup.test.js",
+        "sha256": "be87476a14ef82d2c68b22224d4aa9cea9a8994e0435229a77deb27f07458608",
+        "test_functions": 12,
+        "assertions": 16,
+        "language": "javascript",
+        "tests": [
+          "when subcommand file missing then error",
+          "when alias subcommand file missing then error",
+          "when subcommand file has no suffix then lookup succeeds",
+          "when alias subcommand file has no suffix then lookup succeeds",
+          "when subcommand target executablefile has no suffix then lookup succeeds",
+          "when subcommand file suffix .js then lookup succeeds",
+          "when alias subcommand file suffix .js then lookup succeeds",
+          "when subcommand target executablefile has suffix .js then lookup succeeds",
+          "when subcommand suffix is .ts then lookup succeeds",
+          "when subcommand suffix is .cjs then lookup succeeds",
+          "when subcommand suffix is .mjs then lookup succeeds",
+          "when subsubcommand then lookup sub-sub-command"
+        ]
+      },
+      {
+        "path": "tests/command.executableSubcommand.mock.test.js",
+        "sha256": "203845f21141d10d25a0ca096d2858480795c6a6b78dc7d7f90f480ee2ff556a",
+        "test_functions": 4,
+        "assertions": 5,
+        "language": "javascript",
+        "tests": [
+          "when subcommand executable missing (ENOENT) then throw custom message",
+          "when subcommand executable not executable (EACCES) then throw custom message",
+          "when subcommand executable fails with other error  and exitOverride then return in custom wrapper",
+          "when subcommand executable fails with other error then exit"
+        ]
+      },
+      {
+        "path": "tests/command.executableSubcommand.search.test.js",
+        "sha256": "008956d5054075da1977797b3fda83ae305fb4a1394b04b50350af3f26897abe",
+        "test_functions": 18,
+        "assertions": 20,
+        "language": "javascript",
+        "tests": [
+          "when no script arg or executableDir then no search for local file",
+          "when script arg then search for local files",
+          "when executableDir then search for local files)",
+          "when named pm and no script arg or executableDir then spawn pm-sub as command",
+          "when named pm and script arg then still spawn pm-sub as command",
+          "when no name and script arg then spawn script-sub as command",
+          "when named pm and script arg and executableFile then spawn executableFile as command",
+          "when construct with name pm and script arg then spawn local pm-sub.js",
+          "when name pm and script arg then spawn local pm-sub.js",
+          "when script arg then spawn local script-sub.js",
+          "when name pm and script arg and only script-sub.js then fallback to spawn local script-sub.js",
+          "when name pm and executableDir then spawn local pm-sub.js",
+          "when script arg and relative executableDir then spawn relative script-sub.js",
+          "when script arg and absolute executableDir then spawn absolute script-sub.js",
+          "when script arg is link and and link-sub relative to link target then spawn local link-sub",
+          "when name pm and script arg and relative executableFile then spawn local exec.js",
+          "when name pm and script arg and absolute executableFile then spawn local exec.js",
+          "when script arg then search for local script-sub.js, .ts, .tsx, .mpjs, .cjs"
+        ]
+      },
+      {
+        "path": "tests/command.executableSubcommand.signals.test.js",
+        "sha256": "8bf096f0d6472d4f04d41d9ae726436d825356bdcaedb6b6c691b6d9e939e211",
+        "test_functions": 4,
+        "assertions": 4,
+        "language": "javascript",
+        "tests": [
+          "<each>",
+          "when executable subcommand sent signal then program exit code is non-zero",
+          "when command has exitOverride and executable subcommand sent signal then exit code is non-zero",
+          "when command has exitOverride and executable subcommand fails then program exit code is subcommand exit code"
+        ]
+      },
+      {
+        "path": "tests/command.executableSubcommand.test.js",
+        "sha256": "448d4c295b9e3f270b3c0c8ea295b128c11e802d533cd5248917f205f79e0746",
+        "test_functions": 1,
+        "assertions": 1,
+        "language": "javascript",
+        "tests": [
+          "when no command specified and executable then display help"
+        ]
+      },
+      {
+        "path": "tests/command.exitOverride.test.js",
+        "sha256": "4a454a0eb2d177ef6a4a1d82b02c689abcea115aaaed43602b2eab5b8bf327a9",
+        "test_functions": 21,
+        "assertions": 13,
+        "language": "javascript",
+        "tests": [
+          "when specify unknown program option then throw CommanderError",
+          "when specify unknown command then throw CommanderError",
+          "when supply custom handler then throw custom error",
+          "when specify option without required value then throw CommanderError",
+          "when specify command without required argument then throw CommanderError",
+          "when specify program without required argument and no action handler then throw CommanderError",
+          "when specify excess argument then throw CommanderError",
+          "when specify command with excess argument then throw CommanderError",
+          "when specify --help then throw CommanderError",
+          "when executable subcommand and no command specified then throw CommanderError",
+          "when specify --version then throw CommanderError",
+          "when executableSubcommand succeeds then call exitOverride",
+          "when mandatory program option missing then throw CommanderError",
+          "when option argument not in choices then throw CommanderError",
+          "when command argument not in choices then throw CommanderError",
+          "when custom processing for option throws InvalidArgumentError then catch CommanderError",
+          "when custom processing for argument throws InvalidArgumentError then catch CommanderError",
+          "when has conflicting option then throw CommanderError",
+          "when call error() then throw CommanderError",
+          "when no override and error then exit(1)",
+          "when custom processing throws custom error then throw custom error"
+        ]
+      },
+      {
+        "path": "tests/command.help.test.js",
+        "sha256": "aefae55a36f415579394f4b1389a96ccef096a00b7c70f4878e677933224e743",
+        "test_functions": 30,
+        "assertions": 34,
+        "language": "javascript",
+        "tests": [
+          "when call helpInformation for program then help format is as expected (usage, options, commands)",
+          "when use .description for command then help includes description",
+          "when call .help then exit",
+          "when specify --help then exit",
+          "when call help(cb) then display cb output and exit",
+          "when call outputHelp(cb) then display cb output",
+          "when call deprecated outputHelp(cb) with wrong callback return type then throw",
+          "when command sets deprecated noHelp then not displayed in helpInformation",
+          "when command sets hidden then not displayed in helpInformation",
+          "when addCommand with hidden:true then not displayed in helpInformation",
+          "when help short flag masked then not displayed in helpInformation",
+          "when both help flags masked then not displayed in helpInformation",
+          "when call .help then output on stdout",
+          "when call .help with { error: true } then output on stderr",
+          "when no options then Options not included in helpInformation",
+          "when negated option then option included in helpInformation",
+          "when option.hideHelp() then option not included in helpInformation",
+          "when option.hideHelp(true) then option not included in helpInformation",
+          "when option.hideHelp(false) then option included in helpInformation",
+          "when option has default value then default included in helpInformation",
+          "when option has default value description then default description included in helpInformation",
+          "when option has choices then choices included in helpInformation",
+          "when option has choices and default then both included in helpInformation",
+          "when argument then included in helpInformation",
+          "when argument described then included in helpInformation",
+          "when argument described with default then included in helpInformation",
+          "when arguments described in deprecated way then included in helpInformation",
+          "when arguments described in deprecated way and empty description then arguments still included in helpInformation",
+          "when argument has choices then choices included in helpInformation",
+          "when argument has choices and default then both included in helpInformation"
+        ]
+      },
+      {
+        "path": "tests/command.helpCommand.test.js",
+        "sha256": "b6db7d1961b24829b63dd22fadd4d3f913a1368998375532ce79c7105f90b6f9",
+        "test_functions": 14,
+        "assertions": 14,
+        "language": "javascript",
+        "tests": [
+          "when program has no subcommands then no automatic help command",
+          "when program has no subcommands and add help command then has help command",
+          "when program has subcommands then has automatic help command",
+          "when program has subcommands and specify only unknown option then display help",
+          "when program has subcommands and suppress help command then no help command",
+          "when add custom help command then custom help command",
+          "when \"program help\" then program",
+          "when \"program help unknown\" then program",
+          "when \"program help sub1\" then sub1",
+          "when \"program sub1 help sub2\" then sub2",
+          "when default command and \"program help\" then program",
+          "when no long help flag then \"help sub\" works",
+          "when no help options in sub then \"help sub\" works",
+          "when different help options in sub then \"help sub\" works"
+        ]
+      },
+      {
+        "path": "tests/command.helpOption.test.js",
+        "sha256": "376234c553a9d6c99cc5d052eeb58382e85d809322ce27d672dd07f4e9b2d48b",
+        "test_functions": 11,
+        "assertions": 11,
+        "language": "javascript",
+        "tests": [
+          "when helpOption has custom flags then custom short flag invokes help",
+          "when helpOption has custom flags then custom long flag invokes help",
+          "when helpOption has just custom short flag then custom short flag invokes help",
+          "when helpOption has just custom long flag then custom long flag invokes help",
+          "when helpOption has custom description then helpInformation include custom description",
+          "when helpOption has just flags then helpInformation includes default description",
+          "when helpOption has just description then helpInformation includes default flags",
+          "when helpOption(false) then helpInformation does not include --help",
+          "when helpOption(false) then --help is an unknown option",
+          "when helpOption(false) then -h is an unknown option",
+          "when helpOption(false) then unknown command error does not suggest --help"
+        ]
+      },
+      {
+        "path": "tests/command.hook.test.js",
+        "sha256": "bee9bce29ccb124f3ffe5e80639f33edaed72e0045dcd0f78084b0b7cc28b8f1",
+        "test_functions": 27,
+        "assertions": 35,
+        "language": "javascript",
+        "tests": [
+          "when hook event wrong then throw",
+          "when no action then action hooks not called",
+          "when hook preAction then hook called before action",
+          "when hook postAction then hook called after action",
+          "when hook preAction twice then hooks called FIFO",
+          "when hook postAction twice then hooks called LIFO",
+          "when hook preAction at program and sub then hooks called program then sub",
+          "when hook postAction at program and sub then hooks called sub then program",
+          "when hook everything then hooks called nested",
+          "when hook on program then passed program/program",
+          "when hook on program and call sub then passed program/sub",
+          "when hook on sub and call sub then passed sub/sub",
+          "when hook program on preAction then thisCommand has options set",
+          "when hook program on preAction and call sub then thisCommand has program options set",
+          "when hook program on preAction and call sub then actionCommand has sub options set",
+          "when hook program on preAction then actionCommand has args set",
+          "when hook program on preAction then actionCommand has args set with options removed",
+          "when hook program on preAction and call sub then thisCommand has program args set",
+          "when hook program on preAction and call sub then actionCommand has sub args set",
+          "when async preAction then async from preAction",
+          "when async postAction then async from postAction",
+          "when async action then async from action",
+          "when async first preAction then async from first preAction",
+          "when async second preAction then async from second preAction",
+          "when async hook everything then hooks called nested",
+          "preSubcommand hook should work",
+          "preSubcommand hook should effective for direct subcommands"
+        ]
+      },
+      {
+        "path": "tests/command.name.test.js",
+        "sha256": "63b1e27672bd833118555625b602eb522863d6f7d7cf6664d7a1557a7535fbff",
+        "test_functions": 8,
+        "assertions": 8,
+        "language": "javascript",
+        "tests": [
+          "when construct with name then name is set",
+          "when set program name and parse then name is as assigned",
+          "when program name not set and parse with script argument then plain name is found from script name",
+          "when command name not set and no script argument in parse then name is program",
+          "when add command then command is named",
+          "when set program name then name appears in help",
+          "when pass path to nameFromFilename then name is plain name",
+          "when pass __filename to nameFromFilename then name is plain name of this file"
+        ]
+      },
+      {
+        "path": "tests/command.nested.test.js",
+        "sha256": "08efee8e3b76bcec72a319d99c7a20640053fbb22129009297ad0f3c4b38e92c",
+        "test_functions": 1,
+        "assertions": 1,
+        "language": "javascript",
+        "tests": [
+          "when call nested subcommand then runs"
+        ]
+      },
+      {
+        "path": "tests/command.onCommand.test.js",
+        "sha256": "4764f9b2f9e8605902dc26659f9c409c7f4f9c0a90156ef560ec48eb7dbed3c0",
+        "test_functions": 3,
+        "assertions": 3,
+        "language": "javascript",
+        "tests": [
+          "when action handler for subcommand then emit command:subcommand",
+          "when no action handler for subcommand then still emit command:subcommand",
+          "when subcommand has argument then emit command:subcommand with argument"
+        ]
+      },
+      {
+        "path": "tests/command.option-misuse.test.js",
+        "sha256": "6a7946f3becd9726d6929c6feb5db04b0ef8eaf5814f37eff139ac98fe9fb0af",
+        "test_functions": 2,
+        "assertions": 2,
+        "language": "javascript",
+        "tests": [
+          "when pass Option to .option() then throw",
+          "when pass Option to .requiredOption() then throw"
+        ]
+      },
+      {
+        "path": "tests/command.parse.test.js",
+        "sha256": "d57d3b28ab75f0a20f068d545b032f8707abd5fe9836725e8959e8c1607fa8ef",
+        "test_functions": 18,
+        "assertions": 20,
+        "language": "javascript",
+        "tests": [
+          "when no args then use process.argv and app/script/args",
+          "when no args and electron properties and not default app then use process.argv and app/args",
+          "when args then app/script/args",
+          "when args from \"node\" then app/script/args",
+          "when args from \"electron\" and not default app then app/args",
+          "when args from \"electron\" and default app then app/script/args",
+          "when args from \"user\" then args",
+          "when args from \"silly\" then throw",
+          "<each>",
+          "when call .parse then returns program",
+          "when await .parseAsync then returns program",
+          "when parse strings instead of array then throw",
+          "when parse called then parameter does not change",
+          "when parse called and parsed args later changed then parameter does not change",
+          "when parse called and param later changed then parsed args do not change",
+          "when parse called then parameter does not change",
+          "when parseAsync called and parsed args later changed then parameter does not change",
+          "when parseAsync called and param later changed then parsed args do not change"
+        ]
+      },
+      {
+        "path": "tests/command.parseOptions.test.js",
+        "sha256": "2a3f67490970cba0d1236ed301bc114000b2763ca7687f1c6ea59a1ca0556d46",
+        "test_functions": 33,
+        "assertions": 41,
+        "language": "javascript",
+        "tests": [
+          "when specify subcommand and argument then program.args not empty",
+          "when specify subcommand and option and argument then program.args not empty",
+          "when arguments to executable include option flags then argument order preserved",
+          "when empty args then empty results",
+          "when only operands then results has all operands",
+          "when subcommand and operand then results has subcommand and operand",
+          "when program has flag then option removed",
+          "when program has option with value then option removed",
+          "when program has flag before operand then option removed",
+          "when program has flag after operand then option removed",
+          "when program has flag after subcommand then option removed",
+          "when program has unknown option then option returned in unknown",
+          "when program has unknown option before operands then all unknown in same order",
+          "when program has unknown option after operand then option returned in unknown",
+          "when program has flag after unknown option then flag removed",
+          "when subcommand has flag then flag returned as unknown",
+          "when program has literal before known flag then option returned as operand",
+          "when program has literal before unknown option then option returned as operand",
+          "when program has literal after unknown option then literal preserved too",
+          "when program has known flag and operand then option removed and operand returned",
+          "when program has mixed arguments then known options removed and rest returned in same order",
+          "when subcommand has mixed arguments then program flags removed and rest returned in same order",
+          "when program has combo known boolean short flags then arg removed",
+          "when program has combo unknown short flags then arg preserved",
+          "when program has combo known short option and required value then arg removed",
+          "when program has combo known short option and optional value then arg removed",
+          "when program has known combo short boolean flags and required value then arg removed",
+          "when program has known combo short boolean flags and optional value then arg removed",
+          "when program has known long flag=value then arg removed",
+          "when program has unknown long flag=value then arg preserved",
+          "when program has combo optional and combineFlagAndOptionalValue() then treat as value",
+          "when program has combo optional and combineFlagAndOptionalValue(true) then treat as value",
+          "when program has combo optional and combineFlagAndOptionalValue(false) then treat as boolean"
+        ]
+      },
+      {
+        "path": "tests/command.positionalOptions.test.js",
+        "sha256": "99fe3de3134afa993a4d7684e9e27d362fa0adf90120e8f8c09ad1abda812e15",
+        "test_functions": 45,
+        "assertions": 63,
+        "language": "javascript",
+        "tests": [
+          "when option before command-argument then option parsed",
+          "when known option after command-argument then option passed through",
+          "when unknown option after command-argument then option passed through",
+          "when action handler and unknown option after command-argument then option passed through",
+          "when help option (without command-argument) then help called",
+          "when help option after command-argument then option passed through",
+          "when version option after command-argument then option passed through",
+          "when global option before subcommand then global option parsed",
+          "when shared option after subcommand then parsed by subcommand",
+          "when shared option after subcommand argument then parsed by subcommand",
+          "when shared option before and after subcommand then both parsed",
+          "<each>",
+          "when program option before sub option then program option read by program",
+          "when program option before sub option then sub option read by sub",
+          "when shared option before sub argument then option read by program",
+          "when shared option after sub argument then option read by sub",
+          "<each>",
+          "when option before command-argument then option parsed",
+          "when known option after command-argument then option passed through",
+          "when unknown option after command-argument then option passed through",
+          "when action handler and unknown option after command-argument then option passed through",
+          "when help option after command-argument then option passed through",
+          "when version option after command-argument then option passed through",
+          "when shared option before sub and after sub and after sub parameter then all three parsed",
+          "when option before command-argument then option parsed",
+          "when known option after command-argument then option passed through",
+          "when unknown option after command-argument then option passed through",
+          "when action handler and unknown option after command-argument then option passed through",
+          "when global option before parameter then global option parsed",
+          "when global option after parameter then global option parsed",
+          "when global option after parameter with same name as subcommand then global option parsed",
+          "when program not positional and turn on passThroughOptions in subcommand then error",
+          "when program not positional and add subcommand with passThroughOptions then error",
+          "when global option before parameter then global option parsed",
+          "when global option after parameter then passed through",
+          "when subcommand option after subcommand then option parsed",
+          "when shared option after subcommand then parsed by subcommand",
+          "when passThroughOptions and unknown option then arguments from unknown passed through",
+          "when positionalOptions and unknown option then known options then known option parsed",
+          "when passThroughOptions() then option passed through",
+          "when passThroughOptions(true) then option passed through",
+          "when passThroughOptions(false) then option parsed",
+          "when enablePositionalOptions() then option parsed by subcommand",
+          "when enablePositionalOptions(true) then option parsed by subcommand",
+          "when enablePositionalOptions(false) then option parsed by program"
+        ]
+      },
+      {
+        "path": "tests/command.registerClash.test.js",
+        "sha256": "da3e9cf4af6317241a33ac62acdac10425be02fba36eeb075ff0cbd5ba22a119",
+        "test_functions": 6,
+        "assertions": 6,
+        "language": "javascript",
+        "tests": [
+          "when command name conflicts with existing name then throw",
+          "when command name conflicts with existing alias then throw",
+          "when command alias conflicts with existing name then throw",
+          "when command alias conflicts with existing alias then throw",
+          "when .addCommand name conflicts with existing name then throw",
+          "when .addCommand alias conflicts with existing name then throw"
+        ]
+      },
+      {
+        "path": "tests/command.showHelpAfterError.test.js",
+        "sha256": "026e5efba08efe19eebd113d8ac2ba1d835b0c310d3ff195496f7e01e4a266d4",
+        "test_functions": 8,
+        "assertions": 15,
+        "language": "javascript",
+        "tests": [
+          "when missing command-argument then shows help",
+          "when missing option-argument then shows help",
+          "when missing mandatory option then shows help",
+          "when unknown option then shows help",
+          "when too many command-arguments then shows help",
+          "when unknown command then shows help",
+          "when invalid option choice then shows help",
+          "when showHelpAfterError() and error and then shows full help"
+        ]
+      },
+      {
+        "path": "tests/command.showSuggestionAfterError.test.js",
+        "sha256": "860fcfb0fa919aa3cdc8f58eae0932654cdb459f2fe4f0060ef0fa5d4aef953b",
+        "test_functions": 4,
+        "assertions": 4,
+        "language": "javascript",
+        "tests": [
+          "when unknown command and showSuggestionAfterError() then show suggestion",
+          "when unknown command and showSuggestionAfterError(false) then do not show suggestion",
+          "when unknown option and showSuggestionAfterError() then show suggestion",
+          "when unknown option and showSuggestionAfterError(false) then do not show suggestion"
+        ]
+      },
+      {
+        "path": "tests/command.summary.test.js",
+        "sha256": "b0e75d6f7f0604cf11115d74d99c9bc1094f83ea12e79a484a81a8437c2ab933",
+        "test_functions": 1,
+        "assertions": 1,
+        "language": "javascript",
+        "tests": [
+          "when set summary then get summary"
+        ]
+      },
+      {
+        "path": "tests/command.unknownCommand.test.js",
+        "sha256": "e962ccbf736f1ddfc69ac834c37d5c35cb7b67c67de5591bd1d45e8885fc43a4",
+        "test_functions": 5,
+        "assertions": 5,
+        "language": "javascript",
+        "tests": [
+          "when unknown argument in simple program then no error",
+          "when unknown command but action handler taking arg then no error",
+          "when unknown command but listener then no error",
+          "when unknown command then error",
+          "when unknown command and unknown option then error is for unknown command"
+        ]
+      },
+      {
+        "path": "tests/command.unknownOption.test.js",
+        "sha256": "07807f6cec735781bb6f773a6924e05090766c88333dd048c67f77f539653224",
+        "test_functions": 6,
+        "assertions": 6,
+        "language": "javascript",
+        "tests": [
+          "when specify unknown option with subcommand and action handler then error",
+          "when specify unknown option with subcommand argument and action handler then error",
+          "when specify unknown option with program and action handler then error",
+          "when specify unknown option with program argument and action handler then error",
+          "when specify unknown option with simple program then error",
+          "when specify unknown global option before subcommand then error"
+        ]
+      },
+      {
+        "path": "tests/command.usage.test.js",
+        "sha256": "72db7ce1d94764552d66e5086204a16c6a142c58436cf48e23bb382df136fbd2",
+        "test_functions": 10,
+        "assertions": 10,
+        "language": "javascript",
+        "tests": [
+          "when default usage and check program help then starts with default usage",
+          "when custom usage and check program help then starts with custom usage",
+          "when default usage and check subcommand help then starts with default usage including program name",
+          "when custom usage and check subcommand help then starts with custom usage including program name",
+          "when has option then [options] included in usage",
+          "when no options then [options] not included in usage",
+          "when has command then [command] included in usage",
+          "when no commands then [command] not included in usage",
+          "when argument then argument included in usage",
+          "when options and command and argument then all three included in usage"
+        ]
+      },
+      {
+        "path": "tests/commander.configureCommand.test.js",
+        "sha256": "21fe35db208090541fae002243c16f336a148b3342a7f0ef40e273ffe987acf6",
+        "test_functions": 9,
+        "assertions": 13,
+        "language": "javascript",
+        "tests": [
+          "when default then options not stored on command",
+          "when default then options+command passed to action",
+          "when storeOptionsAsProperties() then options stored on command",
+          "when storeOptionsAsProperties(true) then options stored on command",
+          "when storeOptionsAsProperties(false) then options not stored on command",
+          "when storeOptionsAsProperties() then command+command passed to action",
+          "when storeOptionsAsProperties(false) then opts+command passed to action",
+          "when storeOptionsAsProperties() after adding option then throw",
+          "when storeOptionsAsProperties() after setting option value then throw"
+        ]
+      },
+      {
+        "path": "tests/createCommand.test.js",
+        "sha256": "85bae29a060e2c5eacc366cb5bf716dfb4b00169bb88473f1789c9714fd141fb",
+        "test_functions": 3,
+        "assertions": 4,
+        "language": "javascript",
+        "tests": [
+          "when createCommand then unattached",
+          "when subclass overrides createCommand then subcommand is subclass",
+          "when override createCommand then subcommand is custom"
+        ]
+      },
+      {
+        "path": "tests/deprecated.test.js",
+        "sha256": "4f5b52feed1eb627296d66e4864fa38adccc42245df625391497227cff267683",
+        "test_functions": 3,
+        "assertions": 3,
+        "language": "javascript",
+        "tests": [
+          "when option not given then value is default",
+          "when argument matches regexp then value is as specified",
+          "when argument does not match regexp then value is default"
+        ]
+      },
+      {
+        "path": "tests/esm-imports-test.mjs",
+        "sha256": "07510f54ddeedab51cfaeceb72ecbd712e2d7f64b91382eb18f9097e44d6e57e",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "javascript",
+        "tests": []
+      },
+      {
+        "path": "tests/fixtures/inspect-sub.js",
+        "sha256": "3ae35f134229c1d258ad790b27aee893b0ff80aff6325438b7a5949fa193d60d",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "javascript",
+        "tests": []
+      },
+      {
+        "path": "tests/fixtures/inspect.js",
+        "sha256": "6f817d1ede090bcc0b446a5f6e3cffd878a4252f89a2122efc0c1982a19104ad",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "javascript",
+        "tests": []
+      },
+      {
+        "path": "tests/fixtures/pm-cache-clear.js",
+        "sha256": "73da06e16049bf1f5aa4f2e57f80f97605c5d046ec8e5458c48c404371224359",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "javascript",
+        "tests": []
+      },
+      {
+        "path": "tests/fixtures/pm-cache-validate.js",
+        "sha256": "df923226359bddc6739b6ea9f9a0a25bfdad6757f79ea5e2976ea238519a5aa8",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "javascript",
+        "tests": []
+      },
+      {
+        "path": "tests/fixtures/pm-cache.js",
+        "sha256": "dc4d60e0f27982e695e8d139d229f1b1179a3124f857b2a29c4172b62ae906e6",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "javascript",
+        "tests": []
+      },
+      {
+        "path": "tests/fixtures/pm-echo.js",
+        "sha256": "e0509943694f60f4247df06980f738624e7cfcdb7bba581bc19d486cfd040dfd",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "javascript",
+        "tests": []
+      },
+      {
+        "path": "tests/fixtures/pm-fail.js",
+        "sha256": "a84f587a077620cecf6d3b4f25b7685ed8508c8470a833603eb07ed0618b0560",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "javascript",
+        "tests": []
+      },
+      {
+        "path": "tests/fixtures/pm-publish.js",
+        "sha256": "f7d936483db03dcdb83224f330521fdb672497815cdffe108572c79071c7c718",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "javascript",
+        "tests": []
+      },
+      {
+        "path": "tests/fixtures/pm-terminate.js",
+        "sha256": "46f649f9313263494d5600ba774e019ffab369d27fd03eac6dd9c7a08960d051",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "javascript",
+        "tests": []
+      },
+      {
+        "path": "tests/fixtures-extensions/pm-try-cjs.cjs",
+        "sha256": "1fe5997a73fd9293b50e1e2b6be259522c6d2139338e3aa8f98e21d568c3a2f5",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "javascript",
+        "tests": []
+      },
+      {
+        "path": "tests/fixtures-extensions/pm-try-mjs.mjs",
+        "sha256": "29f12ee96af68e8f7d8a8814ccd3d321e26851e312f877be61c9fef2a54e013a",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "javascript",
+        "tests": []
+      },
+      {
+        "path": "tests/fixtures-extensions/pm-try-ts.ts",
+        "sha256": "6164a3d23a6eee259a41cbe896d80d1846205a5f9c791fe96544cddea9193c40",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "typescript",
+        "tests": []
+      },
+      {
+        "path": "tests/fixtures-extensions/pm.js",
+        "sha256": "19ea4461950045ff81dddc2091e13076cefe1401afdecdee793eb7565c24b635",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "javascript",
+        "tests": []
+      },
+      {
+        "path": "tests/help.argumentDescription.test.js",
+        "sha256": "3f00089a63a284f0915eeda43f9725626416a12dd42a08d6e902dde62ede9b49",
+        "test_functions": 5,
+        "assertions": 5,
+        "language": "javascript",
+        "tests": [
+          "when argument has no description then empty string",
+          "when argument has description then return description",
+          "when argument has default value then return description and default value",
+          "when argument has default value description then return description and custom default description",
+          "when an argument has default value and no description then still return default value"
+        ]
+      },
+      {
+        "path": "tests/help.commandTerm.test.js",
+        "sha256": "a013d7b49406972e3c9f33e6d8edbf42a42cf2bc6f1be247a6e4df0fad5429fb",
+        "test_functions": 5,
+        "assertions": 5,
+        "language": "javascript",
+        "tests": [
+          "when plain command then returns name",
+          "when command has alias then returns name|alias",
+          "when command has options then returns name [options]",
+          "when command has <argument> then returns name <argument>",
+          "when command has everything then returns name|alias [options] <argument>"
+        ]
+      },
+      {
+        "path": "tests/help.commandUsage.test.js",
+        "sha256": "7899729cf8d2ad7eaa0d8ea9c68f95c9c8bef5f9127cd23ee648e7993a2db12d",
+        "test_functions": 5,
+        "assertions": 5,
+        "language": "javascript",
+        "tests": [
+          "when single program then \"program [options]\"",
+          "when multi program then \"program [options] [command]\"",
+          "when program has alias then usage includes alias",
+          "when help for subcommand then usage includes hierarchy",
+          "when program has argument then usage includes argument"
+        ]
+      },
+      {
+        "path": "tests/help.longestArgumentTermLength.test.js",
+        "sha256": "f4f6e52b2f5ecc4092dd16decba2f7c962bf87bb864f05693dce387af8b05148",
+        "test_functions": 3,
+        "assertions": 3,
+        "language": "javascript",
+        "tests": [
+          "when no arguments then returns zero",
+          "when has argument description then returns argument length",
+          "when has multiple argument descriptions then returns longest"
+        ]
+      },
+      {
+        "path": "tests/help.longestCommandTermLength.test.js",
+        "sha256": "9bc76affdb2e33170ab2aee6ec57095cb298127174689effe97f5f0210fbd404",
+        "test_functions": 5,
+        "assertions": 5,
+        "language": "javascript",
+        "tests": [
+          "when no commands then returns zero",
+          "when command and no help then returns length of term",
+          "when command with arg and no help then returns length of term",
+          "when multiple commands then returns longest length",
+          "when just help command then returns length of help term"
+        ]
+      },
+      {
+        "path": "tests/help.longestOptionTermLength.test.js",
+        "sha256": "52caeb7eeac067ab026c90e086cf7fb028272a6c7e4999123078b7357ee57211",
+        "test_functions": 3,
+        "assertions": 3,
+        "language": "javascript",
+        "tests": [
+          "when no option then returns zero",
+          "when just implicit help option returns length of help flags",
+          "when multiple option then returns longest length"
+        ]
+      },
+      {
+        "path": "tests/help.optionDescription.test.js",
+        "sha256": "9242b5867554081b915376dc9eee0dbafbab1448240e195bc8e23d4c560e0190",
+        "test_functions": 9,
+        "assertions": 9,
+        "language": "javascript",
+        "tests": [
+          "when option has no description then empty string",
+          "when option has description then return description",
+          "when boolean option has default value true then return description and default value",
+          "when boolean option has default value string then return description without default",
+          "when optional option has preset value then return description and default value",
+          "when boolean option has preset value then return description without default",
+          "when option has env then return description and env name",
+          "when option has default value description then return description and custom default description",
+          "when option has choices then return description and choices"
+        ]
+      },
+      {
+        "path": "tests/help.optionTerm.test.js",
+        "sha256": "26a1f7f1a4bdc3edb849c47fefa9a207967b66a71fd58efc909f813ff120c312",
+        "test_functions": 4,
+        "assertions": 4,
+        "language": "javascript",
+        "tests": [
+          "when -s flags then returns flags",
+          "when --short flags then returns flags",
+          "when -s,--short flags then returns flags",
+          "when -s|--short flags then returns flags"
+        ]
+      },
+      {
+        "path": "tests/help.padWidth.test.js",
+        "sha256": "076f84753fae02087a5aa8b82d84c46b9352d1dc9d9d4583daaf2f34ec1ea5c0",
+        "test_functions": 4,
+        "assertions": 4,
+        "language": "javascript",
+        "tests": [
+          "when argument term longest return argument length",
+          "when option term longest return option length",
+          "when global option term longest return global option length",
+          "when command term longest return command length"
+        ]
+      },
+      {
+        "path": "tests/help.showGlobalOptions.test.js",
+        "sha256": "b472bc4d93dd438a6fd5017eba32a99f4ff201148ad8fe903d0d5e3f56dad8b5",
+        "test_functions": 5,
+        "assertions": 5,
+        "language": "javascript",
+        "tests": [
+          "when default configuration then global options hidden",
+          "when showGlobalOptions:true then program options shown",
+          "when showGlobalOptions:true and no global options then global options header not shown",
+          "when showGlobalOptions:true and nested commands then combined nested options shown program last",
+          "when showGlobalOptions:true and sortOptions: true then global options sorted"
+        ]
+      },
+      {
+        "path": "tests/help.sortCommands.test.js",
+        "sha256": "b4342383c5f60d2b31eda87cf2f22d50a00840939347b7b0690b287d84792842",
+        "test_functions": 2,
+        "assertions": 2,
+        "language": "javascript",
+        "tests": [
+          "when unsorted then commands in order added",
+          "when sortSubcommands:true then commands sorted"
+        ]
+      },
+      {
+        "path": "tests/help.sortOptions.test.js",
+        "sha256": "742c157076f2892e6933b1e57da3261a715116a2cd6392950939ef1e8dc3bed7",
+        "test_functions": 6,
+        "assertions": 6,
+        "language": "javascript",
+        "tests": [
+          "when unsorted then options in order added",
+          "when sortOptions:true then options sorted alphabetically",
+          "when both short and long flags then sort on short flag",
+          "when lone short and long flags then sort on lone flag",
+          "when mixed case flags then sort is case insensitive",
+          "when negated option then sort negated option separately"
+        ]
+      },
+      {
+        "path": "tests/help.subcommandDescription.test.js",
+        "sha256": "13c1f5fcf9645e0a9e065584083d7d1be95c3989a4fe5eb6ba45cdf4cf38e6bf",
+        "test_functions": 4,
+        "assertions": 4,
+        "language": "javascript",
+        "tests": [
+          "when program has no summary or description then empty string",
+          "when program has summary then return summary",
+          "when program has description then return description",
+          "when program has summary and description then return summary"
+        ]
+      },
+      {
+        "path": "tests/help.suggestion.test.js",
+        "sha256": "f35ec04f2fa01a493ce52e3c464828def27f53dd8ccf798622bed824045d2a5f",
+        "test_functions": 19,
+        "assertions": 19,
+        "language": "javascript",
+        "tests": [
+          "<each>",
+          "when similar alias then suggest alias",
+          "when similar hidden alias then not suggested",
+          "when similar command and alias then suggest both",
+          "when implicit help command then help is candidate for suggestion",
+          "when help command disabled then not candidate for suggestion",
+          "when default help option then --help is candidate for suggestion",
+          "when custom help option then --custom-help is candidate for suggestion",
+          "when help option disabled then not candidate for suggestion",
+          "when command:* listener and unknown command then no suggestion",
+          "<each>",
+          "when no options then no suggestion",
+          "when subcommand option then candidate for subcommand option suggestion",
+          "when global option then candidate for subcommand option suggestion",
+          "when global option but positionalOptions then not candidate for subcommand suggestion",
+          "when global and local options then both candidates",
+          "when command hidden then not suggested as candidate",
+          "when option hidden then not suggested as candidate",
+          "when may be duplicate identical candidates then only return one"
+        ]
+      },
+      {
+        "path": "tests/help.visibleArguments.test.js",
+        "sha256": "35365b22796b5193ca6e04dd0618ae396ab6e064ecdac47be020aeb3f7cf8485",
+        "test_functions": 6,
+        "assertions": 12,
+        "language": "javascript",
+        "tests": [
+          "when no arguments then empty array",
+          "when argument but no argument description then empty array",
+          "when argument and argument description then returned",
+          "when argument and legacy argument description then returned",
+          "when arguments and some described then all returned",
+          "when arguments and some legacy described then all returned"
+        ]
+      },
+      {
+        "path": "tests/help.visibleCommands.test.js",
+        "sha256": "bd5ea9442d0f12ee8435e481d2d0798359857b6368756965b6a7fc57f73d0378",
+        "test_functions": 3,
+        "assertions": 3,
+        "language": "javascript",
+        "tests": [
+          "when no subcommands then empty array",
+          "when add command then visible (with help)",
+          "when commands hidden then not visible"
+        ]
+      },
+      {
+        "path": "tests/help.visibleGlobalOptions.test.js",
+        "sha256": "f3a87079a3d71897140680b421d8449222674ea239e56ae262c43859455400a0",
+        "test_functions": 4,
+        "assertions": 4,
+        "language": "javascript",
+        "tests": [
+          "when default configuration then return empty array",
+          "when showGlobalOptions:true then return program options",
+          "when showGlobalOptions:true and program has version then return version",
+          "when showGlobalOptions:true and nested commands then return combined global options"
+        ]
+      },
+      {
+        "path": "tests/help.visibleOptions.test.js",
+        "sha256": "03c56956efbfd556b701940c9df8a8fc7ee005329388b001f40305520f56257a",
+        "test_functions": 8,
+        "assertions": 8,
+        "language": "javascript",
+        "tests": [
+          "when no options then just help visible",
+          "when no options and no help option then empty array",
+          "when add option then visible (with help)",
+          "when option hidden then not visible",
+          "when default then help term is -h, --help",
+          "when short flag obscured then help term is --help",
+          "when long flag obscured then help term is --h",
+          "when help flags obscured then implicit help hidden"
+        ]
+      },
+      {
+        "path": "tests/help.wrap.test.js",
+        "sha256": "fbdc5a90a4c766ed63af885ef157fd93d4bdb63a02b1f04bdc0468dfe40b78e9",
+        "test_functions": 16,
+        "assertions": 16,
+        "language": "javascript",
+        "tests": [
+          "when string fits into width then returns input",
+          "when string shorter than indent then returns input",
+          "when string exceeds width then wrap",
+          "when string exceeds width then wrap and indent",
+          "when width < 40 then do not wrap",
+          "when text has line break then respect and indent",
+          "when text has consecutive line breaks then respect and indent",
+          "when text has Windows line break then respect and indent",
+          "when text has Windows consecutive line breaks then respect and indent",
+          "when text already formatted with line breaks and indent then do not touch",
+          "when long option description then wrap and indent",
+          "when long option description and default then wrap and indent",
+          "when long subcommand description then wrap and indent",
+          "when not enough room then help not wrapped",
+          "when option description pre-formatted then only add small indent",
+          "when command description long then wrapped"
+        ]
+      },
+      {
+        "path": "tests/incrementNodeInspectorPort.test.js",
+        "sha256": "92fdffe286e2d9d9ed20a73c2a82029fd0572b75e93a4b6ec454178985994fbc",
+        "test_functions": 12,
+        "assertions": 12,
+        "language": "javascript",
+        "tests": [
+          "when --inspect then bump port",
+          "when --inspect=100 then bump port",
+          "when --inspect=1.2.3.4:100 then bump port",
+          "when --inspect=1.2.3.4 then bump port",
+          "when --inspect-brk then bump port",
+          "when --inspect-brk=100 then bump port",
+          "when --inspect-brk=1.2.3.4 then bump port",
+          "when --inspect-brk=1.2.3.4:100 then bump port",
+          "when --inspect-port=100 then bump port",
+          "when --inspect-port=1.2.3.4:100 then bump port",
+          "when --inspect-unexpected then unchanged",
+          "when --frozen-intrinsics  then unchanged"
+        ]
+      },
+      {
+        "path": "tests/option.chain.test.js",
+        "sha256": "0e09374ff01d54b31cbf84686a3b2e3ed8a38d96bbcf4ce608430d81afc7a6d7",
+        "test_functions": 7,
+        "assertions": 7,
+        "language": "javascript",
+        "tests": [
+          "when call .default() then returns this",
+          "when call .argParser() then returns this",
+          "when call .makeOptionMandatory() then returns this",
+          "when call .hideHelp() then returns this",
+          "when call .choices() then returns this",
+          "when call .env() then returns this",
+          "when call .conflicts() then returns this"
+        ]
+      },
+      {
+        "path": "tests/options.bool.combo.test.js",
+        "sha256": "ba90d36b9d856ea13a52e9e86677e1775c8ce133191adbc8673e7ad65e36bba5",
+        "test_functions": 17,
+        "assertions": 17,
+        "language": "javascript",
+        "tests": [
+          "when boolean combo not specified then value is undefined",
+          "when boolean combo positive then value is true",
+          "when boolean combo negative then value is false",
+          "when boolean combo last is positive then value is true",
+          "when boolean combo last is negative then value is false",
+          "when boolean combo not specified then value is true",
+          "when boolean combo positive then value is true",
+          "when boolean combo negative then value is false",
+          "when boolean combo not specified then value is false",
+          "when boolean combo positive then value is true",
+          "when boolean combo negative then value is false",
+          "when boolean combo not specified then value is default",
+          "when boolean combo positive then value is true",
+          "when boolean combo negative then value is false",
+          "when boolean combo not specified then value is default",
+          "when boolean combo positive then value is preset",
+          "when boolean combo negative then value is false"
+        ]
+      },
+      {
+        "path": "tests/options.bool.small.combined.test.js",
+        "sha256": "c97e70a8438dc3b4047463157c2b23823cbaf081aa63967e3f61c4e61115ace1",
+        "test_functions": 1,
+        "assertions": 2,
+        "language": "javascript",
+        "tests": [
+          "when when multiple short flags specified then all values are true"
+        ]
+      },
+      {
+        "path": "tests/options.bool.test.js",
+        "sha256": "6cfc428662dfb4749318ab25aae37c07e5fbb954503c188e2c76e6a589132a17",
+        "test_functions": 13,
+        "assertions": 13,
+        "language": "javascript",
+        "tests": [
+          "when boolean flag not specified then value is undefined",
+          "when boolean flag specified then value is true",
+          "when negatable boolean flag not specified then value is true",
+          "when negatable boolean flag specified then value is false",
+          "when boolean flag not specified then value is undefined",
+          "when boolean flag specified then value is true",
+          "when negatable boolean flag not specified then value is true",
+          "when negatable boolean flag specified then value is false",
+          "when flag not specified then value is \"default\"",
+          "when flag specified then value is true",
+          "when combo flag and negated then value is false",
+          "when flag not specified then value is undefined",
+          "when flag specified then value is true"
+        ]
+      },
+      {
+        "path": "tests/options.camelcase.test.js",
+        "sha256": "dc0a0ad9d96fcd4aa7db665327f49906c1957cc0589587999fe8931bc2a88045",
+        "test_functions": 6,
+        "assertions": 6,
+        "language": "javascript",
+        "tests": [
+          "when option defined with --word-word then option property is wordWord",
+          "when option defined with --word-wORD then option property is wordWORD",
+          "when option defined with --word-WORD then option property is wordWORD",
+          "when option defined with --word-word-word then option property is wordWordWord",
+          "when option defined with --word-WORD-word then option property is wordWORDWord",
+          "when option defined with --Word then option property is Word"
+        ]
+      },
+      {
+        "path": "tests/options.choices.test.js",
+        "sha256": "8d48f724c6fd34c64b81b7fa176194d978f2adf5db7eb22ae812b0cdaf14e2e6",
+        "test_functions": 5,
+        "assertions": 5,
+        "language": "javascript",
+        "tests": [
+          "when option argument in choices then option set",
+          "when option argument is not in choices then error",
+          "when choices called then parameter does not change",
+          "when choices called and argChoices later changed then parameter does not change",
+          "when choices called and parameter changed the choices does not change"
+        ]
+      },
+      {
+        "path": "tests/options.conflicts.test.js",
+        "sha256": "f8183ffa1b32e84fef75d68ba39618ebcff2b883eb6f3b66cf9a0b1155969a26",
+        "test_functions": 21,
+        "assertions": 28,
+        "language": "javascript",
+        "tests": [
+          "should call action if there are no explicit conflicting options set",
+          "should call action when there are no implicit conflicting options set",
+          "should exit with error if conflicting options were set",
+          "should report the env variable as the conflicting option source, when conflicting option is set",
+          "should report the env variable as the configured option source, when configured option is set",
+          "should report both env variables as sources, when configured option and conflicting option are set",
+          "should allow default value with a conflicting option",
+          "should report conflict on negated option flag",
+          "should report conflict on negated option env variable",
+          "should report correct error for shorthand negated option",
+          "should report correct error for positive option when negated is configured",
+          "should report correct error for negated option when positive is configured",
+          "should report correct error for positive env variable when negated is configured",
+          "should report correct error for negated env variable when positive is configured",
+          "should report correct error for positive option with string value when negated is configured",
+          "should report correct error for negated option with preset when negated is configured",
+          "should not throw error when conflicts is invoked with a single string that includes another option",
+          "should throw error when conflicts is invoked with a single string that equals another option",
+          "when conflict on program calling action subcommand then throw conflict",
+          "when conflict on program calling action subcommand with help then show help",
+          "when conflict on program calling external subcommand then throw conflict"
+        ]
+      },
+      {
+        "path": "tests/options.custom-processing.test.js",
+        "sha256": "d46963460beb306ded3f7dd659d77bf59162900de09bac1c221005c2fab871af",
+        "test_functions": 13,
+        "assertions": 15,
+        "language": "javascript",
+        "tests": [
+          "when option not specified then callback not called",
+          "when option not specified then value is undefined",
+          "when starting value is defined and option not specified then callback not called",
+          "when starting value is defined and option not specified then value is starting value",
+          "when option specified then callback called with value",
+          "when option specified then value is as returned from callback",
+          "when starting value is defined and option specified then callback called with value and starting value",
+          "when option specified multiple times then callback called with value and previousValue",
+          "when parseFloat \"1e2\" then value is 100",
+          "when myParseInt \"1\" then value is 1",
+          "when increaseVerbosity -v -v -v then value is 3",
+          "when collect -c a -c b -c c then value is [a, b, c]",
+          "when commaSeparatedList x,y,z then value is [x, y, z]"
+        ]
+      },
+      {
+        "path": "tests/options.default.test.js",
+        "sha256": "a68350f4dbfaf8da7534c477e2c04222f1ab16605686a88903149175523ad2ef",
+        "test_functions": 26,
+        "assertions": 26,
+        "language": "javascript",
+        "tests": [
+          "when boolean option with boolean default then value is default",
+          "when boolean option with number zero default then value is zero",
+          "when boolean option with string default then value is default",
+          "when required option-argument and default number then value is default",
+          "when required option-argument and default string then value is default",
+          "when optional option-argument and default number then value is default",
+          "when optional option-argument and default string then value is default",
+          "when negated and default string then value is default",
+          "when boolean option with boolean default then value is default",
+          "when boolean option with number zero default then value is zero",
+          "when boolean option with string default then value is default",
+          "when required option-argument and default number then value is default",
+          "when required option-argument and default string then value is default",
+          "when optional option-argument and default number then value is default",
+          "when optional option-argument and default string then value is default",
+          "when negated and default string then value is default",
+          "when boolean option with boolean default then value is true",
+          "when boolean option with number zero default then value is true",
+          "when boolean option with string default then value is true",
+          "when required option-argument and default number then value is from args",
+          "when required option-argument and default string then value is from args",
+          "when optional option-argument and default number and option-argument specified then value is from args",
+          "when optional option-argument and default string and option-argument specified then value is from args",
+          "when optional option-argument and default number and option-argument not specified then value is true",
+          "when optional option-argument and default string and option-argument not specified then value is true",
+          "when negated and default string then value is false"
+        ]
+      },
+      {
+        "path": "tests/options.dual-options.test.js",
+        "sha256": "bee09c859c53eb26408f9f43ea4f505b04879d5c6f7e1d00c646cd8d556a1a70",
+        "test_functions": 13,
+        "assertions": 17,
+        "language": "javascript",
+        "tests": [
+          "when positive option then stored in positiveOptions",
+          "when negative option then stored in negativeOptions",
+          "when unrelated positive and negative options then no dual options",
+          "when related positive and negative options then stored as dual option",
+          "when related negative and positive options then stored as dual option",
+          "when negativeOption with false then return true",
+          "when negativeOption with true then return false",
+          "when positiveOption with false then return false",
+          "when positiveOption with true then return true",
+          "when negativeOption with FALSE then return true",
+          "when negativeOption with string then return false",
+          "when positiveOption with FALSE then return false",
+          "when positiveOption with true then return true"
+        ]
+      },
+      {
+        "path": "tests/options.env.test.js",
+        "sha256": "7ca96826f08608c4dad96934aa2a7c377573840d41b61521eb337b888d83dffb",
+        "test_functions": 31,
+        "assertions": 35,
+        "language": "javascript",
+        "tests": [
+          "when env undefined and no cli then option undefined",
+          "when env defined and no cli then option from env",
+          "when env defined and cli then option from cli",
+          "when env defined and value source is config then option from env",
+          "when env defined and value source is unspecified then option unchanged",
+          "when default and env undefined and no cli then option from default",
+          "when default and env defined and no cli then option from env",
+          "when default and env defined and cli then option from cli",
+          "when env undefined and no cli then option undefined",
+          "when env defined with value and no cli then option true",
+          "when env is \"\" and no cli then option true",
+          "when env is \"0\" and no cli then option true",
+          "when env is \"false\" and no cli then option true",
+          "when env undefined and no cli then option true",
+          "when env defined and no cli then option false",
+          "when env undefined and no cli then option undefined",
+          "when env defined and no cli then option true",
+          "when env defined and cli --no-foo then option false",
+          "when no_env defined and no cli then option false",
+          "when no_env defined and cli --foo then option true",
+          "when env defined and no cli then custom parse from env",
+          "when env defined and no cli then array from env",
+          "when env defined and cli then array from cli",
+          "when env defined on another subcommand then env not applied",
+          "when env and cli defined then only emit option event for cli",
+          "when env and cli defined then only parse value for cli",
+          "when env defined then emit \"optionEnv\" and not \"option\"",
+          "when env defined for required then emit \"optionEnv\" with value",
+          "when env defined for optional then emit \"optionEnv\" with value",
+          "when env defined for boolean then emit \"optionEnv\" with no param",
+          "when env defined for negated boolean then emit \"optionEnv\" with no param"
+        ]
+      },
+      {
+        "path": "tests/options.flags.test.js",
+        "sha256": "0e859dc0371d52b73c87e7af46026068d3aa26396201bba3595265fc6cd21641",
+        "test_functions": 10,
+        "assertions": 10,
+        "language": "javascript",
+        "tests": [
+          "when only short flag defined and not specified then value is undefined",
+          "when only short flag defined and specified then value is true",
+          "when only long flag defined and not specified then value is undefined",
+          "when only long flag defined and specified then value is true",
+          "when \"short,long\" flags defined and short specified then value is true",
+          "when \"short,long\" flags defined and long specified then value is true",
+          "when \"short|long\" flags defined and short specified then value is true",
+          "when \"short|long\" flags defined and long specified then value is true",
+          "when \"short long\" flags defined and short specified then value is true",
+          "when \"short long\" flags defined and long specified then value is true"
+        ]
+      },
+      {
+        "path": "tests/options.getset.test.js",
+        "sha256": "1cd6912282f7ff06d036e2390220869e38a28bb144478e1e495f6dd64f309958",
+        "test_functions": 7,
+        "assertions": 8,
+        "language": "javascript",
+        "tests": [
+          "when option specified on CLI then value returned by getOptionValue",
+          "when setOptionValue then value returned by opts",
+          "when setOptionValueWithSource then value returned by opts",
+          "when setOptionValueWithSource then source returned by getOptionValueSource",
+          "when option value parsed from env then option source is env",
+          "when option value parsed from cli then option source is cli",
+          "when setOptionValue then clears previous source"
+        ]
+      },
+      {
+        "path": "tests/options.implies.test.js",
+        "sha256": "0b12f9f112769ceecf3ea8f1b130b07b4db229b746a107fbff1d29270a27da8c",
+        "test_functions": 21,
+        "assertions": 22,
+        "language": "javascript",
+        "tests": [
+          "when source undefined and implied undefined then implied is undefined",
+          "when source default and implied undefined then implied is undefined",
+          "when source from env and implied undefined then implied is implied",
+          "when source from cli and implied undefined then implied is implied",
+          "when source cli and implied default then implied is implied",
+          "when source cli and env default then implied is env",
+          "when imply non-option then ok and stored",
+          "when imply multiple values then store multiple values",
+          "when imply multiple times then store multiple values",
+          "when imply from positive option then positive implied",
+          "when imply from negative option then negative implied",
+          "when imply from lone negative option then negative implied",
+          "when imply from negative option with preset then negative implied",
+          "when chained implies then only explicitly trigger",
+          "when looped implies then no infinite loop",
+          "when conflict with implied value then throw",
+          "when requiredOption with implied value then not throw",
+          "when implies on program and use subcommand then program updated",
+          "when option with implies used multiple times then implied gets single value",
+          "when implied option has custom processing then custom processing not called",
+          "when passed string then treat as boolean"
+        ]
+      },
+      {
+        "path": "tests/options.mandatory.test.js",
+        "sha256": "3f0736889a67dc1faa6f59b1b167ca439b558ed881cfac851918f579fd9b4f32",
+        "test_functions": 20,
+        "assertions": 20,
+        "language": "javascript",
+        "tests": [
+          "when program has required value specified then value as specified",
+          "when program has option with name different than property then still recognised",
+          "when program has required value default then default value",
+          "when program has optional value flag specified then true",
+          "when program has optional value default then default value",
+          "when program has value/no flag specified with value then specified value",
+          "when program has mandatory-yes/no flag specified with flag then true",
+          "when program has mandatory-yes/mandatory-no flag specified with flag then true",
+          "when program has yes/no flag specified negated then false",
+          "when program has required value specified and subcommand then specified value",
+          "when program has required option not specified then error",
+          "when program has optional option not specified then error",
+          "when program has yes/no not specified then error",
+          "when program has required value not specified and subcommand then error",
+          "when command has required value specified then no error and option has specified value",
+          "when command has required value specified using env then no error and option has specified value",
+          "when command has required value not specified then error",
+          "when command has required value but not called then no error",
+          "when program has required option not specified and --help then help",
+          "when program has required option not specified and subcommand --help then help"
+        ]
+      },
+      {
+        "path": "tests/options.optional.test.js",
+        "sha256": "18923227e8803cee2e5c1691c61df3af3b4919f20f1896585be821a23d674749",
+        "test_functions": 8,
+        "assertions": 8,
+        "language": "javascript",
+        "tests": [
+          "when option not specified then value is undefined",
+          "when option specified then value is as specified",
+          "when option specified without value then value is true",
+          "when option specified without value and following option then value is true",
+          "when option not specified then value is default",
+          "when option specified then value is as specified",
+          "when option specified without value then value is true",
+          "when option specified without value and preset then value is preset"
+        ]
+      },
+      {
+        "path": "tests/options.opts.test.js",
+        "sha256": "bbaf4f535ec5871dae987a2f4ec981e960a08b2fe29ca1a2f42de2061f578fed",
+        "test_functions": 7,
+        "assertions": 7,
+        "language": "javascript",
+        "tests": [
+          "when .version used with storeOptionsAsProperties() then version in opts",
+          "when .version used with storeOptionsAsProperties(false) then version not in opts",
+          "when boolean flag not specified then not in opts",
+          "when boolean flag specified then value true",
+          "when option with required value not specified then not in opts",
+          "when option with required value specified then value as specified",
+          "when option with default value not specified then default value in opts"
+        ]
+      },
+      {
+        "path": "tests/options.optsWithGlobals.test.js",
+        "sha256": "061c2fc444e2c9c2f153f982a2a81b53669e20c7950dd7b99df94e9536734dbe",
+        "test_functions": 8,
+        "assertions": 8,
+        "language": "javascript",
+        "tests": [
+          "when variety of options used with program then opts is same as optsWithGlobals",
+          "when options in sub and program then optsWithGlobals includes both",
+          "when options in sub and subsub then optsWithGlobals includes both",
+          "when same named option in sub and program then optsWithGlobals includes global",
+          "when option used with simple command then source is defined",
+          "when option used with program then source is defined",
+          "when option used with subcommand then source is defined",
+          "when same named option in sub and program then source is defined by global"
+        ]
+      },
+      {
+        "path": "tests/options.preset.test.js",
+        "sha256": "3f95cef4142468db4af10d5bd87652a2981cb7fc320291fee45f8c09c78f8d31",
+        "test_functions": 8,
+        "assertions": 8,
+        "language": "javascript",
+        "tests": [
+          "when boolean option with string preset used then value is preset",
+          "when boolean option with number preset used then value is preset",
+          "when optional with string preset used then value is preset",
+          "when optional with number preset used then value is preset",
+          "when optional with string preset used with option-argument then value is as specified",
+          "when optional with preset and coerce used then preset is coerced",
+          "when optional with preset and variadic used then preset is concatenated",
+          "when negated with string preset used then value is preset"
+        ]
+      },
+      {
+        "path": "tests/options.registerClash.test.js",
+        "sha256": "247c8467926a81c59d771be6a4086aec3d313e6afa3a7ae44c6f251816c2b177",
+        "test_functions": 6,
+        "assertions": 6,
+        "language": "javascript",
+        "tests": [
+          "when short option flag conflicts then throws",
+          "when long option flag conflicts then throws",
+          "when use help options separately then does not throw",
+          "when reuse flags in subcommand then does not throw",
+          "when short option flags conflicts then throws",
+          "when long option flags conflicts then throws"
+        ]
+      },
+      {
+        "path": "tests/options.required.test.js",
+        "sha256": "c7106142da57f328f20fcda16f098f5de1ceb6445dcb80ff4deda655b64e9f76",
+        "test_functions": 6,
+        "assertions": 8,
+        "language": "javascript",
+        "tests": [
+          "when option not specified then value is undefined",
+          "when option specified then value is as specified",
+          "when option value not specified then error",
+          "when option not specified then value is default",
+          "when option specified then value is as specified",
+          "when option value not specified then error"
+        ]
+      },
+      {
+        "path": "tests/options.twice.test.js",
+        "sha256": "b39d368ff4c12b71b0cb84a2c19341321861d8c28e619e230e24f5df6f5162f6",
+        "test_functions": 6,
+        "assertions": 6,
+        "language": "javascript",
+        "tests": [
+          "when boolean option used twice then value is true",
+          "when boolean option with default used twice then value is true",
+          "when boolean option with preset used twice then value is preset",
+          "when option with required argument used twice then value is from second use",
+          "when option with optional argument used second time without value then value is true",
+          "when option with optional argument used second time with value then value is from second use"
+        ]
+      },
+      {
+        "path": "tests/options.values.test.js",
+        "sha256": "3ec83f6fc32726139c51747b2a83f9eeb3065b1e1122e2dc715166f6cafb390a",
+        "test_functions": 9,
+        "assertions": 9,
+        "language": "javascript",
+        "tests": [
+          "when short flag followed by value then value is as specified",
+          "when short flag concatenated with value then value is as specified",
+          "when long flag followed by value then value is as specified",
+          "when long flag = value then value is as specified",
+          "when short flag followed by value then value is as specified",
+          "when short flag concatenated with value then value is as specified",
+          "when long flag followed by value then value is as specified",
+          "when long flag = value then value is as specified",
+          "when long flag followed empty string then value is empty string"
+        ]
+      },
+      {
+        "path": "tests/options.variadic.test.js",
+        "sha256": "c3d9ebf99baa19b904a0f1a7c6bddde4186e8a86d7542f256b502d35de34cd3b",
+        "test_functions": 17,
+        "assertions": 18,
+        "language": "javascript",
+        "tests": [
+          "when variadic with value missing then error",
+          "when variadic with one value then set in array",
+          "when variadic with two values then set in array",
+          "when variadic with repeated values then set in array",
+          "when variadic used with choices and one value then set in array",
+          "when variadic used with choices and two values then set in array",
+          "when variadic with short combined argument then not variadic",
+          "when variadic with long combined argument then not variadic",
+          "when variadic with value followed by option then option not eaten",
+          "when variadic with no value and default then set to default",
+          "when variadic with coercion then coercion sets value",
+          "when variadic not specified then value undefined",
+          "when variadic used as boolean flag then value true",
+          "when variadic with one value then set in array",
+          "when variadic with two values then set in array",
+          "when option flags has word character before dots then is variadic",
+          "when option flags has special characters before dots then not variadic"
+        ]
+      },
+      {
+        "path": "tests/options.version.test.js",
+        "sha256": "512a435604aa7e8f5cfa4fca1b59730fdbc86a1d3da98b0230ed5120192004e3",
+        "test_functions": 13,
+        "assertions": 23,
+        "language": "javascript",
+        "tests": [
+          "when no .version and specify --version then unknown option error",
+          "when no .version then helpInformation does not include version",
+          "when specify default short flag then display version",
+          "when specify default long flag then display version",
+          "when default .version then helpInformation includes default version help",
+          "when specify custom short flag then display version",
+          "when specify just custom short flag then display version",
+          "when specify custom long flag then display version",
+          "when specify just custom long flag then display version",
+          "when custom .version then helpInformation includes custom version help",
+          "when have .version+version and specify version then command called",
+          "when have .version+version and specify --version then version displayed",
+          "when specify version then can get version"
+        ]
+      },
+      {
+        "path": "tests/program.test.js",
+        "sha256": "71a5beca9cb00ca45cef4a180903ab288a20ebfd56ff3795b2ae4b674b781e83",
+        "test_functions": 11,
+        "assertions": 2,
+        "language": "javascript",
+        "tests": [
+          "program",
+          "Command",
+          "Option",
+          "Argument",
+          "Help",
+          "CommanderError",
+          "InvalidArgumentError",
+          "InvalidOptionArgumentError",
+          "createCommand",
+          "createOption",
+          "createArgument"
+        ]
+      },
+      {
+        "path": "tests/ts-imports.test.ts",
+        "sha256": "4b26895d5ec987e4beb59cf97b8b280aeeb1db63634c11d3df4a4b08df0788a9",
+        "test_functions": 8,
+        "assertions": 2,
+        "language": "typescript",
+        "tests": [
+          "program",
+          "createCommand",
+          "Command",
+          "Option",
+          "CommanderError",
+          "InvalidArgumentError",
+          "InvalidOptionArgumentError",
+          "Help"
+        ]
+      }
+    ]
+  },
+  "reference": {
+    "schema": "upgrade-anything/reference@1",
+    "files": {
+      ".editorconfig": "f9a9d24e193c9e9da2d447b12b0bd67a266f9d38a8f32bdd5a7bdaf197c92314",
+      ".github/FUNDING.yml": "7493861a9e088337cd83a92702dcba5abf37d575c30f739a0506dd74610bc17d",
+      ".github/PULL_REQUEST_TEMPLATE.md": "87411c4bb817aa15638488de6fa6cad921858ce15ece47e0de2436159acfd55f",
+      ".github/dependabot.yml": "4070ff124d5202f7d3544286aeed70c0fa1b744379f64a7eb2427fd9191e5f3e",
+      ".github/workflows/codeql-analysis.yml": "d01a3126f96d520d11bc3d582246fd02f13568e0b00b37151e5bfbcc33ef1364",
+      ".github/workflows/tests.yml": "ca1df34962a4d926df0a2813cef2b3ba708f153918adf7b63e6815087c149a5f",
+      ".gitignore": "c4fef6f20fca899381607c168ac5c18a777bde4b7fd2650590522d11d55a55f1",
+      ".prettierignore": "8d1c465b8e0e1f948cc01715f7f8ea8ae480ca8cc67e750d0a29e1bb7b14d893",
+      ".prettierrc.js": "7a30feda08d222009ef54aa0722ac74e14ecd272535a070bd01c0fab73be903e",
+      "CHANGELOG.md": "bb7b0f917f53bb09a5daf75e4c7039f30e004100ecee1b50f49e2b3134ac18cc",
+      "CONTRIBUTING.md": "691aa0fc756513e94798c4fca4b8118f8dcc0450949be9e9cd4fb46058e300d0",
+      "LICENSE": "04512a63dce4d2d506ad612dc0bd7681ccf6e3655f7b6eaef7dfac8323d1ec0b",
+      "Readme.md": "34f5f0d63c641ea23387f4ac186c9701a57cc054ea64f7d55319afd403cbbbcb",
+      "Readme_zh-CN.md": "c6e7905592f9a70b2accda42cb574a2213a240f2f2887938e0eece0d4e1108c9",
+      "SECURITY.md": "73e7aa08630cc960f9143f23d518758d999843bff55fc2b53b617afa852789be",
+      "docs/deprecated.md": "bd2f139fe409eede9596ea34738171ec0ea87c71186c72678590151031b7f350",
+      "docs/options-in-depth.md": "b76aea8f32955b2a92bb7312f2ede968552d49e5d8a7e2051df8b3d58315c44d",
+      "docs/parsing-and-hooks.md": "1a69900d0dc2bf6f94ffb94317f3ac6b3290857ad28c42fad92bae750871cb4c",
+      "docs/terminology.md": "39af877b7777ccfcb68128cac8442a074d846999dda99dc3547613ca5cd042e7",
+      "docs/zh-CN/不再推荐使用的功能.md": "0ad649f86baf3012dd44f0e25dc3e2eae3beac96a2b860b980f2e4ebc08f1aa0",
+      "docs/zh-CN/可变参数的选项.md": "c672cca1927d372f640bb3c9506729b49dadad768efbbf235424b885be30cf41",
+      "docs/zh-CN/术语表.md": "3578bdc9d77a26bcef674cdbe1632829edcf416f92babd36b3d644f46b8a31d3",
+      "eslint.config.js": "1840365ee6fe265fe014b5b500661e723719b2d629695254c28efa951c3939f2",
+      "esm.mjs": "19331de9ae2588143e74effe5a3072b67faf6c4ed4a00725399c6de477a86971",
+      "examples/action-this.js": "55f84d252bc8e23633ceaeac8ddf72a9ee2244a0da481e2684cec47f958342af",
+      "examples/alias.js": "1f6f7dd49504ca18f749176dd718365e97a1fdec4b5417e3440f4de2fc2fcafd",
+      "examples/argument.js": "0069d69a4531af16b9ee8d862ee0c8bf1a545ef2095154aac5072b3e92a00727",
+      "examples/arguments-custom-processing.js": "39bc9398e99b4f1927e10893be5f23e8df598b761fe4990b2bc0f1083d424ed0",
+      "examples/arguments-extra.js": "9e7717b4bb7cd025fbaebd901dc7c2cd8f40b51219fabb15096d97aad4f324cb",
+      "examples/configure-help.js": "385394942229a403827158f71004776dd272f62cbdd4578cdeaf08024dfa4049",
+      "examples/configure-output.js": "5e8fdecf7838a215ece0adff7b94e4456430bc4cb0bfc26fc1632252a6de427c",
+      "examples/custom-command-class.js": "66333f8b8a847dcceacd8997b5151cff04020aac47e1d4589fd40b8642857a39",
+      "examples/custom-help": "04e1fadb27a0e57ce79c6821b46a3f01a8d554e38a8928d09d4f4b05443ea708",
+      "examples/custom-help-description": "851dfe00361b2a3403b1723d43035877b41a7f1f659db9c5b3ca5ce7e74fa6c8",
+      "examples/custom-help-text.js": "a0a23c43b9420578df604b27805d26e4647eb672ed904837ec10093ba2d3f568",
+      "examples/custom-version": "9ef79a721421819b5a7c7300fecb8cade6bcc41f567c63f1007ebf7b2bfb76a4",
+      "examples/defaultCommand.js": "979a680a8e2d3a10ba0bf47c5492c7c30e9b8010127edca614b9af25dfaea7a3",
+      "examples/deploy": "b5d14709f33075a9f8dde80e280328ce325c39ea69be7340c733185da9d4b0b1",
+      "examples/description": "e391fbcaec2e083975fb3e334db2bb9e4f3d60b3d96e9e9391549f9d82c97a9d",
+      "examples/global-options-added.js": "3df4dff317874bcb90b1022b2ef45e69060c9043d3b54edd18da303c8c6b861d",
+      "examples/global-options-nested.js": "82fe284005d3cdbf484f27aa6a978eec0e48c71626260051a1f1165f3b62bd85",
+      "examples/help-subcommands-usage.js": "2a93c43576b99f056b3e2036bfec45e063b060af91f0a97eacfb052462092e29",
+      "examples/hook.js": "dbdf02db7afec9a32ea94f904ea526b59b56343dee857c56b1126feb1bb9d6b2",
+      "examples/nestedCommands.js": "dc20f424630bf2875569a29d9df42e3c04a3ec2b11387cbf35be65efaa753720",
+      "examples/options-boolean-or-value.js": "2bdb88e53c7406b414b603fe7abe9532c905020559defe26aff15bc56be0b768",
+      "examples/options-common.js": "20a908ef911cb951e82977c32200e760e1cf9f85e7ecf82ad42f3fcc707c8eb0",
+      "examples/options-conflicts.js": "ff5511334d556aab61305b638271c2e2b68759c016a7cfc11b128d16f5278315",
+      "examples/options-custom-processing.js": "7e91a309384211519418129ee8e47c3bf24423f09014c6329dd8aa4cf59630c8",
+      "examples/options-defaults.js": "e130265e3f5bd518a80b4f27846524d90c14ae866ce17203d449073d3be8843d",
+      "examples/options-env.js": "a293686530abc161ca2707bb55d58f748255f2c497962f8c1c4f2c00f2617d2b",
+      "examples/options-extra.js": "c2c8ec6d47e777738230ff8d4d66f17855883886ad0cb84ab58ceeed0ba5602d",
+      "examples/options-implies.js": "ddbf41b7ca104d3d413fd82829dd2122955b5f15a25b426c975f1ab4014b4cb2",
+      "examples/options-negatable.js": "3fada16f1c35ccb4b2009452dfbc96ea4cc461e068cd4278db3cb702a402d889",
+      "examples/options-required.js": "47ee87e6372407536922ae6e1a1babbdf92111dc86c92f947380d94026497050",
+      "examples/options-variadic.js": "50827fbc0e73573b9600108e818f745d4fe01a4fcc7f6ef770cb86a8b85837e6",
+      "examples/pass-through-options.js": "3e24f71623853c85a510f1ce9b9cc0e9ac00b19c19edf82fca924650fd52bb02",
+      "examples/pizza": "28cffcb3574dc09885a708ebd4e61fd040dd74c78dc5267dc0b1f75d941fa8e0",
+      "examples/pm": "fa34a89027d1180ae0fd595ec3e3f1fb6a2c137cbf2555faa282bae52d0a5794",
+      "examples/pm-install": "9bc6d17720dad795f33b50f11d28fa254f6ffec85d4186be43675abb55325a97",
+      "examples/pm-list.js": "0b0e37dbcbb071883d80c4d8d514183925668c6e8bb612b6d0bde70c0c54608c",
+      "examples/positional-options.js": "dedb3de7dff2696d94dc7bb0b998cfe9bd83da72b2ad84f014d6f897769fd844",
+      "examples/split.js": "48660ce9146d0c558e00cc17018f1eed560059196da100be1274c912c5308a99",
+      "examples/string-util.js": "9a251de56810a97540692f2fbad9374586e08b497c88a1b1e72f3021db96b8cf",
+      "examples/thank.js": "2202a08f3e0fdc58f8a640fdb173ec36aa3323679a10a37defe018a0fe63a6cf",
+      "index.js": "a1bb4f6511f3801f961ab3efe5b735e6f248dd52c3937b260fc6c0d85d1896b3",
+      "jest.config.js": "d807e16a634b33bc5dbd775f95c687f6836d7fde681493c0e2ee6e93c95edf99",
+      "lib/argument.js": "4248cfb984f6213a152d030b7f6f425ff7c3c892875bd45e941a74a4272db096",
+      "lib/command.js": "f92b14348d67ebab914c56d538da80afaf30e0343acee6eadcc01ca197753e6f",
+      "lib/error.js": "013d254f21524dc912aa61a53394d5ebb97e722be1c683f7bd2313c14597d521",
+      "lib/help.js": "c7d6ad897ebec52adeaf217b230eaf1298e6bc04c800f408c898811616a51b5a",
+      "lib/option.js": "ac502c5edc3a23f1c97c8058255f724ec273794252151f885ae0f68aa1b95dac",
+      "lib/suggestSimilar.js": "6a3a368ace1abd1cc6b551ae10bcbae18eda3fed0fb0cfd60c7960c6663dad58",
+      "package-lock.json": "59bdd785d95f78a74af99cd46cd759737281b215db7365147fa0e406893db758",
+      "package-support.json": "b07a441d1dbc88588a2e7f219d43a5ea9b7c429a44f119caa49229da86bb0063",
+      "package.json": "4ee3239971f47b1be752b2a9510184a5ece7c2d888890772b6ab69443ce089de",
+      "tests/args.literal.test.js": "b72a429585f88614020fd120a8580ddd810a9068f1d758ab68f0d9cb659a66f8",
+      "tests/args.variadic.test.js": "c3a6ee8c715eff81baf3bd2dece4581c01b0d96ff608f916e42ce1636e795e02",
+      "tests/argument.chain.test.js": "ef31da929735ce091d6b6d8de35404677e5430a04b19ef6f415d72ebc3ebf8f2",
+      "tests/argument.choices.test.js": "c32c8a16557255f2b8c5952db6f495ee64f14c062d432f23d30de1f268c6e027",
+      "tests/argument.custom-processing.test.js": "ede36bd0000b5838514c06567c1eedad51cba416571ccd488e47910dff5049c4",
+      "tests/argument.required.test.js": "bbeb8c9cb09c44991180bb6dd8421a484e8ef3ba370f38dc91d4e3934d209371",
+      "tests/argument.variadic.test.js": "d65a6094f5fc533b2e4e81a30183570bc8a44e82a56581269ea345b4fc61cd6d",
+      "tests/command.action.test.js": "85d2d71a2946f49d2dbaefe3dfcf2cd9f81a11dbf1feacc96d48e3ff99b60c04",
+      "tests/command.addCommand.test.js": "a203a10d844e3897b7651ec3430fa111e4de8f32599ad07346f8b9f663360d43",
+      "tests/command.addHelpOption.test.js": "2e407bdbeb9f5bc46578b68f7a3e8b5f55c0ac44166c8ee4c0f29f157618d4db",
+      "tests/command.addHelpText.test.js": "018d2e0a25e7db73a56343e66d2434e09d7e28634a315db393a4567c8489df59",
+      "tests/command.alias.test.js": "a8a359f4223f6385cd5418f71a1a72387f19e082de474d414ab709f38e0c7dfb",
+      "tests/command.allowExcessArguments.test.js": "2f0698539175b665b568b38f16fb3f902878dc11b2f27df3bc130cb6f567e420",
+      "tests/command.allowUnknownOption.test.js": "760d36df787cd6188a244ad065ca9bda658c6347b729b5081d3dbec1500f3341",
+      "tests/command.argumentVariations.test.js": "3f0e9bc39cc980712a17a5eb89d99a930b73e77cb6522d68d1e169b3c4e75bd1",
+      "tests/command.asterisk.test.js": "4b9197b3ee95bb46188731fbf1821e7c3ff02f5ae502d3b22ed5a2445fa8e99b",
+      "tests/command.chain.test.js": "ef0bb7271124a7f102c78415593b55f5b8c97d4ec9508724523123abc64931b7",
+      "tests/command.commandHelp.test.js": "4714734e6a38f3ccc2740402b8abe373452ded2265e41f30bf1dfd3e7c23b7cd",
+      "tests/command.configureHelp.test.js": "fde86411a31ec8454ad47f51218c9e4ed71f3fcd5acd6013ca3f2a779d8633f5",
+      "tests/command.configureOutput.test.js": "076bed87b586dac71e2a5e62a338c07dfc0ef06dba65c53e992fc0b2c08aaaa6",
+      "tests/command.copySettings.test.js": "67fcc85ca630bb204c896213ec13a75d37f35401dc961f2478115e75a4fa2f7f",
+      "tests/command.createArgument.test.js": "59b11b330550ab0db10c8fe0911e3fca0c18faea974ffb8d3bb518576a595b1c",
+      "tests/command.createHelp.test.js": "bd24b95c97cff302d78b51123edd3ac7946d22757e242d39e47379efc66bc465",
+      "tests/command.createOption.test.js": "1aee2e5ea88c35c0f4ce3e7393a168a0ee579df2932b744fcfe168b038297cbd",
+      "tests/command.default.test.js": "3c3f09e761a723c713219fad06d8645496c7bfedf31d774e2a7645f6d511e3f9",
+      "tests/command.description.test.js": "bf5c6b359f5489e2821f8dbcb18c21e87f309c5a453838ed218aa8dc4a703423",
+      "tests/command.error.test.js": "c3186ad27658ebca6396d339c189301315890606bb2a2cf61ea42bf4bd783d32",
+      "tests/command.executableSubcommand.inspect.test.js": "932df17df91e59f1ba83890cb179f0017549d6043cfd39d6595478373ed8e50b",
+      "tests/command.executableSubcommand.lookup.test.js": "be87476a14ef82d2c68b22224d4aa9cea9a8994e0435229a77deb27f07458608",
+      "tests/command.executableSubcommand.mock.test.js": "203845f21141d10d25a0ca096d2858480795c6a6b78dc7d7f90f480ee2ff556a",
+      "tests/command.executableSubcommand.search.test.js": "008956d5054075da1977797b3fda83ae305fb4a1394b04b50350af3f26897abe",
+      "tests/command.executableSubcommand.signals.test.js": "8bf096f0d6472d4f04d41d9ae726436d825356bdcaedb6b6c691b6d9e939e211",
+      "tests/command.executableSubcommand.test.js": "448d4c295b9e3f270b3c0c8ea295b128c11e802d533cd5248917f205f79e0746",
+      "tests/command.exitOverride.test.js": "4a454a0eb2d177ef6a4a1d82b02c689abcea115aaaed43602b2eab5b8bf327a9",
+      "tests/command.help.test.js": "aefae55a36f415579394f4b1389a96ccef096a00b7c70f4878e677933224e743",
+      "tests/command.helpCommand.test.js": "b6db7d1961b24829b63dd22fadd4d3f913a1368998375532ce79c7105f90b6f9",
+      "tests/command.helpOption.test.js": "376234c553a9d6c99cc5d052eeb58382e85d809322ce27d672dd07f4e9b2d48b",
+      "tests/command.hook.test.js": "bee9bce29ccb124f3ffe5e80639f33edaed72e0045dcd0f78084b0b7cc28b8f1",
+      "tests/command.name.test.js": "63b1e27672bd833118555625b602eb522863d6f7d7cf6664d7a1557a7535fbff",
+      "tests/command.nested.test.js": "08efee8e3b76bcec72a319d99c7a20640053fbb22129009297ad0f3c4b38e92c",
+      "tests/command.onCommand.test.js": "4764f9b2f9e8605902dc26659f9c409c7f4f9c0a90156ef560ec48eb7dbed3c0",
+      "tests/command.option-misuse.test.js": "6a7946f3becd9726d6929c6feb5db04b0ef8eaf5814f37eff139ac98fe9fb0af",
+      "tests/command.parse.test.js": "d57d3b28ab75f0a20f068d545b032f8707abd5fe9836725e8959e8c1607fa8ef",
+      "tests/command.parseOptions.test.js": "2a3f67490970cba0d1236ed301bc114000b2763ca7687f1c6ea59a1ca0556d46",
+      "tests/command.positionalOptions.test.js": "99fe3de3134afa993a4d7684e9e27d362fa0adf90120e8f8c09ad1abda812e15",
+      "tests/command.registerClash.test.js": "da3e9cf4af6317241a33ac62acdac10425be02fba36eeb075ff0cbd5ba22a119",
+      "tests/command.showHelpAfterError.test.js": "026e5efba08efe19eebd113d8ac2ba1d835b0c310d3ff195496f7e01e4a266d4",
+      "tests/command.showSuggestionAfterError.test.js": "860fcfb0fa919aa3cdc8f58eae0932654cdb459f2fe4f0060ef0fa5d4aef953b",
+      "tests/command.summary.test.js": "b0e75d6f7f0604cf11115d74d99c9bc1094f83ea12e79a484a81a8437c2ab933",
+      "tests/command.unknownCommand.test.js": "e962ccbf736f1ddfc69ac834c37d5c35cb7b67c67de5591bd1d45e8885fc43a4",
+      "tests/command.unknownOption.test.js": "07807f6cec735781bb6f773a6924e05090766c88333dd048c67f77f539653224",
+      "tests/command.usage.test.js": "72db7ce1d94764552d66e5086204a16c6a142c58436cf48e23bb382df136fbd2",
+      "tests/commander.configureCommand.test.js": "21fe35db208090541fae002243c16f336a148b3342a7f0ef40e273ffe987acf6",
+      "tests/createCommand.test.js": "85bae29a060e2c5eacc366cb5bf716dfb4b00169bb88473f1789c9714fd141fb",
+      "tests/deprecated.test.js": "4f5b52feed1eb627296d66e4864fa38adccc42245df625391497227cff267683",
+      "tests/esm-imports-test.mjs": "07510f54ddeedab51cfaeceb72ecbd712e2d7f64b91382eb18f9097e44d6e57e",
+      "tests/fixtures-extensions/pm-try-cjs.cjs": "1fe5997a73fd9293b50e1e2b6be259522c6d2139338e3aa8f98e21d568c3a2f5",
+      "tests/fixtures-extensions/pm-try-mjs.mjs": "29f12ee96af68e8f7d8a8814ccd3d321e26851e312f877be61c9fef2a54e013a",
+      "tests/fixtures-extensions/pm-try-ts.ts": "6164a3d23a6eee259a41cbe896d80d1846205a5f9c791fe96544cddea9193c40",
+      "tests/fixtures-extensions/pm.js": "19ea4461950045ff81dddc2091e13076cefe1401afdecdee793eb7565c24b635",
+      "tests/fixtures/inspect-sub.js": "3ae35f134229c1d258ad790b27aee893b0ff80aff6325438b7a5949fa193d60d",
+      "tests/fixtures/inspect.js": "6f817d1ede090bcc0b446a5f6e3cffd878a4252f89a2122efc0c1982a19104ad",
+      "tests/fixtures/pm": "cc40442edcd8d39f4e2a031624e37967e5a03259e7493daf52d5b188fa817636",
+      "tests/fixtures/pm-cache-clear.js": "73da06e16049bf1f5aa4f2e57f80f97605c5d046ec8e5458c48c404371224359",
+      "tests/fixtures/pm-cache-validate.js": "df923226359bddc6739b6ea9f9a0a25bfdad6757f79ea5e2976ea238519a5aa8",
+      "tests/fixtures/pm-cache.js": "dc4d60e0f27982e695e8d139d229f1b1179a3124f857b2a29c4172b62ae906e6",
+      "tests/fixtures/pm-default": "70a62bad9c8f2f99c2f749019acb9e0b6ccd8c630d2bd06d7c448a68f627d99c",
+      "tests/fixtures/pm-echo.js": "e0509943694f60f4247df06980f738624e7cfcdb7bba581bc19d486cfd040dfd",
+      "tests/fixtures/pm-fail.js": "a84f587a077620cecf6d3b4f25b7685ed8508c8470a833603eb07ed0618b0560",
+      "tests/fixtures/pm-install": "8da378c8d970729cd258e2c5676db647e552f23f6f09e70946a34e450777a3ea",
+      "tests/fixtures/pm-listen": "b85ae803ecf3afbe61cc232cc3f92926c35a36de42e37c77079db34a88010785",
+      "tests/fixtures/pm-publish.js": "f7d936483db03dcdb83224f330521fdb672497815cdffe108572c79071c7c718",
+      "tests/fixtures/pm-search": "aff39ce6dfdb62822de00c8239a817c54bf7c5f7690662e360f26b5e4ff8154e",
+      "tests/fixtures/pm-silent": "2b626c73387e66201ad2b072c6f08ba56d41deb6db5bdabbcaf5e3ba785cdc92",
+      "tests/fixtures/pm-terminate.js": "46f649f9313263494d5600ba774e019ffab369d27fd03eac6dd9c7a08960d051",
+      "tests/fixtures/pmlink-install": "8da378c8d970729cd258e2c5676db647e552f23f6f09e70946a34e450777a3ea",
+      "tests/help.argumentDescription.test.js": "3f00089a63a284f0915eeda43f9725626416a12dd42a08d6e902dde62ede9b49",
+      "tests/help.commandTerm.test.js": "a013d7b49406972e3c9f33e6d8edbf42a42cf2bc6f1be247a6e4df0fad5429fb",
+      "tests/help.commandUsage.test.js": "7899729cf8d2ad7eaa0d8ea9c68f95c9c8bef5f9127cd23ee648e7993a2db12d",
+      "tests/help.longestArgumentTermLength.test.js": "f4f6e52b2f5ecc4092dd16decba2f7c962bf87bb864f05693dce387af8b05148",
+      "tests/help.longestCommandTermLength.test.js": "9bc76affdb2e33170ab2aee6ec57095cb298127174689effe97f5f0210fbd404",
+      "tests/help.longestOptionTermLength.test.js": "52caeb7eeac067ab026c90e086cf7fb028272a6c7e4999123078b7357ee57211",
+      "tests/help.optionDescription.test.js": "9242b5867554081b915376dc9eee0dbafbab1448240e195bc8e23d4c560e0190",
+      "tests/help.optionTerm.test.js": "26a1f7f1a4bdc3edb849c47fefa9a207967b66a71fd58efc909f813ff120c312",
+      "tests/help.padWidth.test.js": "076f84753fae02087a5aa8b82d84c46b9352d1dc9d9d4583daaf2f34ec1ea5c0",
+      "tests/help.showGlobalOptions.test.js": "b472bc4d93dd438a6fd5017eba32a99f4ff201148ad8fe903d0d5e3f56dad8b5",
+      "tests/help.sortCommands.test.js": "b4342383c5f60d2b31eda87cf2f22d50a00840939347b7b0690b287d84792842",
+      "tests/help.sortOptions.test.js": "742c157076f2892e6933b1e57da3261a715116a2cd6392950939ef1e8dc3bed7",
+      "tests/help.subcommandDescription.test.js": "13c1f5fcf9645e0a9e065584083d7d1be95c3989a4fe5eb6ba45cdf4cf38e6bf",
+      "tests/help.suggestion.test.js": "f35ec04f2fa01a493ce52e3c464828def27f53dd8ccf798622bed824045d2a5f",
+      "tests/help.visibleArguments.test.js": "35365b22796b5193ca6e04dd0618ae396ab6e064ecdac47be020aeb3f7cf8485",
+      "tests/help.visibleCommands.test.js": "bd5ea9442d0f12ee8435e481d2d0798359857b6368756965b6a7fc57f73d0378",
+      "tests/help.visibleGlobalOptions.test.js": "f3a87079a3d71897140680b421d8449222674ea239e56ae262c43859455400a0",
+      "tests/help.visibleOptions.test.js": "03c56956efbfd556b701940c9df8a8fc7ee005329388b001f40305520f56257a",
+      "tests/help.wrap.test.js": "fbdc5a90a4c766ed63af885ef157fd93d4bdb63a02b1f04bdc0468dfe40b78e9",
+      "tests/incrementNodeInspectorPort.test.js": "92fdffe286e2d9d9ed20a73c2a82029fd0572b75e93a4b6ec454178985994fbc",
+      "tests/option.chain.test.js": "0e09374ff01d54b31cbf84686a3b2e3ed8a38d96bbcf4ce608430d81afc7a6d7",
+      "tests/options.bool.combo.test.js": "ba90d36b9d856ea13a52e9e86677e1775c8ce133191adbc8673e7ad65e36bba5",
+      "tests/options.bool.small.combined.test.js": "c97e70a8438dc3b4047463157c2b23823cbaf081aa63967e3f61c4e61115ace1",
+      "tests/options.bool.test.js": "6cfc428662dfb4749318ab25aae37c07e5fbb954503c188e2c76e6a589132a17",
+      "tests/options.camelcase.test.js": "dc0a0ad9d96fcd4aa7db665327f49906c1957cc0589587999fe8931bc2a88045",
+      "tests/options.choices.test.js": "8d48f724c6fd34c64b81b7fa176194d978f2adf5db7eb22ae812b0cdaf14e2e6",
+      "tests/options.conflicts.test.js": "f8183ffa1b32e84fef75d68ba39618ebcff2b883eb6f3b66cf9a0b1155969a26",
+      "tests/options.custom-processing.test.js": "d46963460beb306ded3f7dd659d77bf59162900de09bac1c221005c2fab871af",
+      "tests/options.default.test.js": "a68350f4dbfaf8da7534c477e2c04222f1ab16605686a88903149175523ad2ef",
+      "tests/options.dual-options.test.js": "bee09c859c53eb26408f9f43ea4f505b04879d5c6f7e1d00c646cd8d556a1a70",
+      "tests/options.env.test.js": "7ca96826f08608c4dad96934aa2a7c377573840d41b61521eb337b888d83dffb",
+      "tests/options.flags.test.js": "0e859dc0371d52b73c87e7af46026068d3aa26396201bba3595265fc6cd21641",
+      "tests/options.getset.test.js": "1cd6912282f7ff06d036e2390220869e38a28bb144478e1e495f6dd64f309958",
+      "tests/options.implies.test.js": "0b12f9f112769ceecf3ea8f1b130b07b4db229b746a107fbff1d29270a27da8c",
+      "tests/options.mandatory.test.js": "3f0736889a67dc1faa6f59b1b167ca439b558ed881cfac851918f579fd9b4f32",
+      "tests/options.optional.test.js": "18923227e8803cee2e5c1691c61df3af3b4919f20f1896585be821a23d674749",
+      "tests/options.opts.test.js": "bbaf4f535ec5871dae987a2f4ec981e960a08b2fe29ca1a2f42de2061f578fed",
+      "tests/options.optsWithGlobals.test.js": "061c2fc444e2c9c2f153f982a2a81b53669e20c7950dd7b99df94e9536734dbe",
+      "tests/options.preset.test.js": "3f95cef4142468db4af10d5bd87652a2981cb7fc320291fee45f8c09c78f8d31",
+      "tests/options.registerClash.test.js": "247c8467926a81c59d771be6a4086aec3d313e6afa3a7ae44c6f251816c2b177",
+      "tests/options.required.test.js": "c7106142da57f328f20fcda16f098f5de1ceb6445dcb80ff4deda655b64e9f76",
+      "tests/options.twice.test.js": "b39d368ff4c12b71b0cb84a2c19341321861d8c28e619e230e24f5df6f5162f6",
+      "tests/options.values.test.js": "3ec83f6fc32726139c51747b2a83f9eeb3065b1e1122e2dc715166f6cafb390a",
+      "tests/options.variadic.test.js": "c3d9ebf99baa19b904a0f1a7c6bddde4186e8a86d7542f256b502d35de34cd3b",
+      "tests/options.version.test.js": "512a435604aa7e8f5cfa4fca1b59730fdbc86a1d3da98b0230ed5120192004e3",
+      "tests/program.test.js": "71a5beca9cb00ca45cef4a180903ab288a20ebfd56ff3795b2ae4b674b781e83",
+      "tests/ts-imports.test.ts": "4b26895d5ec987e4beb59cf97b8b280aeeb1db63634c11d3df4a4b08df0788a9",
+      "tsconfig.js.json": "61fdee8ab4cf37992b38a0cd2918ab6f3f02e22606026ac309e68649d474f5ba",
+      "tsconfig.json": "f813a206ec2fb1ac26cabbbc4082410c1c4e0fa1557258bc24145769b3b71734",
+      "tsconfig.ts.json": "c018a086348db6fa32f5de56ea9e64108a1c8f0c357af028e68f740080e5744e",
+      "typings/esm.d.mts": "b124c0624b15412ace7d54644ade38d7a69db7e25488a1a4d2a8df6e11696538",
+      "typings/index.d.ts": "a722a71d8f3cb0028857b12579c7eca55acc76bf34e5db7eaf6fe817b985f9c3",
+      "typings/index.test-d.ts": "c933ddc9418e8396a329b82d2990d1da78a77ffcf969ce2c71ddaa3c6a49113c"
+    },
+    "isolated": true
+  },
+  "source_outputs": {
+    "schema": "upgrade-anything/source-outputs@1",
+    "files": {
+      "Readme.md": {
+        "--first                 display just the first substring": 1,
+        "-h, --help              display help for command": 1,
+        "-s, --separator <char>  separator character (default: \",\")": 1,
+        "CLI to some JavaScript string utilities": 1,
+        "Split a string into substrings and display as an array.": 1,
+        "Usage: string-util split [options] <string>": 1,
+        "Usage: string-util split [options] <string>\n\nSplit a string into substrings and display as an array.\n\nArguments:\n  string                  string to split\n\nOptions:\n  --first                 display just the first substring\n  -s, --separator <char>  separator character (default: \",\")\n  -h, --help              display help for command": 1,
+        "string                  string to split": 1
+      },
+      "Readme_zh-CN.md": {
+        "--first                 display just the first substring": 1,
+        "-h, --help              display help for command": 1,
+        "-s, --separator <char>  separator character (default: \",\")": 1,
+        "CLI to some JavaScript string utilities": 1,
+        "Split a string into substrings and display as an array.": 1,
+        "Usage: string-util split [options] <string>": 1,
+        "Usage: string-util split [options] <string>\n\nSplit a string into substrings and display as an array.\n\nArguments:\n  string                  string to split\n\nOptions:\n  --first                 display just the first substring\n  -s, --separator <char>  separator character (default: \",\")\n  -h, --help              display help for command": 1,
+        "string                  string to split": 1
+      },
+      "examples/string-util.js": {
+        "CLI to some JavaScript string utilities": 1,
+        "Split a string into substrings and display as an array.": 1
+      }
+    }
+  },
+  "oracle": {
+    "schema": "upgrade-anything/oracle-recording@1",
+    "targets": [
+      {
+        "id": "cli-001",
+        "kind": "cli",
+        "command": "node examples/string-util.js --help",
+        "cases": 1,
+        "examples": 0,
+        "recorded_path": "oracle/cli-001/project/rust/app-cases"
+      },
+      {
+        "id": "cli-002",
+        "kind": "cli",
+        "command": "node examples/string-util.js --version",
+        "cases": 1,
+        "examples": 0,
+        "recorded_path": "oracle/cli-002/project/rust/app-cases"
+      },
+      {
+        "id": "cli-003",
+        "kind": "cli",
+        "command": "node examples/string-util.js help split",
+        "cases": 1,
+        "examples": 0,
+        "recorded_path": "oracle/cli-003/project/rust/app-cases"
+      },
+      {
+        "id": "cli-004",
+        "kind": "cli",
+        "command": "node examples/string-util.js split --first a,b,c",
+        "cases": 1,
+        "examples": 0,
+        "recorded_path": "oracle/cli-004/project/rust/app-cases"
+      },
+      {
+        "id": "cli-005",
+        "kind": "cli",
+        "command": "node examples/string-util.js join --separator : red green blue",
+        "cases": 1,
+        "examples": 0,
+        "recorded_path": "oracle/cli-005/project/rust/app-cases"
+      }
+    ]
+  }
+}

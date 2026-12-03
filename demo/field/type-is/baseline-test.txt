@@ -1,0 +1,73 @@
+
+> type-is@1.6.18 test
+> mocha --reporter spec --check-leaks --bail test/
+
+
+
+  typeis(req, types)
+    ✓ should ignore params
+    ✓ should ignore params LWS
+    ✓ should ignore casing
+    ✓ should fail invalid type
+    ✓ should not match invalid type
+    when no body is given
+      ✓ should return null
+    when no content type is given
+      ✓ should return false
+    give no types
+      ✓ should return the mime type
+    given one type
+      ✓ should return the type or false
+    given multiple types
+      ✓ should return the first match or false
+    given +suffix
+      ✓ should match suffix types
+    given "*/*"
+      ✓ should match any content-type
+      ✓ should not match invalid content-type
+      ✓ should not match body-less request
+    when Content-Type: application/x-www-form-urlencoded
+      ✓ should match "urlencoded"
+    when Content-Type: multipart/form-data
+      ✓ should match "multipart/*"
+      ✓ should match "multipart"
+
+  typeis.hasBody(req)
+    content-length
+      ✓ should indicate body
+      ✓ should be true when 0
+      ✓ should be false when bogus
+    transfer-encoding
+      ✓ should indicate body
+
+  typeis.is(mediaType, types)
+    ✓ should ignore params
+    ✓ should ignore casing
+    ✓ should fail invalid type
+    ✓ should not match invalid type
+    ✓ should not match invalid type
+    when no media type is given
+      ✓ should return false
+    given no types
+      ✓ should return the mime type
+    given one type
+      ✓ should return the type or false
+    given multiple types
+      ✓ should return the first match or false
+    given +suffix
+      ✓ should match suffix types
+    given "*/*"
+      ✓ should match any media type
+      ✓ should not match invalid media type
+    when media type is application/x-www-form-urlencoded
+      ✓ should match "urlencoded"
+    when media type is multipart/form-data
+      ✓ should match "multipart/*"
+      ✓ should match "multipart"
+    when give request object
+      ✓ should use the content-type header
+      ✓ should not check for body
+
+
+  38 passing (7ms)
+

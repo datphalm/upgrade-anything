@@ -1,0 +1,29 @@
+name: Bug report
+description: Something went wrong or a verdict looks wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: The command you ran, what you expected, and what you got.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output or report
+      description: Paste the terminal output, or attach the report from `.upgrade/reports/`. Remove anything private first.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Version and platform
+      placeholder: "upgrade-anything 0.1.0, Ubuntu 24.04, Python 3.12"
+    validations:
+      required: true
+  - type: input
+    id: project
+    attributes:
+      label: Public project to reproduce with (optional)
+      placeholder: "https://github.com/owner/repo at commit abc1234"

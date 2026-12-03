@@ -1,0 +1,2243 @@
+{
+  "schema": "upgrade-anything/baseline@1",
+  "test": {
+    "command": ".venv/bin/python -m pytest -q",
+    "exit_code": 0,
+    "outcomes": [
+      {
+        "name": "tests.test_annotations.TestAnnotations::test_type_hints",
+        "outcome": "skipped"
+      },
+      {
+        "name": "tests.test_api.TestConfig::test_config_decode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestConfig::test_config_encode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestDecorator::test_decorator",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestDictDecode::test_decimal_decode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestDictDecode::test_uuid_decode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestErrors::test_error_when_nonoptional_field_is_missing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestGenericExtendedTypes::test_optional_datetime",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestGenericExtendedTypes::test_optional_decimal",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestGenericExtendedTypes::test_optional_uuid",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestInferMissing::test_infer_missing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestInferMissing::test_infer_missing_is_recursive",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestInferMissing::test_infer_missing_terminates_at_first_missing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestNewType::test_nested_new_type_decode",
+        "outcome": "skipped"
+      },
+      {
+        "name": "tests.test_api.TestNewType::test_nested_new_type_encode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestNewType::test_new_type_decode",
+        "outcome": "skipped"
+      },
+      {
+        "name": "tests.test_api.TestNewType::test_new_type_encode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestOverride::test_override",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestOverride::test_override_with_config_helper",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestSchema::test_dumps_default",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestSchema::test_dumps_default_many",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestSchema::test_dumps_many",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestSchema::test_dumps_many_nested",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestSchema::test_dumps_nested_new_type",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestSchema::test_dumps_new_type",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestSchema::test_loads_default",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestSchema::test_loads_default_many",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestSchema::test_loads_infer_missing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestSchema::test_loads_infer_missing_nested",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestSchema::test_loads_many",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestSchema::test_loads_many_nested",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestTypes::test_decimal_decode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestTypes::test_decimal_encode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestWarnings::test_warns_when_nonoptional_field_is_missing_with_infer_missing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestWarnings::test_warns_when_required_field_is_none",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_builtins::test__DataClassWithBuiltins__from_dict[Decimal as int and float]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_builtins::test__DataClassWithBuiltins__from_dict[Happy case]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collection_of_unions.TestCollectionOfUnions::test_dataclass",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collection_of_unions.TestCollectionOfUnions::test_dict",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collection_of_unions.TestCollectionOfUnions::test_int",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collection_of_unions.TestCollectionOfUnions::test_list",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collection_of_unions.TestCollectionOfUnions::test_mixed",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collection_of_unions.TestCollectionOfUnions::test_mixed_inverse",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_counter",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_deque",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_deque_collections",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_deque_unbound",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_dict",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_dict_builtin",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_dict_int",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_dict_unbound",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_frozenset",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_frozenset_builtin",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_frozenset_unbound",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_immutable_default",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_list",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_list_builtin",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_list_str",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_list_unbound",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_mutable_default_dict",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_mutable_default_list",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_my_collection",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_optional",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_optional_str",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_optional_unbound",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_set",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_set_builtin",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_set_unbound",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_tuple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_tuple_builtin",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestDecoder::test_tuple_unbound",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_counter",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_deque",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_deque_builtin",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_deque_unbound",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_dict",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_dict_builtin",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_dict_int",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_dict_unbound",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_frozenset",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_frozenset_builtin",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_frozenset_unbound",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_immutable_default",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_list",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_list_builtin",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_list_str",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_list_unbound",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_mutable_default_dict",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_mutable_default_list",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_my_collection",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_optional",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_optional_str",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_optional_unbound",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_set",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_set_builtin",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_set_unbound",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_tuple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_tuple_builtin",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_tuple_unbound",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_collections.TestEncoder::test_union_int_none",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_dict.TestDecoder::test_dataclass_with_dict",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_dict.TestDecoder::test_dataclass_with_python_dict",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_dict.TestDecoder::test_dataclass_with_typed_dict",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_dict.TestEncoder::test_dataclass_with_dict",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_dict.TestEncoder::test_dataclass_with_python_dict",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_dict.TestEncoder::test_dataclass_with_typed_dict",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_dict.TestValidator::test_dataclass_with_dict[None-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_dict.TestValidator::test_dataclass_with_dict[metadata_dict0-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_dict.TestValidator::test_dataclass_with_dict[metadata_dict1-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_dict.TestValidator::test_dataclass_with_dict[metadata_dict2-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_dict.TestValidator::test_dataclass_with_python_dict[None-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_dict.TestValidator::test_dataclass_with_python_dict[metadata_dict0-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_dict.TestValidator::test_dataclass_with_python_dict[metadata_dict1-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_dict.TestValidator::test_dataclass_with_python_dict[metadata_dict2-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_dict.TestValidator::test_dataclass_with_typed_dict[metadata_dict0-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_dict.TestValidator::test_dataclass_with_typed_dict[metadata_dict1-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_dict.TestValidator::test_dataclass_with_typed_dict[metadata_dict2-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_dict.TestValidator::test_dataclass_with_typed_dict[metadata_dict3-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestDecoder::test_collection_with_enum",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestDecoder::test_data_with_enum",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestDecoder::test_data_with_enum_default_value",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestDecoder::test_data_with_str_enum",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestDecoder::test_enum_flag",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestEncoder::test_collection_with_enum",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestEncoder::test_data_with_enum",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestEncoder::test_data_with_enum_default_value",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestEncoder::test_data_with_str_enum",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestEncoder::test_enum_flag",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestEncoder::test_enum_with_list",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestLoader::test_data_with_enum[{\"name\": \"name1\", \"my_enum\": \"str1\", \"enum_list\": [], \"nested\": {}}-expected_data0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestLoader::test_data_with_enum[{\"name\": \"name1\", \"my_enum\": 1, \"enum_list\": [], \"nested\": {}}-expected_data2]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestLoader::test_data_with_enum[{\"name\": \"name1\", \"my_enum\": 1.23, \"enum_list\": [], \"nested\": {}}-expected_data3]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestLoader::test_data_with_enum[{\"name\": \"name2\", \"my_enum\": \"str3\", \"enum_list\": [], \"nested\": {}}-expected_data1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestLoader::test_data_with_enum_exception",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestLoader::test_data_with_str_enum[{\"my_str_enum\": \"str1\"}-expected_data0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestLoader::test_data_with_str_enum_exception",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestValidator::test_data_with_enum[1-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestValidator::test_data_with_enum[1.23-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestValidator::test_data_with_enum[1.24-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestValidator::test_data_with_enum[2-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestValidator::test_data_with_enum[str1-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestValidator::test_data_with_enum[str2-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestValidator::test_data_with_enum[str3-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestValidator::test_data_with_enum[str4-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestValidator::test_data_with_str_enum[str1-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enum.TestValidator::test_data_with_str_enum[str2-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_examples.TestDecoder::test_tutor",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_examples.TestEncoder::test_course",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_examples.TestEncoder::test_professor",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_examples.TestEncoder::test_student",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_examples.TestEncoder::test_students_missing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_exclude::test_custom_action_excluded",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_exclude::test_custom_action_included",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_exclude::test_exclude",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_exclude::test_include",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_global_config.TestGlobalConfig::test_encoder_extension",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_global_config.TestGlobalConfig::test_encoder_override",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_invariants::test_generic_encode_and_decode_are_inverses",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_letter_case.TestLetterCase::test_camel_decode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_letter_case.TestLetterCase::test_camel_encode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_letter_case.TestLetterCase::test_camel_with_override_decode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_letter_case.TestLetterCase::test_camel_with_override_encode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_letter_case.TestLetterCase::test_duplicated_encoding",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_letter_case.TestLetterCase::test_field_name_decode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_letter_case.TestLetterCase::test_field_name_encode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_letter_case.TestLetterCase::test_from_dict",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_letter_case.TestLetterCase::test_kebab_decode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_letter_case.TestLetterCase::test_kebab_encode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_letter_case.TestLetterCase::test_pascal_decode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_letter_case.TestLetterCase::test_pascal_encode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_letter_case.TestLetterCase::test_protected_decode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_letter_case.TestLetterCase::test_protected_encode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_letter_case.TestLetterCase::test_snake_decode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_letter_case.TestLetterCase::test_snake_encode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_letter_case.TestLetterCase::test_to_dict",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_metadata.TestMetadata::test_mm_field_takes_precedence_over_types",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_metadata.TestMetadata::test_optional_field_only_decoded_when_present",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_metadata.TestMetadata::test_validation_error_raises",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nested.TestDecoder::test_nested_dataclass",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nested.TestDecoder::test_nested_list_of_dataclasses",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nested.TestDecoder::test_nested_mapping_of_dataclasses",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nested.TestEncoder::test_nested_dataclass",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nested.TestEncoder::test_nested_list_of_dataclasses",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nested.TestNested::test_tuple_dict_key",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_recursive.TestRecursive::test_tree_decode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_recursive.TestRecursive::test_tree_encode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_recursive.TestRecursive::test_tree_schema_round_trip",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_schema.TestSchema::test_accounts_for_decode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_schema.TestSchema::test_default_list_str",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_schema.TestSchema::test_default_optional_list",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_schema.TestSchema::test_letter_case",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_schema.TestSchema::test_list",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_schema.TestSchema::test_nested_any_accepts_optional",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_schema.TestSchema::test_nested_optional",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_schema.TestSchema::test_nested_optional_any",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_schema.TestSchema::test_not_providing_required_field",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_schema.TestSchema::test_optional",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_str_subclass.TestDataClassWithStrSubclass::test_encode__no_instantiation_required",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_str_subclass.TestDataClassWithStrSubclass::test_encode__subclass_str_instantiated",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_time.TestTime::test_datetime_custom_iso_field_override_schema_decode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_time.TestTime::test_datetime_custom_iso_fieldoverride_schema_encode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_time.TestTime::test_datetime_decode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_time.TestTime::test_datetime_encode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_time.TestTime::test_datetime_override_decode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_time.TestTime::test_datetime_override_encode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_time.TestTime::test_datetime_override_schema_decode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_time.TestTime::test_datetime_override_schema_encode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_time.TestTime::test_datetime_schema_decode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_time.TestTime::test_datetime_schema_encode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tuples.TestDecoder::test_ellipsis_tuple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tuples.TestDecoder::test_enum_with_tuple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tuples.TestDecoder::test_nested_tuple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tuples.TestEncoder::test_ellipsis_tuple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tuples.TestEncoder::test_enum_with_tuple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tuples.TestEncoder::test_nested_tuple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tuples.TestSchemaDecoder::test_ellipsis_tuple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tuples.TestSchemaDecoder::test_enum_with_tuple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tuples.TestSchemaDecoder::test_nested_tuple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tuples.TestSchemaEncoder::test_ellipsis_tuple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tuples.TestSchemaEncoder::test_enum_with_tuple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tuples.TestSchemaEncoder::test_nested_tuple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_it_works_from_string",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_string_only_accepts_valid_actions",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_catch_all_default_factory_init_converts_factory",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_catch_all_default_no_undefined",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_catch_all_ignore_mix_nested_schema",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_catch_all_init_args",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_catch_all_init_args_kwargs_mixed",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_catch_all_init_invalid",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_catch_all_init_valid",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_catch_all_initialized_with_dict_and_more_unknown",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_catch_all_invalid_back",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_catch_all_multiple_fields",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_catch_all_nested_schema",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_catch_all_no_field",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_catch_all_raises_if_initialized_with_catch_all_field_name",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_catch_all_schema_dump",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_catch_all_schema_roundtrip",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_catch_all_valid",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_catch_all_works_with_letter_case",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_doesnt_raise_with_default",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_doesnt_raise_with_default_factory",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_ignore",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_ignore_init_args",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_ignore_init_invalid",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_ignore_nested_schema",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_ignore_to_dict",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_raise_init",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_raise_invalid",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_raise_nested_schema",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_raise_valid",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_undefined_parameters::test_undefined_parameters_raises_with_default_argument_and_supplied_catch_all_name",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_deserialize[expected_obj0-data0-{\"f1\": 12}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_deserialize[expected_obj1-data1-{\"f1\": \"str1\"}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_deserialize[expected_obj10-data10-{\"f1\": null}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_deserialize[expected_obj11-data11-{\"f1\": {\"f1\": 1}}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_deserialize[expected_obj12-data12-{\"f1\": null}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_deserialize[expected_obj13-data13-{\"f1\": {\"f1\": {\"f1\": \"str1\", \"__type\": \"Aux2\"}, \"__type\": \"C5\"}}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_deserialize[expected_obj14-data14-{\"f1\": {\"f1\": {\"f1\": 12}, \"__type\": \"C6\"}}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_deserialize[expected_obj15-data15-{\"f1\": {\"str1\": {\"f1\": 12, \"__type\": \"Aux1\"}, \"str2\": {\"f1\": \"str3\", \"__type\": \"Aux2\"}}}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_deserialize[expected_obj16-data16-{\"f1\": [{\"f1\": 12, \"__type\": \"Aux1\"}, {\"f1\": \"str3\", \"__type\": \"Aux2\"}]}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_deserialize[expected_obj17-data17-{\"f1\": null}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_deserialize[expected_obj18-data18-{\"f1\": \"str1\"}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_deserialize[expected_obj19-data19-{\"f1\": null}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_deserialize[expected_obj2-data2-{\"f1\": 10}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_deserialize[expected_obj3-data3-{\"f1\": {\"str1\": 0.12}}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_deserialize[expected_obj4-data4-{\"f1\": 10}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_deserialize[expected_obj5-data5-{\"f1\": [0.12, 0.13, 0.14]}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_deserialize[expected_obj6-data6-{\"f1\": {\"f1\": 1, \"__type\": \"Aux1\"}}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_deserialize[expected_obj7-data7-{\"f1\": {\"f1\": \"str1\", \"__type\": \"Aux2\"}}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_deserialize[expected_obj8-data8-{\"f1\": {\"f1\": 1, \"__type\": \"Aux1\"}}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_deserialize[expected_obj9-data9-{\"f1\": {\"f1\": \"str1\", \"__type\": \"Aux2\"}}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_deserialize_twice",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_deserialize_with_error[C1-data0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_deserialize_without_discriminator",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_serialize[obj0-expected0-{\"f1\": 12}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_serialize[obj1-expected1-{\"f1\": \"str1\"}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_serialize[obj10-expected10-{\"f1\": null}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_serialize[obj11-expected11-{\"f1\": {\"f1\": 1}}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_serialize[obj12-expected12-{\"f1\": null}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_serialize[obj13-expected13-{\"f1\": {\"f1\": {\"f1\": \"str1\", \"__type\": \"Aux2\"}, \"__type\": \"C5\"}}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_serialize[obj14-expected14-{\"f1\": {\"f1\": {\"f1\": 12}, \"__type\": \"C6\"}}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_serialize[obj15-expected15-{\"f1\": {\"str1\": {\"f1\": 12, \"__type\": \"Aux1\"}, \"str2\": {\"f1\": \"str3\", \"__type\": \"Aux2\"}}}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_serialize[obj16-expected16-{\"f1\": [{\"f1\": 12, \"__type\": \"Aux1\"}, {\"f1\": \"str3\", \"__type\": \"Aux2\"}]}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_serialize[obj17-expected17-{\"f1\": null}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_serialize[obj18-expected18-{\"f1\": \"str1\"}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_serialize[obj19-expected19-{\"f1\": null}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_serialize[obj2-expected2-{\"f1\": 10}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_serialize[obj3-expected3-{\"f1\": {\"str1\": 0.12}}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_serialize[obj4-expected4-{\"f1\": 10}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_serialize[obj5-expected5-{\"f1\": [0.12, 0.13, 0.14]}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_serialize[obj6-expected6-{\"f1\": {\"f1\": 1, \"__type\": \"Aux1\"}}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_serialize[obj7-expected7-{\"f1\": {\"f1\": \"str1\", \"__type\": \"Aux2\"}}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_serialize[obj8-expected8-{\"f1\": {\"f1\": 1, \"__type\": \"Aux1\"}}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_serialize[obj9-expected9-{\"f1\": {\"f1\": \"str1\", \"__type\": \"Aux2\"}}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_serialize_with_error[obj0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_union::test_serialize_with_error[obj1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_unsupported_generics.TestUnsupportedGenerics::test_parameterized_subscripted",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_unsupported_generics.TestUnsupportedGenerics::test_parameterized_unsubscripted",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_unsupported_generics.TestUnsupportedGenerics::test_subscripted",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_unsupported_generics.TestUnsupportedGenerics::test_unsubscripted",
+        "outcome": "passed"
+      }
+    ],
+    "output_tail": [
+      "tests/test_union.py: 10 warnings",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/mm.py:73: RemovedInMarshmallow4Warning: The 'default' argument to fields is deprecated. Use 'dump_default' instead.",
+      "    super().__init__(*args, **kwargs)",
+      "tests/test_union.py::test_serialize[obj11-expected11-{\"f1\": {\"f1\": 1}}]",
+      "tests/test_union.py::test_serialize[obj12-expected12-{\"f1\": null}]",
+      "tests/test_union.py::test_serialize[obj13-expected13-{\"f1\": {\"f1\": {\"f1\": \"str1\", \"__type\": \"Aux2\"}, \"__type\": \"C5\"}}]",
+      "tests/test_union.py::test_serialize[obj14-expected14-{\"f1\": {\"f1\": {\"f1\": 12}, \"__type\": \"C6\"}}]",
+      "tests/test_union.py::test_deserialize[expected_obj11-data11-{\"f1\": {\"f1\": 1}}]",
+      "tests/test_union.py::test_deserialize[expected_obj12-data12-{\"f1\": null}]",
+      "tests/test_union.py::test_deserialize[expected_obj13-data13-{\"f1\": {\"f1\": {\"f1\": \"str1\", \"__type\": \"Aux2\"}, \"__type\": \"C5\"}}]",
+      "tests/test_union.py::test_deserialize[expected_obj14-data14-{\"f1\": {\"f1\": {\"f1\": 12}, \"__type\": \"C6\"}}]",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/.venv/lib/python3.10/site-packages/marshmallow/fields.py:582: RemovedInMarshmallow4Warning: The 'default' argument to fields is deprecated. Use 'dump_default' instead.",
+      "    super().__init__(default=default, dump_default=dump_default, **kwargs)",
+      "tests/test_union.py::test_deserialize[expected_obj3-data3-{\"f1\": {\"str1\": 0.12}}]",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize \"dict\" (value: \"{'str1': 0.12}) that does not have a \"__type\" type specifier field into(dataclass: C2, field: f1).Deserialization may fail, or deserialization to wrong type may occur.",
+      "    warnings.warn(",
+      "tests/test_union.py::test_deserialize[expected_obj3-data3-{\"f1\": {\"str1\": 0.12}}]",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/core.py:325: UserWarning: Failed to decode {'str1': 0.12} Union dataclasses.Expected Union to include a matching dataclass and it didn't.",
+      "    warnings.warn(",
+      "tests/test_union.py::test_deserialize_without_discriminator",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize \"dict\" (value: \"{'f1': 1}) that does not have a \"__type\" type specifier field into(dataclass: C4, field: f1).Deserialization may fail, or deserialization to wrong type may occur.",
+      "    warnings.warn(",
+      "tests/test_union.py::test_deserialize_without_discriminator",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize \"dict\" (value: \"{'f1': 'str1'}) that does not have a \"__type\" type specifier field into(dataclass: C4, field: f1).Deserialization may fail, or deserialization to wrong type may occur.",
+      "    warnings.warn(",
+      "tests/test_union.py::test_deserialize_without_discriminator",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize \"dict\" (value: \"{'f1': 'str1'}) that does not have a \"__type\" type specifier field into(dataclass: C12, field: f1).Deserialization may fail, or deserialization to wrong type may occur.",
+      "    warnings.warn(",
+      "tests/test_union.py::test_deserialize_without_discriminator",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize \"dict\" (value: \"{'f2': 'str1'}) that does not have a \"__type\" type specifier field into(dataclass: C12, field: f1).Deserialization may fail, or deserialization to wrong type may occur.",
+      "    warnings.warn(",
+      "tests/test_union.py::test_deserialize_without_discriminator",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize \"dict\" (value: \"{'f3': 'str2'}) that does not have a \"__type\" type specifier field into(dataclass: C12, field: f1).Deserialization may fail, or deserialization to wrong type may occur.",
+      "    warnings.warn(",
+      "tests/test_union.py::test_deserialize_without_discriminator",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/core.py:325: UserWarning: Failed to decode {'f3': 'str2'} Union dataclasses.Expected Union to include a matching dataclass and it didn't.",
+      "    warnings.warn(",
+      "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+      "- generated xml file: /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/baseline/junit.xml -",
+      "298 passed, 3 skipped, 209 warnings in 51.38s"
+    ]
+  },
+  "test_inventory": {
+    "files": [
+      {
+        "path": "tests/test_annotations.py",
+        "sha256": "da696fa89e534af99f31b047d7e78fe66e0b7b4104e2868f1074c1cd1a473c17",
+        "test_functions": 1,
+        "assertions": 0,
+        "language": "python",
+        "tests": [
+          "TestAnnotations::test_type_hints"
+        ]
+      },
+      {
+        "path": "tests/test_api.py",
+        "sha256": "d87ed885b478d0ac58662379f0ba0f316a1cb6a925c5225c8ec2b31d4c679730",
+        "test_functions": 34,
+        "assertions": 43,
+        "language": "python",
+        "tests": [
+          "TestTypes::test_decimal_encode",
+          "TestTypes::test_decimal_decode",
+          "TestGenericExtendedTypes::test_optional_datetime",
+          "TestGenericExtendedTypes::test_optional_decimal",
+          "TestGenericExtendedTypes::test_optional_uuid",
+          "TestDictDecode::test_decimal_decode",
+          "TestDictDecode::test_uuid_decode",
+          "TestNewType::test_new_type_encode",
+          "TestNewType::test_new_type_decode",
+          "TestNewType::test_nested_new_type_encode",
+          "TestNewType::test_nested_new_type_decode",
+          "TestInferMissing::test_infer_missing",
+          "TestInferMissing::test_infer_missing_is_recursive",
+          "TestInferMissing::test_infer_missing_terminates_at_first_missing",
+          "TestWarnings::test_warns_when_nonoptional_field_is_missing_with_infer_missing",
+          "TestWarnings::test_warns_when_required_field_is_none",
+          "TestErrors::test_error_when_nonoptional_field_is_missing",
+          "TestDecorator::test_decorator",
+          "TestSchema::test_dumps_many",
+          "TestSchema::test_dumps_many_nested",
+          "TestSchema::test_loads_many",
+          "TestSchema::test_loads_many_nested",
+          "TestSchema::test_loads_default",
+          "TestSchema::test_loads_default_many",
+          "TestSchema::test_dumps_default",
+          "TestSchema::test_dumps_default_many",
+          "TestSchema::test_dumps_new_type",
+          "TestSchema::test_dumps_nested_new_type",
+          "TestSchema::test_loads_infer_missing",
+          "TestSchema::test_loads_infer_missing_nested",
+          "TestOverride::test_override",
+          "TestOverride::test_override_with_config_helper",
+          "TestConfig::test_config_encode",
+          "TestConfig::test_config_decode"
+        ]
+      },
+      {
+        "path": "tests/test_builtins.py",
+        "sha256": "f763ebbdb80ab98297306d2cd1759369fe40d63aa6f3f055a9d1fcb84ee105c6",
+        "test_functions": 1,
+        "assertions": 1,
+        "language": "python",
+        "tests": [
+          "test__DataClassWithBuiltins__from_dict"
+        ]
+      },
+      {
+        "path": "tests/test_collection_of_unions.py",
+        "sha256": "720a21f397f43495b7f8ec3a4150170fbcf95509134be03778706a725a3708f7",
+        "test_functions": 6,
+        "assertions": 6,
+        "language": "python",
+        "tests": [
+          "TestCollectionOfUnions::test_dict",
+          "TestCollectionOfUnions::test_list",
+          "TestCollectionOfUnions::test_int",
+          "TestCollectionOfUnions::test_dataclass",
+          "TestCollectionOfUnions::test_mixed",
+          "TestCollectionOfUnions::test_mixed_inverse"
+        ]
+      },
+      {
+        "path": "tests/test_collections.py",
+        "sha256": "743be3abee3d61446ef95263ca709f97f3fdd752daac740a39ad67610cdf52ed",
+        "test_functions": 57,
+        "assertions": 68,
+        "language": "python",
+        "tests": [
+          "TestEncoder::test_list",
+          "TestEncoder::test_list_unbound",
+          "TestEncoder::test_list_builtin",
+          "TestEncoder::test_list_str",
+          "TestEncoder::test_dict",
+          "TestEncoder::test_dict_unbound",
+          "TestEncoder::test_dict_builtin",
+          "TestEncoder::test_dict_int",
+          "TestEncoder::test_set",
+          "TestEncoder::test_set_unbound",
+          "TestEncoder::test_set_builtin",
+          "TestEncoder::test_tuple",
+          "TestEncoder::test_tuple_unbound",
+          "TestEncoder::test_tuple_builtin",
+          "TestEncoder::test_frozenset",
+          "TestEncoder::test_frozenset_unbound",
+          "TestEncoder::test_frozenset_builtin",
+          "TestEncoder::test_deque",
+          "TestEncoder::test_deque_unbound",
+          "TestEncoder::test_deque_builtin",
+          "TestEncoder::test_optional",
+          "TestEncoder::test_optional_unbound",
+          "TestEncoder::test_optional_str",
+          "TestEncoder::test_union_int_none",
+          "TestEncoder::test_my_collection",
+          "TestEncoder::test_immutable_default",
+          "TestEncoder::test_mutable_default_list",
+          "TestEncoder::test_mutable_default_dict",
+          "TestEncoder::test_counter",
+          "TestDecoder::test_list",
+          "TestDecoder::test_list_unbound",
+          "TestDecoder::test_list_builtin",
+          "TestDecoder::test_list_str",
+          "TestDecoder::test_dict",
+          "TestDecoder::test_dict_unbound",
+          "TestDecoder::test_dict_builtin",
+          "TestDecoder::test_dict_int",
+          "TestDecoder::test_set",
+          "TestDecoder::test_set_unbound",
+          "TestDecoder::test_set_builtin",
+          "TestDecoder::test_tuple",
+          "TestDecoder::test_tuple_unbound",
+          "TestDecoder::test_tuple_builtin",
+          "TestDecoder::test_frozenset",
+          "TestDecoder::test_frozenset_unbound",
+          "TestDecoder::test_frozenset_builtin",
+          "TestDecoder::test_deque",
+          "TestDecoder::test_deque_unbound",
+          "TestDecoder::test_deque_collections",
+          "TestDecoder::test_optional",
+          "TestDecoder::test_optional_unbound",
+          "TestDecoder::test_optional_str",
+          "TestDecoder::test_my_collection",
+          "TestDecoder::test_immutable_default",
+          "TestDecoder::test_mutable_default_list",
+          "TestDecoder::test_mutable_default_dict",
+          "TestDecoder::test_counter"
+        ]
+      },
+      {
+        "path": "tests/test_dict.py",
+        "sha256": "49de1e1c230f432dfdd8d49c45564e8ca7242dc605ee9c21542f2ba88a33adad",
+        "test_functions": 9,
+        "assertions": 9,
+        "language": "python",
+        "tests": [
+          "TestEncoder::test_dataclass_with_dict",
+          "TestEncoder::test_dataclass_with_typed_dict",
+          "TestEncoder::test_dataclass_with_python_dict",
+          "TestDecoder::test_dataclass_with_dict",
+          "TestDecoder::test_dataclass_with_typed_dict",
+          "TestDecoder::test_dataclass_with_python_dict",
+          "TestValidator::test_dataclass_with_dict",
+          "TestValidator::test_dataclass_with_typed_dict",
+          "TestValidator::test_dataclass_with_python_dict"
+        ]
+      },
+      {
+        "path": "tests/test_enum.py",
+        "sha256": "b28ce216b442abe79a85f76a994b0b4dca8aeb6ee8b18fafc15372f6e4bb1bf5",
+        "test_functions": 17,
+        "assertions": 28,
+        "language": "python",
+        "tests": [
+          "TestEncoder::test_data_with_enum",
+          "TestEncoder::test_data_with_str_enum",
+          "TestEncoder::test_data_with_enum_default_value",
+          "TestEncoder::test_collection_with_enum",
+          "TestEncoder::test_enum_with_list",
+          "TestEncoder::test_enum_flag",
+          "TestDecoder::test_data_with_enum",
+          "TestDecoder::test_data_with_str_enum",
+          "TestDecoder::test_data_with_enum_default_value",
+          "TestDecoder::test_collection_with_enum",
+          "TestDecoder::test_enum_flag",
+          "TestValidator::test_data_with_enum",
+          "TestValidator::test_data_with_str_enum",
+          "TestLoader::test_data_with_enum",
+          "TestLoader::test_data_with_enum_exception",
+          "TestLoader::test_data_with_str_enum",
+          "TestLoader::test_data_with_str_enum_exception"
+        ]
+      },
+      {
+        "path": "tests/test_examples.py",
+        "sha256": "bc5c2e34ea4ff50a65497fe4cf944c60c0aca0810da374c9009121d415d8e8b9",
+        "test_functions": 5,
+        "assertions": 5,
+        "language": "python",
+        "tests": [
+          "TestEncoder::test_student",
+          "TestEncoder::test_professor",
+          "TestEncoder::test_course",
+          "TestEncoder::test_students_missing",
+          "TestDecoder::test_tutor"
+        ]
+      },
+      {
+        "path": "tests/test_exclude.py",
+        "sha256": "6ab1f0921738f14c7bb1950b03ac24e05f2248fc59085f6ef099f60d79c8b4ae",
+        "test_functions": 4,
+        "assertions": 7,
+        "language": "python",
+        "tests": [
+          "test_exclude",
+          "test_include",
+          "test_custom_action_included",
+          "test_custom_action_excluded"
+        ]
+      },
+      {
+        "path": "tests/test_global_config.py",
+        "sha256": "70be284dcbc7efeb6124ed1cdae894790a8a316f8fc8271c2f08c9997a48ad2a",
+        "test_functions": 2,
+        "assertions": 2,
+        "language": "python",
+        "tests": [
+          "TestGlobalConfig::test_encoder_override",
+          "TestGlobalConfig::test_encoder_extension"
+        ]
+      },
+      {
+        "path": "tests/test_invariants.py",
+        "sha256": "b7168fcb0c7bfdca12685293d97e8a29b33dd069031fd584f011a1300481b633",
+        "test_functions": 1,
+        "assertions": 1,
+        "language": "python",
+        "tests": [
+          "test_generic_encode_and_decode_are_inverses"
+        ]
+      },
+      {
+        "path": "tests/test_letter_case.py",
+        "sha256": "01ca0497adbe3835c54d8d3841eaa9caaec2b01e6027c8f46e4664d736aa9337",
+        "test_functions": 17,
+        "assertions": 16,
+        "language": "python",
+        "tests": [
+          "TestLetterCase::test_camel_encode",
+          "TestLetterCase::test_camel_decode",
+          "TestLetterCase::test_kebab_encode",
+          "TestLetterCase::test_kebab_decode",
+          "TestLetterCase::test_snake_encode",
+          "TestLetterCase::test_snake_decode",
+          "TestLetterCase::test_pascal_encode",
+          "TestLetterCase::test_pascal_decode",
+          "TestLetterCase::test_field_name_encode",
+          "TestLetterCase::test_field_name_decode",
+          "TestLetterCase::test_camel_with_override_encode",
+          "TestLetterCase::test_camel_with_override_decode",
+          "TestLetterCase::test_from_dict",
+          "TestLetterCase::test_to_dict",
+          "TestLetterCase::test_protected_encode",
+          "TestLetterCase::test_protected_decode",
+          "TestLetterCase::test_duplicated_encoding"
+        ]
+      },
+      {
+        "path": "tests/test_metadata.py",
+        "sha256": "876b82ea4f0f3e38c8c7088f6271bb963880bbecaef06d5be54a28dfd07a765d",
+        "test_functions": 3,
+        "assertions": 7,
+        "language": "python",
+        "tests": [
+          "TestMetadata::test_validation_error_raises",
+          "TestMetadata::test_mm_field_takes_precedence_over_types",
+          "TestMetadata::test_optional_field_only_decoded_when_present"
+        ]
+      },
+      {
+        "path": "tests/test_nested.py",
+        "sha256": "5d1696c1d92543fed263896eee788216c320afa05f434e3c5b0e3acbaf1f2eda",
+        "test_functions": 6,
+        "assertions": 5,
+        "language": "python",
+        "tests": [
+          "TestEncoder::test_nested_dataclass",
+          "TestEncoder::test_nested_list_of_dataclasses",
+          "TestDecoder::test_nested_dataclass",
+          "TestDecoder::test_nested_list_of_dataclasses",
+          "TestDecoder::test_nested_mapping_of_dataclasses",
+          "TestNested::test_tuple_dict_key"
+        ]
+      },
+      {
+        "path": "tests/test_recursive.py",
+        "sha256": "b4450b077280de05e7d668ad295efb056dbeb0c22d064323c630200e43b57681",
+        "test_functions": 3,
+        "assertions": 3,
+        "language": "python",
+        "tests": [
+          "TestRecursive::test_tree_encode",
+          "TestRecursive::test_tree_decode",
+          "TestRecursive::test_tree_schema_round_trip"
+        ]
+      },
+      {
+        "path": "tests/test_schema.py",
+        "sha256": "9b538b309c1d44fe56dc59bbe1558e8e3f74bb3f4694ed39e4819d5b5d2ba2f0",
+        "test_functions": 10,
+        "assertions": 9,
+        "language": "python",
+        "tests": [
+          "TestSchema::test_default_list_str",
+          "TestSchema::test_default_optional_list",
+          "TestSchema::test_list",
+          "TestSchema::test_optional",
+          "TestSchema::test_not_providing_required_field",
+          "TestSchema::test_letter_case",
+          "TestSchema::test_nested_optional",
+          "TestSchema::test_nested_optional_any",
+          "TestSchema::test_nested_any_accepts_optional",
+          "TestSchema::test_accounts_for_decode"
+        ]
+      },
+      {
+        "path": "tests/test_str_subclass.py",
+        "sha256": "756f49319d47c929e7f940efa079474ab3e55171612aaf03b1a6c5982e594f52",
+        "test_functions": 2,
+        "assertions": 4,
+        "language": "python",
+        "tests": [
+          "TestDataClassWithStrSubclass::test_encode__no_instantiation_required",
+          "TestDataClassWithStrSubclass::test_encode__subclass_str_instantiated"
+        ]
+      },
+      {
+        "path": "tests/test_time.py",
+        "sha256": "df5b42b8a92a2a25ddb3feaa565c5e195fbf2098a480f24a3a870fbe18c0b552",
+        "test_functions": 10,
+        "assertions": 10,
+        "language": "python",
+        "tests": [
+          "TestTime::test_datetime_encode",
+          "TestTime::test_datetime_decode",
+          "TestTime::test_datetime_override_encode",
+          "TestTime::test_datetime_override_decode",
+          "TestTime::test_datetime_schema_encode",
+          "TestTime::test_datetime_schema_decode",
+          "TestTime::test_datetime_override_schema_encode",
+          "TestTime::test_datetime_override_schema_decode",
+          "TestTime::test_datetime_custom_iso_fieldoverride_schema_encode",
+          "TestTime::test_datetime_custom_iso_field_override_schema_decode"
+        ]
+      },
+      {
+        "path": "tests/test_tuples.py",
+        "sha256": "9218902ed84fb432718553589c70ea51de323bb8a7bc7a2f37958de72b3f6387",
+        "test_functions": 12,
+        "assertions": 21,
+        "language": "python",
+        "tests": [
+          "TestEncoder::test_enum_with_tuple",
+          "TestEncoder::test_nested_tuple",
+          "TestEncoder::test_ellipsis_tuple",
+          "TestSchemaEncoder::test_enum_with_tuple",
+          "TestSchemaEncoder::test_nested_tuple",
+          "TestSchemaEncoder::test_ellipsis_tuple",
+          "TestDecoder::test_enum_with_tuple",
+          "TestDecoder::test_nested_tuple",
+          "TestDecoder::test_ellipsis_tuple",
+          "TestSchemaDecoder::test_enum_with_tuple",
+          "TestSchemaDecoder::test_nested_tuple",
+          "TestSchemaDecoder::test_ellipsis_tuple"
+        ]
+      },
+      {
+        "path": "tests/test_undefined_parameters.py",
+        "sha256": "e702aab397c7012501c3c1682a7d35dfe94f200af81a2b8f455d572dee915eb4",
+        "test_functions": 31,
+        "assertions": 37,
+        "language": "python",
+        "tests": [
+          "test_undefined_parameters_catch_all_invalid_back",
+          "test_undefined_parameters_catch_all_valid",
+          "test_undefined_parameters_catch_all_no_field",
+          "test_undefined_parameters_catch_all_multiple_fields",
+          "test_undefined_parameters_catch_all_works_with_letter_case",
+          "test_undefined_parameters_catch_all_raises_if_initialized_with_catch_all_field_name",
+          "test_undefined_parameters_catch_all_initialized_with_dict_and_more_unknown",
+          "test_undefined_parameters_raise_invalid",
+          "test_undefined_parameters_raise_valid",
+          "test_undefined_parameters_ignore",
+          "test_undefined_parameters_ignore_to_dict",
+          "test_undefined_parameters_ignore_nested_schema",
+          "test_undefined_parameters_raise_nested_schema",
+          "test_undefined_parameters_catch_all_nested_schema",
+          "test_undefined_parameters_catch_all_schema_dump",
+          "test_undefined_parameters_catch_all_schema_roundtrip",
+          "test_undefined_parameters_catch_all_ignore_mix_nested_schema",
+          "test_it_works_from_string",
+          "test_string_only_accepts_valid_actions",
+          "test_undefined_parameters_raises_with_default_argument_and_supplied_catch_all_name",
+          "test_undefined_parameters_doesnt_raise_with_default",
+          "test_undefined_parameters_doesnt_raise_with_default_factory",
+          "test_undefined_parameters_catch_all_init_valid",
+          "test_undefined_parameters_catch_all_init_invalid",
+          "test_undefined_parameters_catch_all_init_args",
+          "test_undefined_parameters_catch_all_init_args_kwargs_mixed",
+          "test_undefined_parameters_ignore_init_args",
+          "test_undefined_parameters_ignore_init_invalid",
+          "test_undefined_parameters_raise_init",
+          "test_undefined_parameters_catch_all_default_no_undefined",
+          "test_undefined_parameters_catch_all_default_factory_init_converts_factory"
+        ]
+      },
+      {
+        "path": "tests/test_union.py",
+        "sha256": "cdca1f5756cc450fb95ededd9d7c09dce283490e9f5a42431dfa3de960dcb0cc",
+        "test_functions": 6,
+        "assertions": 16,
+        "language": "python",
+        "tests": [
+          "test_serialize",
+          "test_deserialize",
+          "test_deserialize_twice",
+          "test_serialize_with_error",
+          "test_deserialize_with_error",
+          "test_deserialize_without_discriminator"
+        ]
+      },
+      {
+        "path": "tests/test_unsupported_generics.py",
+        "sha256": "d2986881855215cbc4a4622535d190e9259d30c06715464f006f4242c18d25e2",
+        "test_functions": 4,
+        "assertions": 4,
+        "language": "python",
+        "tests": [
+          "TestUnsupportedGenerics::test_unsubscripted",
+          "TestUnsupportedGenerics::test_subscripted",
+          "TestUnsupportedGenerics::test_parameterized_unsubscripted",
+          "TestUnsupportedGenerics::test_parameterized_subscripted"
+        ]
+      }
+    ]
+  },
+  "reference": {
+    "schema": "upgrade-anything/reference@1",
+    "files": {
+      ".flake8": "3f34541f2182989bdf7473542c7ef393157510eb0060863b67f1f1ce324f46db",
+      ".github/ISSUE_TEMPLATE/bug_report.yaml": "3bb63aaa33f4a34febffbb9f730248bea1299001c09bef6dc0ea7d69f8460403",
+      ".github/ISSUE_TEMPLATE/feature_request.yaml": "d45c634d24627890c0657134a6d4deda360b3bfcb13ed14252655f9d3150e5a1",
+      ".github/workflows/code-quality.yaml": "c6a37cfee09b4f3bfccb0b9a17a07f34d848ea1aa0b82d3510f459597e3868b4",
+      ".github/workflows/prepare-release.yaml": "5f55ebaff098b99316878ffcf527432877b3578c4707cb6a03a0f386abf5fc12",
+      ".github/workflows/pythonpackage.yml": "80249d35212cacc77b05164eb06ecb57f0151dc84e6eb18c8f57c26f0973ad2f",
+      ".gitignore": "8f12520e6d89e49a9b338f412088f726679e8525a35713e709ca1be3061a9e13",
+      ".hypothesis/examples/6aaa4338ca7cab62/17a600ee898f4277": "26b25d457597a7b0463f9620f666dd10aa2c4373a505967c7c8d70922a2d6ece",
+      ".hypothesis/examples/6aaa4338ca7cab62/1dd6f7b457ad880d": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7",
+      ".hypothesis/examples/6aaa4338ca7cab62/8a204175e90d9a4e": "47dc540c94ceb704a23875c11273e16bb0b8a87aed84de911f2133568115f254",
+      ".hypothesis/examples/6aaa4338ca7cab62/9a3c1667a531b1ac": "01cf85cfeb36d628ca2e6f583fa2331be029b6b28e877e1008fb3f862306c086",
+      ".hypothesis/examples/6aaa4338ca7cab62/ad0afad02fa57cb9": "67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+      ".hypothesis/examples/6aaa4338ca7cab62/c26eab6b7a78bd0a": "1a71797cab8ed23c72233b7706b166a33049e4e87dfbc55b9e252f9c1843eca6",
+      "LICENSE": "52321b55695e8919b7c654b1e8083c57cf212b885f42871bd6c3cdd2dd267f0f",
+      "README.md": "8860ad36b4e018fc1b0efd69a31c65634f915c53f766a69c22322e9cde09af99",
+      "dataclasses_json/__init__.py": "3b6fa0c710ea16f07c1775b2be30449f727a7a9447691663849b551215497c27",
+      "dataclasses_json/__version__.py": "ce79124c3124777c2a6953894674fdf701dde05ea077ba2388c658642330535d",
+      "dataclasses_json/api.py": "f50d9fc831ca19900649f144edd60127cb3921a1f2f2fde9a79a677e88fc9e9e",
+      "dataclasses_json/cfg.py": "211444148e2839395610d5db3b3a7ce97dffded469111fb76d796406832aab29",
+      "dataclasses_json/core.py": "b89a3cd499e8664c236fa3daa77a7fb7a5e8c697602a8642d629792a4731ffb4",
+      "dataclasses_json/mm.py": "4cac12227d8e5de1c5d84e27fd485ce4c85ed4b05000aab49e6a390f885cfea4",
+      "dataclasses_json/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dataclasses_json/stringcase.py": "9424d3341697c20b9d05d2f60c0ab8d8be3ec8982212d5a42c3e8ee4dbd701ea",
+      "dataclasses_json/undefined.py": "770028fae5bad72ea1a730c2ee04d63905fbaad5214d22cf589e9a6434a423e7",
+      "dataclasses_json/utils.py": "c78b40eb208925fc83201d7ec2079710402440b9b5f5fdefc9d943bfa08cf5c8",
+      "poetry.lock": "7b2d6e6d85fd4d324b4c83e4694878deaf0c7eb46ae759ccfba0d4c246601426",
+      "pyproject.toml": "e1235131d878c51052080652047a570f28a09cdde104f28c53e4829ab87ee9b5",
+      "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tests/entities.py": "fa998195a9b67912c369a43588f1ed5ba4008596d89e6eaaf7f219064b20a140",
+      "tests/hypothesis2/__init__.py": "f52373efee18aa842b820d8a1558bc101c99d0b029e115e6d72b0ced0bf6d3ea",
+      "tests/hypothesis2/core.py": "ea56c72580e9cd7a6f83759e2de291737ba55e1a77d77f1457462f59842fc6ef",
+      "tests/hypothesis2/strategies.py": "6ec8507729d3ac505a4cd132b75dd30431589743a7fd19dd6dae54859162e6cf",
+      "tests/test_annotations.py": "da696fa89e534af99f31b047d7e78fe66e0b7b4104e2868f1074c1cd1a473c17",
+      "tests/test_api.py": "d87ed885b478d0ac58662379f0ba0f316a1cb6a925c5225c8ec2b31d4c679730",
+      "tests/test_builtins.py": "f763ebbdb80ab98297306d2cd1759369fe40d63aa6f3f055a9d1fcb84ee105c6",
+      "tests/test_collection_of_unions.py": "720a21f397f43495b7f8ec3a4150170fbcf95509134be03778706a725a3708f7",
+      "tests/test_collections.py": "743be3abee3d61446ef95263ca709f97f3fdd752daac740a39ad67610cdf52ed",
+      "tests/test_dict.py": "49de1e1c230f432dfdd8d49c45564e8ca7242dc605ee9c21542f2ba88a33adad",
+      "tests/test_enum.py": "b28ce216b442abe79a85f76a994b0b4dca8aeb6ee8b18fafc15372f6e4bb1bf5",
+      "tests/test_examples.py": "bc5c2e34ea4ff50a65497fe4cf944c60c0aca0810da374c9009121d415d8e8b9",
+      "tests/test_exclude.py": "6ab1f0921738f14c7bb1950b03ac24e05f2248fc59085f6ef099f60d79c8b4ae",
+      "tests/test_global_config.py": "70be284dcbc7efeb6124ed1cdae894790a8a316f8fc8271c2f08c9997a48ad2a",
+      "tests/test_invariants.py": "b7168fcb0c7bfdca12685293d97e8a29b33dd069031fd584f011a1300481b633",
+      "tests/test_letter_case.py": "01ca0497adbe3835c54d8d3841eaa9caaec2b01e6027c8f46e4664d736aa9337",
+      "tests/test_metadata.py": "876b82ea4f0f3e38c8c7088f6271bb963880bbecaef06d5be54a28dfd07a765d",
+      "tests/test_nested.py": "5d1696c1d92543fed263896eee788216c320afa05f434e3c5b0e3acbaf1f2eda",
+      "tests/test_recursive.py": "b4450b077280de05e7d668ad295efb056dbeb0c22d064323c630200e43b57681",
+      "tests/test_schema.py": "9b538b309c1d44fe56dc59bbe1558e8e3f74bb3f4694ed39e4819d5b5d2ba2f0",
+      "tests/test_str_subclass.py": "756f49319d47c929e7f940efa079474ab3e55171612aaf03b1a6c5982e594f52",
+      "tests/test_time.py": "df5b42b8a92a2a25ddb3feaa565c5e195fbf2098a480f24a3a870fbe18c0b552",
+      "tests/test_tuples.py": "9218902ed84fb432718553589c70ea51de323bb8a7bc7a2f37958de72b3f6387",
+      "tests/test_undefined_parameters.py": "e702aab397c7012501c3c1682a7d35dfe94f200af81a2b8f455d572dee915eb4",
+      "tests/test_union.py": "cdca1f5756cc450fb95ededd9d7c09dce283490e9f5a42431dfa3de960dcb0cc",
+      "tests/test_unsupported_generics.py": "d2986881855215cbc4a4622535d190e9259d30c06715464f006f4242c18d25e2"
+    },
+    "isolated": true
+  },
+  "source_outputs": {
+    "schema": "upgrade-anything/source-outputs@1",
+    "files": {}
+  },
+  "oracle": {
+    "schema": "upgrade-anything/oracle-recording@1",
+    "targets": [
+      {
+        "id": "cli-001",
+        "kind": "cli",
+        "command": ".venv/bin/python -c 'from dataclasses import dataclass\nfrom typing import List\nfrom dataclasses_json import dataclass_json\n@dataclass_json\n@dataclass\nclass Entry:\n    name: str\n    counts: List[int]\nvalue = Entry.schema().loads('\"'\"'{\"name\":\"caf\\u00e9\",\"counts\":[1,2,3]}'\"'\"')\nprint(value)\nprint(Entry.schema().dumps(value, sort_keys=True))'",
+        "cases": 1,
+        "examples": 0,
+        "recorded_path": "oracle/cli-001/project/rust/app-cases"
+      },
+      {
+        "id": "cli-002",
+        "kind": "cli",
+        "command": ".venv/bin/python -c 'from dataclasses import dataclass\nfrom dataclasses_json import dataclass_json\n@dataclass_json\n@dataclass\nclass Entry:\n    count: int\nprint(Entry.schema().validate({\"count\":\"invalid\"}))'",
+        "cases": 1,
+        "examples": 0,
+        "recorded_path": "oracle/cli-002/project/rust/app-cases"
+      },
+      {
+        "id": "cli-003",
+        "kind": "cli",
+        "command": ".venv/bin/python -c 'from dataclasses import dataclass\nfrom dataclasses_json import dataclass_json, LetterCase\n@dataclass_json(letter_case=LetterCase.CAMEL)\n@dataclass\nclass Entry:\n    item_count: int\nschema = Entry.schema(many=True)\nvalues = schema.loads('\"'\"'[{\"itemCount\":2},{\"itemCount\":5}]'\"'\"')\nprint(values)\nprint(schema.dumps(values, sort_keys=True))'",
+        "cases": 1,
+        "examples": 0,
+        "recorded_path": "oracle/cli-003/project/rust/app-cases"
+      }
+    ]
+  },
+  "calls": {
+    "schema": "upgrade-anything/calls@1",
+    "available": true,
+    "recorded": 88,
+    "truncated": false,
+    "validation": {
+      "schema": "upgrade-anything/call-replay@1",
+      "results": [
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:camelcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:camelcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:camelcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:camelcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:snakecase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:spinalcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:snakecase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:spinalcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:snakecase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:snakecase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:camelcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:capitalcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:pascalcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:camelcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:capitalcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:pascalcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:camelcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:camelcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:camelcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:camelcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:camelcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:camelcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:camelcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:camelcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:camelcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:camelcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:snakecase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:spinalcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:snakecase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:spinalcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:snakecase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:snakecase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:camelcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:camelcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:camelcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:camelcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:uplowcase",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "function": "dataclasses_json.stringcase:camelcase",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "errors": []
+    }
+  }
+}

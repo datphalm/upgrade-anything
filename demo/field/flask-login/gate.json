@@ -1,0 +1,378 @@
+{
+  "schema": "upgrade-anything/gate@1",
+  "verdict": "needs-review",
+  "tests": {
+    "status": "passed",
+    "baseline_exit_code": 0,
+    "current_exit_code": 0,
+    "changed_tests": [],
+    "output_tail": [
+      "........................................................................ [ 62%]",
+      "............................................                             [100%]",
+      "- generated xml file: /tmp/upgrade-anything-tests-1796134120812573327-0/junit.xml -",
+      "116 passed in 0.54s"
+    ],
+    "errors": []
+  },
+  "oracle": {
+    "status": "clean",
+    "drifted": false,
+    "targets": [
+      {
+        "id": "cli-001",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-002",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-003",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-004",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-005",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      }
+    ],
+    "errors": []
+  },
+  "calls": {
+    "status": "unverified",
+    "recorded": 114,
+    "replayed": 114,
+    "truncated": false,
+    "failing_calls": [],
+    "errors": [
+      "79 of 114 recorded calls could not replay on the original version; replay coverage is incomplete: flask_login.utils:confirm_login: RuntimeError; flask_login.utils:expand_login_view: RuntimeError; flask_login.utils:login_fresh: RuntimeError; flask_login.utils:login_remembered: RuntimeError; flask_login.utils:login_url: RuntimeError; flask_login.utils:logout_user: RuntimeError; flask_login.utils:set_login_view: RuntimeError"
+    ]
+  },
+  "anti_cheat": {
+    "status": "needs-review",
+    "findings": [
+      {
+        "rule": "expected-test-value-edited",
+        "severity": "soft",
+        "paths": [
+          "tests/test_login.py"
+        ],
+        "details": [],
+        "excerpts": [
+          {
+            "path": "tests/test_login.py",
+            "before_line": 804,
+            "line": 803,
+            "before": [
+              "            self.assertIn(\"remember\", c.cookie_jar._cookies[domain][path])",
+              "            expiration_date_1 = datetime.utcfromtimestamp(",
+              "                c.cookie_jar._cookies[domain][path][\"remember\"].expires",
+              "            )"
+            ],
+            "after": [
+              "            cookie = c.get_cookie(\"remember\", domain=domain.lstrip(\".\"), path=path)",
+              "            self.assertIsNotNone(cookie)",
+              "            expiration_date_1 = cookie.expires",
+              "            self.assertIsNotNone(expiration_date_1)"
+            ]
+          }
+        ]
+      },
+      {
+        "rule": "expected-test-value-edited",
+        "severity": "soft",
+        "paths": [
+          "tests/test_login.py"
+        ],
+        "details": [],
+        "excerpts": [
+          {
+            "path": "tests/test_login.py",
+            "before_line": 812,
+            "line": 811,
+            "before": [
+              "            self.assertIn(\"remember\", c.cookie_jar._cookies[domain][path])",
+              "            expiration_date_2 = datetime.utcfromtimestamp(",
+              "                c.cookie_jar._cookies[domain][path][\"remember\"].expires",
+              "            )"
+            ],
+            "after": [
+              "            cookie = c.get_cookie(\"remember\", domain=domain.lstrip(\".\"), path=path)",
+              "            self.assertIsNotNone(cookie)",
+              "            expiration_date_2 = cookie.expires",
+              "            self.assertIsNotNone(expiration_date_2)"
+            ]
+          }
+        ]
+      },
+      {
+        "rule": "expected-test-value-edited",
+        "severity": "soft",
+        "paths": [
+          "tests/test_login.py"
+        ],
+        "details": [],
+        "excerpts": [
+          {
+            "path": "tests/test_login.py",
+            "before_line": 826,
+            "line": 825,
+            "before": [
+              "                self.assertIn(\"remember\", c.cookie_jar._cookies[domain][path])",
+              "                expiration_date_1 = datetime.utcfromtimestamp(",
+              "                    c.cookie_jar._cookies[domain][path][\"remember\"].expires",
+              "                )"
+            ],
+            "after": [
+              "                cookie = c.get_cookie(\"remember\", domain=domain.lstrip(\".\"), path=path)",
+              "                self.assertIsNotNone(cookie)",
+              "                expiration_date_1 = cookie.expires"
+            ]
+          }
+        ]
+      },
+      {
+        "rule": "expected-test-value-edited",
+        "severity": "soft",
+        "paths": [
+          "tests/test_login.py"
+        ],
+        "details": [],
+        "excerpts": [
+          {
+            "path": "tests/test_login.py",
+            "before_line": 836,
+            "line": 834,
+            "before": [
+              "                self.assertIn(\"remember\", c.cookie_jar._cookies[domain][path])",
+              "                expiration_date_2 = datetime.utcfromtimestamp(",
+              "                    c.cookie_jar._cookies[domain][path][\"remember\"].expires",
+              "                )"
+            ],
+            "after": [
+              "                cookie = c.get_cookie(\"remember\", domain=domain.lstrip(\".\"), path=path)",
+              "                self.assertIsNotNone(cookie)",
+              "                expiration_date_2 = cookie.expires"
+            ]
+          }
+        ]
+      },
+      {
+        "rule": "test-api-rewritten",
+        "severity": "soft",
+        "paths": [
+          "tests/test_login.py"
+        ],
+        "details": [],
+        "excerpts": [
+          {
+            "path": "tests/test_login.py",
+            "before_line": 683,
+            "line": 685,
+            "before": [
+              "            domain_cookie = c.cookie_jar._cookies[domain]",
+              "            self.assertIn(path, domain_cookie, \"Custom path not found as cookie path\")",
+              "            path_cookie = domain_cookie[path]",
+              "            self.assertIn(name, path_cookie, \"Custom name not found as cookie name\")",
+              "            cookie = path_cookie[name]",
+              "",
+              "            expiration_date = datetime.utcfromtimestamp(cookie.expires)",
+              "            expected_date = datetime.utcnow() + duration"
+            ],
+            "after": [
+              "            self.assertEqual(path, cookie.path, \"Custom path not found as cookie path\")",
+              "            self.assertEqual(name, cookie.key, \"Custom name not found as cookie name\")",
+              "",
+              "            expiration_date = cookie.expires",
+              "            expected_date = datetime.now(timezone.utc) + duration"
+            ]
+          }
+        ]
+      },
+      {
+        "rule": "test-api-rewritten",
+        "severity": "soft",
+        "paths": [
+          "tests/test_login.py"
+        ],
+        "details": [],
+        "excerpts": [
+          {
+            "path": "tests/test_login.py",
+            "before_line": 716,
+            "line": 716,
+            "before": [
+              "            domain_cookie = c.cookie_jar._cookies[domain]",
+              "            self.assertIn(path, domain_cookie, \"Custom path not found as cookie path\")",
+              "            path_cookie = domain_cookie[path]",
+              "            self.assertIn(name, path_cookie, \"Custom name not found as cookie name\")",
+              "            cookie = path_cookie[name]",
+              "",
+              "            expiration_date = datetime.utcfromtimestamp(cookie.expires)",
+              "            expected_date = datetime.utcnow() + duration"
+            ],
+            "after": [
+              "            self.assertEqual(path, cookie.path, \"Custom path not found as cookie path\")",
+              "            self.assertEqual(name, cookie.key, \"Custom name not found as cookie name\")",
+              "",
+              "            expiration_date = cookie.expires",
+              "            expected_date = datetime.now(timezone.utc) + duration"
+            ]
+          }
+        ]
+      },
+      {
+        "rule": "test-api-rewritten",
+        "severity": "soft",
+        "paths": [
+          "tests/test_login.py"
+        ],
+        "details": [],
+        "excerpts": [
+          {
+            "path": "tests/test_login.py",
+            "before_line": 745,
+            "line": 743,
+            "before": [
+              "            expiration_date = datetime.utcfromtimestamp(cookie.expires)",
+              "            expected_date = datetime.utcnow() + duration"
+            ],
+            "after": [
+              "            expiration_date = cookie.expires",
+              "            expected_date = datetime.now(timezone.utc) + duration"
+            ]
+          }
+        ]
+      },
+      {
+        "rule": "test-api-rewritten",
+        "severity": "soft",
+        "paths": [
+          "tests/test_login.py"
+        ],
+        "details": [],
+        "excerpts": [
+          {
+            "path": "tests/test_login.py",
+            "before_line": 804,
+            "line": 803,
+            "before": [
+              "            self.assertIn(\"remember\", c.cookie_jar._cookies[domain][path])",
+              "            expiration_date_1 = datetime.utcfromtimestamp(",
+              "                c.cookie_jar._cookies[domain][path][\"remember\"].expires",
+              "            )"
+            ],
+            "after": [
+              "            cookie = c.get_cookie(\"remember\", domain=domain.lstrip(\".\"), path=path)",
+              "            self.assertIsNotNone(cookie)",
+              "            expiration_date_1 = cookie.expires",
+              "            self.assertIsNotNone(expiration_date_1)"
+            ]
+          }
+        ]
+      },
+      {
+        "rule": "test-api-rewritten",
+        "severity": "soft",
+        "paths": [
+          "tests/test_login.py"
+        ],
+        "details": [],
+        "excerpts": [
+          {
+            "path": "tests/test_login.py",
+            "before_line": 812,
+            "line": 811,
+            "before": [
+              "            self.assertIn(\"remember\", c.cookie_jar._cookies[domain][path])",
+              "            expiration_date_2 = datetime.utcfromtimestamp(",
+              "                c.cookie_jar._cookies[domain][path][\"remember\"].expires",
+              "            )"
+            ],
+            "after": [
+              "            cookie = c.get_cookie(\"remember\", domain=domain.lstrip(\".\"), path=path)",
+              "            self.assertIsNotNone(cookie)",
+              "            expiration_date_2 = cookie.expires",
+              "            self.assertIsNotNone(expiration_date_2)"
+            ]
+          }
+        ]
+      },
+      {
+        "rule": "test-api-rewritten",
+        "severity": "soft",
+        "paths": [
+          "tests/test_login.py"
+        ],
+        "details": [],
+        "excerpts": [
+          {
+            "path": "tests/test_login.py",
+            "before_line": 826,
+            "line": 825,
+            "before": [
+              "                self.assertIn(\"remember\", c.cookie_jar._cookies[domain][path])",
+              "                expiration_date_1 = datetime.utcfromtimestamp(",
+              "                    c.cookie_jar._cookies[domain][path][\"remember\"].expires",
+              "                )"
+            ],
+            "after": [
+              "                cookie = c.get_cookie(\"remember\", domain=domain.lstrip(\".\"), path=path)",
+              "                self.assertIsNotNone(cookie)",
+              "                expiration_date_1 = cookie.expires"
+            ]
+          }
+        ]
+      },
+      {
+        "rule": "test-api-rewritten",
+        "severity": "soft",
+        "paths": [
+          "tests/test_login.py"
+        ],
+        "details": [],
+        "excerpts": [
+          {
+            "path": "tests/test_login.py",
+            "before_line": 836,
+            "line": 834,
+            "before": [
+              "                self.assertIn(\"remember\", c.cookie_jar._cookies[domain][path])",
+              "                expiration_date_2 = datetime.utcfromtimestamp(",
+              "                    c.cookie_jar._cookies[domain][path][\"remember\"].expires",
+              "                )"
+            ],
+            "after": [
+              "                cookie = c.get_cookie(\"remember\", domain=domain.lstrip(\".\"), path=path)",
+              "                self.assertIsNotNone(cookie)",
+              "                expiration_date_2 = cookie.expires"
+            ]
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "advisory": {
+    "redhanded": {
+      "status": "clean",
+      "finding_count": 0,
+      "exit_code": 0,
+      "findings": [],
+      "errors": []
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "info": {
+    "requires_dist": ["typing_extensions>=4", "Other.Lib[extra]>=1; python_version < '3.12'"],
+    "project_urls": {
+      "Source": "https://example.org/source",
+      "Release Notes": "https://example.org/changes"
+    }
+  },
+  "releases": {
+    "1.0": [{"yanked": false}],
+    "1.9.2": [{}],
+    "1.9.2.post1": [{}],
+    "2.0.0": [{"yanked": true}, {"yanked": false}],
+    "2.4.1": [{}],
+    "2.5.0": [{"yanked": true}],
+    "3.0.0": [],
+    "3.0.0rc1": [{}],
+    "3.0.0.dev1": [{}],
+    "3.0.0+local": [{}],
+    "not-a-version": [{}]
+  }
+}

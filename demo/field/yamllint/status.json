@@ -1,0 +1,68 @@
+{
+  "plan": {
+    "inventory": {
+      "ecosystems": [
+        {
+          "ecosystem": "python",
+          "lockfile": null,
+          "packages": [
+            {
+              "manifest": "pyproject.toml",
+              "name": "pathspec",
+              "section": "project.dependencies",
+              "spec": ">= 0.5.3"
+            },
+            {
+              "manifest": "pyproject.toml",
+              "name": "pyyaml",
+              "section": "project.dependencies",
+              "spec": "*"
+            }
+          ],
+          "runtime": {
+            "field": "project.requires-python",
+            "manifest": "pyproject.toml",
+            "spec": ">=3.9"
+          }
+        }
+      ],
+      "schema": "upgrade-anything/inventory@1"
+    },
+    "rungs": [
+      {
+        "from": "0.12.1",
+        "id": "pathspec@1",
+        "query": {
+          "ecosystem": "python",
+          "kind": "package",
+          "name": "pathspec"
+        },
+        "release_notes_url": "https://python-path-specification.readthedocs.io/en/latest/changes.html",
+        "to": "1.1.1"
+      }
+    ],
+    "schema": "upgrade-anything/plan@1",
+    "starting_versions": [
+      {
+        "query": {
+          "ecosystem": "python",
+          "kind": "package",
+          "name": "pathspec"
+        },
+        "specs": [
+          ">= 0.5.3"
+        ],
+        "version": "0.12.1"
+      }
+    ]
+  },
+  "rungs": [
+    {
+      "branch": "upgrade-anything/pathspec@1",
+      "id": "pathspec@1",
+      "state": "verified",
+      "worktree": "/work/upgrade-anything/.field/yamllint/.upgrade/worktrees/pathspec@1"
+    }
+  ],
+  "schema": "upgrade-anything/status@1"
+}

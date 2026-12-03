@@ -1,0 +1,36 @@
+{
+  "schema": "rust-anything/app-cases@1",
+  "name": "cli",
+  "run": [
+    "sh",
+    "-c",
+    "cd '/work/upgrade-anything/.field/m27-http-server/.upgrade/baseline/oracle/cli-002/project' && exec 'node' '/work/upgrade-anything/demo/field/http-server/cli.cjs' 'version' \"$@\"",
+    "upgrade-anything-oracle"
+  ],
+  "timeout_secs": 1800,
+  "recorded": [
+    "example-001-s",
+    "example-002-settings",
+    "exact-command",
+    "trap-001-s",
+    "trap-002-h-llo-w-rld",
+    "trap-003-s",
+    "trap-004-thumbs",
+    "trap-005-s",
+    "trap-006",
+    "trap-007-s",
+    "trap-008",
+    "trap-009-s",
+    "trap-010-e",
+    "trap-011-s",
+    "trap-012-stanbul",
+    "trap-013-s",
+    "trap-014-stra-e",
+    "trap-015-s",
+    "trap-016-l-k-rmak",
+    "trap-017-s",
+    "trap-018-family",
+    "trap-019-s",
+    "trap-020-a-b"
+  ]
+}

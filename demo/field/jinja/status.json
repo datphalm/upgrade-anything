@@ -1,0 +1,62 @@
+{
+  "schema": "upgrade-anything/status@1",
+  "plan": {
+    "schema": "upgrade-anything/plan@1",
+    "inventory": {
+      "schema": "upgrade-anything/inventory@1",
+      "ecosystems": [
+        {
+          "ecosystem": "python",
+          "packages": [
+            {
+              "name": "MarkupSafe",
+              "spec": ">=2.0",
+              "manifest": "setup.py",
+              "section": "install_requires"
+            }
+          ],
+          "runtime": {
+            "spec": ">= 3.6",
+            "manifest": "setup.cfg",
+            "field": "python_requires"
+          },
+          "lockfile": null
+        }
+      ]
+    },
+    "starting_versions": [
+      {
+        "query": {
+          "ecosystem": "python",
+          "kind": "package",
+          "name": "markupsafe"
+        },
+        "specs": [
+          ">=2.0"
+        ],
+        "version": "2.1.5"
+      }
+    ],
+    "rungs": [
+      {
+        "id": "markupsafe@3",
+        "query": {
+          "ecosystem": "python",
+          "kind": "package",
+          "name": "markupsafe"
+        },
+        "from": "2.1.5",
+        "to": "3.0.3",
+        "release_notes_url": "https://markupsafe.palletsprojects.com/page/changes/"
+      }
+    ]
+  },
+  "rungs": [
+    {
+      "id": "markupsafe@3",
+      "state": "verified",
+      "branch": "upgrade-anything/markupsafe@3",
+      "worktree": "/work/upgrade-anything/.field/jinja/.upgrade/worktrees/markupsafe@3"
+    }
+  ]
+}

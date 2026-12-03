@@ -1,0 +1,61 @@
+{
+  "schema": "upgrade-anything/field-cli-cases@1",
+  "working_directory": "temporary directory outside the subject project",
+  "cases": [
+    {
+      "id": "cli-001",
+      "purpose": "Strip nested ANSI color and style codes from an argument",
+      "command": "node cli.js '\u001b[0m\u001b[4m\u001b[42m\u001b[31mfoo\u001b[39m\u001b[49m\u001b[24mfoo\u001b[0m'",
+      "baseline_stdout": "foofoo",
+      "upgraded_stdout": "foofoo",
+      "stderr": "",
+      "exit_code": 0,
+      "replay_passed": 2,
+      "replay_total": 2
+    },
+    {
+      "id": "cli-002",
+      "purpose": "Strip color codes from piped stdin and preserve the newline",
+      "command": "sh -c 'printf \"\\033[31mred\\033[0m plain\\n\" | node \"$1\"' field-cli cli.js",
+      "baseline_stdout": "red plain\n",
+      "upgraded_stdout": "red plain\n",
+      "stderr": "",
+      "exit_code": 0,
+      "replay_passed": 2,
+      "replay_total": 2
+    },
+    {
+      "id": "cli-003",
+      "purpose": "Preserve plain text and Unicode",
+      "command": "node cli.js 'plain text — café'",
+      "baseline_stdout": "plain text — café",
+      "upgraded_stdout": "plain text — café",
+      "stderr": "",
+      "exit_code": 0,
+      "replay_passed": 2,
+      "replay_total": 2
+    },
+    {
+      "id": "cli-004",
+      "purpose": "Compare help output when invoked outside the project",
+      "command": "node cli.js --help",
+      "baseline_stdout": "\n  Usage\n    $ strip-ansi <text>\n    $ echo <text> | strip-ansi\n\n  Example\n    $ ls --color | strip-ansi\n\n",
+      "upgraded_stdout": "\n  Strip ANSI escape codes\n\n  Usage\n    $ strip-ansi <text>\n    $ echo <text> | strip-ansi\n\n  Example\n    $ ls --color | strip-ansi\n\n",
+      "stderr": "",
+      "exit_code": 0,
+      "replay_passed": 1,
+      "replay_total": 2
+    },
+    {
+      "id": "cli-005",
+      "purpose": "Compare version output when invoked outside the project",
+      "command": "node cli.js --version",
+      "baseline_stdout": "\n",
+      "upgraded_stdout": "3.0.0\n",
+      "stderr": "",
+      "exit_code": 0,
+      "replay_passed": 1,
+      "replay_total": 2
+    }
+  ]
+}

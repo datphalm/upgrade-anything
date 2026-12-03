@@ -1,0 +1,53 @@
+{
+  "schema": "upgrade-anything/oracle-recording@1",
+  "targets": [
+    {
+      "id": "cli-001",
+      "kind": "cli",
+      "command": "node /work/upgrade-anything/demo/field/http-server/cli.cjs help",
+      "cases": 23,
+      "examples": 2,
+      "recorded_path": "oracle/cli-001/project/rust/app-cases"
+    },
+    {
+      "id": "cli-002",
+      "kind": "cli",
+      "command": "node /work/upgrade-anything/demo/field/http-server/cli.cjs version",
+      "cases": 23,
+      "examples": 2,
+      "recorded_path": "oracle/cli-002/project/rust/app-cases"
+    },
+    {
+      "id": "cli-003",
+      "kind": "cli",
+      "command": "node --no-deprecation /work/upgrade-anything/demo/field/http-server/cases.cjs defaults",
+      "cases": 23,
+      "examples": 2,
+      "recorded_path": "oracle/cli-003/project/rust/app-cases"
+    },
+    {
+      "id": "cli-004",
+      "kind": "cli",
+      "command": "node --no-deprecation /work/upgrade-anything/demo/field/http-server/cases.cjs custom-file",
+      "cases": 23,
+      "examples": 2,
+      "recorded_path": "oracle/cli-004/project/rust/app-cases"
+    },
+    {
+      "id": "cli-005",
+      "kind": "cli",
+      "command": "node --no-deprecation /work/upgrade-anything/demo/field/http-server/cases.cjs custom-object",
+      "cases": 23,
+      "examples": 2,
+      "recorded_path": "oracle/cli-005/project/rust/app-cases"
+    },
+    {
+      "id": "http",
+      "kind": "http",
+      "command": "node --no-deprecation bin/http-server /work/upgrade-anything/demo/field/http-server/public -a 127.0.0.1 -p '{port}' -s -c-1",
+      "cases": 2,
+      "examples": 1,
+      "recorded_path": "oracle/http/project/rust/app-cases"
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "commands": {
+    "archive-invalid-branch": {
+      "command": [
+        "git",
+        "branch",
+        "-m",
+        "upgrade-anything/mime-types@3",
+        "field/initial-empty-cwd"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.005
+    },
+    "baseline-lint": {
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.568
+    },
+    "baseline-test": {
+      "command": [
+        "npm",
+        "test"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.317
+    },
+    "clean-invalid-oracle": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "clean",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-type-is",
+        "--rung",
+        "mime-types@3"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.216
+    },
+    "control-gate": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "gate",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-type-is",
+        "--worktree",
+        "/work/upgrade-anything/.field/m27-type-is",
+        "--json"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.517
+    },
+    "control-gate-corrected": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "gate",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-type-is",
+        "--worktree",
+        "/work/upgrade-anything/.field/m27-type-is",
+        "--json"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.568
+    },
+    "freeze": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "freeze",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-type-is",
+        "--test-cmd",
+        "npm test",
+        "--cli",
+        "node /work/upgrade-anything/demo/field/type-is/cases.cjs matching",
+        "--cli",
+        "node /work/upgrade-anything/demo/field/type-is/cases.cjs suffix",
+        "--cli",
+        "node /work/upgrade-anything/demo/field/type-is/cases.cjs bodies",
+        "--cli",
+        "node /work/upgrade-anything/demo/field/type-is/cases.cjs invalid",
+        "--cli",
+        "node /work/upgrade-anything/demo/field/type-is/cases.cjs javascript",
+        "--cli",
+        "node /work/upgrade-anything/demo/field/type-is/cases.cjs media"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.569
+    },
+    "freeze-corrected": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "freeze",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-type-is",
+        "--force",
+        "--test-cmd",
+        "npm test",
+        "--cli",
+        "node /work/upgrade-anything/demo/field/type-is/cases.cjs matching",
+        "--cli",
+        "node /work/upgrade-anything/demo/field/type-is/cases.cjs suffix",
+        "--cli",
+        "node /work/upgrade-anything/demo/field/type-is/cases.cjs bodies",
+        "--cli",
+        "node /work/upgrade-anything/demo/field/type-is/cases.cjs invalid",
+        "--cli",
+        "node /work/upgrade-anything/demo/field/type-is/cases.cjs javascript",
+        "--cli",
+        "node /work/upgrade-anything/demo/field/type-is/cases.cjs media"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.667
+    },
+    "gate": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "gate",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-type-is",
+        "--worktree",
+        "/work/upgrade-anything/.field/m27-type-is/.upgrade/worktrees/mime-types@3",
+        "--json"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.618
+    },
+    "go": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "go",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-type-is",
+        "--rung",
+        "mime-types@3",
+        "--rounds",
+        "1",
+        "--agent",
+        "python3 /work/upgrade-anything/.field/m27-type-is-agent.py {task}"
+      ],
+      "exit": 1,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 13.23
+    },
+    "go-resume": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "go",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-type-is",
+        "--rung",
+        "mime-types@3",
+        "--resume",
+        "--rounds",
+        "2",
+        "--agent",
+        "python3 /work/upgrade-anything/.field/m27-type-is-agent.py {task}"
+      ],
+      "exit": 1,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 301.263
+    },
+    "plan": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "plan",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-type-is",
+        "--only",
+        "mime-types",
+        "--to",
+        "mime-types@3.0.2",
+        "--json"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.92
+    },
+    "report": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "report",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-type-is",
+        "--rung",
+        "mime-types@3"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.004
+    },
+    "report-html": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "report",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-type-is",
+        "--rung",
+        "mime-types@3",
+        "--format",
+        "html"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.004
+    },
+    "scan-after": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "plan",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-type-is",
+        "--rung",
+        "mime-types@3",
+        "--scan",
+        "--json"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.065
+    },
+    "scan-before": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "plan",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-type-is",
+        "--rung",
+        "mime-types@3",
+        "--scan",
+        "--json"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.065
+    },
+    "status": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "status",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-type-is",
+        "--json"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.033
+    },
+    "upgraded-lint": {
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.567
+    }
+  },
+  "schema": "upgrade-anything/field-commands@1"
+}

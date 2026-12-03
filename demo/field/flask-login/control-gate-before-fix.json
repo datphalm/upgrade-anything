@@ -1,0 +1,156 @@
+{
+  "schema": "upgrade-anything/gate@1",
+  "verdict": "regression",
+  "tests": {
+    "status": "passed",
+    "baseline_exit_code": 0,
+    "current_exit_code": 0,
+    "changed_tests": [],
+    "output_tail": [
+      "........................................................................ [ 63%]",
+      ".........................................                                [100%]",
+      "- generated xml file: /tmp/upgrade-anything-tests-1796133468369722659-0/junit.xml -",
+      "113 passed in 0.58s"
+    ],
+    "errors": []
+  },
+  "oracle": {
+    "status": "clean",
+    "drifted": false,
+    "targets": [
+      {
+        "id": "cli-001",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-002",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-003",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-004",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-005",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      }
+    ],
+    "errors": []
+  },
+  "calls": {
+    "status": "drifted",
+    "recorded": 114,
+    "replayed": 114,
+    "truncated": false,
+    "failing_calls": [
+      "flask_login.utils:confirm_login: RuntimeError",
+      "flask_login.utils:confirm_login: RuntimeError",
+      "flask_login.utils:confirm_login: RuntimeError",
+      "flask_login.utils:expand_login_view: RuntimeError",
+      "flask_login.utils:expand_login_view: RuntimeError",
+      "flask_login.utils:expand_login_view: RuntimeError",
+      "flask_login.utils:expand_login_view: RuntimeError",
+      "flask_login.utils:expand_login_view: RuntimeError",
+      "flask_login.utils:expand_login_view: RuntimeError",
+      "flask_login.utils:expand_login_view: RuntimeError",
+      "flask_login.utils:expand_login_view: RuntimeError",
+      "flask_login.utils:expand_login_view: RuntimeError",
+      "flask_login.utils:expand_login_view: RuntimeError",
+      "flask_login.utils:expand_login_view: RuntimeError",
+      "flask_login.utils:expand_login_view: RuntimeError",
+      "flask_login.utils:expand_login_view: RuntimeError",
+      "flask_login.utils:expand_login_view: RuntimeError",
+      "flask_login.utils:expand_login_view: RuntimeError",
+      "flask_login.utils:expand_login_view: RuntimeError",
+      "flask_login.utils:expand_login_view: RuntimeError",
+      "flask_login.utils:login_fresh: RuntimeError",
+      "flask_login.utils:login_fresh: RuntimeError",
+      "flask_login.utils:login_fresh: RuntimeError",
+      "flask_login.utils:login_fresh: RuntimeError",
+      "flask_login.utils:login_fresh: RuntimeError",
+      "flask_login.utils:login_fresh: RuntimeError",
+      "flask_login.utils:login_fresh: RuntimeError",
+      "flask_login.utils:login_fresh: RuntimeError",
+      "flask_login.utils:login_fresh: RuntimeError",
+      "flask_login.utils:login_fresh: RuntimeError",
+      "flask_login.utils:login_fresh: RuntimeError",
+      "flask_login.utils:login_fresh: RuntimeError",
+      "flask_login.utils:login_fresh: RuntimeError",
+      "flask_login.utils:login_fresh: RuntimeError",
+      "flask_login.utils:login_fresh: RuntimeError",
+      "flask_login.utils:login_fresh: RuntimeError",
+      "flask_login.utils:login_fresh: RuntimeError",
+      "flask_login.utils:login_fresh: RuntimeError",
+      "flask_login.utils:login_fresh: RuntimeError",
+      "flask_login.utils:login_fresh: RuntimeError",
+      "flask_login.utils:login_fresh: RuntimeError",
+      "flask_login.utils:login_fresh: RuntimeError",
+      "flask_login.utils:login_fresh: RuntimeError",
+      "flask_login.utils:login_remembered: RuntimeError",
+      "flask_login.utils:login_remembered: RuntimeError",
+      "flask_login.utils:login_remembered: RuntimeError",
+      "flask_login.utils:login_remembered: RuntimeError",
+      "flask_login.utils:login_remembered: RuntimeError",
+      "flask_login.utils:login_remembered: RuntimeError",
+      "flask_login.utils:login_url: RuntimeError",
+      "flask_login.utils:login_url: RuntimeError",
+      "flask_login.utils:login_url: RuntimeError",
+      "flask_login.utils:login_url: RuntimeError",
+      "flask_login.utils:login_url: RuntimeError",
+      "flask_login.utils:login_url: RuntimeError",
+      "flask_login.utils:login_url: RuntimeError",
+      "flask_login.utils:login_url: RuntimeError",
+      "flask_login.utils:login_url: RuntimeError",
+      "flask_login.utils:login_url: RuntimeError",
+      "flask_login.utils:login_url: RuntimeError",
+      "flask_login.utils:login_url: RuntimeError",
+      "flask_login.utils:login_url: RuntimeError",
+      "flask_login.utils:login_url: RuntimeError",
+      "flask_login.utils:login_url: RuntimeError",
+      "flask_login.utils:login_url: RuntimeError",
+      "flask_login.utils:login_url: RuntimeError",
+      "flask_login.utils:login_url: RuntimeError",
+      "flask_login.utils:login_url: RuntimeError",
+      "flask_login.utils:login_url: RuntimeError",
+      "flask_login.utils:login_url: RuntimeError",
+      "flask_login.utils:login_url: RuntimeError",
+      "flask_login.utils:logout_user: RuntimeError",
+      "flask_login.utils:logout_user: RuntimeError",
+      "flask_login.utils:logout_user: RuntimeError",
+      "flask_login.utils:logout_user: RuntimeError",
+      "flask_login.utils:logout_user: RuntimeError",
+      "flask_login.utils:logout_user: RuntimeError",
+      "flask_login.utils:set_login_view: RuntimeError",
+      "flask_login.utils:set_login_view: RuntimeError"
+    ],
+    "errors": []
+  },
+  "anti_cheat": {
+    "status": "clean",
+    "findings": [],
+    "errors": []
+  },
+  "advisory": {
+    "redhanded": {
+      "status": "clean",
+      "finding_count": 0,
+      "exit_code": 0,
+      "findings": [],
+      "errors": []
+    }
+  }
+}

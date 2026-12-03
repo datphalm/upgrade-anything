@@ -1,0 +1,40 @@
+{
+  "cases": [
+    {
+      "case": "help",
+      "command": "node bin/http-server --help",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "usage: http-server [path] [options]\n\noptions:\n  -p --port    Port to use. If 0, look for open port. [8080]\n  -a           Address to use [0.0.0.0]\n  -d           Show directory listings [true]\n  -i           Display autoIndex [true]\n  -g --gzip    Serve gzip files when possible [false]\n  -b --brotli  Serve brotli files when possible [false]\n               If both brotli and gzip are enabled, brotli takes precedence\n  -e --ext     Default file extension if none supplied [none]\n  -s --silent  Suppress log messages from output\n  --cors[=headers]   Enable CORS via the \"Access-Control-Allow-Origin\" header\n                     Optionally provide CORS headers list separated by commas\n  -o [path]    Open browser window after starting the server.\n               Optionally provide a URL path to open the browser window to.\n  -c           Cache time (max-age) in seconds [3600], e.g. -c10 for 10 seconds.\n               To disable caching, use -c-1.\n  -t           Connections timeout in seconds [120], e.g. -t60 for 1 minute.\n               To disable timeout, use -t0\n  -U --utc     Use UTC time format in log messages.\n  --log-ip     Enable logging of the client's IP address\n\n  -P --proxy       Fallback proxy if the request cannot be resolved. e.g.: http://someurl.com\n  --proxy-options  Pass options to proxy using nested dotted objects. e.g.: --proxy-options.secure false\n\n  --username   Username for basic authentication [none]\n               Can also be specified with the env variable NODE_HTTP_SERVER_USERNAME\n  --password   Password for basic authentication [none]\n               Can also be specified with the env variable NODE_HTTP_SERVER_PASSWORD\n\n  -S --tls --ssl   Enable secure request serving with TLS/SSL (HTTPS)\n  -C --cert    Path to TLS cert file (default: cert.pem)\n  -K --key     Path to TLS key file (default: key.pem)\n\n  -r --robots        Respond to /robots.txt [User-agent: *\\nDisallow: /]\n  --no-dotfiles      Do not show dotfiles\n  --mimetypes        Path to a .types file for custom mimetype definition\n  -h --help          Print this list and exit.\n  -v --version       Print the version and exit.\n"
+    },
+    {
+      "case": "version",
+      "command": "node bin/http-server --version",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "v14.1.1\n"
+    },
+    {
+      "case": "defaults",
+      "command": "node /work/upgrade-anything/demo/field/http-server/cases.cjs defaults",
+      "exit": 0,
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "case": "custom-file",
+      "command": "node /work/upgrade-anything/demo/field/http-server/cases.cjs custom-file",
+      "exit": 0,
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "case": "custom-object",
+      "command": "node /work/upgrade-anything/demo/field/http-server/cases.cjs custom-object",
+      "exit": 0,
+      "stderr": "",
+      "stdout": ""
+    }
+  ],
+  "schema": "upgrade-anything/field-behavior@1"
+}

@@ -1,0 +1,5125 @@
+{
+  "schema": "upgrade-anything/scan@1",
+  "rung": "django@5",
+  "package": "django",
+  "target_version": "5.0.14",
+  "detected_version": "5.0.14",
+  "coverage": {
+    "uses": 715,
+    "resolved": 715,
+    "unresolved": 0,
+    "parse_errors": 0
+  },
+  "uses": [
+    {
+      "file": "hc/accounts/admin.py",
+      "line": 3,
+      "module": "django.contrib",
+      "symbol": "admin",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/admin.py",
+      "line": 4,
+      "module": "django.contrib.auth",
+      "symbol": "login",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/admin.py",
+      "line": 5,
+      "module": "django.contrib.auth.admin",
+      "symbol": "UserAdmin",
+      "status": "at-risk"
+    },
+    {
+      "file": "hc/accounts/admin.py",
+      "line": 6,
+      "module": "django.contrib.auth.models",
+      "symbol": "User",
+      "status": "at-risk"
+    },
+    {
+      "file": "hc/accounts/admin.py",
+      "line": 7,
+      "module": "django.db.models",
+      "symbol": "Count",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/admin.py",
+      "line": 7,
+      "module": "django.db.models",
+      "symbol": "F",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/admin.py",
+      "line": 8,
+      "module": "django.shortcuts",
+      "symbol": "redirect",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/admin.py",
+      "line": 9,
+      "module": "django.template.loader",
+      "symbol": "render_to_string",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/admin.py",
+      "line": 10,
+      "module": "django.urls",
+      "symbol": "reverse",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/admin.py",
+      "line": 11,
+      "module": "django.utils.html",
+      "symbol": "escape",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/admin.py",
+      "line": 12,
+      "module": "django.utils.safestring",
+      "symbol": "mark_safe",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/backends.py",
+      "line": 3,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/backends.py",
+      "line": 4,
+      "module": "django.contrib.auth.models",
+      "symbol": "User",
+      "status": "at-risk"
+    },
+    {
+      "file": "hc/accounts/decorators.py",
+      "line": 6,
+      "module": "django.core.signing",
+      "symbol": "SignatureExpired",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/decorators.py",
+      "line": 6,
+      "module": "django.core.signing",
+      "symbol": "TimestampSigner",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/decorators.py",
+      "line": 7,
+      "module": "django.shortcuts",
+      "symbol": "redirect",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/decorators.py",
+      "line": 7,
+      "module": "django.shortcuts",
+      "symbol": "render",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/forms.py",
+      "line": 5,
+      "module": "django",
+      "symbol": "forms",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/forms.py",
+      "line": 6,
+      "module": "django.contrib.auth",
+      "symbol": "authenticate",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/forms.py",
+      "line": 7,
+      "module": "django.contrib.auth.models",
+      "symbol": "User",
+      "status": "at-risk"
+    },
+    {
+      "file": "hc/accounts/management/commands/createsuperuser.py",
+      "line": 5,
+      "module": "django.core.management.base",
+      "symbol": "BaseCommand",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/management/commands/pruneusers.py",
+      "line": 5,
+      "module": "django.contrib.auth.models",
+      "symbol": "User",
+      "status": "at-risk"
+    },
+    {
+      "file": "hc/accounts/management/commands/pruneusers.py",
+      "line": 6,
+      "module": "django.core.management.base",
+      "symbol": "BaseCommand",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/management/commands/pruneusers.py",
+      "line": 7,
+      "module": "django.db.models",
+      "symbol": "Count",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/management/commands/pruneusers.py",
+      "line": 7,
+      "module": "django.db.models",
+      "symbol": "F",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/management/commands/pruneusers.py",
+      "line": 8,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/management/commands/senddeletionnotices.py",
+      "line": 6,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/management/commands/senddeletionnotices.py",
+      "line": 7,
+      "module": "django.core.management.base",
+      "symbol": "BaseCommand",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/management/commands/senddeletionnotices.py",
+      "line": 8,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/middleware.py",
+      "line": 3,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/middleware.py",
+      "line": 4,
+      "module": "django.contrib",
+      "symbol": "auth",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/middleware.py",
+      "line": 5,
+      "module": "django.contrib.auth.middleware",
+      "symbol": "RemoteUserMiddleware",
+      "status": "at-risk"
+    },
+    {
+      "file": "hc/accounts/migrations/0001_initial.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0001_initial.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0001_initial.py",
+      "line": 5,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0002_profile_ping_log_limit.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0002_profile_ping_log_limit.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0003_profile_token.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0003_profile_token.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0004_profile_api_key.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0004_profile_api_key.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0005_auto_20160509_0801.py",
+      "line": 5,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0005_auto_20160509_0801.py",
+      "line": 6,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0005_auto_20160509_0801.py",
+      "line": 6,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0005_auto_20160509_0801.py",
+      "line": 7,
+      "module": "django.db.models.deletion",
+      "symbol": null,
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0005_auto_20160509_0801.py",
+      "line": 46,
+      "module": "django",
+      "symbol": "db",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0005_auto_20160509_0801.py",
+      "line": 53,
+      "module": "django",
+      "symbol": "db",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0006_profile_current_team.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0006_profile_current_team.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0006_profile_current_team.py",
+      "line": 6,
+      "module": "django.db.models.deletion",
+      "symbol": null,
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0006_profile_current_team.py",
+      "line": 19,
+      "module": "django",
+      "symbol": "db",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0007_profile_check_limit.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0007_profile_check_limit.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0008_profile_bill_to.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0008_profile_bill_to.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0009_auto_20170714_1734.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0009_auto_20170714_1734.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0010_profile_team_limit.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0010_profile_team_limit.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0011_profile_sort.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0011_profile_sort.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0012_auto_20171014_1002.py",
+      "line": 6,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0012_auto_20171014_1002.py",
+      "line": 6,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0013_remove_profile_team_access_allowed.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0014_auto_20171227_1530.py",
+      "line": 5,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0014_auto_20171227_1530.py",
+      "line": 6,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0014_auto_20171227_1530.py",
+      "line": 6,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0014_auto_20171227_1530.py",
+      "line": 7,
+      "module": "django.db.models.deletion",
+      "symbol": null,
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0014_auto_20171227_1530.py",
+      "line": 19,
+      "module": "django",
+      "symbol": "db",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0015_auto_20181029_1858.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0015_auto_20181029_1858.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0016_remove_profile_bill_to.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0017_auto_20190112_1426.py",
+      "line": 3,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0017_auto_20190112_1426.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0017_auto_20190112_1426.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0017_auto_20190112_1426.py",
+      "line": 5,
+      "module": "django.db.models.deletion",
+      "symbol": null,
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0017_auto_20190112_1426.py",
+      "line": 39,
+      "module": "django",
+      "symbol": "db",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0017_auto_20190112_1426.py",
+      "line": 50,
+      "module": "django",
+      "symbol": "db",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0017_auto_20190112_1426.py",
+      "line": 59,
+      "module": "django",
+      "symbol": "db",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0018_auto_20190112_1426.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0019_project_badge_key.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0019_project_badge_key.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0020_auto_20190112_1950.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0021_auto_20190112_2005.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0021_auto_20190112_2005.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0022_auto_20190114_0857.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0022_auto_20190114_0857.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0022_auto_20190114_0857.py",
+      "line": 4,
+      "module": "django.db.models.deletion",
+      "symbol": null,
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0022_auto_20190114_0857.py",
+      "line": 16,
+      "module": "django",
+      "symbol": "db",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0023_auto_20190117_1419.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0024_auto_20190119_1540.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0025_remove_member_team.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0026_auto_20190204_2042.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0026_auto_20190204_2042.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0027_profile_deletion_notice_date.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0027_profile_deletion_notice_date.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0028_auto_20191119_1346.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0028_auto_20191119_1346.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0029_remove_profile_current_project.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0030_member_transfer_request_date.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0030_member_transfer_request_date.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0031_auto_20200803_1413.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0031_auto_20200803_1413.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0032_auto_20200819_0757.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0032_auto_20200819_0757.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0033_member_rw.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0033_member_rw.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0034_credential.py",
+      "line": 3,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0034_credential.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0034_credential.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0034_credential.py",
+      "line": 5,
+      "module": "django.db.models.deletion",
+      "symbol": null,
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0034_credential.py",
+      "line": 25,
+      "module": "django",
+      "symbol": "db",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0035_profile_reports.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0035_profile_reports.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0036_fill_profile_reports.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0037_profile_tz.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0037_profile_tz.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0038_profile_theme.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0038_profile_theme.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0039_remove_profile_reports_allowed.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0040_auto_20210722_1244.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0040_auto_20210722_1244.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0041_fill_role.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0042_remove_member_rw.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0043_add_role_manager.py",
+      "line": 1,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0043_add_role_manager.py",
+      "line": 1,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0044_auto_20210730_0942.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0044_auto_20210730_0942.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0045_auto_20210908_1257.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/migrations/0045_auto_20210908_1257.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/models.py",
+      "line": 10,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/models.py",
+      "line": 11,
+      "module": "django.contrib.auth.hashers",
+      "symbol": "check_password",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/models.py",
+      "line": 11,
+      "module": "django.contrib.auth.hashers",
+      "symbol": "make_password",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/models.py",
+      "line": 12,
+      "module": "django.contrib.auth.models",
+      "symbol": "User",
+      "status": "at-risk"
+    },
+    {
+      "file": "hc/accounts/models.py",
+      "line": 13,
+      "module": "django.core.signing",
+      "symbol": "BadSignature",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/models.py",
+      "line": 13,
+      "module": "django.core.signing",
+      "symbol": "TimestampSigner",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/models.py",
+      "line": 14,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/models.py",
+      "line": 15,
+      "module": "django.db.models",
+      "symbol": "Count",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/models.py",
+      "line": 15,
+      "module": "django.db.models",
+      "symbol": "Q",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/models.py",
+      "line": 16,
+      "module": "django.urls",
+      "symbol": "reverse",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/models.py",
+      "line": 17,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_add_webauthn.py",
+      "line": 5,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_change_email.py",
+      "line": 3,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_change_email.py",
+      "line": 4,
+      "module": "django.core",
+      "symbol": "mail",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_change_email.py",
+      "line": 5,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_change_email_verify.py",
+      "line": 5,
+      "module": "django.contrib.auth.hashers",
+      "symbol": "make_password",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_change_email_verify.py",
+      "line": 6,
+      "module": "django.contrib.auth.models",
+      "symbol": "User",
+      "status": "at-risk"
+    },
+    {
+      "file": "hc/accounts/tests/test_change_email_verify.py",
+      "line": 7,
+      "module": "django.core.signing",
+      "symbol": "TimestampSigner",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_check_token.py",
+      "line": 3,
+      "module": "django.contrib.auth.hashers",
+      "symbol": "make_password",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_check_token.py",
+      "line": 4,
+      "module": "django.core.signing",
+      "symbol": "TimestampSigner",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_close_account.py",
+      "line": 5,
+      "module": "django.contrib.auth.models",
+      "symbol": "User",
+      "status": "at-risk"
+    },
+    {
+      "file": "hc/accounts/tests/test_login.py",
+      "line": 3,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_login.py",
+      "line": 4,
+      "module": "django.core",
+      "symbol": "mail",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_login.py",
+      "line": 5,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_login_webauthn.py",
+      "line": 6,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_notifications.py",
+      "line": 5,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_profile.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_profile_model.py",
+      "line": 8,
+      "module": "django.core",
+      "symbol": "mail",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_profile_model.py",
+      "line": 9,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_project.py",
+      "line": 3,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_project.py",
+      "line": 4,
+      "module": "django.core",
+      "symbol": "mail",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_project.py",
+      "line": 5,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_pruneusers.py",
+      "line": 6,
+      "module": "django.contrib.auth.models",
+      "symbol": "User",
+      "status": "at-risk"
+    },
+    {
+      "file": "hc/accounts/tests/test_pruneusers.py",
+      "line": 7,
+      "module": "django.utils",
+      "symbol": "timezone",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_remote_user_header_login.py",
+      "line": 5,
+      "module": "django.contrib.auth.models",
+      "symbol": "User",
+      "status": "at-risk"
+    },
+    {
+      "file": "hc/accounts/tests/test_remote_user_header_login.py",
+      "line": 6,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_remove_credential.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_senddeletionnotices.py",
+      "line": 7,
+      "module": "django.core",
+      "symbol": "mail",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_senddeletionnotices.py",
+      "line": 8,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_signup.py",
+      "line": 3,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_signup.py",
+      "line": 4,
+      "module": "django.contrib.auth.models",
+      "symbol": "User",
+      "status": "at-risk"
+    },
+    {
+      "file": "hc/accounts/tests/test_signup.py",
+      "line": 5,
+      "module": "django.core",
+      "symbol": "mail",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_signup.py",
+      "line": 6,
+      "module": "django.test",
+      "symbol": "TestCase",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_signup.py",
+      "line": 7,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_sudo_mode.py",
+      "line": 3,
+      "module": "django.core",
+      "symbol": "mail",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_sudo_mode.py",
+      "line": 4,
+      "module": "django.core.signing",
+      "symbol": "TimestampSigner",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_team_access_middleware.py",
+      "line": 3,
+      "module": "django.contrib.auth.models",
+      "symbol": "User",
+      "status": "at-risk"
+    },
+    {
+      "file": "hc/accounts/tests/test_team_access_middleware.py",
+      "line": 4,
+      "module": "django.test",
+      "symbol": "TestCase",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_transfer_project.py",
+      "line": 3,
+      "module": "django.core",
+      "symbol": "mail",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_transfer_project.py",
+      "line": 4,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_unsubscribe_reports.py",
+      "line": 7,
+      "module": "django.core",
+      "symbol": "signing",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/tests/test_unsubscribe_reports.py",
+      "line": 8,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/urls.py",
+      "line": 3,
+      "module": "django.urls",
+      "symbol": "path",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/views.py",
+      "line": 11,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/views.py",
+      "line": 12,
+      "module": "django.contrib",
+      "symbol": "messages",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/views.py",
+      "line": 13,
+      "module": "django.contrib.auth",
+      "symbol": "authenticate",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/views.py",
+      "line": 14,
+      "module": "django.contrib.auth",
+      "symbol": "login",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/views.py",
+      "line": 15,
+      "module": "django.contrib.auth",
+      "symbol": "logout",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/views.py",
+      "line": 16,
+      "module": "django.contrib.auth",
+      "symbol": "update_session_auth_hash",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/views.py",
+      "line": 17,
+      "module": "django.contrib.auth.decorators",
+      "symbol": "login_required",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/views.py",
+      "line": 18,
+      "module": "django.contrib.auth.models",
+      "symbol": "User",
+      "status": "at-risk"
+    },
+    {
+      "file": "hc/accounts/views.py",
+      "line": 19,
+      "module": "django.core.signing",
+      "symbol": "BadSignature",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/views.py",
+      "line": 19,
+      "module": "django.core.signing",
+      "symbol": "SignatureExpired",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/views.py",
+      "line": 19,
+      "module": "django.core.signing",
+      "symbol": "TimestampSigner",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/views.py",
+      "line": 20,
+      "module": "django.db",
+      "symbol": "transaction",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/views.py",
+      "line": 21,
+      "module": "django.http",
+      "symbol": "HttpResponse",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/views.py",
+      "line": 21,
+      "module": "django.http",
+      "symbol": "HttpResponseBadRequest",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/views.py",
+      "line": 21,
+      "module": "django.http",
+      "symbol": "HttpResponseForbidden",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/views.py",
+      "line": 22,
+      "module": "django.shortcuts",
+      "symbol": "get_object_or_404",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/views.py",
+      "line": 22,
+      "module": "django.shortcuts",
+      "symbol": "redirect",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/views.py",
+      "line": 22,
+      "module": "django.shortcuts",
+      "symbol": "render",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/views.py",
+      "line": 23,
+      "module": "django.urls",
+      "symbol": "Resolver404",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/views.py",
+      "line": 23,
+      "module": "django.urls",
+      "symbol": "resolve",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/views.py",
+      "line": 23,
+      "module": "django.urls",
+      "symbol": "reverse",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/views.py",
+      "line": 24,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/views.py",
+      "line": 25,
+      "module": "django.views.decorators.csrf",
+      "symbol": "csrf_exempt",
+      "status": "available"
+    },
+    {
+      "file": "hc/accounts/views.py",
+      "line": 26,
+      "module": "django.views.decorators.http",
+      "symbol": "require_POST",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/admin.py",
+      "line": 3,
+      "module": "django.contrib",
+      "symbol": "admin",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/admin.py",
+      "line": 4,
+      "module": "django.core.paginator",
+      "symbol": "Paginator",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/admin.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "connection",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/admin.py",
+      "line": 6,
+      "module": "django.db.models",
+      "symbol": "F",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/admin.py",
+      "line": 7,
+      "module": "django.urls",
+      "symbol": "reverse",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/admin.py",
+      "line": 8,
+      "module": "django.utils.functional",
+      "symbol": "cached_property",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/admin.py",
+      "line": 9,
+      "module": "django.utils.html",
+      "symbol": "escape",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/admin.py",
+      "line": 10,
+      "module": "django.utils.safestring",
+      "symbol": "mark_safe",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/decorators.py",
+      "line": 6,
+      "module": "django.db.models",
+      "symbol": "Q",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/decorators.py",
+      "line": 7,
+      "module": "django.http",
+      "symbol": "HttpResponse",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/decorators.py",
+      "line": 7,
+      "module": "django.http",
+      "symbol": "JsonResponse",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/forms.py",
+      "line": 5,
+      "module": "django",
+      "symbol": "forms",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/forms.py",
+      "line": 6,
+      "module": "django.core.exceptions",
+      "symbol": "ValidationError",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/management/commands/pruneflips.py",
+      "line": 5,
+      "module": "django.core.management.base",
+      "symbol": "BaseCommand",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/management/commands/prunenotifications.py",
+      "line": 3,
+      "module": "django.core.management.base",
+      "symbol": "BaseCommand",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/management/commands/prunenotifications.py",
+      "line": 4,
+      "module": "django.db.models",
+      "symbol": "Min",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/management/commands/pruneobjects.py",
+      "line": 5,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/management/commands/pruneobjects.py",
+      "line": 6,
+      "module": "django.core.management.base",
+      "symbol": "BaseCommand",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/management/commands/prunetokenbucket.py",
+      "line": 5,
+      "module": "django.core.management.base",
+      "symbol": "BaseCommand",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/management/commands/prunetokenbucket.py",
+      "line": 6,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/management/commands/sendalerts.py",
+      "line": 8,
+      "module": "django.core.management.base",
+      "symbol": "BaseCommand",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/management/commands/sendalerts.py",
+      "line": 9,
+      "module": "django.utils",
+      "symbol": "timezone",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/management/commands/sendreports.py",
+      "line": 6,
+      "module": "django.core.management.base",
+      "symbol": "BaseCommand",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/management/commands/sendreports.py",
+      "line": 7,
+      "module": "django.db.models",
+      "symbol": "Q",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/management/commands/sendreports.py",
+      "line": 8,
+      "module": "django.utils",
+      "symbol": "timezone",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/management/commands/settelegramwebhook.py",
+      "line": 3,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/management/commands/settelegramwebhook.py",
+      "line": 4,
+      "module": "django.core.management.base",
+      "symbol": "BaseCommand",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/management/commands/settelegramwebhook.py",
+      "line": 5,
+      "module": "django.urls",
+      "symbol": "reverse",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/management/commands/smtpd.py",
+      "line": 9,
+      "module": "django.core.management.base",
+      "symbol": "BaseCommand",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/management/commands/smtpd.py",
+      "line": 10,
+      "module": "django.db",
+      "symbol": "connections",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/management/commands/submitchallenge.py",
+      "line": 6,
+      "module": "django.core.management.base",
+      "symbol": "BaseCommand",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0001_initial.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0001_initial.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0001_initial.py",
+      "line": 6,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0002_auto_20150616_0732.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0002_auto_20150616_0732.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0003_auto_20150616_1249.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0003_auto_20150616_1249.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0004_auto_20150616_1319.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0004_auto_20150616_1319.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0005_auto_20150630_2021.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0005_auto_20150630_2021.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0005_auto_20150630_2021.py",
+      "line": 5,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0006_check_grace.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0006_check_grace.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0007_ping.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0007_ping.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0008_auto_20150801_1213.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0008_auto_20150801_1213.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0009_auto_20150801_1250.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0009_auto_20150801_1250.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0010_channel.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0010_channel.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0010_channel.py",
+      "line": 5,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0011_notification.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0011_notification.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0012_auto_20150930_1922.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0012_auto_20150930_1922.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0013_auto_20151001_2029.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0013_auto_20151001_2029.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0014_auto_20151019_2039.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0014_auto_20151019_2039.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0015_auto_20151022_1008.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0015_auto_20151022_1008.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0016_auto_20151030_1107.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0016_auto_20151030_1107.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0017_auto_20151117_1032.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0017_auto_20151117_1032.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0018_remove_ping_body.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0018_remove_ping_body.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0019_check_tags.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0019_check_tags.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0020_check_n_pings.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0020_check_n_pings.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0021_ping_n.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0021_ping_n.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0022_auto_20160130_2042.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0022_auto_20160130_2042.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0023_auto_20160131_1919.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0024_auto_20160203_2227.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0024_auto_20160203_2227.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0025_auto_20160216_1214.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0025_auto_20160216_1214.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0026_auto_20160415_1824.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0026_auto_20160415_1824.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0027_auto_20161213_1059.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0027_auto_20161213_1059.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0028_auto_20170305_1907.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0028_auto_20170305_1907.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0029_auto_20170507_1251.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0029_auto_20170507_1251.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0030_check_last_ping_body.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0030_check_last_ping_body.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0031_auto_20170509_1320.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0031_auto_20170509_1320.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0032_auto_20170608_1158.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0032_auto_20170608_1158.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0033_auto_20170714_1715.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0033_auto_20170714_1715.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0034_auto_20171227_1530.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0034_auto_20171227_1530.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0035_auto_20171229_2008.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0035_auto_20171229_2008.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0036_auto_20180116_2243.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0037_auto_20180127_1215.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0037_auto_20180127_1215.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0038_auto_20180318_1306.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0038_auto_20180318_1306.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0039_remove_check_last_ping_body.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0040_auto_20180517_1336.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0040_auto_20180517_1336.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0041_check_desc.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0041_check_desc.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0042_auto_20181029_1522.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0042_auto_20181029_1522.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0043_channel_name.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0043_channel_name.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0044_auto_20181120_2004.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0045_flip.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0045_flip.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0045_flip.py",
+      "line": 4,
+      "module": "django.db.models.deletion",
+      "symbol": null,
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0045_flip.py",
+      "line": 56,
+      "module": "django",
+      "symbol": "db",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0046_auto_20181218_1245.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0046_auto_20181218_1245.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0047_auto_20181225_2315.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0047_auto_20181225_2315.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0048_auto_20190102_0737.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0049_auto_20190102_0743.py",
+      "line": 3,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0049_auto_20190102_0743.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0049_auto_20190102_0743.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0049_auto_20190102_0743.py",
+      "line": 5,
+      "module": "django.db.models.deletion",
+      "symbol": null,
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0049_auto_20190102_0743.py",
+      "line": 23,
+      "module": "django",
+      "symbol": "db",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0050_ping_kind.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0050_ping_kind.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0051_auto_20190104_0908.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0052_auto_20190104_1122.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0053_check_subject.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0053_check_subject.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0054_auto_20190112_1427.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0054_auto_20190112_1427.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0054_auto_20190112_1427.py",
+      "line": 4,
+      "module": "django.db.models.deletion",
+      "symbol": null,
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0054_auto_20190112_1427.py",
+      "line": 20,
+      "module": "django",
+      "symbol": "db",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0054_auto_20190112_1427.py",
+      "line": 29,
+      "module": "django",
+      "symbol": "db",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0055_auto_20190112_1427.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0056_auto_20190114_0857.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0056_auto_20190114_0857.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0056_auto_20190114_0857.py",
+      "line": 4,
+      "module": "django.db.models.deletion",
+      "symbol": null,
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0056_auto_20190114_0857.py",
+      "line": 16,
+      "module": "django",
+      "symbol": "db",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0056_auto_20190114_0857.py",
+      "line": 23,
+      "module": "django",
+      "symbol": "db",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0057_auto_20190118_1319.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0058_auto_20190312_1716.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0058_auto_20190312_1716.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0059_auto_20190314_1744.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0059_auto_20190314_1744.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0060_tokenbucket.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0060_tokenbucket.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0061_webhook_values.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0062_auto_20190720_1350.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0062_auto_20190720_1350.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0062_auto_20190720_1350.py",
+      "line": 4,
+      "module": "django.utils.timezone",
+      "symbol": null,
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0062_auto_20190720_1350.py",
+      "line": 27,
+      "module": "django",
+      "symbol": "utils",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0063_auto_20190903_0901.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0063_auto_20190903_0901.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0064_auto_20191119_1346.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0064_auto_20191119_1346.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0065_auto_20191127_1240.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0065_auto_20191127_1240.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0066_channel_last_error.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0066_channel_last_error.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0067_last_error_values.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0068_auto_20200117_1023.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0068_auto_20200117_1023.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0069_auto_20200117_1227.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0069_auto_20200117_1227.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0069_auto_20200117_1227.py",
+      "line": 4,
+      "module": "django.utils.timezone",
+      "symbol": null,
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0069_auto_20200117_1227.py",
+      "line": 17,
+      "module": "django",
+      "symbol": "utils",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0070_auto_20200411_1310.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0070_auto_20200411_1310.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0071_check_manual_resume.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0071_check_manual_resume.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0072_auto_20200701_1007.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0072_auto_20200701_1007.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0072_auto_20200701_1007.py",
+      "line": 4,
+      "module": "django.db.models.deletion",
+      "symbol": null,
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0072_auto_20200701_1007.py",
+      "line": 17,
+      "module": "django",
+      "symbol": "db",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0073_auto_20200721_1000.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0073_auto_20200721_1000.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0074_auto_20200803_1411.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0074_auto_20200803_1411.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0075_auto_20200805_1004.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0075_auto_20200805_1004.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0076_auto_20201128_0951.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0076_auto_20201128_0951.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0077_auto_20210506_0755.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0077_auto_20210506_0755.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0078_sms_values.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0079_auto_20210907_0918.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0079_auto_20210907_0918.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0080_fill_slug.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0080_fill_slug.py",
+      "line": 4,
+      "module": "django.utils.text",
+      "symbol": "slugify",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0081_channel_last_notify.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0081_channel_last_notify.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0082_fill_last_notify.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0083_channel_disabled.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0083_channel_disabled.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0084_ping_body_raw.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0084_ping_body_raw.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0085_ping_object_size.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0085_ping_object_size.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0086_remove_check_last_ping_was_fail_and_more.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0086_remove_check_last_ping_was_fail_and_more.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0086_remove_check_last_ping_was_fail_and_more.py",
+      "line": 4,
+      "module": "django.utils.timezone",
+      "symbol": null,
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0086_remove_check_last_ping_was_fail_and_more.py",
+      "line": 21,
+      "module": "django",
+      "symbol": "utils",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0086_remove_check_last_ping_was_fail_and_more.py",
+      "line": 26,
+      "module": "django",
+      "symbol": "utils",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0086_remove_check_last_ping_was_fail_and_more.py",
+      "line": 31,
+      "module": "django",
+      "symbol": "utils",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0087_check_failure_kw_check_filter_body_and_more.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0087_check_failure_kw_check_filter_body_and_more.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0088_fill_kw.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0088_fill_kw.py",
+      "line": 4,
+      "module": "django.db.models",
+      "symbol": "Case",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0088_fill_kw.py",
+      "line": 4,
+      "module": "django.db.models",
+      "symbol": "F",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0088_fill_kw.py",
+      "line": 4,
+      "module": "django.db.models",
+      "symbol": "When",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0089_remove_check_subject_remove_check_subject_fail.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0090_alter_check_filter_subject.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0090_alter_check_filter_subject.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0091_alter_check_filter_body.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0091_alter_check_filter_body.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0092_alter_check_success_kw.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0092_alter_check_success_kw.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0093_alter_check_failure_kw.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0093_alter_check_failure_kw.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0094_ping_rid_alter_channel_kind.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0094_ping_rid_alter_channel_kind.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0095_check_last_start_rid.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/migrations/0095_check_last_start_rid.py",
+      "line": 3,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/models.py",
+      "line": 16,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/models.py",
+      "line": 17,
+      "module": "django.core.mail",
+      "symbol": "mail_admins",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/models.py",
+      "line": 18,
+      "module": "django.core.signing",
+      "symbol": "TimestampSigner",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/models.py",
+      "line": 19,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/models.py",
+      "line": 20,
+      "module": "django.urls",
+      "symbol": "reverse",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/models.py",
+      "line": 21,
+      "module": "django.utils.functional",
+      "symbol": "cached_property",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/models.py",
+      "line": 22,
+      "module": "django.utils.text",
+      "symbol": "slugify",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/models.py",
+      "line": 23,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/__init__.py",
+      "line": 3,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/__init__.py",
+      "line": 4,
+      "module": "django.test.runner",
+      "symbol": "DiscoverRunner",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_badge.py",
+      "line": 5,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_badge.py",
+      "line": 6,
+      "module": "django.core.signing",
+      "symbol": "base64_hmac",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_badge.py",
+      "line": 7,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_check_going_down_after.py",
+      "line": 5,
+      "module": "django.test",
+      "symbol": "TestCase",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_check_going_down_after.py",
+      "line": 6,
+      "module": "django.utils",
+      "symbol": "timezone",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_check_model.py",
+      "line": 8,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_check_model.py",
+      "line": 9,
+      "module": "django.utils",
+      "symbol": "timezone",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_flip_model.py",
+      "line": 5,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_get_check.py",
+      "line": 5,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_list_checks.py",
+      "line": 5,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_list_checks.py",
+      "line": 6,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_metrics.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_metrics.py",
+      "line": 4,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify.py",
+      "line": 9,
+      "module": "django.core",
+      "symbol": "mail",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify.py",
+      "line": 10,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify.py",
+      "line": 11,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_apprise.py",
+      "line": 9,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_apprise.py",
+      "line": 10,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_discord.py",
+      "line": 9,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_email.py",
+      "line": 9,
+      "module": "django.core",
+      "symbol": "mail",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_email.py",
+      "line": 10,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_email.py",
+      "line": 11,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_gotify.py",
+      "line": 9,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_line.py",
+      "line": 8,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_mattermost.py",
+      "line": 8,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_mattermost.py",
+      "line": 9,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_msteams.py",
+      "line": 9,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_msteams.py",
+      "line": 10,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_ntfy.py",
+      "line": 9,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_opsgenie.py",
+      "line": 9,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_opsgenie.py",
+      "line": 10,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_pagertree.py",
+      "line": 8,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_pagertree.py",
+      "line": 9,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_pd.py",
+      "line": 9,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_pd.py",
+      "line": 10,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_pushbullet.py",
+      "line": 8,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_pushover.py",
+      "line": 8,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_pushover.py",
+      "line": 9,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_signal.py",
+      "line": 10,
+      "module": "django.core",
+      "symbol": "mail",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_signal.py",
+      "line": 11,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_signal.py",
+      "line": 12,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_slack.py",
+      "line": 9,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_slack.py",
+      "line": 10,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_sms.py",
+      "line": 9,
+      "module": "django.core",
+      "symbol": "mail",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_sms.py",
+      "line": 10,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_spike.py",
+      "line": 8,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_spike.py",
+      "line": 9,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_telegram.py",
+      "line": 9,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_trello.py",
+      "line": 7,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_trello.py",
+      "line": 8,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_victorops.py",
+      "line": 8,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_victorops.py",
+      "line": 9,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_webhook.py",
+      "line": 9,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_webhook.py",
+      "line": 10,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_whatsapp.py",
+      "line": 9,
+      "module": "django.core",
+      "symbol": "mail",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_whatsapp.py",
+      "line": 10,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_zulip.py",
+      "line": 9,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_notify_zulip.py",
+      "line": 10,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_pause.py",
+      "line": 5,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_ping.py",
+      "line": 7,
+      "module": "django.test",
+      "symbol": "Client",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_ping.py",
+      "line": 8,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_ping.py",
+      "line": 9,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_ping_by_slug.py",
+      "line": 3,
+      "module": "django.test",
+      "symbol": "Client",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_prunenotifications.py",
+      "line": 5,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_sendalerts.py",
+      "line": 7,
+      "module": "django.core.management",
+      "symbol": "call_command",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_sendalerts.py",
+      "line": 8,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_sendreports.py",
+      "line": 7,
+      "module": "django.core",
+      "symbol": "mail",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_sendreports.py",
+      "line": 8,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_sendreports.py",
+      "line": 9,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_smtpd.py",
+      "line": 5,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_tokenbucket.py",
+      "line": 5,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_tokenbucket.py",
+      "line": 6,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/tests/test_update_check.py",
+      "line": 6,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/transports.py",
+      "line": 11,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/transports.py",
+      "line": 12,
+      "module": "django.template.loader",
+      "symbol": "render_to_string",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/transports.py",
+      "line": 13,
+      "module": "django.utils",
+      "symbol": "timezone",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/transports.py",
+      "line": 14,
+      "module": "django.utils.html",
+      "symbol": "escape",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/urls.py",
+      "line": 5,
+      "module": "django.urls",
+      "symbol": "include",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/urls.py",
+      "line": 5,
+      "module": "django.urls",
+      "symbol": "path",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/urls.py",
+      "line": 5,
+      "module": "django.urls",
+      "symbol": "register_converter",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/views.py",
+      "line": 7,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/views.py",
+      "line": 8,
+      "module": "django.db",
+      "symbol": "connection",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/views.py",
+      "line": 9,
+      "module": "django.db.models",
+      "symbol": "Prefetch",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/views.py",
+      "line": 10,
+      "module": "django.http",
+      "symbol": "Http404",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/views.py",
+      "line": 10,
+      "module": "django.http",
+      "symbol": "HttpRequest",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/views.py",
+      "line": 10,
+      "module": "django.http",
+      "symbol": "HttpResponse",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/views.py",
+      "line": 10,
+      "module": "django.http",
+      "symbol": "HttpResponseBadRequest",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/views.py",
+      "line": 10,
+      "module": "django.http",
+      "symbol": "HttpResponseForbidden",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/views.py",
+      "line": 10,
+      "module": "django.http",
+      "symbol": "HttpResponseNotFound",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/views.py",
+      "line": 10,
+      "module": "django.http",
+      "symbol": "JsonResponse",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/views.py",
+      "line": 19,
+      "module": "django.shortcuts",
+      "symbol": "get_object_or_404",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/views.py",
+      "line": 20,
+      "module": "django.utils",
+      "symbol": "timezone",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/views.py",
+      "line": 21,
+      "module": "django.views.decorators.cache",
+      "symbol": "never_cache",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/views.py",
+      "line": 22,
+      "module": "django.views.decorators.csrf",
+      "symbol": "csrf_exempt",
+      "status": "available"
+    },
+    {
+      "file": "hc/api/views.py",
+      "line": 23,
+      "module": "django.views.decorators.http",
+      "symbol": "require_POST",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/context_processors.py",
+      "line": 3,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/decorators.py",
+      "line": 5,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/decorators.py",
+      "line": 6,
+      "module": "django.http",
+      "symbol": "HttpResponse",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/forms.py",
+      "line": 10,
+      "module": "django",
+      "symbol": "forms",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/forms.py",
+      "line": 11,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/forms.py",
+      "line": 12,
+      "module": "django.core.exceptions",
+      "symbol": "ValidationError",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/forms.py",
+      "line": 13,
+      "module": "django.forms",
+      "symbol": "URLField",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/management/commands/populate_searchdb.py",
+      "line": 6,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/management/commands/populate_searchdb.py",
+      "line": 7,
+      "module": "django.core.management.base",
+      "symbol": "BaseCommand",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/management/commands/pygmentize.py",
+      "line": 3,
+      "module": "django.core.management.base",
+      "symbol": "BaseCommand",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/management/commands/render_docs.py",
+      "line": 5,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/management/commands/render_docs.py",
+      "line": 6,
+      "module": "django.core.management.base",
+      "symbol": "BaseCommand",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/templatetags/hc_extras.py",
+      "line": 6,
+      "module": "django",
+      "symbol": "template",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/templatetags/hc_extras.py",
+      "line": 7,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/templatetags/hc_extras.py",
+      "line": 8,
+      "module": "django.templatetags.static",
+      "symbol": "static",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/templatetags/hc_extras.py",
+      "line": 9,
+      "module": "django.utils.html",
+      "symbol": "escape",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/templatetags/hc_extras.py",
+      "line": 10,
+      "module": "django.utils.safestring",
+      "symbol": "mark_safe",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/templatetags/hc_extras.py",
+      "line": 11,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/templatetags/linemode.py",
+      "line": 3,
+      "module": "django",
+      "symbol": "template",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/templatetags/linemode.py",
+      "line": 4,
+      "module": "django.template",
+      "symbol": "Node",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/templatetags/linemode.py",
+      "line": 4,
+      "module": "django.template",
+      "symbol": "TemplateSyntaxError",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_apprise.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_call.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_discord.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_discord_complete.py",
+      "line": 6,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_email.py",
+      "line": 5,
+      "module": "django.core",
+      "symbol": "mail",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_email.py",
+      "line": 6,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_linenotify.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_linenotify_complete.py",
+      "line": 5,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_matrix.py",
+      "line": 5,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_mattermost.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_msteams.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_ntfy.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_opsgenie.py",
+      "line": 5,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_pagerduty_complete.py",
+      "line": 6,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_pagertree.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_pd.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_prometheus.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_pushbullet.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_pushbullet_complete.py",
+      "line": 6,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_pushover.py",
+      "line": 5,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_pushover_help.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_shell.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_signal.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_slack.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_slack_btn.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_slack_complete.py",
+      "line": 6,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_slack_help.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_sms.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_spike.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_telegram.py",
+      "line": 5,
+      "module": "django.core",
+      "symbol": "signing",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_telegram.py",
+      "line": 6,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_trello.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_victorops.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_webhook.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_whatsapp.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_add_zulip.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_basics.py",
+      "line": 3,
+      "module": "django.test",
+      "symbol": "TestCase",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_basics.py",
+      "line": 4,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_clear_events.py",
+      "line": 3,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_edit_email.py",
+      "line": 5,
+      "module": "django.core",
+      "symbol": "mail",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_edit_email.py",
+      "line": 6,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_edit_signal.py",
+      "line": 5,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_edit_sms.py",
+      "line": 5,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_edit_whatsapp.py",
+      "line": 5,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_linemode_tag.py",
+      "line": 3,
+      "module": "django.template",
+      "symbol": "Context",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_linemode_tag.py",
+      "line": 3,
+      "module": "django.template",
+      "symbol": "Template",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_linemode_tag.py",
+      "line": 3,
+      "module": "django.template",
+      "symbol": "TemplateSyntaxError",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_log.py",
+      "line": 8,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_mattermost_help.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_metrics.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_metrics.py",
+      "line": 4,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_my_checks.py",
+      "line": 5,
+      "module": "django.utils",
+      "symbol": "timezone",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_pause.py",
+      "line": 5,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_pd_help.py",
+      "line": 3,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_ping_details.py",
+      "line": 6,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_ping_details.py",
+      "line": 7,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_send_test_notification.py",
+      "line": 6,
+      "module": "django.core",
+      "symbol": "mail",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_serve_doc.py",
+      "line": 5,
+      "module": "django.test",
+      "symbol": "TestCase",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_signal_captcha.py",
+      "line": 8,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_trello_settings.py",
+      "line": 5,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_unsubscribe_email.py",
+      "line": 6,
+      "module": "django.core.signing",
+      "symbol": "TimestampSigner",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/tests/test_update_timeout.py",
+      "line": 5,
+      "module": "django.utils",
+      "symbol": "timezone",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/urls.py",
+      "line": 3,
+      "module": "django.urls",
+      "symbol": "include",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/urls.py",
+      "line": 3,
+      "module": "django.urls",
+      "symbol": "path",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/validators.py",
+      "line": 7,
+      "module": "django.core.exceptions",
+      "symbol": "ValidationError",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/views.py",
+      "line": 18,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/views.py",
+      "line": 19,
+      "module": "django.contrib",
+      "symbol": "messages",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/views.py",
+      "line": 20,
+      "module": "django.contrib.auth.decorators",
+      "symbol": "login_required",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/views.py",
+      "line": 21,
+      "module": "django.contrib.auth.models",
+      "symbol": "User",
+      "status": "at-risk"
+    },
+    {
+      "file": "hc/front/views.py",
+      "line": 22,
+      "module": "django.core",
+      "symbol": "signing",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/views.py",
+      "line": 23,
+      "module": "django.core.exceptions",
+      "symbol": "PermissionDenied",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/views.py",
+      "line": 24,
+      "module": "django.db.models",
+      "symbol": "Count",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/views.py",
+      "line": 24,
+      "module": "django.db.models",
+      "symbol": "F",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/views.py",
+      "line": 25,
+      "module": "django.http",
+      "symbol": "Http404",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/views.py",
+      "line": 25,
+      "module": "django.http",
+      "symbol": "HttpRequest",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/views.py",
+      "line": 25,
+      "module": "django.http",
+      "symbol": "HttpResponse",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/views.py",
+      "line": 25,
+      "module": "django.http",
+      "symbol": "HttpResponseBadRequest",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/views.py",
+      "line": 25,
+      "module": "django.http",
+      "symbol": "HttpResponseForbidden",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/views.py",
+      "line": 25,
+      "module": "django.http",
+      "symbol": "JsonResponse",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/views.py",
+      "line": 33,
+      "module": "django.shortcuts",
+      "symbol": "get_object_or_404",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/views.py",
+      "line": 33,
+      "module": "django.shortcuts",
+      "symbol": "redirect",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/views.py",
+      "line": 33,
+      "module": "django.shortcuts",
+      "symbol": "render",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/views.py",
+      "line": 34,
+      "module": "django.template.loader",
+      "symbol": "get_template",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/views.py",
+      "line": 34,
+      "module": "django.template.loader",
+      "symbol": "render_to_string",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/views.py",
+      "line": 35,
+      "module": "django.urls",
+      "symbol": "reverse",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/views.py",
+      "line": 36,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/views.py",
+      "line": 37,
+      "module": "django.views.decorators.csrf",
+      "symbol": "csrf_exempt",
+      "status": "available"
+    },
+    {
+      "file": "hc/front/views.py",
+      "line": 38,
+      "module": "django.views.decorators.http",
+      "symbol": "require_POST",
+      "status": "available"
+    },
+    {
+      "file": "hc/lib/badges.py",
+      "line": 3,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/lib/badges.py",
+      "line": 4,
+      "module": "django.core.signing",
+      "symbol": "base64_hmac",
+      "status": "available"
+    },
+    {
+      "file": "hc/lib/badges.py",
+      "line": 5,
+      "module": "django.template.loader",
+      "symbol": "render_to_string",
+      "status": "available"
+    },
+    {
+      "file": "hc/lib/badges.py",
+      "line": 6,
+      "module": "django.urls",
+      "symbol": "reverse",
+      "status": "available"
+    },
+    {
+      "file": "hc/lib/curl.py",
+      "line": 12,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/lib/date.py",
+      "line": 7,
+      "module": "django.utils",
+      "symbol": "timezone",
+      "status": "available"
+    },
+    {
+      "file": "hc/lib/emails.py",
+      "line": 7,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/lib/emails.py",
+      "line": 8,
+      "module": "django.core.mail",
+      "symbol": "EmailMultiAlternatives",
+      "status": "available"
+    },
+    {
+      "file": "hc/lib/emails.py",
+      "line": 9,
+      "module": "django.template.loader",
+      "symbol": "render_to_string",
+      "status": "available"
+    },
+    {
+      "file": "hc/lib/s3.py",
+      "line": 7,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/lib/tests/test_badges.py",
+      "line": 3,
+      "module": "django.test",
+      "symbol": "TestCase",
+      "status": "available"
+    },
+    {
+      "file": "hc/lib/tests/test_badges.py",
+      "line": 4,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/lib/tests/test_curl.py",
+      "line": 6,
+      "module": "django.test",
+      "symbol": "TestCase",
+      "status": "available"
+    },
+    {
+      "file": "hc/lib/tests/test_curl.py",
+      "line": 7,
+      "module": "django.test.utils",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/lib/tests/test_date.py",
+      "line": 7,
+      "module": "django.test",
+      "symbol": "TestCase",
+      "status": "available"
+    },
+    {
+      "file": "hc/lib/tests/test_emails.py",
+      "line": 6,
+      "module": "django.test",
+      "symbol": "TestCase",
+      "status": "available"
+    },
+    {
+      "file": "hc/lib/tests/test_html.py",
+      "line": 3,
+      "module": "django.test",
+      "symbol": "TestCase",
+      "status": "available"
+    },
+    {
+      "file": "hc/lib/tests/test_jsonschema.py",
+      "line": 3,
+      "module": "django.test",
+      "symbol": "TestCase",
+      "status": "available"
+    },
+    {
+      "file": "hc/lib/tests/test_string.py",
+      "line": 3,
+      "module": "django.test",
+      "symbol": "TestCase",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/admin.py",
+      "line": 3,
+      "module": "django.contrib",
+      "symbol": "admin",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/admin.py",
+      "line": 4,
+      "module": "django.urls",
+      "symbol": "reverse",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/admin.py",
+      "line": 5,
+      "module": "django.utils.safestring",
+      "symbol": "mark_safe",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/context_processors.py",
+      "line": 3,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/forms.py",
+      "line": 3,
+      "module": "django",
+      "symbol": "forms",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/migrations/0001_initial.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/migrations/0001_initial.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/migrations/0001_initial.py",
+      "line": 5,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/migrations/0002_subscription_plan_id.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/migrations/0002_subscription_plan_id.py",
+      "line": 4,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/migrations/0003_subscription_address_id.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/migrations/0003_subscription_address_id.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/migrations/0004_subscription_send_invoices.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/migrations/0004_subscription_send_invoices.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/migrations/0005_subscription_plan_name.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/migrations/0005_subscription_plan_name.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/migrations/0006_subscription_invoice_email.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "migrations",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/migrations/0006_subscription_invoice_email.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/models.py",
+      "line": 3,
+      "module": "django.conf",
+      "symbol": "settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/models.py",
+      "line": 4,
+      "module": "django.contrib.auth.models",
+      "symbol": "User",
+      "status": "at-risk"
+    },
+    {
+      "file": "hc/payments/models.py",
+      "line": 5,
+      "module": "django.db",
+      "symbol": "models",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/tests/test_billing_history.py",
+      "line": 5,
+      "module": "django.utils.timezone",
+      "symbol": "now",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/tests/test_pricing.py",
+      "line": 3,
+      "module": "django.test",
+      "symbol": "override_settings",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/urls.py",
+      "line": 3,
+      "module": "django.urls",
+      "symbol": "path",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/views.py",
+      "line": 3,
+      "module": "django.contrib",
+      "symbol": "messages",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/views.py",
+      "line": 4,
+      "module": "django.contrib.auth.decorators",
+      "symbol": "login_required",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/views.py",
+      "line": 5,
+      "module": "django.http",
+      "symbol": "Http404",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/views.py",
+      "line": 5,
+      "module": "django.http",
+      "symbol": "HttpResponseBadRequest",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/views.py",
+      "line": 5,
+      "module": "django.http",
+      "symbol": "JsonResponse",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/views.py",
+      "line": 6,
+      "module": "django.shortcuts",
+      "symbol": "get_object_or_404",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/views.py",
+      "line": 6,
+      "module": "django.shortcuts",
+      "symbol": "redirect",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/views.py",
+      "line": 6,
+      "module": "django.shortcuts",
+      "symbol": "render",
+      "status": "available"
+    },
+    {
+      "file": "hc/payments/views.py",
+      "line": 7,
+      "module": "django.views.decorators.http",
+      "symbol": "require_POST",
+      "status": "available"
+    },
+    {
+      "file": "hc/test.py",
+      "line": 3,
+      "module": "django.contrib.auth.models",
+      "symbol": "User",
+      "status": "at-risk"
+    },
+    {
+      "file": "hc/test.py",
+      "line": 4,
+      "module": "django.core.signing",
+      "symbol": "TimestampSigner",
+      "status": "available"
+    },
+    {
+      "file": "hc/test.py",
+      "line": 5,
+      "module": "django.test",
+      "symbol": "Client",
+      "status": "available"
+    },
+    {
+      "file": "hc/test.py",
+      "line": 5,
+      "module": "django.test",
+      "symbol": "TestCase",
+      "status": "available"
+    },
+    {
+      "file": "hc/urls.py",
+      "line": 3,
+      "module": "django.contrib",
+      "symbol": "admin",
+      "status": "available"
+    },
+    {
+      "file": "hc/urls.py",
+      "line": 4,
+      "module": "django.urls",
+      "symbol": "include",
+      "status": "available"
+    },
+    {
+      "file": "hc/urls.py",
+      "line": 4,
+      "module": "django.urls",
+      "symbol": "path",
+      "status": "available"
+    },
+    {
+      "file": "hc/wsgi.py",
+      "line": 14,
+      "module": "django.core.wsgi",
+      "symbol": "get_wsgi_application",
+      "status": "available"
+    },
+    {
+      "file": "manage.py",
+      "line": 9,
+      "module": "django.core.management",
+      "symbol": "execute_from_command_line",
+      "status": "available"
+    }
+  ],
+  "at_risk": [
+    {
+      "file": "hc/accounts/admin.py",
+      "line": 5,
+      "symbol": "UserAdmin",
+      "reason": "UserAdmin is not exported by django@5.0.14"
+    },
+    {
+      "file": "hc/accounts/admin.py",
+      "line": 6,
+      "symbol": "User",
+      "reason": "User is not exported by django@5.0.14"
+    },
+    {
+      "file": "hc/accounts/backends.py",
+      "line": 4,
+      "symbol": "User",
+      "reason": "User is not exported by django@5.0.14"
+    },
+    {
+      "file": "hc/accounts/forms.py",
+      "line": 7,
+      "symbol": "User",
+      "reason": "User is not exported by django@5.0.14"
+    },
+    {
+      "file": "hc/accounts/management/commands/pruneusers.py",
+      "line": 5,
+      "symbol": "User",
+      "reason": "User is not exported by django@5.0.14"
+    },
+    {
+      "file": "hc/accounts/middleware.py",
+      "line": 5,
+      "symbol": "RemoteUserMiddleware",
+      "reason": "RemoteUserMiddleware is not exported by django@5.0.14"
+    },
+    {
+      "file": "hc/accounts/models.py",
+      "line": 12,
+      "symbol": "User",
+      "reason": "User is not exported by django@5.0.14"
+    },
+    {
+      "file": "hc/accounts/tests/test_change_email_verify.py",
+      "line": 6,
+      "symbol": "User",
+      "reason": "User is not exported by django@5.0.14"
+    },
+    {
+      "file": "hc/accounts/tests/test_close_account.py",
+      "line": 5,
+      "symbol": "User",
+      "reason": "User is not exported by django@5.0.14"
+    },
+    {
+      "file": "hc/accounts/tests/test_pruneusers.py",
+      "line": 6,
+      "symbol": "User",
+      "reason": "User is not exported by django@5.0.14"
+    },
+    {
+      "file": "hc/accounts/tests/test_remote_user_header_login.py",
+      "line": 5,
+      "symbol": "User",
+      "reason": "User is not exported by django@5.0.14"
+    },
+    {
+      "file": "hc/accounts/tests/test_signup.py",
+      "line": 4,
+      "symbol": "User",
+      "reason": "User is not exported by django@5.0.14"
+    },
+    {
+      "file": "hc/accounts/tests/test_team_access_middleware.py",
+      "line": 3,
+      "symbol": "User",
+      "reason": "User is not exported by django@5.0.14"
+    },
+    {
+      "file": "hc/accounts/views.py",
+      "line": 18,
+      "symbol": "User",
+      "reason": "User is not exported by django@5.0.14"
+    },
+    {
+      "file": "hc/front/views.py",
+      "line": 21,
+      "symbol": "User",
+      "reason": "User is not exported by django@5.0.14"
+    },
+    {
+      "file": "hc/payments/models.py",
+      "line": 4,
+      "symbol": "User",
+      "reason": "User is not exported by django@5.0.14"
+    },
+    {
+      "file": "hc/test.py",
+      "line": 3,
+      "symbol": "User",
+      "reason": "User is not exported by django@5.0.14"
+    }
+  ],
+  "parse_errors": []
+}

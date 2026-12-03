@@ -1,0 +1,32 @@
+<!doctype html>
+<!-- Source of the GitHub social preview image (1280x640). Capture at exactly that viewport. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>upgrade-anything social preview</title>
+<style>
+  html, body { margin: 0; width: 1280px; height: 640px; overflow: hidden; background: #0d1117; }
+  body { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; color: #e6edf3;
+         display: flex; flex-direction: column; justify-content: center; padding: 0 84px; box-sizing: border-box; }
+  .logo { display: block; margin-bottom: 34px; }
+  h1 { font-size: 66px; line-height: 1.08; margin: 0 0 18px; letter-spacing: -1.5px; font-weight: 750; }
+  h1 em { font-style: normal; color: #f85149; }
+  p { font-size: 27px; color: #9da7b3; margin: 0 0 44px; max-width: 1040px; line-height: 1.35; }
+  .term { font: 21px/1.65 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: #161b22;
+          border: 1px solid #30363d; border-radius: 12px; padding: 20px 28px; }
+  .ok { color: #3fb950; } .bad { color: #f85149; font-weight: 700; } .warn { color: #d29922; font-weight: 700; }
+  .dim { color: #8b949e; }
+  .term div { white-space: pre; }
+</style>
+</head>
+<body>
+  <img class="logo" src="logo-dark.svg" alt="upgrade-anything" width="420" height="64">
+  <h1>The upgrade passed CI.<br>Did the behavior <em>change</em>?</h1>
+  <p>Upgrades Python and Node dependencies with your coding agent, then replays what your code did before.</p>
+  <div class="term">
+    <div><span class="dim">$</span> python -m unittest <span class="dim">·</span> <span class="ok">Ran 3 tests ... OK</span></div>
+    <div><span class="bad">✗</span> <b>tinyslug@2</b>  <span class="dim">1.0.0 → 2.0.0</span>  <span class="bad">regression</span></div>
+    <div>  <span class="bad">call drift:</span> post_url("Café Crème Brûlée") "/cafe-creme-brulee/" <span class="dim">→</span> "/caf-cr-me-br-l-e/"</div>
+  </div>
+</body>
+</html>

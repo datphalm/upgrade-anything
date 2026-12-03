@@ -1,0 +1,36 @@
+
+> ufo@1.5.4 test /work/upgrade-anything/.field/m27-ufo
+> pnpm lint && vitest run --typecheck
+
+
+> ufo@1.5.4 lint /work/upgrade-anything/.field/m27-ufo
+> eslint . && prettier -c src test
+
+Checking formatting...
+All matched files use Prettier code style!
+[33mTesting types with tsc and vue-tsc is an experimental feature.
+Breaking changes might not follow SemVer, please pin Vitest's version when using it.[39m
+
+[7m[1m[36m RUN [39m[22m[27m [36mv2.0.3[39m [90m/work/upgrade-anything/.field/m27-ufo[39m
+
+ [32m✓[39m test/parse.test.ts [2m ([22m[2m55 tests[22m[2m)[22m[90m 8[2mms[22m[39m
+ [32m✓[39m test/query.test.ts [2m ([22m[2m29 tests[22m[2m)[22m[90m 9[2mms[22m[39m
+ [32m✓[39m test/encoding.test.ts [2m ([22m[2m58 tests[22m[2m)[22m[90m 13[2mms[22m[39m
+ [32m✓[39m test/normalize.test.ts [2m ([22m[2m65 tests[22m[2m)[22m[90m 27[2mms[22m[39m
+ [32m✓[39m test/utilities.test.ts [2m ([22m[2m98 tests[22m[2m)[22m[90m 34[2mms[22m[39m
+ [32m✓[39m test/trailing-slash.test.ts [2m ([22m[2m45 tests[22m[2m)[22m[90m 7[2mms[22m[39m
+ [32m✓[39m test/url.test.ts [2m ([22m[2m6 tests[22m[2m)[22m[90m 16[2mms[22m[39m
+ [32m✓[39m test/join.test.ts [2m ([22m[2m45 tests[22m[2m)[22m[90m 6[2mms[22m[39m
+ [32m✓[39m test/base.test.ts [2m ([22m[2m24 tests[22m[2m)[22m[90m 5[2mms[22m[39m
+ [32m✓[39m test/resolve.test.ts [2m ([22m[2m12 tests[22m[2m)[22m[90m 13[2mms[22m[39m
+ [32m✓[39m test/double-slash.test.ts [2m ([22m[2m5 tests[22m[2m)[22m[90m 2[2mms[22m[39m
+ [32m✓[39m test/is-same.test.ts [2m ([22m[2m5 tests[22m[2m)[22m[90m 3[2mms[22m[39m
+ [32m✓[39m test/types.test-d.ts [2m ([22m[2m2 tests[22m[2m)[22m[90m 2[2mms[22m[39m
+ [32m✓[39m test/punycode.test.ts [2m ([22m[2m24 tests[22m[2m)[22m[90m 13[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m14 passed[39m[22m[90m (14)[39m
+[2m      Tests [22m [1m[32m473 passed[39m[22m[90m (473)[39m
+[2mType Errors [22m [2mno errors[22m
+[2m   Start at [22m 13:37:21
+[2m   Duration [22m 1.09s[2m (transform 329ms, setup 3ms, collect 899ms, tests 158ms, environment 3ms, prepare 1.04s)[22m
+

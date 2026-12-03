@@ -1,0 +1,150 @@
+{
+  "schema": "upgrade-anything/scan@1",
+  "rung": "mime@2",
+  "package": "mime",
+  "target_version": "2.6.0",
+  "detected_version": "1.6.0",
+  "coverage": {
+    "uses": 19,
+    "resolved": 0,
+    "unresolved": 19,
+    "parse_errors": 0
+  },
+  "uses": [
+    {
+      "file": "lib/core/index.js",
+      "line": 10,
+      "module": "mime",
+      "symbol": null,
+      "status": "unresolved"
+    },
+    {
+      "file": "lib/core/index.js",
+      "line": 129,
+      "module": "mime",
+      "symbol": "load",
+      "status": "unresolved"
+    },
+    {
+      "file": "lib/core/index.js",
+      "line": 131,
+      "module": "mime",
+      "symbol": "define",
+      "status": "unresolved"
+    },
+    {
+      "file": "lib/core/index.js",
+      "line": 233,
+      "module": "mime",
+      "symbol": "lookup",
+      "status": "unresolved"
+    },
+    {
+      "file": "lib/core/index.js",
+      "line": 256,
+      "module": "mime",
+      "symbol": "lookup",
+      "status": "unresolved"
+    },
+    {
+      "file": "lib/core/index.js",
+      "line": 260,
+      "module": "mime",
+      "symbol": "lookup",
+      "status": "unresolved"
+    },
+    {
+      "file": "test/mime.test.js",
+      "line": 4,
+      "module": "mime",
+      "symbol": null,
+      "status": "unresolved"
+    },
+    {
+      "file": "test/mime.test.js",
+      "line": 9,
+      "module": "mime",
+      "symbol": "lookup",
+      "status": "unresolved"
+    },
+    {
+      "file": "test/mime.test.js",
+      "line": 10,
+      "module": "mime",
+      "symbol": "lookup",
+      "status": "unresolved"
+    },
+    {
+      "file": "test/mime.test.js",
+      "line": 11,
+      "module": "mime",
+      "symbol": "lookup",
+      "status": "unresolved"
+    },
+    {
+      "file": "test/mime.test.js",
+      "line": 12,
+      "module": "mime",
+      "symbol": "lookup",
+      "status": "unresolved"
+    },
+    {
+      "file": "test/mime.test.js",
+      "line": 13,
+      "module": "mime",
+      "symbol": "lookup",
+      "status": "unresolved"
+    },
+    {
+      "file": "test/mime.test.js",
+      "line": 14,
+      "module": "mime",
+      "symbol": "lookup",
+      "status": "unresolved"
+    },
+    {
+      "file": "test/mime.test.js",
+      "line": 15,
+      "module": "mime",
+      "symbol": "lookup",
+      "status": "unresolved"
+    },
+    {
+      "file": "test/mime.test.js",
+      "line": 23,
+      "module": "mime",
+      "symbol": "define",
+      "status": "unresolved"
+    },
+    {
+      "file": "test/mime.test.js",
+      "line": 26,
+      "module": "mime",
+      "symbol": "lookup",
+      "status": "unresolved"
+    },
+    {
+      "file": "test/mime.test.js",
+      "line": 35,
+      "module": "mime",
+      "symbol": "load",
+      "status": "unresolved"
+    },
+    {
+      "file": "test/mime.test.js",
+      "line": 41,
+      "module": "mime",
+      "symbol": "lookup",
+      "status": "unresolved"
+    },
+    {
+      "file": "test/mime.test.js",
+      "line": 43,
+      "module": "mime",
+      "symbol": "load",
+      "status": "unresolved"
+    }
+  ],
+  "at_risk": [],
+  "parse_errors": []
+}

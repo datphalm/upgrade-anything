@@ -1,0 +1,35 @@
+{
+  "cases": [
+    {
+      "command": "node examples/string-util.js --help",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "Usage: string-util [options] [command]\n\nCLI to some JavaScript string utilities\n\nOptions:\n  -V, --version                output the version number\n  -h, --help                   display help for command\n\nCommands:\n  split [options] <string>     Split a string into substrings and display as an\n                               array.\n  join [options] <strings...>  Join the command-arguments into a single string\n  help [command]               display help for command\n"
+    },
+    {
+      "command": "node examples/string-util.js --version",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "0.8.0\n"
+    },
+    {
+      "command": "node examples/string-util.js help split",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "Usage: string-util split [options] <string>\n\nSplit a string into substrings and display as an array.\n\nArguments:\n  string                  string to split\n\nOptions:\n  --first                 display just the first substring\n  -s, --separator <char>  separator character (default: \",\")\n  -h, --help              display help for command\n"
+    },
+    {
+      "command": "node examples/string-util.js split --first a,b,c",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "[ 'a' ]\n"
+    },
+    {
+      "command": "node examples/string-util.js join --separator : red green blue",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "red:green:blue\n"
+    }
+  ],
+  "schema": "upgrade-anything/field-behavior@1"
+}

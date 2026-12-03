@@ -1,0 +1,19 @@
+{
+  "action": "completed",
+  "repository": {"id": 100, "full_name": "example/project"},
+  "workflow_run": {
+    "id": 123,
+    "run_attempt": 1,
+    "workflow_id": 456,
+    "name": "Dependency gate",
+    "path": ".github/workflows/dependency-gate.yml",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "head_sha": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "head_branch": "dependabot/npm_and_yarn/library-2",
+    "repository": {"id": 100, "full_name": "example/project"},
+    "head_repository": {"id": 100, "full_name": "example/project"},
+    "pull_requests": [{"number": 42}]
+  }
+}

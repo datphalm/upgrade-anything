@@ -1,0 +1,75 @@
+{
+  "schema": "upgrade-anything/plan@1",
+  "inventory": {
+    "schema": "upgrade-anything/inventory@1",
+    "ecosystems": [
+      {
+        "ecosystem": "python",
+        "packages": [
+          {
+            "name": "Jinja2",
+            "spec": ">= 3.0",
+            "manifest": "setup.py",
+            "section": "install_requires"
+          },
+          {
+            "name": "Werkzeug",
+            "spec": ">= 2.2.2",
+            "manifest": "setup.py",
+            "section": "install_requires"
+          },
+          {
+            "name": "click",
+            "spec": ">= 8.0",
+            "manifest": "setup.py",
+            "section": "install_requires"
+          },
+          {
+            "name": "importlib-metadata",
+            "spec": ">= 3.6.0; python_version < '3.10'",
+            "manifest": "setup.py",
+            "section": "install_requires"
+          },
+          {
+            "name": "itsdangerous",
+            "spec": ">= 2.0",
+            "manifest": "setup.py",
+            "section": "install_requires"
+          }
+        ],
+        "runtime": {
+          "spec": ">= 3.7",
+          "manifest": "setup.cfg",
+          "field": "python_requires"
+        },
+        "lockfile": null
+      }
+    ]
+  },
+  "starting_versions": [
+    {
+      "query": {
+        "ecosystem": "python",
+        "kind": "package",
+        "name": "werkzeug"
+      },
+      "specs": [
+        ">= 2.2.2"
+      ],
+      "version": "2.3.8"
+    }
+  ],
+  "rungs": [
+    {
+      "id": "werkzeug@3",
+      "query": {
+        "ecosystem": "python",
+        "kind": "package",
+        "name": "werkzeug"
+      },
+      "from": "2.3.8",
+      "to": "3.1.9",
+      "release_notes_url": "https://werkzeug.palletsprojects.com/page/changes/"
+    }
+  ]
+}

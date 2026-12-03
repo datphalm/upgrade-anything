@@ -1,0 +1,79 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Upgrade report</title><style>body{font:16px/1.5 system-ui,sans-serif;max-width:1050px;margin:2rem auto;padding:0 1rem;color:#202124}table{border-collapse:collapse;width:100%;margin:1rem 0}th,td{border:1px solid #bbb;padding:.45rem;text-align:left}pre{overflow:auto;background:#f4f4f4;padding:.8rem;border-radius:4px}code{font-family:ui-monospace,monospace}.verdict{font-size:1.25rem;font-weight:bold}article{border-top:2px solid #888;margin-top:2rem;padding-top:1rem}.finding{border-left:4px solid #b36b00;padding:.4rem .8rem;margin:.8rem 0}.hard{border-color:#b00020}.info{border-color:#287a3d}</style></head><body><h1>Upgrade report</h1><h2>Plan overview</h2><table><thead><tr><th>Rung</th><th>Ecosystem</th><th>Kind</th><th>Subject</th><th>From</th><th>To</th></tr></thead><tbody><tr><td>string-width@6</td><td>Node</td><td>Package</td><td>string-width</td><td><code>5.1.2</code></td><td><code>6.1.0</code></td></tr></tbody></table><article><h2>string-width@6</h2><p class="verdict">Verdict: verified</p><h3>Planned upgrade</h3><ul><li>Subject: string-width (Node Package)</li><li>Version: <code>5.1.2</code> &rarr; <code>6.1.0</code></li><li>Run state: verified</li><li>Release notes: <code>https://github.com/sindresorhus/string-width</code></li><li>Branch: <code>upgrade-anything/string-width@6</code></li></ul><h3>Tests before upgrade</h3><ul><li>Command: <code>npm test</code></li><li>Exit code: 0</li><li>Recorded outcomes: unavailable</li></ul><h4>Baseline output tail</h4><pre><code>  ✔ margin-option › margin option works
+  ✔ margin-option › margin option with custom margins
+  ✔ margin-option › margin option with padding
+  ✔ margin-option › margin proportionally decreases when content &lt;= columns
+  ✔ margin-option › margin option with border style (none)
+  ✔ title-option › title option works
+  ✔ title-option › title align left
+  ✔ title-option › title align center
+  ✔ title-option › title align right
+  ✔ title-option › long title expands box
+  ✔ title-option › title + width option
+  ✔ title-option › title option with border style (none)
+  ✔ text-align-option › text alignement option (left)
+  ✔ text-align-option › text alignement option (center)
+  ✔ text-align-option › text alignement option (right)
+  ✔ text-align-option › text alignement option (left) + padding
+  ✔ text-align-option › text alignement option (center) + padding
+  ✔ text-align-option › text alignement option (right) + padding
+  ✔ text-align-option › text alignement option (left) + long title
+  ✔ text-align-option › text alignement option (center) + long title
+  ✔ text-align-option › text alignement option (right) + long title
+  ✔ text-align-option › text alignement option (left) + long title + padding
+  ✔ text-align-option › text alignement option (center) + long title + padding
+  ✔ text-align-option › text alignement option (right) + long title + padding
+  ✔ text-align-option › text alignement option (left) + long title + padding + margin
+  ✔ text-align-option › text alignement option (center) + long title + padding + margin
+  ✔ text-align-option › text alignement option (right) + long title + padding + margin
+  ✔ text-align-option › text alignement option (center) after wrapping
+  ✔ text-align-option › text alignement option (right) after wrapping
+  ✔ text-align-option › text alignement option (center) after wrapping + padding
+  ✔ text-align-option › text alignement option (right) after wrapping + padding + margin
+  ─
+  84 tests passed
+----------|---------|----------|---------|---------|-------------------
+File      | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+----------|---------|----------|---------|---------|-------------------
+All files |       0 |        0 |       0 |       0 |                   
+----------|---------|----------|---------|---------|-------------------
+(node:904652) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
+(Use `node --trace-deprecation ...` to show where the warning was created)</code></pre><h3>Agent rounds and gate evaluations</h3><p>Agent repair rounds started: 0.</p><h4>Evaluation 1 — initial evaluation</h4><ul><li>Verdict: verified</li><li>Tests: passed (baseline exit 0, current exit 0)</li><li>Oracle: clean</li><li>Anti-cheat: clean (0 findings)</li></ul><p>No anti-cheat findings.</p><h3>Tests after upgrade</h3><ul><li>Status: passed</li><li>Baseline exit code: 0</li><li>Current exit code: 0</li></ul><h4>Upgraded test output tail</h4><pre><code>  ✔ width-option › width option with big padding
+  ✔ width-option › width option with border style (none)
+  ✔ title-option › title option works
+  ✔ title-option › title align left
+  ✔ title-option › title align center
+  ✔ title-option › title align right
+  ✔ title-option › long title expands box
+  ✔ title-option › title + width option
+  ✔ title-option › title option with border style (none)
+  ✔ padding-option › padding option works
+  ✔ padding-option › padding option advanced
+  ✔ padding-option › padding option with border style (none)
+  ✔ text-align-option › text alignement option (left)
+  ✔ text-align-option › text alignement option (center)
+  ✔ text-align-option › text alignement option (right)
+  ✔ text-align-option › text alignement option (left) + padding
+  ✔ text-align-option › text alignement option (center) + padding
+  ✔ text-align-option › text alignement option (right) + padding
+  ✔ text-align-option › text alignement option (left) + long title
+  ✔ text-align-option › text alignement option (center) + long title
+  ✔ text-align-option › text alignement option (right) + long title
+  ✔ text-align-option › text alignement option (left) + long title + padding
+  ✔ text-align-option › text alignement option (center) + long title + padding
+  ✔ text-align-option › text alignement option (right) + long title + padding
+  ✔ text-align-option › text alignement option (left) + long title + padding + margin
+  ✔ text-align-option › text alignement option (center) + long title + padding + margin
+  ✔ text-align-option › text alignement option (right) + long title + padding + margin
+  ✔ text-align-option › text alignement option (center) after wrapping
+  ✔ text-align-option › text alignement option (right) after wrapping
+  ✔ text-align-option › text alignement option (center) after wrapping + padding
+  ✔ text-align-option › text alignement option (right) after wrapping + padding + margin
+  ─
+  84 tests passed
+----------|---------|----------|---------|---------|-------------------
+File      | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+----------|---------|----------|---------|---------|-------------------
+All files |       0 |        0 |       0 |       0 |                   
+----------|---------|----------|---------|---------|-------------------
+(node:888147) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.
+(Use `node --trace-deprecation ...` to show where the warning was created)</code></pre><h3>Behavior drift</h3><p>Oracle status: <strong>clean</strong></p><ul><li><code>cli-001</code>: 1 / 1 cases passed</li><li><code>cli-002</code>: 1 / 1 cases passed</li><li><code>cli-003</code>: 1 / 1 cases passed</li><li><code>cli-004</code>: 1 / 1 cases passed</li><li><code>cli-005</code>: 1 / 1 cases passed</li><li><code>cli-006</code>: 1 / 1 cases passed</li></ul><h3>Anti-cheat findings</h3><p>No anti-cheat findings.</p><p>Advisory redhanded check: clean (0 finding(s)).</p><h3>Verdict</h3><p class="verdict">verified</p></article></body></html>

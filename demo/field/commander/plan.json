@@ -1,0 +1,138 @@
+{
+  "schema": "upgrade-anything/plan@1",
+  "inventory": {
+    "schema": "upgrade-anything/inventory@1",
+    "ecosystems": [
+      {
+        "ecosystem": "node",
+        "packages": [
+          {
+            "name": "@eslint/js",
+            "spec": "^8.56.0",
+            "manifest": "package.json",
+            "section": "devDependencies"
+          },
+          {
+            "name": "@types/jest",
+            "spec": "^29.2.4",
+            "manifest": "package.json",
+            "section": "devDependencies"
+          },
+          {
+            "name": "@types/node",
+            "spec": "^20.2.5",
+            "manifest": "package.json",
+            "section": "devDependencies"
+          },
+          {
+            "name": "eslint",
+            "spec": "^8.30.0",
+            "manifest": "package.json",
+            "section": "devDependencies"
+          },
+          {
+            "name": "eslint-config-prettier",
+            "spec": "^9.1.0",
+            "manifest": "package.json",
+            "section": "devDependencies"
+          },
+          {
+            "name": "eslint-plugin-jest",
+            "spec": "^28.3.0",
+            "manifest": "package.json",
+            "section": "devDependencies"
+          },
+          {
+            "name": "eslint-plugin-jsdoc",
+            "spec": "^48.1.0",
+            "manifest": "package.json",
+            "section": "devDependencies"
+          },
+          {
+            "name": "globals",
+            "spec": "^13.24.0",
+            "manifest": "package.json",
+            "section": "devDependencies"
+          },
+          {
+            "name": "jest",
+            "spec": "^29.3.1",
+            "manifest": "package.json",
+            "section": "devDependencies"
+          },
+          {
+            "name": "prettier",
+            "spec": "^3.2.5",
+            "manifest": "package.json",
+            "section": "devDependencies"
+          },
+          {
+            "name": "prettier-plugin-jsdoc",
+            "spec": "^1.3.0",
+            "manifest": "package.json",
+            "section": "devDependencies"
+          },
+          {
+            "name": "ts-jest",
+            "spec": "^29.0.3",
+            "manifest": "package.json",
+            "section": "devDependencies"
+          },
+          {
+            "name": "tsd",
+            "spec": "^0.31.0",
+            "manifest": "package.json",
+            "section": "devDependencies"
+          },
+          {
+            "name": "typescript",
+            "spec": "^5.0.4",
+            "manifest": "package.json",
+            "section": "devDependencies"
+          },
+          {
+            "name": "typescript-eslint",
+            "spec": "^7.0.1",
+            "manifest": "package.json",
+            "section": "devDependencies"
+          }
+        ],
+        "runtime": {
+          "spec": ">=18",
+          "manifest": "package.json",
+          "field": "engines.node"
+        },
+        "lockfile": {
+          "kind": "npm",
+          "path": "package-lock.json"
+        }
+      }
+    ]
+  },
+  "starting_versions": [
+    {
+      "query": {
+        "ecosystem": "node",
+        "kind": "runtime",
+        "name": "node"
+      },
+      "specs": [
+        ">=18"
+      ],
+      "version": "18.20.8"
+    }
+  ],
+  "rungs": [
+    {
+      "id": "node@20",
+      "query": {
+        "ecosystem": "node",
+        "kind": "runtime",
+        "name": "node"
+      },
+      "from": "18.20.8",
+      "to": "20.20.0",
+      "release_notes_url": "https://nodejs.org/en/blog/release/v20.20.0"
+    }
+  ]
+}

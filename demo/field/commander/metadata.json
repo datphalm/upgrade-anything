@@ -1,0 +1,32 @@
+{
+  "cases": [
+    "node examples/string-util.js --help",
+    "node examples/string-util.js --version",
+    "node examples/string-util.js help split",
+    "node examples/string-util.js split --first a,b,c",
+    "node examples/string-util.js join --separator : red green blue"
+  ],
+  "changed_files": [
+    "package-lock.json",
+    "package.json"
+  ],
+  "date": "2026-12-01",
+  "from": "18.20.8",
+  "original_commit": "970ecae402b253de691e6a9066fea22f38fe7431",
+  "original_head_unchanged": true,
+  "original_status": "?? .upgrade/\n",
+  "original_tracked_files_unchanged": true,
+  "release": "v12.1.0",
+  "repository": "https://github.com/tj/commander.js",
+  "rung": "node@20",
+  "schema": "upgrade-anything/field-metadata@1",
+  "test_command": "npm exec --offline -- jest --runInBand && npm run check:type:ts && npm run test-esm",
+  "test_inventory": {
+    "assertions": 1128,
+    "files": 116,
+    "test_functions": 995
+  },
+  "to": "20.20.0",
+  "upgrade_commit": "9d98a764ab4e89c64f0ba6f57861aaaea532bb74",
+  "upgrade_tracked_status": ""
+}

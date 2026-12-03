@@ -1,0 +1,57 @@
+{
+  "advisory": {
+    "redhanded": {
+      "errors": [],
+      "exit_code": 0,
+      "finding_count": 0,
+      "findings": [],
+      "status": "clean"
+    }
+  },
+  "anti_cheat": {
+    "errors": [],
+    "findings": [],
+    "status": "clean"
+  },
+  "calls": null,
+  "oracle": null,
+  "schema": "upgrade-anything/gate@1",
+  "tests": {
+    "baseline_exit_code": 0,
+    "changed_tests": [],
+    "current_exit_code": 0,
+    "errors": [],
+    "output_tail": [
+      "> ufo@1.5.4 test /work/upgrade-anything/.field/m27-ufo/.upgrade/worktrees/vitest@3",
+      "> pnpm lint && vitest run --typecheck",
+      "> ufo@1.5.4 lint /work/upgrade-anything/.field/m27-ufo/.upgrade/worktrees/vitest@3",
+      "> eslint . && prettier -c src test",
+      "Checking formatting...",
+      "All matched files use Prettier code style!",
+      "\u001b[1m\u001b[46m RUN \u001b[49m\u001b[22m \u001b[36mv3.2.4 \u001b[39m\u001b[90m/work/upgrade-anything/.field/m27-ufo/.upgrade/worktrees/vitest@3\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/normalize.test.ts \u001b[2m(\u001b[22m\u001b[2m65 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 34\u001b[2mms\u001b[22m\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/trailing-slash.test.ts \u001b[2m(\u001b[22m\u001b[2m45 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 36\u001b[2mms\u001b[22m\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/query.test.ts \u001b[2m(\u001b[22m\u001b[2m29 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 41\u001b[2mms\u001b[22m\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/parse.test.ts \u001b[2m(\u001b[22m\u001b[2m55 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 37\u001b[2mms\u001b[22m\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/utilities.test.ts \u001b[2m(\u001b[22m\u001b[2m98 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 41\u001b[2mms\u001b[22m\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/punycode.test.ts \u001b[2m(\u001b[22m\u001b[2m24 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 15\u001b[2mms\u001b[22m\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/url.test.ts \u001b[2m(\u001b[22m\u001b[2m6 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 8\u001b[2mms\u001b[22m\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/encoding.test.ts \u001b[2m(\u001b[22m\u001b[2m58 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 27\u001b[2mms\u001b[22m\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/base.test.ts \u001b[2m(\u001b[22m\u001b[2m24 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 6\u001b[2mms\u001b[22m\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/resolve.test.ts \u001b[2m(\u001b[22m\u001b[2m12 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 8\u001b[2mms\u001b[22m\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/join.test.ts \u001b[2m(\u001b[22m\u001b[2m45 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 33\u001b[2mms\u001b[22m\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/is-same.test.ts \u001b[2m(\u001b[22m\u001b[2m5 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 7\u001b[2mms\u001b[22m\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m \u001b[44m\u001b[1m TS \u001b[22m\u001b[49m test/types.test-d.ts \u001b[2m(\u001b[22m\u001b[2m2 tests\u001b[22m\u001b[2m)\u001b[22m",
+      " \u001b[32m\u2713\u001b[39m test/double-slash.test.ts \u001b[2m(\u001b[22m\u001b[2m5 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 5\u001b[2mms\u001b[22m\u001b[39m",
+      "\u001b[2m Test Files \u001b[22m \u001b[1m\u001b[32m14 passed\u001b[39m\u001b[22m\u001b[90m (14)\u001b[39m",
+      "\u001b[2m      Tests \u001b[22m \u001b[1m\u001b[32m473 passed\u001b[39m\u001b[22m\u001b[90m (473)\u001b[39m",
+      "\u001b[2mType Errors \u001b[22m \u001b[2mno errors\u001b[22m",
+      "\u001b[2m   Start at \u001b[22m 13:43:23",
+      "\u001b[2m   Duration \u001b[22m 1.75s\u001b[2m (transform 352ms, setup 0ms, collect 1.28s, tests 297ms, environment 3ms, prepare 2.07s, typecheck 1.63s)\u001b[22m",
+      "\u001b[33mTesting types with tsc and vue-tsc is an experimental feature.",
+      "Breaking changes might not follow SemVer, please pin Vitest's version when using it.\u001b[39m"
+    ],
+    "status": "passed"
+  },
+  "verdict": "verified"
+}

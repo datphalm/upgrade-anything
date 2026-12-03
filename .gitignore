@@ -1,0 +1,10 @@
+target/
+.upgrade/
+.ref/
+.field/
+__pycache__/
+/dist/
+/npm/vendor/
+/npm/*.tgz
+/npm/LICENSE-MIT
+/npm/LICENSE-APACHE

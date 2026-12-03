@@ -1,0 +1,125 @@
+{
+  "base_head": "0f15ddc67f06c7abe16ef863d71a58b0c615b477",
+  "branch": "upgrade-anything/vitest@3",
+  "bumped": true,
+  "evaluations": [
+    {
+      "agent_round": 0,
+      "report": {
+        "advisory": {
+          "redhanded": {
+            "errors": [],
+            "exit_code": 0,
+            "finding_count": 0,
+            "findings": [],
+            "status": "clean"
+          }
+        },
+        "anti_cheat": {
+          "errors": [],
+          "findings": [],
+          "status": "clean"
+        },
+        "calls": null,
+        "oracle": null,
+        "schema": "upgrade-anything/gate@1",
+        "tests": {
+          "baseline_exit_code": 0,
+          "changed_tests": [],
+          "current_exit_code": 1,
+          "errors": [
+            "dependency installation failed: install Node dependencies failed with exit status: 1: "
+          ],
+          "output_tail": [
+            "> ufo@1.5.4 test /work/upgrade-anything/.field/m27-ufo/.upgrade/worktrees/vitest@3",
+            "> pnpm lint && vitest run --typecheck",
+            "> ufo@1.5.4 lint /work/upgrade-anything/.field/m27-ufo/.upgrade/worktrees/vitest@3",
+            "> eslint . && prettier -c src test",
+            "\u2009ELIFECYCLE\u2009 Command failed.",
+            "\u2009WARN\u2009  Local package.json exists, but node_modules missing, did you mean to install?",
+            "\u2009ELIFECYCLE\u2009 Test failed. See above for more details.",
+            "\u2009WARN\u2009  Local package.json exists, but node_modules missing, did you mean to install?",
+            "sh: 1: eslint: not found"
+          ],
+          "status": "regression"
+        },
+        "verdict": "regression"
+      }
+    },
+    {
+      "agent_round": 0,
+      "report": {
+        "advisory": {
+          "redhanded": {
+            "errors": [],
+            "exit_code": 0,
+            "finding_count": 0,
+            "findings": [],
+            "status": "clean"
+          }
+        },
+        "anti_cheat": {
+          "errors": [],
+          "findings": [],
+          "status": "clean"
+        },
+        "calls": null,
+        "oracle": null,
+        "schema": "upgrade-anything/gate@1",
+        "tests": {
+          "baseline_exit_code": 0,
+          "changed_tests": [],
+          "current_exit_code": 0,
+          "errors": [],
+          "output_tail": [
+            "> ufo@1.5.4 test /work/upgrade-anything/.field/m27-ufo/.upgrade/worktrees/vitest@3",
+            "> pnpm lint && vitest run --typecheck",
+            "> ufo@1.5.4 lint /work/upgrade-anything/.field/m27-ufo/.upgrade/worktrees/vitest@3",
+            "> eslint . && prettier -c src test",
+            "Checking formatting...",
+            "All matched files use Prettier code style!",
+            "\u001b[1m\u001b[46m RUN \u001b[49m\u001b[22m \u001b[36mv3.2.4 \u001b[39m\u001b[90m/work/upgrade-anything/.field/m27-ufo/.upgrade/worktrees/vitest@3\u001b[39m",
+            " \u001b[32m\u2713\u001b[39m test/encoding.test.ts \u001b[2m(\u001b[22m\u001b[2m58 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 10\u001b[2mms\u001b[22m\u001b[39m",
+            " \u001b[32m\u2713\u001b[39m test/query.test.ts \u001b[2m(\u001b[22m\u001b[2m29 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 20\u001b[2mms\u001b[22m\u001b[39m",
+            " \u001b[32m\u2713\u001b[39m test/parse.test.ts \u001b[2m(\u001b[22m\u001b[2m55 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 47\u001b[2mms\u001b[22m\u001b[39m",
+            " \u001b[32m\u2713\u001b[39m test/normalize.test.ts \u001b[2m(\u001b[22m\u001b[2m65 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 25\u001b[2mms\u001b[22m\u001b[39m",
+            " \u001b[32m\u2713\u001b[39m test/utilities.test.ts \u001b[2m(\u001b[22m\u001b[2m98 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 25\u001b[2mms\u001b[22m\u001b[39m",
+            " \u001b[32m\u2713\u001b[39m test/trailing-slash.test.ts \u001b[2m(\u001b[22m\u001b[2m45 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 26\u001b[2mms\u001b[22m\u001b[39m",
+            " \u001b[32m\u2713\u001b[39m test/join.test.ts \u001b[2m(\u001b[22m\u001b[2m45 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 9\u001b[2mms\u001b[22m\u001b[39m",
+            " \u001b[32m\u2713\u001b[39m test/base.test.ts \u001b[2m(\u001b[22m\u001b[2m24 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 9\u001b[2mms\u001b[22m\u001b[39m",
+            " \u001b[32m\u2713\u001b[39m test/url.test.ts \u001b[2m(\u001b[22m\u001b[2m6 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 14\u001b[2mms\u001b[22m\u001b[39m",
+            " \u001b[32m\u2713\u001b[39m test/resolve.test.ts \u001b[2m(\u001b[22m\u001b[2m12 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 11\u001b[2mms\u001b[22m\u001b[39m",
+            " \u001b[32m\u2713\u001b[39m test/double-slash.test.ts \u001b[2m(\u001b[22m\u001b[2m5 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 7\u001b[2mms\u001b[22m\u001b[39m",
+            " \u001b[32m\u2713\u001b[39m test/punycode.test.ts \u001b[2m(\u001b[22m\u001b[2m24 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 20\u001b[2mms\u001b[22m\u001b[39m",
+            " \u001b[32m\u2713\u001b[39m test/is-same.test.ts \u001b[2m(\u001b[22m\u001b[2m5 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[32m 8\u001b[2mms\u001b[22m\u001b[39m",
+            " \u001b[32m\u2713\u001b[39m \u001b[44m\u001b[1m TS \u001b[22m\u001b[49m test/types.test-d.ts \u001b[2m(\u001b[22m\u001b[2m2 tests\u001b[22m\u001b[2m)\u001b[22m",
+            "\u001b[2m Test Files \u001b[22m \u001b[1m\u001b[32m14 passed\u001b[39m\u001b[22m\u001b[90m (14)\u001b[39m",
+            "\u001b[2m      Tests \u001b[22m \u001b[1m\u001b[32m473 passed\u001b[39m\u001b[22m\u001b[90m (473)\u001b[39m",
+            "\u001b[2mType Errors \u001b[22m \u001b[2mno errors\u001b[22m",
+            "\u001b[2m   Start at \u001b[22m 13:42:53",
+            "\u001b[2m   Duration \u001b[22m 3.05s\u001b[2m (transform 386ms, setup 0ms, collect 1.50s, tests 233ms, environment 4ms, prepare 2.11s, typecheck 2.94s)\u001b[22m",
+            "\u001b[33mTesting types with tsc and vue-tsc is an experimental feature.",
+            "Breaking changes might not follow SemVer, please pin Vitest's version when using it.\u001b[39m"
+          ],
+          "status": "passed"
+        },
+        "verdict": "verified"
+      }
+    }
+  ],
+  "rounds_started": 0,
+  "rung": {
+    "from": "2.1.9",
+    "id": "vitest@3",
+    "query": {
+      "ecosystem": "node",
+      "kind": "package",
+      "name": "vitest"
+    },
+    "release_notes_url": "https://github.com/vitest-dev/vitest",
+    "to": "3.2.4"
+  },
+  "schema": "upgrade-anything/run@1",
+  "state": "verified",
+  "worktree": "/work/upgrade-anything/.field/m27-ufo/.upgrade/worktrees/vitest@3"
+}

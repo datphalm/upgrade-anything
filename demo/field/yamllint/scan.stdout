@@ -1,0 +1,101 @@
+{
+  "schema": "upgrade-anything/scan@1",
+  "rung": "pathspec@1",
+  "package": "pathspec",
+  "target_version": "1.1.1",
+  "detected_version": "1.1.1",
+  "coverage": {
+    "uses": 12,
+    "resolved": 12,
+    "unresolved": 0,
+    "parse_errors": 0
+  },
+  "uses": [
+    {
+      "file": "yamllint/config.py",
+      "line": 19,
+      "module": "pathspec",
+      "symbol": null,
+      "status": "available"
+    },
+    {
+      "file": "yamllint/config.py",
+      "line": 20,
+      "module": "pathspec.patterns.gitignore.spec",
+      "symbol": "GitIgnoreSpecPattern",
+      "status": "available"
+    },
+    {
+      "file": "yamllint/config.py",
+      "line": 36,
+      "module": "pathspec",
+      "symbol": "PathSpec",
+      "status": "available"
+    },
+    {
+      "file": "yamllint/config.py",
+      "line": 114,
+      "module": "pathspec",
+      "symbol": "PathSpec",
+      "status": "available"
+    },
+    {
+      "file": "yamllint/config.py",
+      "line": 118,
+      "module": "pathspec",
+      "symbol": "PathSpec",
+      "status": "available"
+    },
+    {
+      "file": "yamllint/config.py",
+      "line": 122,
+      "module": "pathspec",
+      "symbol": "PathSpec",
+      "status": "available"
+    },
+    {
+      "file": "yamllint/config.py",
+      "line": 134,
+      "module": "pathspec",
+      "symbol": "PathSpec",
+      "status": "available"
+    },
+    {
+      "file": "yamllint/config.py",
+      "line": 159,
+      "module": "pathspec",
+      "symbol": "pathspec",
+      "status": "available"
+    },
+    {
+      "file": "yamllint/config.py",
+      "line": 169,
+      "module": "pathspec",
+      "symbol": "PathSpec",
+      "status": "available"
+    },
+    {
+      "file": "yamllint/config.py",
+      "line": 172,
+      "module": "pathspec",
+      "symbol": "pathspec",
+      "status": "available"
+    },
+    {
+      "file": "yamllint/config.py",
+      "line": 174,
+      "module": "pathspec",
+      "symbol": "PathSpec",
+      "status": "available"
+    },
+    {
+      "file": "yamllint/config.py",
+      "line": 178,
+      "module": "pathspec",
+      "symbol": "PathSpec",
+      "status": "available"
+    }
+  ],
+  "at_risk": [],
+  "parse_errors": []
+}

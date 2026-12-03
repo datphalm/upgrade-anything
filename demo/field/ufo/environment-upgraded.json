@@ -1,0 +1,18 @@
+{
+  "node": "v22.23.5",
+  "packages": {
+    "@types/node": "20.14.10",
+    "@vitest/coverage-v8": "2.0.3",
+    "automd": "0.3.8",
+    "changelogen": "0.5.5",
+    "eslint": "9.7.0",
+    "eslint-config-unjs": "0.3.2",
+    "jiti": "1.21.6",
+    "prettier": "3.3.3",
+    "typescript": "5.5.3",
+    "unbuild": "2.0.0",
+    "untyped": "1.4.2",
+    "vitest": "3.2.4"
+  },
+  "schema": "upgrade-anything/node-environment@1"
+}

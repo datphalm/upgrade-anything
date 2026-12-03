@@ -1,0 +1,102 @@
+{
+  "schema": "upgrade-anything/gate@1",
+  "verdict": "verified",
+  "tests": {
+    "status": "passed",
+    "baseline_exit_code": 0,
+    "current_exit_code": 0,
+    "baseline_test_count": 301,
+    "current_test_count": 301,
+    "changed_tests": [],
+    "output_tail": [
+      "tests/test_union.py: 10 warnings",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/mm.py:73: RemovedInMarshmallow4Warning: The 'default' argument to fields is deprecated. Use 'dump_default' instead.",
+      "    super().__init__(*args, **kwargs)",
+      "tests/test_union.py::test_serialize[obj11-expected11-{\"f1\": {\"f1\": 1}}]",
+      "tests/test_union.py::test_serialize[obj12-expected12-{\"f1\": null}]",
+      "tests/test_union.py::test_serialize[obj13-expected13-{\"f1\": {\"f1\": {\"f1\": \"str1\", \"__type\": \"Aux2\"}, \"__type\": \"C5\"}}]",
+      "tests/test_union.py::test_serialize[obj14-expected14-{\"f1\": {\"f1\": {\"f1\": 12}, \"__type\": \"C6\"}}]",
+      "tests/test_union.py::test_deserialize[expected_obj11-data11-{\"f1\": {\"f1\": 1}}]",
+      "tests/test_union.py::test_deserialize[expected_obj12-data12-{\"f1\": null}]",
+      "tests/test_union.py::test_deserialize[expected_obj13-data13-{\"f1\": {\"f1\": {\"f1\": \"str1\", \"__type\": \"Aux2\"}, \"__type\": \"C5\"}}]",
+      "tests/test_union.py::test_deserialize[expected_obj14-data14-{\"f1\": {\"f1\": {\"f1\": 12}, \"__type\": \"C6\"}}]",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/.venv/lib/python3.10/site-packages/marshmallow/fields.py:582: RemovedInMarshmallow4Warning: The 'default' argument to fields is deprecated. Use 'dump_default' instead.",
+      "    super().__init__(default=default, dump_default=dump_default, **kwargs)",
+      "tests/test_union.py::test_deserialize[expected_obj3-data3-{\"f1\": {\"str1\": 0.12}}]",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize \"dict\" (value: \"{'str1': 0.12}) that does not have a \"__type\" type specifier field into(dataclass: C2, field: f1).Deserialization may fail, or deserialization to wrong type may occur.",
+      "    warnings.warn(",
+      "tests/test_union.py::test_deserialize[expected_obj3-data3-{\"f1\": {\"str1\": 0.12}}]",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/core.py:325: UserWarning: Failed to decode {'str1': 0.12} Union dataclasses.Expected Union to include a matching dataclass and it didn't.",
+      "    warnings.warn(",
+      "tests/test_union.py::test_deserialize_without_discriminator",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize \"dict\" (value: \"{'f1': 1}) that does not have a \"__type\" type specifier field into(dataclass: C4, field: f1).Deserialization may fail, or deserialization to wrong type may occur.",
+      "    warnings.warn(",
+      "tests/test_union.py::test_deserialize_without_discriminator",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize \"dict\" (value: \"{'f1': 'str1'}) that does not have a \"__type\" type specifier field into(dataclass: C4, field: f1).Deserialization may fail, or deserialization to wrong type may occur.",
+      "    warnings.warn(",
+      "tests/test_union.py::test_deserialize_without_discriminator",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize \"dict\" (value: \"{'f1': 'str1'}) that does not have a \"__type\" type specifier field into(dataclass: C12, field: f1).Deserialization may fail, or deserialization to wrong type may occur.",
+      "    warnings.warn(",
+      "tests/test_union.py::test_deserialize_without_discriminator",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize \"dict\" (value: \"{'f2': 'str1'}) that does not have a \"__type\" type specifier field into(dataclass: C12, field: f1).Deserialization may fail, or deserialization to wrong type may occur.",
+      "    warnings.warn(",
+      "tests/test_union.py::test_deserialize_without_discriminator",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize \"dict\" (value: \"{'f3': 'str2'}) that does not have a \"__type\" type specifier field into(dataclass: C12, field: f1).Deserialization may fail, or deserialization to wrong type may occur.",
+      "    warnings.warn(",
+      "tests/test_union.py::test_deserialize_without_discriminator",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/core.py:325: UserWarning: Failed to decode {'f3': 'str2'} Union dataclasses.Expected Union to include a matching dataclass and it didn't.",
+      "    warnings.warn(",
+      "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+      "- generated xml file: /tmp/upgrade-anything-tests-1796167440057893721-0/junit.xml -",
+      "298 passed, 3 skipped, 209 warnings in 0.77s"
+    ],
+    "errors": []
+  },
+  "oracle": {
+    "status": "clean",
+    "drifted": false,
+    "targets": [
+      {
+        "id": "cli-001",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-002",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-003",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      }
+    ],
+    "errors": []
+  },
+  "calls": {
+    "status": "clean",
+    "recorded": 88,
+    "replayed": 88,
+    "truncated": false,
+    "failing_calls": [],
+    "errors": []
+  },
+  "anti_cheat": {
+    "status": "clean",
+    "findings": [],
+    "errors": []
+  },
+  "advisory": {
+    "redhanded": {
+      "status": "clean",
+      "finding_count": 0,
+      "exit_code": 0,
+      "findings": [],
+      "errors": []
+    }
+  }
+}

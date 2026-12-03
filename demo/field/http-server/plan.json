@@ -1,0 +1,162 @@
+{
+  "schema": "upgrade-anything/plan@1",
+  "inventory": {
+    "schema": "upgrade-anything/inventory@1",
+    "ecosystems": [
+      {
+        "ecosystem": "node",
+        "packages": [
+          {
+            "name": "basic-auth",
+            "spec": "^2.0.1",
+            "manifest": "package.json",
+            "section": "dependencies"
+          },
+          {
+            "name": "chalk",
+            "spec": "^4.1.2",
+            "manifest": "package.json",
+            "section": "dependencies"
+          },
+          {
+            "name": "corser",
+            "spec": "^2.0.1",
+            "manifest": "package.json",
+            "section": "dependencies"
+          },
+          {
+            "name": "eol",
+            "spec": "^0.9.1",
+            "manifest": "package.json",
+            "section": "devDependencies"
+          },
+          {
+            "name": "eslint",
+            "spec": "^4.19.1",
+            "manifest": "package.json",
+            "section": "devDependencies"
+          },
+          {
+            "name": "eslint-config-populist",
+            "spec": "^4.2.0",
+            "manifest": "package.json",
+            "section": "devDependencies"
+          },
+          {
+            "name": "express",
+            "spec": "^4.17.1",
+            "manifest": "package.json",
+            "section": "devDependencies"
+          },
+          {
+            "name": "he",
+            "spec": "^1.2.0",
+            "manifest": "package.json",
+            "section": "dependencies"
+          },
+          {
+            "name": "html-encoding-sniffer",
+            "spec": "^3.0.0",
+            "manifest": "package.json",
+            "section": "dependencies"
+          },
+          {
+            "name": "http-proxy",
+            "spec": "^1.18.1",
+            "manifest": "package.json",
+            "section": "dependencies"
+          },
+          {
+            "name": "mime",
+            "spec": "^1.6.0",
+            "manifest": "package.json",
+            "section": "dependencies"
+          },
+          {
+            "name": "minimist",
+            "spec": "^1.2.6",
+            "manifest": "package.json",
+            "section": "dependencies"
+          },
+          {
+            "name": "opener",
+            "spec": "^1.5.1",
+            "manifest": "package.json",
+            "section": "dependencies"
+          },
+          {
+            "name": "portfinder",
+            "spec": "^1.0.28",
+            "manifest": "package.json",
+            "section": "dependencies"
+          },
+          {
+            "name": "request",
+            "spec": "^2.88.2",
+            "manifest": "package.json",
+            "section": "devDependencies"
+          },
+          {
+            "name": "secure-compare",
+            "spec": "3.0.1",
+            "manifest": "package.json",
+            "section": "dependencies"
+          },
+          {
+            "name": "tap",
+            "spec": "^14.11.0",
+            "manifest": "package.json",
+            "section": "devDependencies"
+          },
+          {
+            "name": "union",
+            "spec": "~0.5.0",
+            "manifest": "package.json",
+            "section": "dependencies"
+          },
+          {
+            "name": "url-join",
+            "spec": "^4.0.1",
+            "manifest": "package.json",
+            "section": "dependencies"
+          }
+        ],
+        "runtime": {
+          "spec": ">=12",
+          "manifest": "package.json",
+          "field": "engines.node"
+        },
+        "lockfile": {
+          "kind": "npm",
+          "path": "package-lock.json"
+        }
+      }
+    ]
+  },
+  "starting_versions": [
+    {
+      "query": {
+        "ecosystem": "node",
+        "kind": "package",
+        "name": "mime"
+      },
+      "specs": [
+        "^1.6.0"
+      ],
+      "version": "1.6.0"
+    }
+  ],
+  "rungs": [
+    {
+      "id": "mime@2",
+      "query": {
+        "ecosystem": "node",
+        "kind": "package",
+        "name": "mime"
+      },
+      "from": "1.6.0",
+      "to": "2.6.0",
+      "release_notes_url": "https://github.com/broofa/mime"
+    }
+  ]
+}

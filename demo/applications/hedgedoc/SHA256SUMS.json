@@ -1,0 +1,33 @@
+{
+  "files": {
+    "UPSTREAM-LICENSE": "7cca519be42c6530b720303af032339fe08cd144edb5511083484e404e4a6bd0",
+    "agent-1.json": "054636eee4fdbeaa3dcda0eb20dec8cde4b729fb36efb79f94801a281623bd4e",
+    "agent-2.json": "b86c0a9b6dfe77c689bcc0bbf686dfe23f9f1fdfaaec27b3cde6725207cca49d",
+    "baseline-gate.json": "491bc38884fa9d543b201cb6864c8dbe2b45c70c743a69f7dd168dda7639feeb",
+    "baseline.json": "d91ddfcef18beb3747993ba9592884578a2b3d98260804d43a75972c1a8bfde8",
+    "cases/example-001-get-root.body": "c59f6a612f0be445be162a0b06b895a0526e804162401cfd21d5f3a7b67f2d07",
+    "cases/example-001-get-root.toml": "02828d63de71ad4d617dc6a55b08ca558411e438132b56b9149a020079da4902",
+    "cases/trap-001-get-rust-anything-missin.body": "6ba3c955ec2b723ff5e83d71bc43d123b1f4fa64acf2889c2927549bc14c323d",
+    "cases/trap-001-get-rust-anything-missin.toml": "f578f9c28d516ebfa90b869d0bfc632798d60dd4a926682b367a2e5e085ba8c4",
+    "environment-after.json": "a25ff776bbf07c636281565b060578787933dc68a77fa14ae688924188135ff6",
+    "environment-before.json": "08486c289c52c66ed0e0b369fc5ff5b007a977d3ddd9a242dcad18c9951777ae",
+    "evidence.json": "e965e34d2b47086d7e5800b2f445730fdf903dbbe17edee521550ed8bc7b6957",
+    "gate.json": "408299528efcc8752eccecf96cc2238063a6262881dfdf796fd05aaf1792ae85",
+    "go-result.txt": "b3bd74cfd8061cc1d4a2893d74bbe40321de5e0447cec664c434e3d85f54d69e",
+    "http-after.json": "eb1dfddce365360cf1cb28a2599a0253816a675f8d469e1dc5ff5261342de27d",
+    "http-before.json": "4701e53c72e016eefc69c02e5012c7350f92e2017066541e1726171057db9c5c",
+    "plan.json": "b6cf94b42968b81b5c430daba2d8b2c517c971add980cf2c5c68c42a72793998",
+    "postcommit-replay.json": "6ac5320826d0396ee86daab64c7d38d9cb1a1f878bc72920fc4fef1366e9281f",
+    "precommit-gate.json": "e22024f679bd6ae1d6faa107637e8a637fbc24d7faed38b46575ac25ef19780d",
+    "probe.py": "89fe2334a7bfa6efae4ceef78e7968d5a66467605fd25ff93efad73762c46ce0",
+    "report.html": "072440c64e2f29cccdba15b74dc49d767b6acd8b036b51c62c9334e5affbb29c",
+    "report.md": "467b2ddead88348c778759cea65f712a76de63456972638497660825611da9ba",
+    "scan.json": "395ef7ff45f96092e400f53e04bcbc90c7ba84131edd972930308f6e371d883e",
+    "server.cjs": "e08afeef0dd0528964bf899b6139d1ec90944d1abb781144038779cb22b5a757",
+    "staging-bug-replay.json": "74f09d055e634c31107e0c44035b117019011508a220bef7bde574b449337ac4",
+    "status.json": "b23dd33d10056a95f8bb21b00dd148b2f9d94dede440de90a434e5b75aca124b",
+    "task.md": "03557e3a85659cee9f3e9c0b504193ba4c42f56ae1bfa4a0d2f01f275389bbc1",
+    "upgrade.diff": "4854558f429a77f2dd35a0266b56164c1c5ea5688b5bd2f2531e135223f990fd"
+  },
+  "schema": "upgrade-anything/artifact-hashes@1"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "upgrade-anything/plan@1",
+  "inventory": {
+    "schema": "upgrade-anything/inventory@1",
+    "ecosystems": [
+      {
+        "ecosystem": "python",
+        "packages": [
+          {
+            "name": "pathspec",
+            "spec": ">= 0.5.3",
+            "manifest": "pyproject.toml",
+            "section": "project.dependencies"
+          },
+          {
+            "name": "pyyaml",
+            "spec": "*",
+            "manifest": "pyproject.toml",
+            "section": "project.dependencies"
+          }
+        ],
+        "runtime": {
+          "spec": ">=3.9",
+          "manifest": "pyproject.toml",
+          "field": "project.requires-python"
+        },
+        "lockfile": null
+      }
+    ]
+  },
+  "starting_versions": [
+    {
+      "query": {
+        "ecosystem": "python",
+        "kind": "package",
+        "name": "pathspec"
+      },
+      "specs": [
+        ">= 0.5.3"
+      ],
+      "version": "0.12.1"
+    }
+  ],
+  "rungs": [
+    {
+      "id": "pathspec@1",
+      "query": {
+        "ecosystem": "python",
+        "kind": "package",
+        "name": "pathspec"
+      },
+      "from": "0.12.1",
+      "to": "1.1.1",
+      "release_notes_url": "https://python-path-specification.readthedocs.io/en/latest/changes.html"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1008" height="767" viewBox="0 0 1008 767" role="img" aria-label="Terminal recording: tests pass after a dependency upgrade, upgrade-anything reports the function calls whose results changed">
+<style>
+text{white-space:pre}
+.row{opacity:0;animation:show 0.01s linear forwards}
+@keyframes show{to{opacity:1}}
+.curtain{animation-fill-mode:forwards}
+@keyframes type2{to{transform:translateX(235.6px)}}
+@keyframes type7{to{transform:translateX(577.6px)}}
+@keyframes type11{to{transform:translateX(410.4px)}}
+@media (prefers-reduced-motion: reduce){.row{animation:none;opacity:1}.curtain{display:none}}
+</style>
+<rect width="1008" height="767" rx="8" fill="#0d1117"/>
+<rect width="1008" height="30" rx="8" fill="#161b22"/>
+<rect y="22" width="1008" height="8" fill="#161b22"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f56"/>
+<circle cx="38" cy="15" r="6" fill="#ffbd2e"/>
+<circle cx="58" cy="15" r="6" fill="#27c93f"/>
+<text x="504.0" y="19" text-anchor="middle" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12" fill="#8b949e">$ upgrade-anything demo</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#c9d1d9" xml:space="preserve">
+<g class="row" style="animation-delay:0.52s"><text x="18" y="46">Setting up a small blog project that depends on tinyslug 1.0.0 (offline)...</text>
+</g>
+<g class="row" style="animation-delay:0.64s"><text x="18" y="65"></text>
+</g>
+<g class="row" style="animation-delay:1.54s"><text x="18" y="84"><tspan fill="#3fb950" font-weight="700">$</tspan> <tspan font-weight="700">.venv/bin/python -m unittest</tspan></text>
+<rect class="curtain" x="33.2" y="70" width="235.6" height="19" fill="#0d1117" style="animation-name:type2;animation-duration:1.05s;animation-delay:1.54s;animation-timing-function:steps(28)"/>
+</g>
+<g class="row" style="animation-delay:3.09s"><text x="18" y="103">Ran 3 tests in 0.000s</text>
+</g>
+<g class="row" style="animation-delay:3.21s"><text x="18" y="122"></text>
+</g>
+<g class="row" style="animation-delay:3.33s"><text x="18" y="141">OK</text>
+</g>
+<g class="row" style="animation-delay:3.45s"><text x="18" y="160"></text>
+</g>
+<g class="row" style="animation-delay:4.35s"><text x="18" y="179"><tspan fill="#3fb950" font-weight="700">$</tspan> <tspan font-weight="700">upgrade-anything freeze --calls --test-cmd ".venv/bin/python -m unittest"</tspan></text>
+<rect class="curtain" x="33.2" y="165" width="577.6" height="19" fill="#0d1117" style="animation-name:type7;animation-duration:2.63s;animation-delay:4.35s;animation-timing-function:steps(73)"/>
+</g>
+<g class="row" style="animation-delay:7.48s"><text x="18" y="198"><tspan fill="#8b949e">baseline      </tspan>recorded in .upgrade/baseline · exit code 0</text>
+</g>
+<g class="row" style="animation-delay:7.60s"><text x="18" y="217"><tspan fill="#8b949e">Python calls  </tspan>recorded 4 calls to 2 functions · 4 replay on this version and will be compared after the upgrade</text>
+</g>
+<g class="row" style="animation-delay:7.72s"><text x="18" y="236"></text>
+</g>
+<g class="row" style="animation-delay:8.62s"><text x="18" y="255"><tspan fill="#3fb950" font-weight="700">$</tspan> <tspan font-weight="700">upgrade-anything up tinyslug@2 --offline --rounds 0</tspan></text>
+<rect class="curtain" x="33.2" y="241" width="410.4" height="19" fill="#0d1117" style="animation-name:type11;animation-duration:1.86s;animation-delay:8.62s;animation-timing-function:steps(51)"/>
+</g>
+<g class="row" style="animation-delay:10.97s"><text x="18" y="274"><tspan fill="#8b949e">baseline      </tspan>reused for HEAD 359162c</text>
+</g>
+<g class="row" style="animation-delay:11.09s"><text x="18" y="293"><tspan fill="#8b949e">repairs       </tspan>off (--rounds 0); each rung is evaluated once</text>
+</g>
+<g class="row" style="animation-delay:11.21s"><text x="18" y="312"></text>
+</g>
+<g class="row" style="animation-delay:11.33s"><text x="18" y="331"><tspan font-weight="700">tinyslug@2</tspan>  <tspan fill="#8b949e">1.0.0 → 2.0.0</tspan></text>
+</g>
+<g class="row" style="animation-delay:11.45s"><text x="18" y="350">  <tspan fill="#8b949e">·</tspan> installing dependencies</text>
+</g>
+<g class="row" style="animation-delay:11.57s"><text x="18" y="369">  <tspan fill="#8b949e">·</tspan> running the tests and checks</text>
+</g>
+<g class="row" style="animation-delay:12.97s"><text x="18" y="388">  <tspan fill="#8b949e">·</tspan> <tspan fill="#f85149">✗ regression</tspan></text>
+</g>
+<g class="row" style="animation-delay:13.09s"><text x="18" y="407"></text>
+</g>
+<g class="row" style="animation-delay:13.21s"><text x="18" y="426"><tspan font-weight="700">Summary · tinyslug@2</tspan></text>
+</g>
+<g class="row" style="animation-delay:13.33s"><text x="18" y="445"></text>
+</g>
+<g class="row" style="animation-delay:13.45s"><text x="18" y="464">  <tspan fill="#f85149">✗</tspan> <tspan font-weight="700">tinyslug@2</tspan>  <tspan fill="#8b949e">1.0.0 → 2.0.0</tspan>  <tspan fill="#f85149">regression</tspan></text>
+</g>
+<g class="row" style="animation-delay:13.57s"><text x="18" y="483">    tests 3 → 3 · no findings</text>
+</g>
+<g class="row" style="animation-delay:14.02s"><text x="18" y="502">    <tspan fill="#f85149">call drift:</tspan> blog:post_url(title="Café Crème Brûlée", year=2026): "/2026/cafe-creme-brulee/" → "/2026/caf-cr-me-br-l-e/"</text>
+</g>
+<g class="row" style="animation-delay:14.47s"><text x="18" y="521">    <tspan fill="#f85149">call drift:</tspan> blog:post_url(title="Zürich in winter", year=2026): "/2026/zurich-in-winter/" → "/2026/z-rich-in-winter/"</text>
+</g>
+<g class="row" style="animation-delay:14.92s"><text x="18" y="540">    <tspan fill="#f85149">call drift:</tspan> blog:tag_url(tag="Résumé tips"): "/tags/resume-tips/" → "/tags/r-sum-tips/"</text>
+</g>
+<g class="row" style="animation-delay:15.04s"><text x="18" y="559">    <tspan fill="#8b949e">branch</tspan>  upgrade-anything/tinyslug@2</text>
+</g>
+<g class="row" style="animation-delay:15.16s"><text x="18" y="578">    <tspan fill="#8b949e">report</tspan>  .upgrade/reports/tinyslug@2.md</text>
+</g>
+<g class="row" style="animation-delay:15.28s"><text x="18" y="597"></text>
+</g>
+<g class="row" style="animation-delay:15.40s"><text x="18" y="616"><tspan font-weight="700">Next</tspan>  Inspect the report and the worktree at .upgrade/worktrees/tinyslug@2.</text>
+</g>
+<g class="row" style="animation-delay:15.52s"><text x="18" y="635">      Rerun up with more --rounds, or resume this rung with an agent:</text>
+</g>
+<g class="row" style="animation-delay:15.64s"><text x="18" y="654">      <tspan fill="#8b949e">upgrade-anything go --resume --rung 'tinyslug@2' --agent '&lt;command containing {task}&gt;'</tspan></text>
+</g>
+<g class="row" style="animation-delay:15.76s"><text x="18" y="673"></text>
+</g>
+<g class="row" style="animation-delay:15.88s"><text x="18" y="692">All 3 tests passed on tinyslug 2.0.0, so CI would be green. The calls recorded during</text>
+</g>
+<g class="row" style="animation-delay:16.00s"><text x="18" y="711">the tests show that every URL with an accented title changed: existing links would break.</text>
+</g>
+<g class="row" style="animation-delay:16.12s"><text x="18" y="730">Try it on your project: upgrade-anything freeze --calls, then upgrade-anything up &lt;package&gt;@&lt;version&gt;.</text>
+</g>
+</g></svg>

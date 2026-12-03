@@ -1,0 +1,24 @@
+{
+  "schema": "upgrade-anything/scan@1",
+  "rung": "string-width@6",
+  "package": "string-width",
+  "target_version": "6.1.0",
+  "detected_version": "6.1.0",
+  "coverage": {
+    "uses": 1,
+    "resolved": 1,
+    "unresolved": 0,
+    "parse_errors": 0
+  },
+  "uses": [
+    {
+      "file": "index.js",
+      "line": 2,
+      "module": "string-width",
+      "symbol": "default",
+      "status": "available"
+    }
+  ],
+  "at_risk": [],
+  "parse_errors": []
+}

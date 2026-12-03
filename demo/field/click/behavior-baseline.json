@@ -1,0 +1,47 @@
+{
+  "cases": [
+    {
+      "command": ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")'",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "Usage: naval [OPTIONS] COMMAND [ARGS]...\n\n  Naval Fate.\n\n  This is the docopt example adopted to Click but with some actual commands\n  implemented and not just the empty parsing which really is not all that\n  interesting.\n\nOptions:\n  --version  Show the version and exit.\n  --help     Show this message and exit.\n\nCommands:\n  mine  Manages mines.\n  ship  Manages ships.\n"
+    },
+    {
+      "command": ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' --help",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "Usage: naval [OPTIONS] COMMAND [ARGS]...\n\n  Naval Fate.\n\n  This is the docopt example adopted to Click but with some actual commands\n  implemented and not just the empty parsing which really is not all that\n  interesting.\n\nOptions:\n  --version  Show the version and exit.\n  --help     Show this message and exit.\n\nCommands:\n  mine  Manages mines.\n  ship  Manages ships.\n"
+    },
+    {
+      "command": ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' ship --help",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "Usage: naval ship [OPTIONS] COMMAND [ARGS]...\n\n  Manages ships.\n\nOptions:\n  --help  Show this message and exit.\n\nCommands:\n  move   Moves SHIP to the new location X,Y.\n  new    Creates a new ship.\n  shoot  Makes SHIP fire to X,Y.\n"
+    },
+    {
+      "command": ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' ship new 'Sea Wolf'",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "Created ship Sea Wolf\n"
+    },
+    {
+      "command": ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' ship move 'Sea Wolf' 1.5 2.5 --speed 12",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "Moving ship Sea Wolf to 1.5,2.5 with speed 12\n"
+    },
+    {
+      "command": ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' mine set 3 4 --drifting",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "Set drifting mine at 3.0,4.0\n"
+    },
+    {
+      "command": ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' ship move 'Sea Wolf' invalid 2",
+      "exit": 2,
+      "stderr": "Usage: naval ship move [OPTIONS] SHIP X Y\nTry 'naval ship move --help' for help.\n\nError: Invalid value for 'X': 'invalid' is not a valid float.\n",
+      "stdout": ""
+    }
+  ],
+  "schema": "upgrade-anything/field-behavior@1"
+}

@@ -1,0 +1,36 @@
+{
+  "agent": "Claude Code (Haiku)",
+  "cases": [
+    {
+      "agent": "Claude Code (Haiku)",
+      "agent_round_logs": [
+        "react-testing-library-react-18\\react@18-round-1.log"
+      ],
+      "ecosystem": "node",
+      "error": null,
+      "findings": [],
+      "from": "17.0.2",
+      "id": "react-testing-library-react-18",
+      "package": "react",
+      "rounds": 1,
+      "rungs": [
+        {
+          "findings": [],
+          "rounds": 1,
+          "rung": "react@18",
+          "tests_after": 208,
+          "tests_before": 208,
+          "verdict": "verified"
+        }
+      ],
+      "source_commit": "646129b59659e2f3509a6fff606a9871b2a68a9c",
+      "tests_after": 208,
+      "tests_before": 208,
+      "to": "18.3.1",
+      "verdict": "verified",
+      "wall_seconds": 289.161
+    }
+  ],
+  "created_at": "2026-12-02T10:20:16.539432+00:00",
+  "schema": "upgrade-anything/bench-results@1"
+}

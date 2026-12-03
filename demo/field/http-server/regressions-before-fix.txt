@@ -1,0 +1,53 @@
+
+running 5 tests
+freeze::inventory::tests::inventories_tap_assertions_without_counting_plans_or_diagnostics --- FAILED
+gate::test_run::summary::mocha::tests::tap_spec_fractional_durations_preserve_runner_totals --- FAILED
+gate::tests::test_execution::tap_spec_failures_cannot_hide_behind_a_zero_exit_status --- FAILED
+gate::tests::tap::tap_assertion_removal_requires_review --- FAILED
+gate::tests::tap::tap_expected_values_remain_reviewable_with_comments_and_messages --- FAILED
+
+failures:
+
+---- freeze::inventory::tests::inventories_tap_assertions_without_counting_plans_or_diagnostics stdout ----
+
+thread 'freeze::inventory::tests::inventories_tap_assertions_without_counting_plans_or_diagnostics' (1032755) panicked at src/freeze/inventory.rs:383:9:
+assertion `left == right` failed
+  left: 0
+ right: 6
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- gate::test_run::summary::mocha::tests::tap_spec_fractional_durations_preserve_runner_totals stdout ----
+
+thread 'gate::test_run::summary::mocha::tests::tap_spec_fractional_durations_preserve_runner_totals' (1032756) panicked at src/gate/test_run/summary/mocha.rs:106:9:
+assertion `left == right` failed
+  left: None
+ right: Some(400)
+
+---- gate::tests::test_execution::tap_spec_failures_cannot_hide_behind_a_zero_exit_status stdout ----
+
+thread 'gate::tests::test_execution::tap_spec_failures_cannot_hide_behind_a_zero_exit_status' (1032759) panicked at src/gate/tests/test_execution.rs:235:9:
+assertion `left == right` failed: TestReport { status: Passed, baseline_exit_code: Some(0), current_exit_code: Some(0), baseline_test_count: Some(400), current_test_count: None, changed_tests: [], output_tail: ["0 passing (555.884ms)", "31 failing"], errors: [] }
+  left: Passed
+ right: "regression"
+
+---- gate::tests::tap::tap_assertion_removal_requires_review stdout ----
+
+thread 'gate::tests::tap::tap_assertion_removal_requires_review' (1032757) panicked at src/gate/tests/tap.rs:17:5:
+AntiCheatReport { status: Clean, findings: [], errors: [] }
+
+---- gate::tests::tap::tap_expected_values_remain_reviewable_with_comments_and_messages stdout ----
+
+thread 'gate::tests::tap::tap_expected_values_remain_reviewable_with_comments_and_messages' (1032758) panicked at src/gate/tests/tap.rs:30:9:
+AntiCheatReport { status: Clean, findings: [], errors: [] }
+
+
+failures:
+    freeze::inventory::tests::inventories_tap_assertions_without_counting_plans_or_diagnostics
+    gate::test_run::summary::mocha::tests::tap_spec_fractional_durations_preserve_runner_totals
+    gate::tests::tap::tap_assertion_removal_requires_review
+    gate::tests::tap::tap_expected_values_remain_reviewable_with_comments_and_messages
+    gate::tests::test_execution::tap_spec_failures_cannot_hide_behind_a_zero_exit_status
+
+test result: FAILED. 0 passed; 5 failed; 0 ignored; 0 measured; 233 filtered out; finished in 0.02s
+
+error: test failed, to rerun pass `--bin upgrade-anything`

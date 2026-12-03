@@ -1,0 +1,4 @@
+bin.name = '''yamllint'\'' '\''--help'\'' "$@"' 'upgrade-anything-oracle' "$@"'''
+args = []
+status.code = 0
+fs.sandbox = true

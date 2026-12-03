@@ -1,0 +1,53 @@
+{
+  "schema": "upgrade-anything/oracle-recording@1",
+  "targets": [
+    {
+      "id": "cli-001",
+      "kind": "cli",
+      "command": "node /work/upgrade-anything/demo/field/boxen/cases.mjs ascii",
+      "cases": 1,
+      "examples": 0,
+      "recorded_path": "oracle/cli-001/project/rust/app-cases"
+    },
+    {
+      "id": "cli-002",
+      "kind": "cli",
+      "command": "node /work/upgrade-anything/demo/field/boxen/cases.mjs wide",
+      "cases": 1,
+      "examples": 0,
+      "recorded_path": "oracle/cli-002/project/rust/app-cases"
+    },
+    {
+      "id": "cli-003",
+      "kind": "cli",
+      "command": "node /work/upgrade-anything/demo/field/boxen/cases.mjs combining",
+      "cases": 1,
+      "examples": 0,
+      "recorded_path": "oracle/cli-003/project/rust/app-cases"
+    },
+    {
+      "id": "cli-004",
+      "kind": "cli",
+      "command": "node /work/upgrade-anything/demo/field/boxen/cases.mjs emoji",
+      "cases": 1,
+      "examples": 0,
+      "recorded_path": "oracle/cli-004/project/rust/app-cases"
+    },
+    {
+      "id": "cli-005",
+      "kind": "cli",
+      "command": "node /work/upgrade-anything/demo/field/boxen/cases.mjs ansi",
+      "cases": 1,
+      "examples": 0,
+      "recorded_path": "oracle/cli-005/project/rust/app-cases"
+    },
+    {
+      "id": "cli-006",
+      "kind": "cli",
+      "command": "node /work/upgrade-anything/demo/field/boxen/cases.mjs wrapping",
+      "cases": 1,
+      "examples": 0,
+      "recorded_path": "oracle/cli-006/project/rust/app-cases"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "commands": {
+    "baseline-test": {
+      "arguments": [
+        "npm",
+        "test",
+        "--",
+        "--no-coverage"
+      ],
+      "exit": 0,
+      "seconds": 5.466
+    },
+    "control-gate": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "gate",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-http-server",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 13.654
+    },
+    "freeze": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "freeze",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-http-server",
+        "--test-cmd",
+        "npm test -- --no-coverage",
+        "--force",
+        "--cli",
+        "node /work/upgrade-anything/demo/field/http-server/cli.cjs help",
+        "--cli",
+        "node /work/upgrade-anything/demo/field/http-server/cli.cjs version",
+        "--cli",
+        "node --no-deprecation /work/upgrade-anything/demo/field/http-server/cases.cjs defaults",
+        "--cli",
+        "node --no-deprecation /work/upgrade-anything/demo/field/http-server/cases.cjs custom-file",
+        "--cli",
+        "node --no-deprecation /work/upgrade-anything/demo/field/http-server/cases.cjs custom-object",
+        "--http",
+        "node --no-deprecation bin/http-server /work/upgrade-anything/demo/field/http-server/public -a 127.0.0.1 -p '{port}' -s -c-1"
+      ],
+      "exit": 0,
+      "seconds": 17.628
+    },
+    "go": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "go",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-http-server",
+        "--rung",
+        "mime@2",
+        "--rounds",
+        "1",
+        "--agent",
+        "python3 /work/upgrade-anything/.field/m27-http-agent.py {task}"
+      ],
+      "exit": 1,
+      "seconds": 56.045
+    },
+    "plan": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "plan",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-http-server",
+        "--only",
+        "mime",
+        "--to",
+        "mime@2.6.0",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.216
+    },
+    "scan-before": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "plan",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-http-server",
+        "--rung",
+        "mime@2",
+        "--scan",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.065
+    }
+  },
+  "schema": "upgrade-anything/field-commands@1"
+}

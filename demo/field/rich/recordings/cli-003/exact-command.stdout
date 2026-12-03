@@ -1,0 +1,1 @@
+{"case": "links", "output": "Documentation (https://example.invalid/docs) and    \ninline_code()                                       \n\n\ud83c\udf06 Alt text                                         \n\nEscaped *asterisks* & entities.                     \n", "schema": "upgrade-anything/rich-behavior@1"}

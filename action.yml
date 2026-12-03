@@ -1,0 +1,102 @@
+name: upgrade-anything dependency gate
+description: Compare dependency-bot pull requests with frozen base tests and anti-cheat checks
+author: upgrade-anything contributors
+branding:
+  icon: shield
+  color: blue
+
+inputs:
+  install-command:
+    description: Command to install dependencies and test tools, run separately in both checkouts
+    required: true
+  test-command:
+    description: Test command used for both versions; detected by freeze when empty
+    default: ''
+  record-calls:
+    description: "'true' records the base version's Python function calls during the tests and replays them on the PR head"
+    default: 'false'
+  path:
+    description: Project directory relative to the repository root
+    default: '.'
+  binary:
+    description: Existing upgrade-anything binary; empty builds this action's source with Cargo
+    default: ''
+  bot-logins:
+    description: Comma-separated PR author logins, including any self-hosted Renovate account
+    default: 'dependabot[bot],renovate[bot]'
+
+outputs:
+  verdict:
+    description: Gate verdict; only verified succeeds
+    value: ${{ steps.summary.outputs.verdict }}
+  report-path:
+    description: Absolute path to the Markdown report on the runner
+    value: ${{ steps.summary.outputs.report-path }}
+  gate-json:
+    description: Absolute path to the JSON gate report, when the gate ran
+    value: ${{ steps.summary.outputs.gate-json }}
+  artifact-path:
+    description: Directory containing validated PR comment data and the full Markdown report
+    value: ${{ steps.summary.outputs.artifact-path }}
+
+runs:
+  using: composite
+  steps:
+    - name: Validate dependency-bot pull request
+      id: prepare
+      shell: bash
+      env:
+        INPUT_BOT_LOGINS: ${{ inputs.bot-logins }}
+        INPUT_PATH: ${{ inputs.path }}
+      run: node "$GITHUB_ACTION_PATH/scripts/action.cjs" prepare
+    - name: Prepare upgrade-anything binary
+      id: build
+      shell: bash
+      env:
+        UPGRADE_ACTION_STATE: ${{ steps.prepare.outputs.state-path }}
+        INPUT_BINARY: ${{ inputs.binary }}
+      run: node "$GITHUB_ACTION_PATH/scripts/action.cjs" build
+    - name: Check out PR base
+      id: base
+      uses: actions/checkout@v6
+      with:
+        repository: ${{ steps.prepare.outputs.base-repository }}
+        ref: ${{ steps.prepare.outputs.base-sha }}
+        path: ${{ steps.prepare.outputs.base-path }}
+        persist-credentials: false
+    - name: Install base dependencies and freeze
+      id: freeze
+      shell: bash
+      env:
+        UPGRADE_ACTION_STATE: ${{ steps.prepare.outputs.state-path }}
+        INPUT_INSTALL_COMMAND: ${{ inputs.install-command }}
+        INPUT_TEST_COMMAND: ${{ inputs.test-command }}
+        INPUT_RECORD_CALLS: ${{ inputs.record-calls }}
+      run: node "$GITHUB_ACTION_PATH/scripts/action.cjs" freeze
+    - name: Check out PR head
+      id: head
+      uses: actions/checkout@v6
+      with:
+        repository: ${{ steps.prepare.outputs.head-repository }}
+        ref: ${{ steps.prepare.outputs.head-sha }}
+        path: ${{ steps.prepare.outputs.head-path }}
+        persist-credentials: false
+    - name: Install head dependencies and run gate
+      id: gate
+      shell: bash
+      env:
+        UPGRADE_ACTION_STATE: ${{ steps.prepare.outputs.state-path }}
+        INPUT_INSTALL_COMMAND: ${{ inputs.install-command }}
+      run: node "$GITHUB_ACTION_PATH/scripts/action.cjs" gate
+    - name: Publish job summary and enforce verdict
+      id: summary
+      if: ${{ always() && steps.prepare.outcome == 'success' }}
+      shell: bash
+      env:
+        UPGRADE_ACTION_STATE: ${{ steps.prepare.outputs.state-path }}
+        UPGRADE_BUILD_OUTCOME: ${{ steps.build.outcome }}
+        UPGRADE_BASE_OUTCOME: ${{ steps.base.outcome }}
+        UPGRADE_FREEZE_OUTCOME: ${{ steps.freeze.outcome }}
+        UPGRADE_HEAD_OUTCOME: ${{ steps.head.outcome }}
+        UPGRADE_GATE_OUTCOME: ${{ steps.gate.outcome }}
+      run: node "$GITHUB_ACTION_PATH/scripts/action.cjs" summary

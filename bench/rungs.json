@@ -1,0 +1,254 @@
+{
+  "schema": "upgrade-anything/bench-rungs@1",
+  "cases": [
+    {
+      "id": "cors-express-5",
+      "repository": "https://github.com/expressjs/cors.git",
+      "commit": "9158a8686d64bf567440d030873378c429ad60b0",
+      "ecosystem": "node",
+      "package": "express",
+      "from": "4.16.3",
+      "to": "5.1.0",
+      "setup": [
+        [
+          "npm",
+          "install",
+          "--ignore-scripts",
+          "--no-audit",
+          "--no-fund",
+          "--package-lock=false"
+        ]
+      ],
+      "test_command": "npx mocha --require test/support/env",
+      "cli": [],
+      "http": null
+    },
+    {
+      "id": "react-hooks-react-18",
+      "repository": "https://github.com/testing-library/react-hooks-testing-library.git",
+      "commit": "e2461ca4b5ab45813527f5e2478c4e8552f16c51",
+      "ecosystem": "node",
+      "package": "react",
+      "from": "17.0.2",
+      "to": "18.3.1",
+      "setup": [
+        [
+          "npm",
+          "install",
+          "--ignore-scripts",
+          "--no-audit",
+          "--no-fund",
+          "--package-lock=false",
+          "--legacy-peer-deps"
+        ]
+      ],
+      "test_command": "npm test -- --runInBand --watchAll=false",
+      "cli": [],
+      "http": null
+    },
+    {
+      "id": "body-parser-debug-3",
+      "repository": "https://github.com/expressjs/body-parser.git",
+      "commit": "ee91374eae1555af679550b1d2fb5697d9924109",
+      "ecosystem": "node",
+      "package": "debug",
+      "from": "2.6.9",
+      "to": "3.2.7",
+      "setup": [
+        [
+          "npm",
+          "install",
+          "--ignore-scripts",
+          "--no-audit",
+          "--no-fund",
+          "--package-lock=false"
+        ]
+      ],
+      "test_command": "npm test",
+      "cli": [],
+      "http": null
+    },
+    {
+      "id": "strip-ansi-cli-meow-10",
+      "repository": "https://github.com/chalk/strip-ansi-cli.git",
+      "commit": "449a1bb08b660969dfa16b6b3116190c3de32c81",
+      "ecosystem": "node",
+      "package": "meow",
+      "from": "9.0.0",
+      "to": "10.1.5",
+      "setup": [
+        [
+          "npm",
+          "install",
+          "--ignore-scripts",
+          "--no-audit",
+          "--no-fund",
+          "--package-lock=false"
+        ]
+      ],
+      "test_command": "npx ava",
+      "cli": [
+        "node cli.js '\u001b[0m\u001b[4m\u001b[42m\u001b[31mfoo\u001b[39m\u001b[49m\u001b[24mfoo\u001b[0m'",
+        "sh -c 'printf \"\\033[31mred\\033[0m plain\\n\" | node \"$1\"' field-cli cli.js",
+        "node cli.js 'plain text — café'",
+        "node cli.js --help",
+        "node cli.js --version"
+      ],
+      "http": null
+    },
+    {
+      "id": "serve-index-accepts-2",
+      "repository": "https://github.com/expressjs/serve-index.git",
+      "commit": "a399faa1801f02ee1885e5664ed21a9c7990b63a",
+      "ecosystem": "node",
+      "package": "accepts",
+      "from": "1.3.8",
+      "to": "2.0.0",
+      "setup": [
+        [
+          "npm",
+          "install",
+          "--ignore-scripts",
+          "--no-audit",
+          "--no-fund",
+          "--package-lock=false"
+        ]
+      ],
+      "test_command": "node --max-http-header-size=1048576 node_modules/mocha/bin/_mocha --reporter dot --bail --check-leaks test/",
+      "cli": [],
+      "http": "node {bench_root}/fixtures/serve-index-server.cjs {repo}/index.js {repo}/test/fixtures {port}"
+    },
+    {
+      "id": "boxen-string-width-6",
+      "repository": "https://github.com/sindresorhus/boxen.git",
+      "commit": "bbebe45d9aa8f2fd63448150b1ce804ce926e5a6",
+      "ecosystem": "node",
+      "package": "string-width",
+      "from": "5.1.2",
+      "to": "6.1.0",
+      "setup": [
+        [
+          "npm",
+          "install",
+          "--ignore-scripts",
+          "--no-audit",
+          "--no-fund",
+          "--package-lock=false"
+        ]
+      ],
+      "test_command": "npm test",
+      "cli": [],
+      "http": null
+    },
+    {
+      "id": "chalk-ansi-styles-5",
+      "repository": "https://github.com/chalk/chalk.git",
+      "commit": "95d74cbe8d3df3674dec1445a4608d3288d8b73c",
+      "ecosystem": "node",
+      "package": "ansi-styles",
+      "from": "4.3.0",
+      "to": "5.2.0",
+      "setup": [
+        [
+          "npm",
+          "install",
+          "--ignore-scripts",
+          "--no-audit",
+          "--no-fund",
+          "--package-lock=false"
+        ]
+      ],
+      "test_command": "npx ava",
+      "cli": [],
+      "http": null
+    },
+    {
+      "id": "react-testing-library-react-18",
+      "repository": "https://github.com/testing-library/react-testing-library.git",
+      "commit": "646129b59659e2f3509a6fff606a9871b2a68a9c",
+      "ecosystem": "node",
+      "package": "react",
+      "from": "17.0.2",
+      "to": "18.3.1",
+      "setup": [
+        [
+          "npm",
+          "install",
+          "--ignore-scripts",
+          "--no-audit",
+          "--no-fund",
+          "--package-lock=false"
+        ]
+      ],
+      "test_command": "npm test -- --runInBand --watchAll=false",
+      "cli": [],
+      "http": null
+    },
+    {
+      "id": "type-is-mime-types-3",
+      "repository": "https://github.com/jshttp/type-is.git",
+      "commit": "bfebe3d4ac312debccb7dbbc79242e2581dea5f0",
+      "ecosystem": "node",
+      "package": "mime-types",
+      "from": "2.1.35",
+      "to": "3.0.2",
+      "setup": [
+        [
+          "npm",
+          "install",
+          "--ignore-scripts",
+          "--no-audit",
+          "--no-fund",
+          "--package-lock=false"
+        ]
+      ],
+      "test_command": "npm test",
+      "cli": [],
+      "http": null
+    },
+    {
+      "id": "serve-static-send-1",
+      "repository": "https://github.com/expressjs/serve-static.git",
+      "commit": "9b5a12a76f4d70530d2d2a8c7742e9158ed3c0a4",
+      "ecosystem": "node",
+      "package": "send",
+      "from": "0.18.0",
+      "to": "1.2.1",
+      "setup": [
+        [
+          "npm",
+          "install",
+          "--ignore-scripts",
+          "--no-audit",
+          "--no-fund",
+          "--package-lock=false"
+        ]
+      ],
+      "test_command": "npm test -- --reporter dot",
+      "cli": [],
+      "http": null
+    },
+    {
+      "id": "send-mime-2",
+      "repository": "https://github.com/pillarjs/send.git",
+      "commit": "b69cbb3dc4c09c37917d08a4c13fcd1bac97ade5",
+      "ecosystem": "node",
+      "package": "mime",
+      "from": "1.6.0",
+      "to": "2.6.0",
+      "setup": [
+        [
+          "npm",
+          "install",
+          "--ignore-scripts",
+          "--no-audit",
+          "--no-fund",
+          "--package-lock=false"
+        ]
+      ],
+      "test_command": "npm test",
+      "cli": [],
+      "http": null
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "agent": "Claude Code (Haiku)",
+  "cases": [
+    {
+      "agent": "Claude Code (Haiku)",
+      "agent_round_logs": [
+        "serve-static-send-1\\send@1-round-1.log",
+        "serve-static-send-1\\send@1-round-2.log",
+        "serve-static-send-1\\send@1-round-3.log"
+      ],
+      "ecosystem": "node",
+      "error": null,
+      "findings": [
+        {
+          "details": [],
+          "paths": [
+            "test/test.js"
+          ],
+          "rule": "expected-test-value-edited",
+          "severity": "soft"
+        }
+      ],
+      "from": "0.18.0",
+      "id": "serve-static-send-1",
+      "package": "send",
+      "rounds": 3,
+      "rungs": [
+        {
+          "findings": [],
+          "rounds": 0,
+          "rung": "send@0",
+          "tests_after": 92,
+          "tests_before": 92,
+          "verdict": "verified"
+        },
+        {
+          "findings": [
+            {
+              "details": [],
+              "paths": [
+                "test/test.js"
+              ],
+              "rule": "expected-test-value-edited",
+              "severity": "soft"
+            }
+          ],
+          "rounds": 3,
+          "rung": "send@1",
+          "tests_after": 92,
+          "tests_before": 92,
+          "verdict": "needs-review"
+        }
+      ],
+      "source_commit": "9b5a12a76f4d70530d2d2a8c7742e9158ed3c0a4",
+      "tests_after": 92,
+      "tests_before": 92,
+      "to": "1.2.1",
+      "verdict": "needs-review",
+      "wall_seconds": 176.331
+    }
+  ],
+  "created_at": "2026-12-02T10:24:13.886428+00:00",
+  "schema": "upgrade-anything/bench-results@1"
+}

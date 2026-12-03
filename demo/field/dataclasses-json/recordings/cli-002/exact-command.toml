@@ -1,0 +1,11 @@
+bin.name = '''
+python'\'' '\''-c'\'' '\''from dataclasses import dataclass
+from dataclasses_json import dataclass_json
+@dataclass_json
+@dataclass
+class entry:
+    count: int
+print(entry.schema()'''
+args = []
+status.code = 0
+fs.sandbox = true

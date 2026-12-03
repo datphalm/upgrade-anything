@@ -1,0 +1,36 @@
+{
+  "agent": "Claude Code (Haiku)",
+  "cases": [
+    {
+      "agent": "Claude Code (Haiku)",
+      "agent_round_logs": [
+        "chalk-ansi-styles-5\\ansi-styles@5-round-1.log"
+      ],
+      "ecosystem": "node",
+      "error": null,
+      "findings": [],
+      "from": "4.3.0",
+      "id": "chalk-ansi-styles-5",
+      "package": "ansi-styles",
+      "rounds": 1,
+      "rungs": [
+        {
+          "findings": [],
+          "rounds": 1,
+          "rung": "ansi-styles@5",
+          "tests_after": 54,
+          "tests_before": 54,
+          "verdict": "verified"
+        }
+      ],
+      "source_commit": "95d74cbe8d3df3674dec1445a4608d3288d8b73c",
+      "tests_after": 54,
+      "tests_before": 54,
+      "to": "5.2.0",
+      "verdict": "verified",
+      "wall_seconds": 246.669
+    }
+  ],
+  "created_at": "2026-12-02T10:15:08.002225+00:00",
+  "schema": "upgrade-anything/bench-results@1"
+}

@@ -1,0 +1,80 @@
+{
+  "schema": "upgrade-anything/status@1",
+  "plan": {
+    "schema": "upgrade-anything/plan@1",
+    "inventory": {
+      "schema": "upgrade-anything/inventory@1",
+      "ecosystems": [
+        {
+          "ecosystem": "python",
+          "packages": [
+            {
+              "name": "ipywidgets",
+              "spec": ">=7.5.1,<9",
+              "manifest": "pyproject.toml",
+              "section": "tool.poetry.dependencies"
+            },
+            {
+              "name": "markdown-it-py",
+              "spec": "^2.2.0",
+              "manifest": "pyproject.toml",
+              "section": "tool.poetry.dependencies"
+            },
+            {
+              "name": "pygments",
+              "spec": "^2.13.0",
+              "manifest": "pyproject.toml",
+              "section": "tool.poetry.dependencies"
+            },
+            {
+              "name": "typing-extensions",
+              "spec": ">=4.0.0, <5.0",
+              "manifest": "pyproject.toml",
+              "section": "tool.poetry.dependencies"
+            }
+          ],
+          "runtime": {
+            "spec": ">=3.7.0",
+            "manifest": "pyproject.toml",
+            "field": "tool.poetry.dependencies.python"
+          },
+          "lockfile": null
+        }
+      ]
+    },
+    "starting_versions": [
+      {
+        "query": {
+          "ecosystem": "python",
+          "kind": "package",
+          "name": "markdown-it-py"
+        },
+        "specs": [
+          "^2.2.0"
+        ],
+        "version": "2.2.0"
+      }
+    ],
+    "rungs": [
+      {
+        "id": "markdown-it-py@3",
+        "query": {
+          "ecosystem": "python",
+          "kind": "package",
+          "name": "markdown-it-py"
+        },
+        "from": "2.2.0",
+        "to": "3.0.0",
+        "release_notes_url": null
+      }
+    ]
+  },
+  "rungs": [
+    {
+      "id": "markdown-it-py@3",
+      "state": "failed:unverified",
+      "branch": "upgrade-anything/markdown-it-py@3",
+      "worktree": "/work/upgrade-anything/.field/m27-rich/.upgrade/worktrees/markdown-it-py@3"
+    }
+  ]
+}

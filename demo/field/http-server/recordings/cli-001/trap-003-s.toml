@@ -1,0 +1,4 @@
+bin.name = "cli"
+args = ["-S", "-C", "👍🏽 thumbs"]
+status.code = 0
+fs.sandbox = true

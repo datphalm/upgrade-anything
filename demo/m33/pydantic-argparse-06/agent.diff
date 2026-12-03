@@ -1,0 +1,13 @@
+diff --git a/pyproject.toml b/pyproject.toml
+index 33ea575..91ad74a 100644
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -20,7 +20,7 @@ include = [
+ 
+ [tool.poetry.dependencies]
+ python = "^3.7"
+-pydantic = "^1.9.0"
++pydantic = "==2.12.5"
+ importlib_metadata = { version = ">=4", python = "<3.8" }
+ typing_extensions = { version = ">=4", python = "<3.8" }
+ 

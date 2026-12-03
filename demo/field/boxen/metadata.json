@@ -1,0 +1,83 @@
+{
+  "agent_rounds": 0,
+  "changed_files": [
+    "package.json"
+  ],
+  "environment_changes": {
+    "cli-truncate/node_modules/emoji-regex": {
+      "after": {
+        "name": "emoji-regex",
+        "version": "9.2.2"
+      },
+      "before": null
+    },
+    "cli-truncate/node_modules/string-width": {
+      "after": {
+        "name": "string-width",
+        "version": "5.1.2"
+      },
+      "before": null
+    },
+    "emoji-regex": {
+      "after": {
+        "name": "emoji-regex",
+        "version": "10.6.0"
+      },
+      "before": {
+        "name": "emoji-regex",
+        "version": "9.2.2"
+      }
+    },
+    "string-width": {
+      "after": {
+        "name": "string-width",
+        "version": "6.1.0"
+      },
+      "before": {
+        "name": "string-width",
+        "version": "5.1.2"
+      }
+    },
+    "widest-line/node_modules/emoji-regex": {
+      "after": {
+        "name": "emoji-regex",
+        "version": "9.2.2"
+      },
+      "before": null
+    },
+    "widest-line/node_modules/string-width": {
+      "after": {
+        "name": "string-width",
+        "version": "5.1.2"
+      },
+      "before": null
+    },
+    "wrap-ansi/node_modules/emoji-regex": {
+      "after": {
+        "name": "emoji-regex",
+        "version": "9.2.2"
+      },
+      "before": null
+    },
+    "wrap-ansi/node_modules/string-width": {
+      "after": {
+        "name": "string-width",
+        "version": "5.1.2"
+      },
+      "before": null
+    }
+  },
+  "installed_package_entries": {
+    "baseline": 765,
+    "upgraded": 771
+  },
+  "npm": "10.9.9",
+  "original_commit": "bbebe45d9aa8f2fd63448150b1ce804ce926e5a6",
+  "original_tests_and_snapshots_unchanged": true,
+  "original_tracked_status": "",
+  "release": "v7.1.1",
+  "repository": "https://github.com/sindresorhus/boxen",
+  "runtime": "v22.23.5",
+  "schema": "upgrade-anything/field-metadata@1",
+  "upgrade_head": "bc209c5e4a4dd89387f21ea9c48ec653912f0d74"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "upgrade-anything/scan@1",
+  "rung": "markdown-it-py@3",
+  "package": "markdown-it-py",
+  "target_version": "3.0.0",
+  "detected_version": "3.0.0",
+  "coverage": {
+    "uses": 2,
+    "resolved": 2,
+    "unresolved": 0,
+    "parse_errors": 0
+  },
+  "uses": [
+    {
+      "file": "rich/markdown.py",
+      "line": 5,
+      "module": "markdown_it",
+      "symbol": "MarkdownIt",
+      "status": "available"
+    },
+    {
+      "file": "rich/markdown.py",
+      "line": 6,
+      "module": "markdown_it.token",
+      "symbol": "Token",
+      "status": "available"
+    }
+  ],
+  "at_risk": [],
+  "parse_errors": []
+}

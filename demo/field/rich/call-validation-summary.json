@@ -1,0 +1,73 @@
+{
+  "original_version_failures": [
+    {
+      "detail": "return value changed",
+      "function": "rich.pretty:pretty_repr",
+      "index": 128,
+      "passed": false
+    },
+    {
+      "detail": "return value changed",
+      "function": "rich.pretty:pretty_repr",
+      "index": 130,
+      "passed": false
+    },
+    {
+      "detail": "return value changed",
+      "function": "rich.pretty:pretty_repr",
+      "index": 136,
+      "passed": false
+    },
+    {
+      "detail": "return value changed",
+      "function": "rich.pretty:pretty_repr",
+      "index": 138,
+      "passed": false
+    },
+    {
+      "detail": "return value changed",
+      "function": "rich.pretty:pretty_repr",
+      "index": 272,
+      "passed": false
+    },
+    {
+      "detail": "return value changed",
+      "function": "rich.pretty:pretty_repr",
+      "index": 277,
+      "passed": false
+    },
+    {
+      "detail": "return value changed",
+      "function": "rich.pretty:pretty_repr",
+      "index": 3415,
+      "passed": false
+    },
+    {
+      "detail": "return value changed",
+      "function": "rich.pretty:pretty_repr",
+      "index": 3446,
+      "passed": false
+    },
+    {
+      "detail": "return value changed",
+      "function": "rich.pretty:pretty_repr",
+      "index": 3450,
+      "passed": false
+    },
+    {
+      "detail": "return value changed",
+      "function": "rich.pretty:pretty_repr",
+      "index": 3454,
+      "passed": false
+    },
+    {
+      "detail": "return value changed",
+      "function": "rich.pretty:pretty_repr",
+      "index": 3459,
+      "passed": false
+    }
+  ],
+  "recorded": 6000,
+  "reproducible": 5989,
+  "schema": "upgrade-anything/field-call-validation@1"
+}

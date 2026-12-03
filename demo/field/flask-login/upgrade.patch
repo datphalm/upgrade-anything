@@ -1,0 +1,263 @@
+diff --git a/setup.py b/setup.py
+index e069432..d0b300e 100644
+--- a/setup.py
++++ b/setup.py
+@@ -4,7 +4,7 @@ from setuptools import setup
+ setup(
+     name="Flask-Login",
+     install_requires=[
+-        "Flask>=1.0.4",
++        "Flask==3.0.3",
+         "Werkzeug>=1.0.1",
+     ],
+ )
+diff --git a/src/flask_login/utils.py b/src/flask_login/utils.py
+index c3c4684..c64c837 100644
+--- a/src/flask_login/utils.py
++++ b/src/flask_login/utils.py
+@@ -1,6 +1,8 @@
+ import hmac
+ from functools import wraps
+ from hashlib import sha512
++from urllib.parse import parse_qsl
++from urllib.parse import urlencode
+ from urllib.parse import urlparse
+ from urllib.parse import urlunparse
+ 
+@@ -10,9 +12,8 @@ from flask import has_request_context
+ from flask import request
+ from flask import session
+ from flask import url_for
++from werkzeug.datastructures import MultiDict
+ from werkzeug.local import LocalProxy
+-from werkzeug.urls import url_decode
+-from werkzeug.urls import url_encode
+ 
+ from .config import COOKIE_NAME
+ from .config import EXEMPT_METHODS
+@@ -123,11 +124,12 @@ def login_url(login_view, next_url=None, next_field="next"):
+         return base
+ 
+     parsed_result = urlparse(base)
+-    md = url_decode(parsed_result.query)
++    md = MultiDict(parse_qsl(parsed_result.query, keep_blank_values=True))
+     md[next_field] = make_next_param(base, next_url)
+     netloc = current_app.config.get("FORCE_HOST_FOR_REDIRECTS") or parsed_result.netloc
++    # Match the quoting and sorting of the former Werkzeug URL helpers.
+     parsed_result = parsed_result._replace(
+-        netloc=netloc, query=url_encode(md, sort=True)
++        netloc=netloc, query=urlencode(sorted(md.items(multi=True)), safe="!$'()*,;")
+     )
+     return urlunparse(parsed_result)
+ 
+diff --git a/tests/test_login.py b/tests/test_login.py
+index 5fe0d95..1acfae8 100644
+--- a/tests/test_login.py
++++ b/tests/test_login.py
+@@ -4,6 +4,7 @@ from collections.abc import Hashable
+ from contextlib import contextmanager
+ from datetime import datetime
+ from datetime import timedelta
++from datetime import timezone
+ from unittest.mock import ANY
+ from unittest.mock import Mock
+ from unittest.mock import patch
+@@ -674,20 +675,18 @@ class LoginTestCase(unittest.TestCase):
+         with self.app.test_client() as c:
+             c.get("/login-notch-remember")
+ 
+-            # TODO: Is there a better way to test this?
+-            self.assertIn(
+-                domain,
+-                c.cookie_jar._cookies,
++            cookie = c.get_cookie(name, domain=domain.lstrip("."), path=path)
++            self.assertIsNotNone(cookie)
++            self.assertEqual(
++                domain.lstrip("."),
++                cookie.domain,
+                 "Custom domain not found as cookie domain",
+             )
+-            domain_cookie = c.cookie_jar._cookies[domain]
+-            self.assertIn(path, domain_cookie, "Custom path not found as cookie path")
+-            path_cookie = domain_cookie[path]
+-            self.assertIn(name, path_cookie, "Custom name not found as cookie name")
+-            cookie = path_cookie[name]
+-
+-            expiration_date = datetime.utcfromtimestamp(cookie.expires)
+-            expected_date = datetime.utcnow() + duration
++            self.assertEqual(path, cookie.path, "Custom path not found as cookie path")
++            self.assertEqual(name, cookie.key, "Custom name not found as cookie name")
++
++            expiration_date = cookie.expires
++            expected_date = datetime.now(timezone.utc) + duration
+             difference = expected_date - expiration_date
+ 
+             fail_msg = (
+@@ -707,20 +706,18 @@ class LoginTestCase(unittest.TestCase):
+         with self.app.test_client() as c:
+             c.get("/login-notch-remember-custom")
+ 
+-            # TODO: Is there a better way to test this?
+-            self.assertIn(
+-                domain,
+-                c.cookie_jar._cookies,
++            cookie = c.get_cookie(name, domain=domain.lstrip("."), path=path)
++            self.assertIsNotNone(cookie)
++            self.assertEqual(
++                domain.lstrip("."),
++                cookie.domain,
+                 "Custom domain not found as cookie domain",
+             )
+-            domain_cookie = c.cookie_jar._cookies[domain]
+-            self.assertIn(path, domain_cookie, "Custom path not found as cookie path")
+-            path_cookie = domain_cookie[path]
+-            self.assertIn(name, path_cookie, "Custom name not found as cookie name")
+-            cookie = path_cookie[name]
+-
+-            expiration_date = datetime.utcfromtimestamp(cookie.expires)
+-            expected_date = datetime.utcnow() + duration
++            self.assertEqual(path, cookie.path, "Custom path not found as cookie path")
++            self.assertEqual(name, cookie.key, "Custom name not found as cookie name")
++
++            expiration_date = cookie.expires
++            expected_date = datetime.now(timezone.utc) + duration
+             difference = expected_date - expiration_date
+ 
+             fail_msg = (
+@@ -740,10 +737,11 @@ class LoginTestCase(unittest.TestCase):
+             result = c.get("/login-notch-remember")
+             self.assertEqual(result.status_code, 200)
+ 
+-            cookie = c.cookie_jar._cookies[domain]["/"][name]
++            cookie = c.get_cookie(name, domain=domain.lstrip("."))
++            self.assertIsNotNone(cookie)
+ 
+-            expiration_date = datetime.utcfromtimestamp(cookie.expires)
+-            expected_date = datetime.utcnow() + duration
++            expiration_date = cookie.expires
++            expected_date = datetime.now(timezone.utc) + duration
+             difference = expected_date - expiration_date
+ 
+             fail_msg = (
+@@ -796,23 +794,24 @@ class LoginTestCase(unittest.TestCase):
+     def test_remember_me_refresh_every_request(self):
+         domain = self.app.config["REMEMBER_COOKIE_DOMAIN"] = ".localhost.local"
+         path = self.app.config["REMEMBER_COOKIE_PATH"] = "/"
++        self.app.config["SERVER_NAME"] = domain.lstrip(".")
+ 
+         # No refresh
+         self.app.config["REMEMBER_COOKIE_REFRESH_EACH_REQUEST"] = False
+         with self.app.test_client() as c:
+             c.get("/login-notch-remember")
+-            self.assertIn("remember", c.cookie_jar._cookies[domain][path])
+-            expiration_date_1 = datetime.utcfromtimestamp(
+-                c.cookie_jar._cookies[domain][path]["remember"].expires
+-            )
++            cookie = c.get_cookie("remember", domain=domain.lstrip("."), path=path)
++            self.assertIsNotNone(cookie)
++            expiration_date_1 = cookie.expires
++            self.assertIsNotNone(expiration_date_1)
+ 
+             self._delete_session(c)
+ 
+             c.get("/username")
+-            self.assertIn("remember", c.cookie_jar._cookies[domain][path])
+-            expiration_date_2 = datetime.utcfromtimestamp(
+-                c.cookie_jar._cookies[domain][path]["remember"].expires
+-            )
++            cookie = c.get_cookie("remember", domain=domain.lstrip("."), path=path)
++            self.assertIsNotNone(cookie)
++            expiration_date_2 = cookie.expires
++            self.assertIsNotNone(expiration_date_2)
+             self.assertEqual(expiration_date_1, expiration_date_2)
+ 
+         # With refresh (mock datetime's `utcnow`)
+@@ -823,20 +822,18 @@ class LoginTestCase(unittest.TestCase):
+ 
+             with self.app.test_client() as c:
+                 c.get("/login-notch-remember")
+-                self.assertIn("remember", c.cookie_jar._cookies[domain][path])
+-                expiration_date_1 = datetime.utcfromtimestamp(
+-                    c.cookie_jar._cookies[domain][path]["remember"].expires
+-                )
++                cookie = c.get_cookie("remember", domain=domain.lstrip("."), path=path)
++                self.assertIsNotNone(cookie)
++                expiration_date_1 = cookie.expires
+                 self.assertIsNotNone(expiration_date_1)
+ 
+                 self._delete_session(c)
+ 
+                 mock_dt.utcnow = Mock(return_value=now + timedelta(seconds=1))
+                 c.get("/username")
+-                self.assertIn("remember", c.cookie_jar._cookies[domain][path])
+-                expiration_date_2 = datetime.utcfromtimestamp(
+-                    c.cookie_jar._cookies[domain][path]["remember"].expires
+-                )
++                cookie = c.get_cookie("remember", domain=domain.lstrip("."), path=path)
++                self.assertIsNotNone(cookie)
++                expiration_date_2 = cookie.expires
+                 self.assertIsNotNone(expiration_date_2)
+                 self.assertNotEqual(expiration_date_1, expiration_date_2)
+ 
+@@ -1012,11 +1009,17 @@ class LoginTestCase(unittest.TestCase):
+ 
+     def test_invalid_remember_cookie(self):
+         domain = self.app.config["REMEMBER_COOKIE_DOMAIN"] = ".localhost.local"
++        self.app.config["SERVER_NAME"] = domain.lstrip(".")
+         with self.app.test_client() as c:
+             c.get("/login-notch-remember")
+             with c.session_transaction() as sess:
+                 sess["_user_id"] = None
+-            c.set_cookie(domain, self.remember_cookie_name, "foo")
++            c.set_cookie(
++                self.remember_cookie_name,
++                "foo",
++                domain=domain.lstrip("."),
++                origin_only=False,
++            )
+             result = c.get("/username")
+             self.assertEqual("Anonymous", result.data.decode("utf-8"))
+ 
+@@ -1440,6 +1443,42 @@ class TestLoginUrlGeneration(unittest.TestCase):
+     def test_login_url_no_next_url(self):
+         self.assertEqual(login_url("/foo"), "/foo")
+ 
++    def test_login_url_preserves_query_values(self):
++        with self.app.test_request_context():
++            self.assertEqual(
++                "/login?blank=&flag=&next=%2Fprotected&tag=a&tag=z#form",
++                login_url("/login?tag=z&blank=&tag=a&flag#form", "/protected"),
++            )
++
++    def test_login_url_replaces_existing_next_values(self):
++        with self.app.test_request_context():
++            self.assertEqual(
++                "/login?next=%2Fprotected&tag=a&tag=z",
++                login_url(
++                    "/login?next=%2Fold&tag=z&next=%2Folder&tag=a", "/protected"
++                ),
++            )
++            self.assertEqual(
++                "/login?next=%2Fold&return=%2Fprotected&tag=a&tag=z",
++                login_url(
++                    "/login?return=%2Fold&tag=z&return=%2Folder&tag=a&next=%2Fold",
++                    "/protected",
++                    "return",
++                ),
++            )
++
++    def test_login_url_preserves_query_encoding(self):
++        with self.app.test_request_context():
++            self.assertEqual(
++                "/login?name=M%C3%BCller&next=%2Fprotected%3Fq%3Dhello+world"
++                "%26literal%3D%2B&punctuation=!$'()*,;%2B%2F%3A%40%3F%26%3D",
++                login_url(
++                    "/login?punctuation=%21%24%27%28%29%2A%2C%3B%2B%2F%3A%40"
++                    "%3F%26%3D&name=M%C3%BCller",
++                    "/protected?q=hello world&literal=+",
++                ),
++            )
++
+ 
+ class CookieEncodingTestCase(unittest.TestCase):
+     def test_cookie_encoding(self):

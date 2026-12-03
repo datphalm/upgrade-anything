@@ -1,0 +1,182 @@
+diff --git a/README.md b/README.md
+index b85ef8f..98f1cf6 100644
+--- a/README.md
++++ b/README.md
+@@ -18,6 +18,8 @@ This is a [Node.js](https://nodejs.org/en/) module available through the
+ $ npm install type-is
+ ```
+ 
++Node.js 18 or later is required.
++
+ ## API
+ 
+ ```js
+@@ -50,6 +52,11 @@ Each type in the `types` array can be one of the following:
+   `*/vnd+json` or `application/*+json`. The full mime type will be returned
+   if matched.
+ 
++Extension filters retain their established MIME mappings when the MIME database
++changes. For example, `js` and `mjs` match `application/javascript`, and `wav`
++matches `audio/wave`. Use an explicit MIME type to match another alias, such as
++`text/javascript` or `audio/wav`.
++
+ Some examples to illustrate the inputs and returned value:
+ 
+ <!-- eslint-disable no-undef -->
+diff --git a/index.js b/index.js
+index 890ad76..fe5cfcd 100644
+--- a/index.js
++++ b/index.js
+@@ -12,9 +12,31 @@
+  * @private
+  */
+ 
++var extname = require('path').extname
+ var typer = require('media-typer')
+ var mime = require('mime-types')
+ 
++/**
++ * Preserve extension filters changed or removed since mime-types 2.1.35.
++ * Other extensions continue to use the current MIME database.
++ * @private
++ */
++
++var legacyTypes = {
++  aac: 'audio/x-aac',
++  es: 'application/ecmascript',
++  fdf: 'application/vnd.fdf',
++  hsj2: 'image/hsj2',
++  jpgm: 'video/jpm',
++  js: 'application/javascript',
++  mjs: 'application/javascript',
++  mts: 'model/vnd.mts',
++  prc: 'application/x-mobipocket-ebook',
++  sql: 'application/x-sql',
++  wav: 'audio/wave',
++  xfdf: 'application/vnd.adobe.xfdf'
++}
++
+ /**
+  * Module exports.
+  * @public
+@@ -176,9 +198,16 @@ function normalize (type) {
+     return '*/*' + type
+   }
+ 
+-  return type.indexOf('/') === -1
+-    ? mime.lookup(type)
+-    : type
++  if (type.indexOf('/') !== -1) {
++    return type
++  }
++
++  var mimeType = mime.lookup(type)
++  var extension = extname('x.' + type).slice(1).toLowerCase()
++
++  return Object.prototype.hasOwnProperty.call(legacyTypes, extension)
++    ? legacyTypes[extension]
++    : mimeType
+ }
+ 
+ /**
+diff --git a/package.json b/package.json
+index 97ba5f1..c5cbae3 100644
+--- a/package.json
++++ b/package.json
+@@ -10,7 +10,7 @@
+   "repository": "jshttp/type-is",
+   "dependencies": {
+     "media-typer": "0.3.0",
+-    "mime-types": "~2.1.24"
++    "mime-types": "3.0.2"
+   },
+   "devDependencies": {
+     "eslint": "5.16.0",
+@@ -24,7 +24,7 @@
+     "nyc": "14.0.0"
+   },
+   "engines": {
+-    "node": ">= 0.6"
++    "node": ">=18"
+   },
+   "files": [
+     "LICENSE",
+diff --git a/test/mime-types.js b/test/mime-types.js
+new file mode 100644
+index 0000000..4348df6
+--- /dev/null
++++ b/test/mime-types.js
+@@ -0,0 +1,73 @@
++'use strict'
++
++var assert = require('assert')
++var mime = require('mime-types')
++var typeis = require('..')
++
++describe('MIME extension compatibility', function () {
++  it('should preserve JavaScript filters with dots and casing', function () {
++    var filters = ['js', '.JS', 'mjs', '.MJS', 'bundle.min.JS']
++
++    filters.forEach(function (filter) {
++      assert.strictEqual(typeis.normalize(filter), 'application/javascript')
++      assert.strictEqual(typeis.is('application/javascript; charset=utf-8', [filter]), filter)
++    })
++  })
++
++  it('should preserve the first matching extension filter', function () {
++    assert.strictEqual(typeis.is('application/javascript', ['html', 'js', 'application/javascript']), 'js')
++    assert.strictEqual(typeis.is('application/javascript', 'html', '.MJS', 'js'), '.MJS')
++  })
++
++  it('should keep explicit JavaScript media types distinct from extension filters', function () {
++    assert.strictEqual(typeis.is('text/javascript', ['js', 'mjs']), false)
++    assert.strictEqual(typeis.is('text/javascript', ['js', 'text/javascript']), 'text/javascript')
++    assert.strictEqual(typeis.normalize('text/javascript'), 'text/javascript')
++    assert.strictEqual(mime.lookup('js'), 'text/javascript')
++  })
++
++  it('should preserve WAV extension matching for requests', function () {
++    var req = {
++      headers: {
++        'content-type': 'audio/wave; charset=binary',
++        'content-length': '0'
++      }
++    }
++
++    assert.strictEqual(typeis(req, ['mp3', '.WAV']), '.WAV')
++    assert.strictEqual(typeis(req, 'mp3', 'wav'), 'wav')
++
++    req.headers['content-type'] = 'audio/wav'
++    assert.strictEqual(typeis(req, ['wav']), false)
++    assert.strictEqual(typeis(req, ['audio/wav']), 'audio/wav')
++    assert.strictEqual(mime.lookup('wav'), 'audio/wav')
++  })
++
++  it('should preserve filters removed from the MIME database', function () {
++    assert.strictEqual(typeis.normalize('.ES'), 'application/ecmascript')
++    assert.strictEqual(typeis.is('application/ecmascript', ['js', 'es']), 'es')
++    assert.strictEqual(typeis.is('image/hsj2', ['.HSJ2']), '.HSJ2')
++  })
++
++  it('should preserve filters whose registered media type changed', function () {
++    assert.strictEqual(typeis.is('application/x-sql', ['json', '.SQL']), '.SQL')
++    assert.strictEqual(typeis.is('application/sql', ['sql']), false)
++    assert.strictEqual(typeis.is('application/sql', ['application/sql']), 'application/sql')
++  })
++
++  it('should use the upgraded database for other extensions', function () {
++    assert.strictEqual(typeis.normalize('xml'), 'application/xml')
++    assert.strictEqual(typeis.normalize('xsd'), 'application/xml')
++    assert.strictEqual(typeis.is('application/x-ipynb+json', ['.IPYNB']), '.IPYNB')
++    assert.strictEqual(typeis.is('application/x-blender', ['blend']), 'blend')
++  })
++
++  it('should reject unknown extensions and object property names', function () {
++    var filters = ['', '.', 'file.', 'not-a-real-extension', 'constructor', 'toString', '__proto__']
++
++    filters.forEach(function (filter) {
++      assert.strictEqual(typeis.normalize(filter), false)
++      assert.strictEqual(typeis.is('application/javascript', [filter]), false)
++    })
++  })
++})

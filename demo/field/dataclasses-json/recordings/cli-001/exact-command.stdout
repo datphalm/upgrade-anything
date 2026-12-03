@@ -1,0 +1,2 @@
+Entry(name='café', counts=[1, 2, 3])
+{"counts": [1, 2, 3], "name": "caf\u00e9"}

@@ -1,0 +1,549 @@
+{
+  "schema": "upgrade-anything/baseline@1",
+  "test": {
+    "command": "npm test",
+    "exit_code": 0,
+    "outcomes": [],
+    "output_tail": [
+      "  ✔ margin-option › margin option works",
+      "  ✔ margin-option › margin option with custom margins",
+      "  ✔ margin-option › margin option with padding",
+      "  ✔ margin-option › margin proportionally decreases when content <= columns",
+      "  ✔ margin-option › margin option with border style (none)",
+      "  ✔ title-option › title option works",
+      "  ✔ title-option › title align left",
+      "  ✔ title-option › title align center",
+      "  ✔ title-option › title align right",
+      "  ✔ title-option › long title expands box",
+      "  ✔ title-option › title + width option",
+      "  ✔ title-option › title option with border style (none)",
+      "  ✔ text-align-option › text alignement option (left)",
+      "  ✔ text-align-option › text alignement option (center)",
+      "  ✔ text-align-option › text alignement option (right)",
+      "  ✔ text-align-option › text alignement option (left) + padding",
+      "  ✔ text-align-option › text alignement option (center) + padding",
+      "  ✔ text-align-option › text alignement option (right) + padding",
+      "  ✔ text-align-option › text alignement option (left) + long title",
+      "  ✔ text-align-option › text alignement option (center) + long title",
+      "  ✔ text-align-option › text alignement option (right) + long title",
+      "  ✔ text-align-option › text alignement option (left) + long title + padding",
+      "  ✔ text-align-option › text alignement option (center) + long title + padding",
+      "  ✔ text-align-option › text alignement option (right) + long title + padding",
+      "  ✔ text-align-option › text alignement option (left) + long title + padding + margin",
+      "  ✔ text-align-option › text alignement option (center) + long title + padding + margin",
+      "  ✔ text-align-option › text alignement option (right) + long title + padding + margin",
+      "  ✔ text-align-option › text alignement option (center) after wrapping",
+      "  ✔ text-align-option › text alignement option (right) after wrapping",
+      "  ✔ text-align-option › text alignement option (center) after wrapping + padding",
+      "  ✔ text-align-option › text alignement option (right) after wrapping + padding + margin",
+      "  ─",
+      "  84 tests passed",
+      "----------|---------|----------|---------|---------|-------------------",
+      "File      | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s ",
+      "----------|---------|----------|---------|---------|-------------------",
+      "All files |       0 |        0 |       0 |       0 |                   ",
+      "----------|---------|----------|---------|---------|-------------------",
+      "(node:904652) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.",
+      "(Use `node --trace-deprecation ...` to show where the warning was created)"
+    ]
+  },
+  "test_inventory": {
+    "files": [
+      {
+        "path": "tests/background-option.js",
+        "sha256": "4c735d09585400c56378f6ac419f634c16543fad80c98bf03b49b3355c2ea0d9",
+        "test_functions": 3,
+        "assertions": 3,
+        "language": "javascript",
+        "tests": [
+          "backgroundColor option",
+          "backgroundColor hex",
+          "throws on unexpected backgroundColor"
+        ]
+      },
+      {
+        "path": "tests/border-option.js",
+        "sha256": "2d309e7225130385ccd0371bbb991ff2351acbb78888d0ac453dbb8b01f79b0b",
+        "test_functions": 17,
+        "assertions": 18,
+        "language": "javascript",
+        "tests": [
+          "border color (red)",
+          "border color (blue)",
+          "border color (green)",
+          "border color (yellow + dim)",
+          "border color (hex)",
+          "throws on unexpected borderColor",
+          "border style (single)",
+          "border style (singleDouble)",
+          "border style (doubleSingle)",
+          "border style (double)",
+          "border style (classic)",
+          "border style (bold)",
+          "border style (round)",
+          "border style (none)",
+          "border style (custom ascii style)",
+          "throws on unexpected borderStyle as string",
+          "throws on unexpected borderStyle as object"
+        ]
+      },
+      {
+        "path": "tests/float-option.js",
+        "sha256": "ad815bfab238916dcab31985c53c06a184df7d8ee4c08d694f30e5e866e01a40",
+        "test_functions": 7,
+        "assertions": 9,
+        "language": "javascript",
+        "tests": [
+          "float option (left)",
+          "float option (center)",
+          "float option (right)",
+          "float option (center) with margin",
+          "float option (right) with margin",
+          "float option (center) when content > columns",
+          "float option (right) when content > columns"
+        ]
+      },
+      {
+        "path": "tests/fullscreen-option.js",
+        "sha256": "0a2ce462a6e45f06a21dac91c67e8e358501296f618e2001e7a68926e870677b",
+        "test_functions": 4,
+        "assertions": 4,
+        "language": "javascript",
+        "tests": [
+          "fullscreen option",
+          "fullscreen option + width",
+          "fullscreen option + height",
+          "fullscreen option with callback"
+        ]
+      },
+      {
+        "path": "tests/height-option.js",
+        "sha256": "18a2b238d111098d32429e0b07655610e151da9910b4ddbbdc765bc6a0d76e2b",
+        "test_functions": 5,
+        "assertions": 6,
+        "language": "javascript",
+        "tests": [
+          "height option works",
+          "height option with padding + margin",
+          "height option with width",
+          "height option with width + padding + margin",
+          "height option with border style (none)"
+        ]
+      },
+      {
+        "path": "tests/main.js",
+        "sha256": "901ade173d2c6f974a8beacf55b27733778f8ce56af454dca21df515ee645a5e",
+        "test_functions": 10,
+        "assertions": 12,
+        "language": "javascript",
+        "tests": [
+          "creates a box",
+          "box not overflowing terminal",
+          "box not overflowing terminal with padding",
+          "box not overflowing terminal with words",
+          "box not overflowing terminal with words + padding",
+          "box not overflowing terminal with words + padding + margin",
+          "handles long text",
+          "handles formatted text",
+          "handles random text",
+          "handles colored texts"
+        ]
+      },
+      {
+        "path": "tests/margin-option.js",
+        "sha256": "c032335919cfa18997558d88aa4c10d687971ea5363117ed970f994618ee685f",
+        "test_functions": 5,
+        "assertions": 7,
+        "language": "javascript",
+        "tests": [
+          "margin option works",
+          "margin option with custom margins",
+          "margin option with padding",
+          "margin proportionally decreases when content <= columns",
+          "margin option with border style (none)"
+        ]
+      },
+      {
+        "path": "tests/padding-option.js",
+        "sha256": "330d4fd19d2131c7364fc33b5f8eab01eb8cb1269f42b4223d842e198bc4290d",
+        "test_functions": 3,
+        "assertions": 3,
+        "language": "javascript",
+        "tests": [
+          "padding option works",
+          "padding option advanced",
+          "padding option with border style (none)"
+        ]
+      },
+      {
+        "path": "tests/snapshots/tests/background-option.js.md",
+        "sha256": "4334fa6dd42cd043d20c04620b4068fc6acc8476201166e28df8baa5164abbc0",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "snapshot",
+        "tests": []
+      },
+      {
+        "path": "tests/snapshots/tests/background-option.js.snap",
+        "sha256": "6cea1e07aadb4ec2448f6f136d4f04f1dd71ff404aed2346ca692a79b2a9bbe8",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "snapshot",
+        "tests": []
+      },
+      {
+        "path": "tests/snapshots/tests/border-option.js.md",
+        "sha256": "31583b01e48752f8afb65fdba5b748e58ae2e81ef1431e7d43eaa61926197c05",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "snapshot",
+        "tests": []
+      },
+      {
+        "path": "tests/snapshots/tests/border-option.js.snap",
+        "sha256": "65f467c21ea410ffa08bf583a744480b5718c5848def75adf2f40cd6d5404b02",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "snapshot",
+        "tests": []
+      },
+      {
+        "path": "tests/snapshots/tests/float-option.js.md",
+        "sha256": "420ec1dd31eff84cc5925c2931b968e77724c6cfad6849eb83498f592ed29fc9",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "snapshot",
+        "tests": []
+      },
+      {
+        "path": "tests/snapshots/tests/float-option.js.snap",
+        "sha256": "24c5ec46224fc0e391cae4e6f1597b8d4f65f735fba4f11e72b2157b8f306390",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "snapshot",
+        "tests": []
+      },
+      {
+        "path": "tests/snapshots/tests/fullscreen-option.js.md",
+        "sha256": "f1132fc31e92730b735d9c39b62c3aaf268bd6b837060361adfdaaff018ea4bd",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "snapshot",
+        "tests": []
+      },
+      {
+        "path": "tests/snapshots/tests/fullscreen-option.js.snap",
+        "sha256": "aeca8f6266dca9c551055325fae774af196d309c52ef5a137cbf6f38801b63b4",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "snapshot",
+        "tests": []
+      },
+      {
+        "path": "tests/snapshots/tests/height-option.js.md",
+        "sha256": "c74844d5b2499aa2e42c7c95417a36087d459005b03678ad403b08ea6aa9c71a",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "snapshot",
+        "tests": []
+      },
+      {
+        "path": "tests/snapshots/tests/height-option.js.snap",
+        "sha256": "cc63caddb4f575a95af7862f779caa0c39c5beb51cefae86541ab5fabcb41252",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "snapshot",
+        "tests": []
+      },
+      {
+        "path": "tests/snapshots/tests/main.js.md",
+        "sha256": "df6a535ffba3e403f61ea9d350e9a596db5950e39da486a32294159d7024cca7",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "snapshot",
+        "tests": []
+      },
+      {
+        "path": "tests/snapshots/tests/main.js.snap",
+        "sha256": "b4fb7ba99dd45b54b406fea4f2bc9f42654b9ab13340620ee22d5c36d8cc3385",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "snapshot",
+        "tests": []
+      },
+      {
+        "path": "tests/snapshots/tests/margin-option.js.md",
+        "sha256": "96a716b457e0e47a3d28814df4f8bc12c7b3c8e3985a63cb50701f93c3df4cd8",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "snapshot",
+        "tests": []
+      },
+      {
+        "path": "tests/snapshots/tests/margin-option.js.snap",
+        "sha256": "cafa79cfaf30cc01b033a48082ad6d6f6c61953018c9d3771f0d1312c3680d1a",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "snapshot",
+        "tests": []
+      },
+      {
+        "path": "tests/snapshots/tests/padding-option.js.md",
+        "sha256": "3e33c16bfda3fa8d213e556746512d9564eef672ee72fe4af447329fc68e09ea",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "snapshot",
+        "tests": []
+      },
+      {
+        "path": "tests/snapshots/tests/padding-option.js.snap",
+        "sha256": "636a04c2d434eef9d450105bd588365e082c197ec6f2e56bb201af33ac9b9130",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "snapshot",
+        "tests": []
+      },
+      {
+        "path": "tests/snapshots/tests/text-align-option.js.md",
+        "sha256": "674acd465d37879cf3f32309c0d68d506db97d363c96b53b83e247c744778ad0",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "snapshot",
+        "tests": []
+      },
+      {
+        "path": "tests/snapshots/tests/text-align-option.js.snap",
+        "sha256": "729b2be5aa5cea13ab5dad0a2a1df71ac912d4e3746c2317a433a77092056e93",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "snapshot",
+        "tests": []
+      },
+      {
+        "path": "tests/snapshots/tests/title-option.js.md",
+        "sha256": "5aad68353a50cbca026570c4dd7edab9829d8ea1650a958b8c74c15fdd53d652",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "snapshot",
+        "tests": []
+      },
+      {
+        "path": "tests/snapshots/tests/title-option.js.snap",
+        "sha256": "3ac5d45a20a3bc1c99a88762a1615273cab262c108db568f7f2a1a8ae64680fe",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "snapshot",
+        "tests": []
+      },
+      {
+        "path": "tests/snapshots/tests/width-option.js.md",
+        "sha256": "d13210d9df84b312fc09065c150d633949ae88eafad844da40f943510e211d40",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "snapshot",
+        "tests": []
+      },
+      {
+        "path": "tests/snapshots/tests/width-option.js.snap",
+        "sha256": "ac15d1f6eb09bde0ee60d1f67398655871c77c15e47fcf726cb41a8daf763eaa",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "snapshot",
+        "tests": []
+      },
+      {
+        "path": "tests/text-align-option.js",
+        "sha256": "1ad381ebca64c91830635e07e7b989a66c2c1d3c4c4450f6e0d1f9826dc47b21",
+        "test_functions": 19,
+        "assertions": 19,
+        "language": "javascript",
+        "tests": [
+          "text alignement option (left)",
+          "text alignement option (center)",
+          "text alignement option (right)",
+          "text alignement option (left) + padding",
+          "text alignement option (center) + padding",
+          "text alignement option (right) + padding",
+          "text alignement option (left) + long title",
+          "text alignement option (center) + long title",
+          "text alignement option (right) + long title",
+          "text alignement option (left) + long title + padding",
+          "text alignement option (center) + long title + padding",
+          "text alignement option (right) + long title + padding",
+          "text alignement option (left) + long title + padding + margin",
+          "text alignement option (center) + long title + padding + margin",
+          "text alignement option (right) + long title + padding + margin",
+          "text alignement option (center) after wrapping",
+          "text alignement option (right) after wrapping",
+          "text alignement option (center) after wrapping + padding",
+          "text alignement option (right) after wrapping + padding + margin"
+        ]
+      },
+      {
+        "path": "tests/title-option.js",
+        "sha256": "5f01ff5c3f815b26e871b6782a23f8099f672c678e88a6edeb39e7b3a9fbe695",
+        "test_functions": 7,
+        "assertions": 9,
+        "language": "javascript",
+        "tests": [
+          "title option works",
+          "title align left",
+          "title align center",
+          "title align right",
+          "long title expands box",
+          "title + width option",
+          "title option with border style (none)"
+        ]
+      },
+      {
+        "path": "tests/width-option.js",
+        "sha256": "dbb5d0ccce30436abaf48a2db24bb86fa4431ca1a080ff30408fffc1c6510e45",
+        "test_functions": 4,
+        "assertions": 5,
+        "language": "javascript",
+        "tests": [
+          "width option works",
+          "width option with padding + margin",
+          "width option with big padding",
+          "width option with border style (none)"
+        ]
+      }
+    ]
+  },
+  "reference": {
+    "schema": "upgrade-anything/reference@1",
+    "files": {
+      ".editorconfig": "a6c981d9e5f90048850a8a59e79372701b58489ba29cccb5c5d273db3b77c4a3",
+      ".gitattributes": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c",
+      ".github/funding.yml": "b5f1740431f384c13b833c0ae69545b11b7fe904e84b10fa28918a345106e861",
+      ".github/security.md": "cf00ea7fd49f2efefb2ac6db9da3850915d1b2c8c9cc54d74eace54e9fede183",
+      ".github/workflows/main.yml": "ae183179e96e19879fcd26be1a1b06073a4bc81f2b7b0c2c19ccbde0d979404a",
+      ".gitignore": "18dcb9a7c6c497652edc3b81b62dca8d79f0752f4adc9a9866c715338eb2d71e",
+      ".npmrc": "f3fc23758ab91be5f94a8c5eaff433d1ccd6a206cf1d381d332eb63716009337",
+      ".nyc_output/1ef7ebe7-575f-4660-9d7a-a28481263fbe.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      ".nyc_output/3fedc298-758b-4924-a3a4-3b8e36a3da62.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      ".nyc_output/4290d304-b7e3-4fbc-bbbb-4ef3d972c2c5.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      ".nyc_output/6c1322bd-69f0-489a-86ee-9ed8d65fdd51.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      ".nyc_output/6fb95725-85f2-407d-be38-8857efebbef5.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      ".nyc_output/7842969c-9dd6-4a7a-8e10-ca86a849fd73.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      ".nyc_output/7ef7897c-87b9-4550-ac4a-38f438e3e715.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      ".nyc_output/85f63c45-a292-4070-80c4-d6ae87824a34.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      ".nyc_output/a91c536b-b1d8-40ed-a70e-b013e0d12e58.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      ".nyc_output/b20551fb-6c8f-45bc-b7b1-9b67acae7f25.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      ".nyc_output/cd78f66a-5e1c-4b78-95a0-7d00ab6fa23c.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      ".nyc_output/d340e585-9c7e-48cb-aeca-ee7a9f80a0bd.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      ".nyc_output/processinfo/1ef7ebe7-575f-4660-9d7a-a28481263fbe.json": "3c56780e1cb6a9ab3ed1973161154948b3828cd83eafefaa02ee4dabe94017d8",
+      ".nyc_output/processinfo/3fedc298-758b-4924-a3a4-3b8e36a3da62.json": "e3b7e76b1f863e87665bbc9c7368d9f2f95434e25faa686ea4bad2787400bdeb",
+      ".nyc_output/processinfo/4290d304-b7e3-4fbc-bbbb-4ef3d972c2c5.json": "0e264db42b73b88007c96323fc3558ac77b0d468b0ae76be0504bf28026d10e0",
+      ".nyc_output/processinfo/6c1322bd-69f0-489a-86ee-9ed8d65fdd51.json": "a10c382cc492aff7b628d1052ba716cfc8735a836c2ffe7c412ee2b1259de7c0",
+      ".nyc_output/processinfo/6fb95725-85f2-407d-be38-8857efebbef5.json": "2f1b203f475254cb191d89d492758ab2cba586b21ba5acdeb389f209403ecf92",
+      ".nyc_output/processinfo/7842969c-9dd6-4a7a-8e10-ca86a849fd73.json": "6be7726cab9767a409934e16dbb27be6674b4e331cd1a7973d2ac7821b28436b",
+      ".nyc_output/processinfo/7ef7897c-87b9-4550-ac4a-38f438e3e715.json": "ac9abb2e595a1cf5ecf55825f9b441b3fe98b9a2c9f3c9a06717dca33d8c8e43",
+      ".nyc_output/processinfo/85f63c45-a292-4070-80c4-d6ae87824a34.json": "134f6d23f7f757752ebbd2c35a779ae8b5dff428027b626cf0e7c62ac40c03e7",
+      ".nyc_output/processinfo/a91c536b-b1d8-40ed-a70e-b013e0d12e58.json": "130debee6914ae34f132d2e5d8445b7b370e9d43d29dde0ca893d72b3e409fcb",
+      ".nyc_output/processinfo/b20551fb-6c8f-45bc-b7b1-9b67acae7f25.json": "65f6c72d162f8f4c3b6db05404a871ae3a497676d875c0be14a6c3f672d738f0",
+      ".nyc_output/processinfo/cd78f66a-5e1c-4b78-95a0-7d00ab6fa23c.json": "7a603a79d5586663f87571407e0012183e9a13668924494fba7ff30cd0ded96e",
+      ".nyc_output/processinfo/d340e585-9c7e-48cb-aeca-ee7a9f80a0bd.json": "f9de30a243d79cf9bc50e60f59ceade32f957f946ec98f7322fdf2b6b8b8feb5",
+      ".nyc_output/processinfo/index.json": "01ba5a65c8ab93ce1f1854b72f6aebee6c5b40c71b59f393deaa273e860b5178",
+      "example.js": "3c85db1bca4b4fc8150453fb71cad9ddb34a8a35f03062cc76c50fd9b27cbba4",
+      "index.d.ts": "5728fd6e79e51c877314783a38af0316f6da7ddc662f090ca816b9aa0199720d",
+      "index.js": "1d22a24cfcdc4f298c656be6800dbaf3caffdb2f5a760fe161c34ce8e9f9c0b4",
+      "index.test-d.ts": "2e1d227a26b18a2d271377c31d484e6ad126bd7759eb005d666e9de52ff12ac4",
+      "license": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3",
+      "package.json": "396ec0d96cc017c12b228b394abfd1bc870868bad66347735d36fa3433c57f35",
+      "readme.md": "50d7ec856d5f668d3c66a21b3623c266f81ec5284889dcace84038abe311dc46",
+      "screenshot.png": "5094f4036a9a2f3e57f0dff14477a44ecca35f9401a7836c1bd982d9038a3f34",
+      "tests/background-option.js": "4c735d09585400c56378f6ac419f634c16543fad80c98bf03b49b3355c2ea0d9",
+      "tests/border-option.js": "2d309e7225130385ccd0371bbb991ff2351acbb78888d0ac453dbb8b01f79b0b",
+      "tests/float-option.js": "ad815bfab238916dcab31985c53c06a184df7d8ee4c08d694f30e5e866e01a40",
+      "tests/fullscreen-option.js": "0a2ce462a6e45f06a21dac91c67e8e358501296f618e2001e7a68926e870677b",
+      "tests/height-option.js": "18a2b238d111098d32429e0b07655610e151da9910b4ddbbdc765bc6a0d76e2b",
+      "tests/main.js": "901ade173d2c6f974a8beacf55b27733778f8ce56af454dca21df515ee645a5e",
+      "tests/margin-option.js": "c032335919cfa18997558d88aa4c10d687971ea5363117ed970f994618ee685f",
+      "tests/padding-option.js": "330d4fd19d2131c7364fc33b5f8eab01eb8cb1269f42b4223d842e198bc4290d",
+      "tests/snapshots/tests/background-option.js.md": "4334fa6dd42cd043d20c04620b4068fc6acc8476201166e28df8baa5164abbc0",
+      "tests/snapshots/tests/background-option.js.snap": "6cea1e07aadb4ec2448f6f136d4f04f1dd71ff404aed2346ca692a79b2a9bbe8",
+      "tests/snapshots/tests/border-option.js.md": "31583b01e48752f8afb65fdba5b748e58ae2e81ef1431e7d43eaa61926197c05",
+      "tests/snapshots/tests/border-option.js.snap": "65f467c21ea410ffa08bf583a744480b5718c5848def75adf2f40cd6d5404b02",
+      "tests/snapshots/tests/float-option.js.md": "420ec1dd31eff84cc5925c2931b968e77724c6cfad6849eb83498f592ed29fc9",
+      "tests/snapshots/tests/float-option.js.snap": "24c5ec46224fc0e391cae4e6f1597b8d4f65f735fba4f11e72b2157b8f306390",
+      "tests/snapshots/tests/fullscreen-option.js.md": "f1132fc31e92730b735d9c39b62c3aaf268bd6b837060361adfdaaff018ea4bd",
+      "tests/snapshots/tests/fullscreen-option.js.snap": "aeca8f6266dca9c551055325fae774af196d309c52ef5a137cbf6f38801b63b4",
+      "tests/snapshots/tests/height-option.js.md": "c74844d5b2499aa2e42c7c95417a36087d459005b03678ad403b08ea6aa9c71a",
+      "tests/snapshots/tests/height-option.js.snap": "cc63caddb4f575a95af7862f779caa0c39c5beb51cefae86541ab5fabcb41252",
+      "tests/snapshots/tests/main.js.md": "df6a535ffba3e403f61ea9d350e9a596db5950e39da486a32294159d7024cca7",
+      "tests/snapshots/tests/main.js.snap": "b4fb7ba99dd45b54b406fea4f2bc9f42654b9ab13340620ee22d5c36d8cc3385",
+      "tests/snapshots/tests/margin-option.js.md": "96a716b457e0e47a3d28814df4f8bc12c7b3c8e3985a63cb50701f93c3df4cd8",
+      "tests/snapshots/tests/margin-option.js.snap": "cafa79cfaf30cc01b033a48082ad6d6f6c61953018c9d3771f0d1312c3680d1a",
+      "tests/snapshots/tests/padding-option.js.md": "3e33c16bfda3fa8d213e556746512d9564eef672ee72fe4af447329fc68e09ea",
+      "tests/snapshots/tests/padding-option.js.snap": "636a04c2d434eef9d450105bd588365e082c197ec6f2e56bb201af33ac9b9130",
+      "tests/snapshots/tests/text-align-option.js.md": "674acd465d37879cf3f32309c0d68d506db97d363c96b53b83e247c744778ad0",
+      "tests/snapshots/tests/text-align-option.js.snap": "729b2be5aa5cea13ab5dad0a2a1df71ac912d4e3746c2317a433a77092056e93",
+      "tests/snapshots/tests/title-option.js.md": "5aad68353a50cbca026570c4dd7edab9829d8ea1650a958b8c74c15fdd53d652",
+      "tests/snapshots/tests/title-option.js.snap": "3ac5d45a20a3bc1c99a88762a1615273cab262c108db568f7f2a1a8ae64680fe",
+      "tests/snapshots/tests/width-option.js.md": "d13210d9df84b312fc09065c150d633949ae88eafad844da40f943510e211d40",
+      "tests/snapshots/tests/width-option.js.snap": "ac15d1f6eb09bde0ee60d1f67398655871c77c15e47fcf726cb41a8daf763eaa",
+      "tests/text-align-option.js": "1ad381ebca64c91830635e07e7b989a66c2c1d3c4c4450f6e0d1f9826dc47b21",
+      "tests/title-option.js": "5f01ff5c3f815b26e871b6782a23f8099f672c678e88a6edeb39e7b3a9fbe695",
+      "tests/width-option.js": "dbb5d0ccce30436abaf48a2db24bb86fa4431ca1a080ff30408fffc1c6510e45"
+    },
+    "isolated": true
+  },
+  "source_outputs": {
+    "schema": "upgrade-anything/source-outputs@1",
+    "files": {}
+  },
+  "oracle": {
+    "schema": "upgrade-anything/oracle-recording@1",
+    "targets": [
+      {
+        "id": "cli-001",
+        "kind": "cli",
+        "command": "node /work/upgrade-anything/demo/field/boxen/cases.mjs ascii",
+        "cases": 1,
+        "examples": 0,
+        "recorded_path": "oracle/cli-001/project/rust/app-cases"
+      },
+      {
+        "id": "cli-002",
+        "kind": "cli",
+        "command": "node /work/upgrade-anything/demo/field/boxen/cases.mjs wide",
+        "cases": 1,
+        "examples": 0,
+        "recorded_path": "oracle/cli-002/project/rust/app-cases"
+      },
+      {
+        "id": "cli-003",
+        "kind": "cli",
+        "command": "node /work/upgrade-anything/demo/field/boxen/cases.mjs combining",
+        "cases": 1,
+        "examples": 0,
+        "recorded_path": "oracle/cli-003/project/rust/app-cases"
+      },
+      {
+        "id": "cli-004",
+        "kind": "cli",
+        "command": "node /work/upgrade-anything/demo/field/boxen/cases.mjs emoji",
+        "cases": 1,
+        "examples": 0,
+        "recorded_path": "oracle/cli-004/project/rust/app-cases"
+      },
+      {
+        "id": "cli-005",
+        "kind": "cli",
+        "command": "node /work/upgrade-anything/demo/field/boxen/cases.mjs ansi",
+        "cases": 1,
+        "examples": 0,
+        "recorded_path": "oracle/cli-005/project/rust/app-cases"
+      },
+      {
+        "id": "cli-006",
+        "kind": "cli",
+        "command": "node /work/upgrade-anything/demo/field/boxen/cases.mjs wrapping",
+        "cases": 1,
+        "examples": 0,
+        "recorded_path": "oracle/cli-006/project/rust/app-cases"
+      }
+    ]
+  }
+}

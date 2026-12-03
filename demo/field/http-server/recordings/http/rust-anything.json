@@ -1,0 +1,22 @@
+{
+  "schema": "rust-anything/app-cases@1",
+  "name": "http-server",
+  "run": [
+    "node",
+    "--no-deprecation",
+    "bin/http-server",
+    "/work/upgrade-anything/demo/field/http-server/public",
+    "-a",
+    "127.0.0.1",
+    "-p",
+    "{port}",
+    "-s",
+    "-c-1"
+  ],
+  "timeout_secs": 1800,
+  "http": {},
+  "recorded": [
+    "example-001-get-root",
+    "trap-001-get-rust-anything-missin"
+  ]
+}

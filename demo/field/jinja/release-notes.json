@@ -1,0 +1,38 @@
+{
+  "schema": "upgrade-anything/changelog@1",
+  "query": {
+    "ecosystem": "python",
+    "kind": "package",
+    "name": "markupsafe"
+  },
+  "from": "2.1.5",
+  "to": "3.0.3",
+  "release_notes_url": "https://markupsafe.palletsprojects.com/page/changes/",
+  "status": "available",
+  "releases": [
+    {
+      "version": "3.0.0",
+      "url": "https://markupsafe.palletsprojects.com/page/changes/",
+      "body": "Released 2024-10-07\n\n\n\n- \nSupport Python 3.13 and its experimental free-threaded build. #461\n\n\n\n- \nDrop support for Python 3.7 and 3.8.\n\n\n\n- \nUse modern packaging metadata with pyproject.toml instead of setup.cfg.\n#348\n\n\n\n- \nChange distutils imports to setuptools. #399\n\n\n\n- \nUse deferred evaluation of annotations. #400\n\n\n\n- \nUpdate signatures for Markup methods to match str signatures. Use\npositional-only arguments. #400\n\n\n\n- \nSome str methods on Markup no longer escape their argument:\nstrip, lstrip, rstrip, removeprefix, removesuffix,\npartition, and rpartition; replace only escapes its new\nargument. These methods are conceptually linked to search methods such as\nin, find, and index, which already do not escape their argument.\n#401\n\n\n\n- \nThe __version__ attribute is deprecated. Use feature detection, or\nimportlib.metadata.version(\"markupsafe\"), instead. #402\n\n\n\n- \nSpeed up escaping plain strings by 40%. #434\n\n\n\n- \nSimplify speedups implementation. #437"
+    },
+    {
+      "version": "3.0.1",
+      "url": "https://markupsafe.palletsprojects.com/page/changes/",
+      "body": "Released 2024-10-08\n\n\n\n- \nAddress compiler warnings that became errors in GCC 14. #466\n\n\n\n- \nFix compatibility with proxy objects. #467"
+    },
+    {
+      "version": "3.0.2",
+      "url": "https://markupsafe.palletsprojects.com/page/changes/",
+      "body": "Released 2024-10-18\n\n\n\n- \nFix compatibility when __str__ returns a str subclass. #472\n\n\n\n- \nBuild requires setuptools >= 70.1. #475"
+    },
+    {
+      "version": "3.0.3",
+      "url": "https://markupsafe.palletsprojects.com/page/changes/",
+      "body": "Released 2025-09-27\n\n\n\n- \n__version__ raises DeprecationWarning instead of UserWarning.\n#487\n\n\n\n- \nAdopt multi-phase initialisation (PEP 489) for the C extension.\n#494\n\n\n\n- \nBuild Windows ARM64 wheels. #485\n\n\n\n- \nBuild Python 3.14 wheels. #503\n\n\n\n- \nBuild riscv64 wheels. #505"
+    }
+  ],
+  "sources": [
+    "https://markupsafe.palletsprojects.com/page/changes/"
+  ],
+  "errors": []
+}

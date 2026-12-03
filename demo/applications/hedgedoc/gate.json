@@ -1,0 +1,83 @@
+{
+  "schema": "upgrade-anything/gate@1",
+  "verdict": "regression",
+  "tests": {
+    "status": "passed",
+    "baseline_exit_code": 0,
+    "current_exit_code": 0,
+    "changed_tests": [],
+    "output_tail": [
+      "    \"webpack\": \"4.46.0\",",
+      "    \"webpack-cli\": \"4.10.0\",",
+      "    \"webpack-merge\": \"5.9.0\",",
+      "    \"wurl\": \"2.5.4\"",
+      "  },",
+      "  \"optionalDependencies\": {",
+      "    \"bufferutil\": \"4.0.7\",",
+      "    \"utf-8-validate\": \"6.0.3\"",
+      "  },",
+      "  \"packageManager\": \"yarn@3.6.1\"",
+      "}",
+      "> HedgeDoc@1.9.9 mocha-suite",
+      "> NODE_ENV=test CMD_DB_URL=\"sqlite::memory:\" mocha --exit",
+      "2026-12-01T11:28:46.019Z warn: \tNeither 'domain' nor 'CMD_DOMAIN' is configured. This can cause issues with various components.",
+      "Hint: Make sure 'protocolUseSSL' and 'urlAddPort' or 'CMD_PROTOCOL_USESSL' and 'CMD_URL_ADDPORT' are configured properly.",
+      "2026-12-01T11:28:46.021Z warn: \tSession secret not set. Using random generated one. Please set `sessionSecret` in your config.json file. All users will be logged out.",
+      "  Content security policies",
+      "    ✔ Disable Google Analytics",
+      "    ✔ Enable Google Analytics",
+      "    ✔ Disable Disqus",
+      "    ✔ Enable Disqus",
+      "    ✔ Include dropbox if configured",
+      "    ✔ Set ReportURI",
+      "    ✔ Set own directives",
+      "    ✔ Unchanged hash for reveal.js speaker notes plugin",
+      "  generateAvatarURL() gravatar enabled",
+      "    ✔ should return correct urls",
+      "    ✔ should return correct urls for names with spaces",
+      "  generateAvatarURL() gravatar disabled",
+      "    ✔ should return correct urls",
+      "    ✔ should return correct urls for names with spaces",
+      "  User Sequelize model",
+      "    ✔ stores a password hash on creation and verifies that password (175ms)",
+      "    ✔ can cope with password stored in standard scrypt header format (59ms)",
+      "    ✔ deals with various characters correctly (268ms)",
+      "  15 passing (589ms)",
+      "(node:356237) [DEP0170] DeprecationWarning: The URL sqlite::memory: is invalid. Future versions of Node.js will throw an error.",
+      "(Use `node --trace-deprecation ...` to show where the warning was created)",
+      "(sequelize) Warning: SQLite does not support TEXT with options. Plain `TEXT` will be used instead. ",
+      ">> Check: https://www.sqlite.org/datatype3.html"
+    ],
+    "errors": []
+  },
+  "oracle": {
+    "status": "drifted",
+    "drifted": true,
+    "targets": [
+      {
+        "id": "http",
+        "passed": 1,
+        "total": 2,
+        "failing_cases": [
+          "example-001-get-root"
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "calls": null,
+  "anti_cheat": {
+    "status": "clean",
+    "findings": [],
+    "errors": []
+  },
+  "advisory": {
+    "redhanded": {
+      "status": "clean",
+      "finding_count": 0,
+      "exit_code": 0,
+      "findings": [],
+      "errors": []
+    }
+  }
+}

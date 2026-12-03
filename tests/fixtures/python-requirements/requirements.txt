@@ -1,0 +1,7 @@
+# Include shared requirements, including a cycle back to this file.
+--index-url https://pypi.org/simple
+-r requirements/base.txt
+-c constraints/base.txt
+requests[socks]>=2.31, \
+    <3 ; python_version >= '3.10' # keep the environment marker
+artifact @ https://example.org/dist/artifact.whl#sha256=0123456789abcdef # keep the URL fragment

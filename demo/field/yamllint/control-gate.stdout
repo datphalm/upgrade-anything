@@ -1,0 +1,57 @@
+{
+  "schema": "upgrade-anything/gate@1",
+  "verdict": "verified",
+  "tests": {
+    "status": "passed",
+    "baseline_exit_code": 0,
+    "current_exit_code": 0,
+    "baseline_test_count": 416,
+    "current_test_count": 416,
+    "changed_tests": [],
+    "output_tail": [
+      "........................................................................ [ 17%]",
+      "........................................................................ [ 34%]",
+      "...................ss................................................... [ 51%]",
+      "................................s....................................... [ 69%]",
+      "........................................................................ [ 86%]",
+      "........................................................                 [100%]",
+      "- generated xml file: /tmp/upgrade-anything-tests-1796156593082225696-0/junit.xml -",
+      "413 passed, 3 skipped in 4.43s"
+    ],
+    "errors": []
+  },
+  "oracle": {
+    "status": "clean",
+    "drifted": false,
+    "targets": [
+      {
+        "id": "cli-001",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-002",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      }
+    ],
+    "errors": []
+  },
+  "calls": null,
+  "anti_cheat": {
+    "status": "clean",
+    "findings": [],
+    "errors": []
+  },
+  "advisory": {
+    "redhanded": {
+      "status": "clean",
+      "finding_count": 0,
+      "exit_code": 0,
+      "findings": [],
+      "errors": []
+    }
+  }
+}

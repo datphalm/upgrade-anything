@@ -1,0 +1,122 @@
+{
+  "schema": "upgrade-anything/status@1",
+  "plan": {
+    "schema": "upgrade-anything/plan@1",
+    "inventory": {
+      "schema": "upgrade-anything/inventory@1",
+      "ecosystems": [
+        {
+          "ecosystem": "node",
+          "packages": [
+            {
+              "name": "eslint",
+              "spec": "5.16.0",
+              "manifest": "package.json",
+              "section": "devDependencies"
+            },
+            {
+              "name": "eslint-config-standard",
+              "spec": "12.0.0",
+              "manifest": "package.json",
+              "section": "devDependencies"
+            },
+            {
+              "name": "eslint-plugin-import",
+              "spec": "2.17.2",
+              "manifest": "package.json",
+              "section": "devDependencies"
+            },
+            {
+              "name": "eslint-plugin-markdown",
+              "spec": "1.0.0",
+              "manifest": "package.json",
+              "section": "devDependencies"
+            },
+            {
+              "name": "eslint-plugin-node",
+              "spec": "8.0.1",
+              "manifest": "package.json",
+              "section": "devDependencies"
+            },
+            {
+              "name": "eslint-plugin-promise",
+              "spec": "4.1.1",
+              "manifest": "package.json",
+              "section": "devDependencies"
+            },
+            {
+              "name": "eslint-plugin-standard",
+              "spec": "4.0.0",
+              "manifest": "package.json",
+              "section": "devDependencies"
+            },
+            {
+              "name": "media-typer",
+              "spec": "0.3.0",
+              "manifest": "package.json",
+              "section": "dependencies"
+            },
+            {
+              "name": "mime-types",
+              "spec": "~2.1.24",
+              "manifest": "package.json",
+              "section": "dependencies"
+            },
+            {
+              "name": "mocha",
+              "spec": "6.1.4",
+              "manifest": "package.json",
+              "section": "devDependencies"
+            },
+            {
+              "name": "nyc",
+              "spec": "14.0.0",
+              "manifest": "package.json",
+              "section": "devDependencies"
+            }
+          ],
+          "runtime": {
+            "spec": ">= 0.6",
+            "manifest": "package.json",
+            "field": "engines.node"
+          },
+          "lockfile": null
+        }
+      ]
+    },
+    "starting_versions": [
+      {
+        "query": {
+          "ecosystem": "node",
+          "kind": "package",
+          "name": "mime-types"
+        },
+        "specs": [
+          "~2.1.24"
+        ],
+        "version": "2.1.35"
+      }
+    ],
+    "rungs": [
+      {
+        "id": "mime-types@3",
+        "query": {
+          "ecosystem": "node",
+          "kind": "package",
+          "name": "mime-types"
+        },
+        "from": "2.1.35",
+        "to": "3.0.2",
+        "release_notes_url": "https://github.com/jshttp/mime-types"
+      }
+    ]
+  },
+  "rungs": [
+    {
+      "id": "mime-types@3",
+      "state": "failed:unverified",
+      "branch": "upgrade-anything/mime-types@3",
+      "worktree": "/work/upgrade-anything/.field/m27-type-is/.upgrade/worktrees/mime-types@3"
+    }
+  ]
+}

@@ -1,0 +1,4388 @@
+{
+  "schema": "upgrade-anything/baseline@1",
+  "test": {
+    "command": ".venv/bin/python -m pytest -q",
+    "exit_code": 0,
+    "outcomes": [
+      {
+        "name": "tests.test_api.TestExtendedAPI::test_autoescape_autoselect",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestExtendedAPI::test_context_finalize",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestExtendedAPI::test_cycler",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestExtendedAPI::test_env_autoescape",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestExtendedAPI::test_eval_finalize",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestExtendedAPI::test_expressions",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestExtendedAPI::test_finalize",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestExtendedAPI::test_finalize_constant_expression",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestExtendedAPI::test_get_template_undefined",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestExtendedAPI::test_item_and_attribute",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestExtendedAPI::test_no_finalize_template_data",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestExtendedAPI::test_sandbox_max_range",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestExtendedAPI::test_template_passthrough",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestLowLevel::test_custom_code_generator",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestLowLevel::test_custom_context",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestMeta::test_find_included_templates",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestMeta::test_find_refererenced_templates",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestMeta::test_find_undeclared_variables",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestStreaming::test_basic_streaming",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestStreaming::test_buffered_streaming",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestStreaming::test_dump_stream",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestStreaming::test_streaming_behavior",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestUndefined::test_chainable_undefined",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestUndefined::test_debug_undefined",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestUndefined::test_default_undefined",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestUndefined::test_indexing_gives_undefined",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestUndefined::test_logging_undefined",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestUndefined::test_none_gives_proper_error",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestUndefined::test_object_repr",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestUndefined::test_stopiteration_is_undefined",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestUndefined::test_strict_undefined",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestUndefined::test_undefined_and_special_attributes",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_api.TestUndefined::test_undefined_attribute_error",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_awaitable_property_slicing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_bare_async",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_call_in_loop",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_changed",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_context_vars[<lambda>0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_context_vars[<lambda>1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_context_vars[auto_aiter]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_context_vars[iter]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_context_vars[reversed]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_cycling",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_else",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_empty_blocks",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_lookaround",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_loop_errors",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_loop_filter",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_looploop",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_noniter",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_nonrecursive_loop_filter",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_recursive",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_recursive_depth",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_recursive_depth0",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_recursive_empty_loop_iter",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_recursive_lookaround",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_recursive_loop_filter",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_reversed_bug",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_scope",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_scoped_loop_var",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_scoped_special_var",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_scoping_bug",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_simple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_unpacking",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncForLoop::test_varlen",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncImports::test_context_imports",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncImports::test_exports",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncImports::test_from_import_with_globals",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncImports::test_import_with_globals",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncImports::test_import_with_globals_override",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncImports::test_trailing_comma",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncIncludes::test_choice_includes",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncIncludes::test_context_include",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncIncludes::test_context_include_with_overrides",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncIncludes::test_include_ignoring_missing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncIncludes::test_unoptimized_scopes",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async.TestAsyncIncludes::test_unoptimized_scopes_autoescape",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async::test_async_blocks",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async::test_async_generate",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async::test_async_iteration_in_templates",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async::test_async_iteration_in_templates_extended",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async::test_await_and_macros",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async::test_await_on_calls",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async::test_await_on_calls_normal_render",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async::test_basic_async",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async::test_chainable_undefined_aiter",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async::test_namespace_awaitable",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async::test_native_async",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async::test_native_list_async",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_attribute_map[<lambda>0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_attribute_map[<lambda>1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_bool_reject[<lambda>0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_bool_reject[<lambda>1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_bool_select[<lambda>0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_bool_select[<lambda>1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_custom_async_filter",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_custom_async_iteratable_filter[<lambda>0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_custom_async_iteratable_filter[<lambda>1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_empty_map",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_first[<lambda>0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_first[<lambda>1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_groupby[<lambda>0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_groupby[<lambda>1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_groupby_multidot[<lambda>0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_groupby_multidot[<lambda>1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_groupby_tuple_index[<lambda>0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_groupby_tuple_index[<lambda>1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_join_attribute[<lambda>0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_join_attribute[<lambda>1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_join_env_int[<lambda>0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_join_env_int[<lambda>1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_join_string_list[<lambda>0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_join_string_list[<lambda>1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_map_sum",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_simple_map[<lambda>0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_simple_map[<lambda>1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_simple_reject[<lambda>0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_simple_reject[<lambda>1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_simple_select[<lambda>0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_simple_select[<lambda>1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_simple_select_attr[<lambda>0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_simple_select_attr[<lambda>1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_slice[<lambda>0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_slice[<lambda>1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_sum[<lambda>0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_sum[<lambda>1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_sum_attributes[<lambda>0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_sum_attributes[<lambda>1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_sum_attributes_nested",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async_filters::test_sum_attributes_tuple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_bytecode_cache.TestByteCodeCache::test_simple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_bytecode_cache.TestMemcachedBytecodeCache::test_dump_load",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_bytecode_cache.TestMemcachedBytecodeCache::test_exception",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_compile::test_filters_deterministic",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_compile::test_import_as_with_context_deterministic",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_call_in_loop",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_changed",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_context_vars",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_cycling",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_else",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_else_scoping_item",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_empty_blocks",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_intended_scoping_with_set",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_lookaround",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_loop_errors",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_loop_filter",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_loop_unassignable",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_looploop",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_noniter",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_recursive",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_recursive_depth",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_recursive_depth0",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_recursive_empty_loop_iter",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_recursive_lookaround",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_reversed_bug",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_scope",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_scoped_loop_var",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_scoped_special_var",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_scoping_bug",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_simple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_unpacking",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestForLoop::test_varlen",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestIfCondition::test_complete",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestIfCondition::test_elif",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestIfCondition::test_elif_deep",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestIfCondition::test_else",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestIfCondition::test_empty",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestIfCondition::test_no_scope",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestIfCondition::test_simple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestMacros::test_arguments",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestMacros::test_arguments_defaults_nonsense",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestMacros::test_caller_defaults_nonsense",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestMacros::test_caller_undefined",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestMacros::test_callself",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestMacros::test_complex_call",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestMacros::test_include",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestMacros::test_macro_api",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestMacros::test_macro_defaults_self_ref",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestMacros::test_scoping",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestMacros::test_simple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestMacros::test_simple_call",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestMacros::test_varargs",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestSet::test_block",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestSet::test_block_escaping",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestSet::test_block_escaping_filtered",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestSet::test_block_filtered",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestSet::test_block_filtered_set",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestSet::test_init_namespace",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestSet::test_namespace",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestSet::test_namespace_block",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestSet::test_namespace_loop",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestSet::test_namespace_macro",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestSet::test_namespace_redefined",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestSet::test_normal",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestSet::test_set_invalid",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestWith::test_with",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_core_tags.TestWith::test_with_argument_scoping",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_debug.TestDebug::test_get_corresponding_lineno_traceback",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_debug.TestDebug::test_include_syntax_error_source",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_debug.TestDebug::test_local_extraction",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_debug.TestDebug::test_pickleable_syntax_error",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_debug.TestDebug::test_regular_syntax_error",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_debug.TestDebug::test_runtime_error",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_debug.TestDebug::test_syntax_error",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestAutoEscape::test_nonvolatile",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestAutoEscape::test_overlay_scopes",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestAutoEscape::test_scoped_setting",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestAutoEscape::test_scoping",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestAutoEscape::test_volatile",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestAutoEscape::test_volatile_scoping",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestExtensions::test_contextreference_node_can_pass_locals",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestExtensions::test_contextreference_node_passes_context",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestExtensions::test_debug",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestExtensions::test_do",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestExtensions::test_extend_late",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestExtensions::test_extension_nodes",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestExtensions::test_extension_ordering",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestExtensions::test_identifier",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestExtensions::test_loop_controls",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestExtensions::test_preprocessor_extension",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestExtensions::test_rebinding",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestExtensions::test_streamfilter_extension",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestInternationalization::test_comment_extract",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestInternationalization::test_complex_plural",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestInternationalization::test_extract",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestInternationalization::test_extract_context",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestInternationalization::test_extract_trimmed",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestInternationalization::test_extract_trimmed_option",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestInternationalization::test_trans",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestInternationalization::test_trans_plural",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestInternationalization::test_trans_plural_with_functions",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestInternationalization::test_trans_stringformatting",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestInternationalization::test_trimmed",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestInternationalization::test_trimmed_policy",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestInternationalization::test_trimmed_policy_override",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestInternationalization::test_trimmed_varname_trimmed",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestInternationalization::test_trimmed_vars",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestNewstyleInternationalization::test_autoescape_macros",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestNewstyleInternationalization::test_autoescape_support",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestNewstyleInternationalization::test_complex_plural",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestNewstyleInternationalization::test_context",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestNewstyleInternationalization::test_context_newstyle_plural",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestNewstyleInternationalization::test_newstyle_plural",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestNewstyleInternationalization::test_novars_vars_escaping",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestNewstyleInternationalization::test_num_called_num",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestNewstyleInternationalization::test_num_used_twice",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestNewstyleInternationalization::test_trans",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestNewstyleInternationalization::test_trans_plural",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestNewstyleInternationalization::test_trans_stringformatting",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestNewstyleInternationalization::test_trans_vars",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_ext.TestScope::test_basic_scope_behavior",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_features::test_generator_stop",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_abs",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_attribute_map",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_batch",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_block",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_bool_reject",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_bool_select",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_capitalize",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_center",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_chaining",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_default",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_dictsort[-[('aa', 0), ('AB', 3), ('b', 1), ('c', 2)]]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_dictsort[by=\"value\"-[('aa', 0), ('b', 1), ('c', 2), ('AB', 3)]]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_dictsort[reverse=true-[('c', 2), ('b', 1), ('AB', 3), ('aa', 0)]]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_dictsort[true-[('AB', 3), ('aa', 0), ('b', 1), ('c', 2)]]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_empty_map",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_escape",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_filesizeformat",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_filesizeformat_issue59",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_filter_calling",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_filter_undefined",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_filter_undefined_in_condexpr",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_filter_undefined_in_elif",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_filter_undefined_in_else",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_filter_undefined_in_if",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_filter_undefined_in_nested_if",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_filtertag",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_first",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_float[32.32-32.32]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_float[42-42.0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_float[abc-0.0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_float_default",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_forceescape",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_format",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_func_reject_attr",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_func_select_attr",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_groupby",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_groupby_default",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_groupby_multidot",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_groupby_tuple_index",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_indent",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_indent_markup_input",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_indent_width_string",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_int[12345678901234567890-12345678901234567890]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_int[32.32-32]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_int[42-42]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_int[abc-0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_int_base[011-8-9]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_int_base[0x33Z-16-0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_int_base[0x4d32-16-19762]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_int_default",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_int_special_method",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_join",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_join_attribute",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_json_dump",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_last",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_length",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_lower",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_map_default",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_map_sum",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_min_max[{{ [\"a\", \"B\"]|max }}-B]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_min_max[{{ [\"a\", \"B\"]|max(case_sensitive=true) }}-a]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_min_max[{{ [\"a\", \"B\"]|min }}-a]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_min_max[{{ [\"a\", \"B\"]|min(case_sensitive=true) }}-B]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_min_max[{{ []|max }}-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_min_max[{{ []|min }}-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_min_max_attribute[max-9]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_min_max_attribute[min-1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_pprint",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_random",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_replace",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_reverse",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_round_negative",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_round_positive",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_safe",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_simple_map",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_simple_reject",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_simple_reject_attr",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_simple_select",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_simple_select_attr",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_slice",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_sort1",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_sort2",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_sort3",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_sort4",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_sort5",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_sort6",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_sort7",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_sort8",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_string",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_striptags",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_sum",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_sum_attributes",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_sum_attributes_nested",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_sum_attributes_tuple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_title",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_trim[ .-stays]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_trim[.-  ..stays]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_trim[None-..stays..]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_truncate",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_truncate_end_length",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_truncate_very_short",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_unique",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_unique_attribute",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_unique_case_sensitive",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_upper",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_urlencode[Hello, world!-Hello%2C%20world%21]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_urlencode[Hello, world\\u203d-Hello%2C%20world%E2%80%BD]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_urlencode[a b/c-a%20b/c]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_urlencode[value2-f=1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_urlencode[value3-f=1&amp;z=2]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_urlencode[value4-%E2%80%BD=1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_urlencode[value5-0=1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_urlencode[value6-a+b%2Fc=a+b%2Fc]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_urlize",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_urlize_extra_schemes_parameter",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_urlize_rel_policy",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_urlize_target_parameter",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_wordcount",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_wordwrap",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_filters.TestFilter::test_xmlattr",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_idtracking::test_basics",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_idtracking::test_complex",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_idtracking::test_if_branching_multi_scope",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_idtracking::test_if_branching_stores",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_idtracking::test_if_branching_stores_undefined",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_imports.TestImports::test_context_imports",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_imports.TestImports::test_exports",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_imports.TestImports::test_from_import_with_globals",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_imports.TestImports::test_import_needs_name",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_imports.TestImports::test_import_with_globals",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_imports.TestImports::test_import_with_globals_override",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_imports.TestImports::test_no_trailing_comma",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_imports.TestImports::test_not_exported",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_imports.TestImports::test_trailing_comma_with_context",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_imports.TestIncludes::test_choice_includes",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_imports.TestIncludes::test_context_include",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_imports.TestIncludes::test_context_include_with_overrides",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_imports.TestIncludes::test_import_from_with_context",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_imports.TestIncludes::test_include_ignoring_missing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_imports.TestIncludes::test_unoptimized_scopes",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_inheritance.TestBugFix::test_double_extends",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_inheritance.TestBugFix::test_fixed_macro_scoping_bug",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_inheritance.TestInheritance::test_duplicate_required_or_scoped",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_inheritance.TestInheritance::test_dynamic_inheritance",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_inheritance.TestInheritance::test_invalid_required",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_inheritance.TestInheritance::test_layout",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_inheritance.TestInheritance::test_level1",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_inheritance.TestInheritance::test_level1_required",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_inheritance.TestInheritance::test_level2",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_inheritance.TestInheritance::test_level2_required",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_inheritance.TestInheritance::test_level3",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_inheritance.TestInheritance::test_level3_required",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_inheritance.TestInheritance::test_level4",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_inheritance.TestInheritance::test_multi_inheritance",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_inheritance.TestInheritance::test_preserve_blocks",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_inheritance.TestInheritance::test_required_with_scope",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_inheritance.TestInheritance::test_reuse_blocks",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_inheritance.TestInheritance::test_scoped_block",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_inheritance.TestInheritance::test_scoped_block_after_inheritance",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_inheritance.TestInheritance::test_super",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_inheritance.TestInheritance::test_super_in_scoped_block",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_inheritance.TestInheritance::test_working",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_balancing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_bytefallback",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_comments",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_lineno_with_strip",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_name[1a-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_name[\\U0001f40da-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_name[\\u1885-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_name[\\u1886-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_name[\\u2118-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_name[\\u212e-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_name[\\u304d-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_name[\\xb7-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_name[_-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_name[a--False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_name[a\\U0001f40d\\U0001f40d-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_name[a\\xb7-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_name[f\\xf6\\xf6-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_name[foo-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_normalizing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_operators",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_raw1",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_raw2",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_raw3",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_raw4",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_string_escapes",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLexer::test_trailing_newline",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_comment_syntax",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_erb_syntax",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_erb_syntax_no_lstrip",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_erb_syntax_with_manual",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_lstrip",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_lstrip_angle_bracket",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_lstrip_angle_bracket_comment",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_lstrip_angle_bracket_compact",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_lstrip_angle_bracket_simple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_lstrip_blocks_consume_after_without_new_line",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_lstrip_blocks_false_with_no_lstrip",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_lstrip_blocks_inside_with_new_line",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_lstrip_blocks_outside_with_new_line",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_lstrip_blocks_without_new_line",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_lstrip_comment",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_lstrip_embeded_strings",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_lstrip_endline",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_lstrip_inline",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_lstrip_left_chars",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_lstrip_nested",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_lstrip_preserve_leading_newlines",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_lstrip_trim",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_lstrip_trim_blocks_comment",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_lstrip_trim_blocks_consume_before_without_new_line",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_lstrip_trim_blocks_inside_with_new_line",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_lstrip_trim_blocks_outside_with_new_line",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_lstrip_trim_blocks_raw",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_lstrip_trim_blocks_without_new_line",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_no_lstrip",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_php_syntax",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_php_syntax_compact",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestLstripBlocks::test_php_syntax_with_manual",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestParser::test_balancing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestParser::test_comment_syntax",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestParser::test_erb_syntax",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestParser::test_error_messages",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestParser::test_line_syntax",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestParser::test_line_syntax_priority",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestParser::test_php_syntax",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestParser::test_start_comment",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_attr",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_block_end_name",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_bool",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_call",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_collection_literal[()]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_collection_literal[[]]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_collection_literal[{}]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_compare[1->-0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_compare[1->=-1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_compare[2-<-3]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_compare[3-<=-4]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_compare[4-!=-5]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_compare[4-==-4]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_compare_compound[{{ 4 < 2 < 3 }}-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_compare_compound[{{ 4 > 2 < 3 }}-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_compare_compound[{{ 4 > 2 > 3 }}-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_compare_compound[{{ a < b < c }}-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_compare_compound[{{ a > b < c }}-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_compare_compound[{{ a > b > c }}-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_compare_parens",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_concat",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_conditional_expression",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_const",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_const_assign",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_constant_casing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_div",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_django_attr",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_filter_priority",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_function_calls",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_grouping",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_implicit_subscribed_tuple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_inop",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_localset",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_math",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_neg_filter_priority",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_notin",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_numeric_literal[0-0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_numeric_literal[0_00-0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_numeric_literal[0b1001_1111-159]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_numeric_literal[0o123-83]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_numeric_literal[0o1_23-83]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_numeric_literal[0x123abc-1194684]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_numeric_literal[0x12_3abc-1194684]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_numeric_literal[1-1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_numeric_literal[1.2-1.2]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_numeric_literal[10e1-100.0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_numeric_literal[123-123]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_numeric_literal[12_34_56-123456]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_numeric_literal[1_2.3_4e5_6-1.234e+57]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_numeric_literal[1e0-1.0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_numeric_literal[2.5e+100-2.5e+100]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_numeric_literal[2.5e100-2.5e+100]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_numeric_literal[25.6e-10-2.56e-09]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_numeric_literal[34.56-34.56]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_numeric_literal[3_4.5_6-34.56]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_operator_precedence",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_parse_unary",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_raw2",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_short_conditional_expression",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_slicing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_string_concatenation",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_subscript",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_test_chaining",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_trailing_comma",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_tuple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_tuple_expr",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestSyntax::test_unary",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestTokenStream::test_iter",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestTokenStream::test_simple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestTrimBlocks::test_comment_no_trim",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestTrimBlocks::test_comment_trim",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestTrimBlocks::test_lstrip_no_trim",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestTrimBlocks::test_multiple_comment_no_trim_lstrip",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestTrimBlocks::test_multiple_comment_trim_lstrip",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestTrimBlocks::test_no_trim",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestTrimBlocks::test_no_trim_angle_bracket",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestTrimBlocks::test_no_trim_nested",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestTrimBlocks::test_no_trim_outer",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestTrimBlocks::test_no_trim_php_syntax",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestTrimBlocks::test_raw_no_trim_lstrip",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestTrimBlocks::test_raw_trim_lstrip",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestTrimBlocks::test_trim",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestTrimBlocks::test_trim_blocks_false_with_no_trim",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_lexnparse.TestTrimBlocks::test_trim_nested",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestFileSystemLoader::test_caches_template_based_on_mtime",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestFileSystemLoader::test_searchpath_as_list_including_pathlib",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestFileSystemLoader::test_searchpath_as_pathlib",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestFileSystemLoader::test_searchpath_as_str",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestFileSystemLoader::test_uses_specified_encoding[iso-8859-1-\\xe6\\x96\\x87\\xe5\\xad\\x97\\xe5\\x8c\\x96\\xe3\\x81\\x91]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestFileSystemLoader::test_uses_specified_encoding[utf-8-\\u6587\\u5b57\\u5316\\u3051]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestLoaders::test_cache_loader_change",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestLoaders::test_caching",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestLoaders::test_choice_loader",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestLoaders::test_dict_loader",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestLoaders::test_dict_loader_cache_invalidates",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestLoaders::test_filesystem_loader_overlapping_names",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestLoaders::test_function_loader",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestLoaders::test_limited_size_cache",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestLoaders::test_no_cache",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestLoaders::test_package_loader",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestLoaders::test_prefix_loader",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestLoaders::test_split_template_path",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestModuleLoader::test_choice_loader",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestModuleLoader::test_deflated_zip_compile",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestModuleLoader::test_filesystem_compile",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestModuleLoader::test_log",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestModuleLoader::test_path_as_pathlib",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestModuleLoader::test_prefix_loader",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestModuleLoader::test_stored_zip_compile",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestModuleLoader::test_supports_pathlib_in_list_of_paths",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader.TestModuleLoader::test_weak_references",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader::test_package_dir_list",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader::test_package_dir_source[foo/test.html-FOO]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader::test_package_dir_source[test.html-BAR]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader::test_package_file_list",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader::test_package_file_source[foo/test.html-FOO]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader::test_package_file_source[test.html-BAR]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader::test_package_zip_list",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader::test_package_zip_omit_curdir[./]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader::test_package_zip_omit_curdir[.]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader::test_package_zip_omit_curdir[]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader::test_package_zip_source[foo/test.html-FOO]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader::test_package_zip_source[test.html-BAR]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_loader::test_pep_451_import_hook",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nativetypes::test_adding_undefined_native_return",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nativetypes::test_booleans[{{ '' == None }}-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nativetypes::test_booleans[{{ 1 == 1 }}-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nativetypes::test_booleans[{{ 2 + 2 == 5 }}-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nativetypes::test_booleans[{{ None is none }}-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nativetypes::test_booleans[{{ value }}-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nativetypes::test_booleans[{{ value }}-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nativetypes::test_cast_int",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nativetypes::test_concat_strings_with_quotes",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nativetypes::test_constant_dunder",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nativetypes::test_constant_dunder_to_string",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nativetypes::test_is_defined_native_return",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nativetypes::test_leading_spaces",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nativetypes::test_list_add",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nativetypes::test_loop_look_alike",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nativetypes::test_loops",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nativetypes::test_loops_with_ints",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nativetypes::test_multi_expression_add",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nativetypes::test_no_intermediate_eval",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nativetypes::test_spontaneous_env",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nativetypes::test_string_literal_var",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nativetypes::test_string_top_level",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nativetypes::test_tuple_of_variable_strings",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nativetypes::test_undefined_native_return",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nativetypes::test_variable_dunder",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nodes::test_template_hash",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_block_set_with_extends",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_cached_extends[extends]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_cached_extends[include]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_call_with_args",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_callable_defaults",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_caller_scoping",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_correct_prefix_loader_name",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_custom_context",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_double_caller",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_double_caller_no_default",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_else_loop_bug",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_empty_if",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_empty_if_condition_fails",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_extends_output_bugs",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_grouper_repr",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_keyword_folding",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_legacy_custom_context",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_loop_call_loop",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_loop_include",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_macro_blocks",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_macro_escaping",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_macro_scoping",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_macro_var_bug",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_macro_var_bug_advanced",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_markup_and_chainable_undefined",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_nested_for_else",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_nested_loop_scoping",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_old_macro_loop_scoping_bug",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_partial_conditional_assignments",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_pass_context_block_and_loop",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_pass_context_callable_class",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_pass_context_in_blocks",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_pass_context_loop_vars",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_pass_context_scoped_loop_vars",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_recursive_loop_bug",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_recursive_loop_compile",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_recursive_loop_filter",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_scoped_block",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_scoped_block_loop_vars",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_scopes_and_blocks",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_scopes_and_include",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_set_and_include",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_stacked_locals_scoping_bug",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_stacked_locals_scoping_bug_twoframe",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_subproperty_if",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_urlize_filter_closing_punctuation",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_urlize_filter_escaping",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_variable_reuse",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestBug::test_weird_inline_comment",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestCorner::test_assigned_scoping",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression.TestCorner::test_closure_scoping",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression::test_unicode_whitespace[\\x0c]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression::test_unicode_whitespace[\\x85]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_runtime::test_iterator_not_advanced_early",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_runtime::test_loop_idx",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_runtime::test_loop_idx0",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_runtime::test_loopcontext0",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_runtime::test_loopcontext1",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_runtime::test_loopcontext2",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_runtime::test_mock_not_pass_arg_marker",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_security.TestSandbox::test_attr_filter",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_security.TestSandbox::test_binary_operator_intercepting",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_security.TestSandbox::test_immutable_environment",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_security.TestSandbox::test_restricted",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_security.TestSandbox::test_template_data",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_security.TestSandbox::test_unary_operator_intercepting",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_security.TestSandbox::test_unsafe",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_security.TestStringFormat::test_basic_format_all_okay",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_security.TestStringFormat::test_basic_format_safety",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_security.TestStringFormat::test_empty_braces_format",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_security.TestStringFormat::test_safe_format_all_okay",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_security.TestStringFormat::test_safe_format_safety",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_security.TestStringFormatMap::test_basic_format_all_okay",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_security.TestStringFormatMap::test_basic_format_safety",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_security.TestStringFormatMap::test_safe_format_all_okay",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_compare_aliases[eq 2-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_compare_aliases[eq 3-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_compare_aliases[ge 2-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_compare_aliases[ge 3-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_compare_aliases[gt 1-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_compare_aliases[gt 2-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_compare_aliases[le 1-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_compare_aliases[le 2-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_compare_aliases[lt 2-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_compare_aliases[lt 3-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_compare_aliases[ne 2-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_compare_aliases[ne 3-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_defined",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_equalto",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_escaped",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_even",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_greaterthan",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_in",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_lessthan",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_lower",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_multiple_tests",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_no_paren_for_arg1",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_odd",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_sameas",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[\"foo\" is callable-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[\"foo\" is iterable-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[\"foo\" is mapping-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[\"foo\" is sequence-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[\"foo\" is string-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[(10 ** 100) is float-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[(10 ** 100) is integer-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[(10 ** 100) is number-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[0 is boolean-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[0 is false-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[0 is true-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[0.0 is boolean-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[1 is boolean-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[1 is false-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[1 is true-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[1.0 is boolean-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[3.14159 is boolean-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[3.14159 is integer-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[3.14159 is number-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[4.2 is float-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[42 is boolean-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[42 is callable-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[42 is false-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[42 is float-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[42 is integer-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[42 is iterable-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[42 is mapping-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[42 is none-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[42 is number-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[42 is sequence-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[42 is string-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[42 is true-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[[1, 2, 3] is sequence-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[[] is callable-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[[] is iterable-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[[] is mapping-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[[] is sequence-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[complex is number-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[false is boolean-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[false is callable-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[false is false-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[false is float-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[false is integer-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[false is iterable-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[false is mapping-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[false is none-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[false is number-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[false is sequence-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[false is string-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[false is true-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[mydict is mapping-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[none is boolean-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[none is callable-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[none is false-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[none is float-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[none is integer-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[none is iterable-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[none is mapping-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[none is none-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[none is number-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[none is sequence-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[none is string-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[none is true-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[range is callable-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[range(5) is iterable-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[true is boolean-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[true is false-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[true is float-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[true is integer-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[true is none-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[true is number-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[true is string-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[true is true-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[{} is callable-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[{} is iterable-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[{} is mapping-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_types[{} is sequence-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests.TestTestsCase::test_upper",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests::test_is_filter",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests::test_is_test",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests::test_name_undefined",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tests::test_name_undefined_in_if",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_utils.TestEscapeUrlizeTarget::test_escape_urlize_target",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_utils.TestHelpers::test_autoescape_select",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_utils.TestHelpers::test_object_type_repr",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_utils.TestLRUCache::test_clear",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_utils.TestLRUCache::test_copy[copy0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_utils.TestLRUCache::test_copy[copy1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_utils.TestLRUCache::test_items",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_utils.TestLRUCache::test_pickleable",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_utils.TestLRUCache::test_repr",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_utils.TestLRUCache::test_setdefault",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_utils.TestLRUCache::test_simple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_utils.TestLRUCache::test_values",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_utils.TestLRUCache::test_values_empty",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_utils.TestLoremIpsum::test_lorem_ipsum_html",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_utils.TestLoremIpsum::test_lorem_ipsum_markup",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_utils.TestLoremIpsum::test_lorem_ipsum_max",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_utils.TestLoremIpsum::test_lorem_ipsum_min",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_utils.TestLoremIpsum::test_lorem_ipsum_n",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_utils::test_consume",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_utils::test_missing",
+        "outcome": "passed"
+      }
+    ],
+    "output_tail": [
+      "........................................................................ [  8%]",
+      "........................................................................ [ 17%]",
+      "........................................................................ [ 25%]",
+      "........................................................................ [ 34%]",
+      "........................................................................ [ 43%]",
+      "........................................................................ [ 51%]",
+      "........................................................................ [ 60%]",
+      "........................................................................ [ 69%]",
+      "........................................................................ [ 77%]",
+      "........................................................................ [ 86%]",
+      "........................................................................ [ 95%]",
+      ".......................................                                  [100%]",
+      "- generated xml file: /work/upgrade-anything/.field/jinja/.upgrade/baseline/junit.xml -",
+      "831 passed in 1.49s"
+    ]
+  },
+  "test_inventory": {
+    "files": [
+      {
+        "path": "examples/basic/test.py",
+        "sha256": "614199fd8e713313459b788a24d4cfcd42f5e6d89ca8d008a19b4fafddcae591",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "python",
+        "tests": []
+      },
+      {
+        "path": "examples/basic/test_filter_and_linestatements.py",
+        "sha256": "8d7ac7a6e6167e0c116a62d2a9e75d628b928b58a36891ab7f2ad70dc2e5ff92",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "python",
+        "tests": []
+      },
+      {
+        "path": "examples/basic/test_loop_filter.py",
+        "sha256": "2a3e6481397de0d4208e1354ae20c85b4492d8d7124af36c95556fe2ac6393e2",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "python",
+        "tests": []
+      },
+      {
+        "path": "src/jinja2/tests.py",
+        "sha256": "026e59e8b99faf65da1ff9e921f249f0c757b56b1b2e33142d926e953023df41",
+        "test_functions": 23,
+        "assertions": 0,
+        "language": "python",
+        "tests": [
+          "test_odd",
+          "test_even",
+          "test_divisibleby",
+          "test_defined",
+          "test_undefined",
+          "test_filter",
+          "test_test",
+          "test_none",
+          "test_boolean",
+          "test_false",
+          "test_true",
+          "test_integer",
+          "test_float",
+          "test_lower",
+          "test_upper",
+          "test_string",
+          "test_mapping",
+          "test_number",
+          "test_sequence",
+          "test_sameas",
+          "test_iterable",
+          "test_escaped",
+          "test_in"
+        ]
+      },
+      {
+        "path": "tests/conftest.py",
+        "sha256": "7d139c0ad33b47cebec7d52675352f0da21955f0dbdd21617908b975240d3e98",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "python",
+        "tests": []
+      },
+      {
+        "path": "tests/test_api.py",
+        "sha256": "59eb93b08de30b883494429de4469f380fde7775bb3bf7f3ba427db7da757542",
+        "test_functions": 34,
+        "assertions": 81,
+        "language": "python",
+        "tests": [
+          "TestExtendedAPI::test_item_and_attribute",
+          "TestExtendedAPI::test_finalize",
+          "TestExtendedAPI::test_finalize_constant_expression",
+          "TestExtendedAPI::test_no_finalize_template_data",
+          "TestExtendedAPI::test_context_finalize",
+          "TestExtendedAPI::test_eval_finalize",
+          "TestExtendedAPI::test_env_autoescape",
+          "TestExtendedAPI::test_cycler",
+          "TestExtendedAPI::test_expressions",
+          "TestExtendedAPI::test_template_passthrough",
+          "TestExtendedAPI::test_get_template_undefined",
+          "TestExtendedAPI::test_autoescape_autoselect",
+          "TestExtendedAPI::test_sandbox_max_range",
+          "TestMeta::test_find_undeclared_variables",
+          "TestMeta::test_find_refererenced_templates",
+          "TestMeta::test_find_included_templates",
+          "TestStreaming::test_basic_streaming",
+          "TestStreaming::test_buffered_streaming",
+          "TestStreaming::test_streaming_behavior",
+          "TestStreaming::test_dump_stream",
+          "TestUndefined::test_stopiteration_is_undefined",
+          "TestUndefined::test",
+          "TestUndefined::test_undefined_and_special_attributes",
+          "TestUndefined::test_undefined_attribute_error",
+          "TestUndefined::test_logging_undefined",
+          "TestUndefined::test_default_undefined",
+          "TestUndefined::test_chainable_undefined",
+          "TestUndefined::test_debug_undefined",
+          "TestUndefined::test_strict_undefined",
+          "TestUndefined::test_indexing_gives_undefined",
+          "TestUndefined::test_none_gives_proper_error",
+          "TestUndefined::test_object_repr",
+          "TestLowLevel::test_custom_code_generator",
+          "TestLowLevel::test_custom_context"
+        ]
+      },
+      {
+        "path": "tests/test_async.py",
+        "sha256": "aa5c53c2d4030b557c6708cc4aff2d250de885fad4ebbce776175f80bfd48384",
+        "test_functions": 54,
+        "assertions": 68,
+        "language": "python",
+        "tests": [
+          "test_basic_async",
+          "test_await_on_calls",
+          "test_await_on_calls_normal_render",
+          "test_await_and_macros",
+          "test_async_blocks",
+          "test_async_generate",
+          "test_async_iteration_in_templates",
+          "test_async_iteration_in_templates_extended",
+          "test_env_async",
+          "TestAsyncImports::test_context_imports",
+          "TestAsyncImports::test_trailing_comma",
+          "TestAsyncImports::test_exports",
+          "TestAsyncImports::test_import_with_globals",
+          "TestAsyncImports::test_import_with_globals_override",
+          "TestAsyncImports::test_from_import_with_globals",
+          "TestAsyncIncludes::test_context_include",
+          "TestAsyncIncludes::test_choice_includes",
+          "TestAsyncIncludes::test_includes",
+          "TestAsyncIncludes::test_include_ignoring_missing",
+          "TestAsyncIncludes::test_context_include_with_overrides",
+          "TestAsyncIncludes::test_unoptimized_scopes",
+          "TestAsyncIncludes::test_unoptimized_scopes_autoescape",
+          "TestAsyncForLoop::test_simple",
+          "TestAsyncForLoop::test_else",
+          "TestAsyncForLoop::test_empty_blocks",
+          "TestAsyncForLoop::test_context_vars",
+          "TestAsyncForLoop::test_cycling",
+          "TestAsyncForLoop::test_lookaround",
+          "TestAsyncForLoop::test_changed",
+          "TestAsyncForLoop::test_scope",
+          "TestAsyncForLoop::test_varlen",
+          "TestAsyncForLoop::test_noniter",
+          "TestAsyncForLoop::test_recursive",
+          "TestAsyncForLoop::test_recursive_lookaround",
+          "TestAsyncForLoop::test_recursive_depth0",
+          "TestAsyncForLoop::test_recursive_depth",
+          "TestAsyncForLoop::test_looploop",
+          "TestAsyncForLoop::test_reversed_bug",
+          "TestAsyncForLoop::test_loop_errors",
+          "TestAsyncForLoop::test_loop_filter",
+          "TestAsyncForLoop::test_scoped_special_var",
+          "TestAsyncForLoop::test_scoped_loop_var",
+          "TestAsyncForLoop::test_recursive_empty_loop_iter",
+          "TestAsyncForLoop::test_call_in_loop",
+          "TestAsyncForLoop::test_scoping_bug",
+          "TestAsyncForLoop::test_unpacking",
+          "TestAsyncForLoop::test_recursive_loop_filter",
+          "TestAsyncForLoop::test_nonrecursive_loop_filter",
+          "TestAsyncForLoop::test_bare_async",
+          "TestAsyncForLoop::test_awaitable_property_slicing",
+          "test_namespace_awaitable",
+          "test_chainable_undefined_aiter",
+          "test_native_async",
+          "test_native_list_async"
+        ]
+      },
+      {
+        "path": "tests/test_async_filters.py",
+        "sha256": "47fc71ffb45722d1580462a6d46f33a78a656777da3b3bacfad8974ba4b2b40b",
+        "test_functions": 23,
+        "assertions": 23,
+        "language": "python",
+        "tests": [
+          "test_first",
+          "test_groupby",
+          "test_groupby_tuple_index",
+          "test_groupby_multidot",
+          "test_join_env_int",
+          "test_join_string_list",
+          "test_join_attribute",
+          "test_simple_reject",
+          "test_bool_reject",
+          "test_simple_select",
+          "test_bool_select",
+          "test_simple_select_attr",
+          "test_simple_map",
+          "test_map_sum",
+          "test_attribute_map",
+          "test_empty_map",
+          "test_sum",
+          "test_sum_attributes",
+          "test_sum_attributes_nested",
+          "test_sum_attributes_tuple",
+          "test_slice",
+          "test_custom_async_filter",
+          "test_custom_async_iteratable_filter"
+        ]
+      },
+      {
+        "path": "tests/test_bytecode_cache.py",
+        "sha256": "001ef6b3ea0166c12e707686ceee670cf551a86faed5dbdfb31387aae14ed56f",
+        "test_functions": 3,
+        "assertions": 3,
+        "language": "python",
+        "tests": [
+          "TestByteCodeCache::test_simple",
+          "TestMemcachedBytecodeCache::test_dump_load",
+          "TestMemcachedBytecodeCache::test_exception"
+        ]
+      },
+      {
+        "path": "tests/test_compile.py",
+        "sha256": "bcdc2f4c8eed85e93b8e0b9b7dcc0993247bf79ad3a057932b3e69be78b9abd1",
+        "test_functions": 2,
+        "assertions": 2,
+        "language": "python",
+        "tests": [
+          "test_filters_deterministic",
+          "test_import_as_with_context_deterministic"
+        ]
+      },
+      {
+        "path": "tests/test_core_tags.py",
+        "sha256": "6abe89000193dde4cc0077a9baf39b09e5f7fa7700052bd9ff8fd2def7a98273",
+        "test_functions": 62,
+        "assertions": 87,
+        "language": "python",
+        "tests": [
+          "TestForLoop::test_simple",
+          "TestForLoop::test_else",
+          "TestForLoop::test_else_scoping_item",
+          "TestForLoop::test_empty_blocks",
+          "TestForLoop::test_context_vars",
+          "TestForLoop::test_cycling",
+          "TestForLoop::test_lookaround",
+          "TestForLoop::test_changed",
+          "TestForLoop::test_scope",
+          "TestForLoop::test_varlen",
+          "TestForLoop::test_noniter",
+          "TestForLoop::test_recursive",
+          "TestForLoop::test_recursive_lookaround",
+          "TestForLoop::test_recursive_depth0",
+          "TestForLoop::test_recursive_depth",
+          "TestForLoop::test_looploop",
+          "TestForLoop::test_reversed_bug",
+          "TestForLoop::test_loop_errors",
+          "TestForLoop::test_loop_filter",
+          "TestForLoop::test_loop_unassignable",
+          "TestForLoop::test_scoped_special_var",
+          "TestForLoop::test_scoped_loop_var",
+          "TestForLoop::test_recursive_empty_loop_iter",
+          "TestForLoop::test_call_in_loop",
+          "TestForLoop::test_scoping_bug",
+          "TestForLoop::test_unpacking",
+          "TestForLoop::test_intended_scoping_with_set",
+          "TestIfCondition::test_simple",
+          "TestIfCondition::test_elif",
+          "TestIfCondition::test_elif_deep",
+          "TestIfCondition::test_else",
+          "TestIfCondition::test_empty",
+          "TestIfCondition::test_complete",
+          "TestIfCondition::test_no_scope",
+          "TestMacros::test_simple",
+          "test_scoping",
+          "test_arguments",
+          "test_arguments_defaults_nonsense",
+          "test_caller_defaults_nonsense",
+          "test_varargs",
+          "test_simple_call",
+          "test_complex_call",
+          "test_caller_undefined",
+          "test_include",
+          "test_macro_api",
+          "test_callself",
+          "test_macro_defaults_self_ref",
+          "TestSet::test_normal",
+          "TestSet::test_block",
+          "TestSet::test_block_escaping",
+          "TestSet::test_set_invalid",
+          "TestSet::test_namespace_redefined",
+          "TestSet::test_namespace",
+          "TestSet::test_namespace_block",
+          "TestSet::test_init_namespace",
+          "TestSet::test_namespace_loop",
+          "TestSet::test_namespace_macro",
+          "TestSet::test_block_escaping_filtered",
+          "TestSet::test_block_filtered",
+          "TestSet::test_block_filtered_set",
+          "TestWith::test_with",
+          "TestWith::test_with_argument_scoping"
+        ]
+      },
+      {
+        "path": "tests/test_debug.py",
+        "sha256": "052cba8eef495a99cc1fb251fcd98972afcd27627f27b20af5990bf9cfd319b8",
+        "test_functions": 9,
+        "assertions": 9,
+        "language": "python",
+        "tests": [
+          "TestDebug::test_runtime_error",
+          "TestDebug::test",
+          "test_syntax_error",
+          "test_regular_syntax_error",
+          "test",
+          "test_pickleable_syntax_error",
+          "test_include_syntax_error_source",
+          "test_local_extraction",
+          "test_get_corresponding_lineno_traceback"
+        ]
+      },
+      {
+        "path": "tests/test_ext.py",
+        "sha256": "2895cb7616c1a9b46ab7103124796e086ff5a231a10700fda822daac0e5e8052",
+        "test_functions": 47,
+        "assertions": 66,
+        "language": "python",
+        "tests": [
+          "TestExtensions::test_extend_late",
+          "TestExtensions::test_loop_controls",
+          "TestExtensions::test_do",
+          "TestExtensions::test_extension_nodes",
+          "TestExtensions::test_contextreference_node_passes_context",
+          "TestExtensions::test_contextreference_node_can_pass_locals",
+          "TestExtensions::test_identifier",
+          "TestExtensions::test_rebinding",
+          "TestExtensions::test_preprocessor_extension",
+          "TestExtensions::test_streamfilter_extension",
+          "TestExtensions::test_extension_ordering",
+          "TestExtensions::test_debug",
+          "TestInternationalization::test_trans",
+          "TestInternationalization::test_trans_plural",
+          "TestInternationalization::test_trans_plural_with_functions",
+          "TestInternationalization::test_complex_plural",
+          "TestInternationalization::test_trans_stringformatting",
+          "TestInternationalization::test_trimmed",
+          "TestInternationalization::test_trimmed_policy",
+          "TestInternationalization::test_trimmed_policy_override",
+          "TestInternationalization::test_trimmed_vars",
+          "TestInternationalization::test_trimmed_varname_trimmed",
+          "TestInternationalization::test_extract",
+          "TestInternationalization::test_extract_trimmed",
+          "TestInternationalization::test_extract_trimmed_option",
+          "TestInternationalization::test_comment_extract",
+          "TestInternationalization::test_extract_context",
+          "TestScope::test_basic_scope_behavior",
+          "TestNewstyleInternationalization::test_trans",
+          "TestNewstyleInternationalization::test_trans_plural",
+          "TestNewstyleInternationalization::test_complex_plural",
+          "TestNewstyleInternationalization::test_trans_stringformatting",
+          "TestNewstyleInternationalization::test_newstyle_plural",
+          "TestNewstyleInternationalization::test_autoescape_support",
+          "TestNewstyleInternationalization::test_autoescape_macros",
+          "TestNewstyleInternationalization::test_num_used_twice",
+          "TestNewstyleInternationalization::test_num_called_num",
+          "TestNewstyleInternationalization::test_trans_vars",
+          "TestNewstyleInternationalization::test_novars_vars_escaping",
+          "TestNewstyleInternationalization::test_context",
+          "TestNewstyleInternationalization::test_context_newstyle_plural",
+          "TestAutoEscape::test_scoped_setting",
+          "TestAutoEscape::test_nonvolatile",
+          "TestAutoEscape::test_volatile",
+          "TestAutoEscape::test_scoping",
+          "TestAutoEscape::test_volatile_scoping",
+          "TestAutoEscape::test_overlay_scopes"
+        ]
+      },
+      {
+        "path": "tests/test_features.py",
+        "sha256": "09af7c52a8a7900541b37d001f9f1876642825e4869f3b3fae4b9ae356b815d4",
+        "test_functions": 1,
+        "assertions": 0,
+        "language": "python",
+        "tests": [
+          "test_generator_stop"
+        ]
+      },
+      {
+        "path": "tests/test_filters.py",
+        "sha256": "f12686a76d06e71a571237c5e14f843eea910dc286416c2db7b39fc4b13b7ed0",
+        "test_functions": 95,
+        "assertions": 128,
+        "language": "python",
+        "tests": [
+          "TestFilter::test_filter_calling",
+          "TestFilter::test_capitalize",
+          "TestFilter::test_center",
+          "TestFilter::test_default",
+          "TestFilter::test_dictsort",
+          "TestFilter::test_batch",
+          "TestFilter::test_slice",
+          "TestFilter::test_escape",
+          "TestFilter::test_trim",
+          "TestFilter::test_striptags",
+          "TestFilter::test_filesizeformat",
+          "TestFilter::test_filesizeformat_issue59",
+          "TestFilter::test_first",
+          "TestFilter::test_float",
+          "TestFilter::test_float_default",
+          "TestFilter::test_format",
+          "TestFilter::test_indent",
+          "TestFilter::test_indent_markup_input",
+          "TestFilter::test_indent_width_string",
+          "TestFilter::test_int",
+          "TestFilter::test_int_base",
+          "TestFilter::test_int_default",
+          "TestFilter::test_int_special_method",
+          "TestFilter::test_join",
+          "TestFilter::test_join_attribute",
+          "TestFilter::test_last",
+          "TestFilter::test_length",
+          "TestFilter::test_lower",
+          "TestFilter::test_pprint",
+          "TestFilter::test_random",
+          "TestFilter::test_reverse",
+          "TestFilter::test_string",
+          "TestFilter::test_title",
+          "TestFilter::test_truncate",
+          "TestFilter::test_truncate_very_short",
+          "TestFilter::test_truncate_end_length",
+          "TestFilter::test_upper",
+          "TestFilter::test_urlize",
+          "TestFilter::test_urlize_rel_policy",
+          "TestFilter::test_urlize_target_parameter",
+          "TestFilter::test_urlize_extra_schemes_parameter",
+          "TestFilter::test_wordcount",
+          "TestFilter::test_block",
+          "TestFilter::test_chaining",
+          "TestFilter::test_sum",
+          "TestFilter::test_sum_attributes",
+          "TestFilter::test_sum_attributes_nested",
+          "TestFilter::test_sum_attributes_tuple",
+          "TestFilter::test_abs",
+          "TestFilter::test_round_positive",
+          "TestFilter::test_round_negative",
+          "TestFilter::test_xmlattr",
+          "TestFilter::test_sort1",
+          "TestFilter::test_sort2",
+          "TestFilter::test_sort3",
+          "TestFilter::test_sort4",
+          "TestFilter::test_sort5",
+          "TestFilter::test_sort6",
+          "TestFilter::test_sort7",
+          "TestFilter::test_sort8",
+          "TestFilter::test_unique",
+          "TestFilter::test_unique_case_sensitive",
+          "TestFilter::test_unique_attribute",
+          "TestFilter::test_min_max",
+          "TestFilter::test_min_max_attribute",
+          "TestFilter::test_groupby",
+          "TestFilter::test_groupby_tuple_index",
+          "TestFilter::test_groupby_multidot",
+          "TestFilter::test_groupby_default",
+          "TestFilter::test_filtertag",
+          "TestFilter::test_replace",
+          "TestFilter::test_forceescape",
+          "TestFilter::test_safe",
+          "TestFilter::test_urlencode",
+          "TestFilter::test_simple_map",
+          "TestFilter::test_map_sum",
+          "TestFilter::test_attribute_map",
+          "TestFilter::test_empty_map",
+          "TestFilter::test_map_default",
+          "TestFilter::test_simple_select",
+          "TestFilter::test_bool_select",
+          "TestFilter::test_simple_reject",
+          "TestFilter::test_bool_reject",
+          "TestFilter::test_simple_select_attr",
+          "TestFilter::test_simple_reject_attr",
+          "TestFilter::test_func_select_attr",
+          "TestFilter::test_func_reject_attr",
+          "TestFilter::test_json_dump",
+          "TestFilter::test_wordwrap",
+          "TestFilter::test_filter_undefined",
+          "TestFilter::test_filter_undefined_in_if",
+          "TestFilter::test_filter_undefined_in_elif",
+          "TestFilter::test_filter_undefined_in_else",
+          "TestFilter::test_filter_undefined_in_nested_if",
+          "TestFilter::test_filter_undefined_in_condexpr"
+        ]
+      },
+      {
+        "path": "tests/test_idtracking.py",
+        "sha256": "f29b8e0ab003910d613ae6d050608b7990e0dd04fe2be7011e7d6d25646a8b87",
+        "test_functions": 5,
+        "assertions": 30,
+        "language": "python",
+        "tests": [
+          "test_basics",
+          "test_complex",
+          "test_if_branching_stores",
+          "test_if_branching_stores_undefined",
+          "test_if_branching_multi_scope"
+        ]
+      },
+      {
+        "path": "tests/test_imports.py",
+        "sha256": "e986eee813edecafdccf49d4af46f251427c7450fa65d903609aa3ef33451f24",
+        "test_functions": 17,
+        "assertions": 26,
+        "language": "python",
+        "tests": [
+          "test_env",
+          "TestImports::test_context_imports",
+          "TestImports::test_import_needs_name",
+          "TestImports::test_no_trailing_comma",
+          "TestImports::test_trailing_comma_with_context",
+          "TestImports::test_exports",
+          "TestImports::test_not_exported",
+          "TestImports::test_import_with_globals",
+          "TestImports::test_import_with_globals_override",
+          "TestImports::test_from_import_with_globals",
+          "TestIncludes::test_context_include",
+          "TestIncludes::test_choice_includes",
+          "TestIncludes::test_includes",
+          "TestIncludes::test_include_ignoring_missing",
+          "TestIncludes::test_context_include_with_overrides",
+          "TestIncludes::test_unoptimized_scopes",
+          "TestIncludes::test_import_from_with_context"
+        ]
+      },
+      {
+        "path": "tests/test_inheritance.py",
+        "sha256": "0b87748c000599dc8ebe5cb74c82f62c9aaefbb1f749d208d732869a590ea6b1",
+        "test_functions": 22,
+        "assertions": 26,
+        "language": "python",
+        "tests": [
+          "TestInheritance::test_layout",
+          "TestInheritance::test_level1",
+          "TestInheritance::test_level2",
+          "TestInheritance::test_level3",
+          "TestInheritance::test_level4",
+          "TestInheritance::test_super",
+          "TestInheritance::test_working",
+          "TestInheritance::test_reuse_blocks",
+          "TestInheritance::test_preserve_blocks",
+          "TestInheritance::test_dynamic_inheritance",
+          "TestInheritance::test_multi_inheritance",
+          "TestInheritance::test_scoped_block",
+          "TestInheritance::test_super_in_scoped_block",
+          "TestInheritance::test_scoped_block_after_inheritance",
+          "TestInheritance::test_level1_required",
+          "TestInheritance::test_level2_required",
+          "TestInheritance::test_level3_required",
+          "TestInheritance::test_invalid_required",
+          "TestInheritance::test_required_with_scope",
+          "TestInheritance::test_duplicate_required_or_scoped",
+          "TestBugFix::test_fixed_macro_scoping_bug",
+          "TestBugFix::test_double_extends"
+        ]
+      },
+      {
+        "path": "tests/test_lexnparse.py",
+        "sha256": "f7f5fbbccd6f9c91d54ff1050ebf28b8ab90e1a7adcf125627e5ddc23ce9214c",
+        "test_functions": 107,
+        "assertions": 123,
+        "language": "python",
+        "tests": [
+          "TestTokenStream::test_simple",
+          "TestTokenStream::test_iter",
+          "TestLexer::test_raw1",
+          "TestLexer::test_raw2",
+          "TestLexer::test_raw3",
+          "TestLexer::test_raw4",
+          "TestLexer::test_balancing",
+          "TestLexer::test_comments",
+          "test_string_escapes",
+          "test_bytefallback",
+          "test_operators",
+          "test_normalizing",
+          "test_trailing_newline",
+          "test_name",
+          "test_lineno_with_strip",
+          "TestParser::test_php_syntax",
+          "test_erb_syntax",
+          "test_comment_syntax",
+          "test_balancing",
+          "test_start_comment",
+          "test_line_syntax",
+          "test_line_syntax_priority",
+          "test_error_messages",
+          "TestSyntax::test_call",
+          "TestSyntax::test_slicing",
+          "TestSyntax::test_attr",
+          "TestSyntax::test_subscript",
+          "TestSyntax::test_tuple",
+          "TestSyntax::test_math",
+          "TestSyntax::test_div",
+          "TestSyntax::test_unary",
+          "TestSyntax::test_concat",
+          "TestSyntax::test_compare",
+          "TestSyntax::test_compare_parens",
+          "TestSyntax::test_compare_compound",
+          "TestSyntax::test_inop",
+          "TestSyntax::test_collection_literal",
+          "TestSyntax::test_numeric_literal",
+          "TestSyntax::test_bool",
+          "TestSyntax::test_grouping",
+          "TestSyntax::test_django_attr",
+          "TestSyntax::test_conditional_expression",
+          "TestSyntax::test_short_conditional_expression",
+          "TestSyntax::test_filter_priority",
+          "TestSyntax::test_function_calls",
+          "TestSyntax::test_tuple_expr",
+          "TestSyntax::test_trailing_comma",
+          "TestSyntax::test_block_end_name",
+          "TestSyntax::test_constant_casing",
+          "TestSyntax::test_test_chaining",
+          "TestSyntax::test_string_concatenation",
+          "TestSyntax::test_notin",
+          "TestSyntax::test_operator_precedence",
+          "TestSyntax::test_implicit_subscribed_tuple",
+          "TestSyntax::test_raw2",
+          "TestSyntax::test_const",
+          "TestSyntax::test_neg_filter_priority",
+          "TestSyntax::test_const_assign",
+          "TestSyntax::test_localset",
+          "test_parse_unary",
+          "TestLstripBlocks::test_lstrip",
+          "TestLstripBlocks::test_lstrip_trim",
+          "TestLstripBlocks::test_no_lstrip",
+          "TestLstripBlocks::test_lstrip_blocks_false_with_no_lstrip",
+          "TestLstripBlocks::test_lstrip_endline",
+          "TestLstripBlocks::test_lstrip_inline",
+          "TestLstripBlocks::test_lstrip_nested",
+          "TestLstripBlocks::test_lstrip_left_chars",
+          "TestLstripBlocks::test_lstrip_embeded_strings",
+          "TestLstripBlocks::test_lstrip_preserve_leading_newlines",
+          "TestLstripBlocks::test_lstrip_comment",
+          "test_lstrip_angle_bracket_simple",
+          "test_lstrip_angle_bracket_comment",
+          "test_lstrip_angle_bracket",
+          "test_lstrip_angle_bracket_compact",
+          "test_lstrip_blocks_outside_with_new_line",
+          "test_lstrip_trim_blocks_outside_with_new_line",
+          "test_lstrip_blocks_inside_with_new_line",
+          "test_lstrip_trim_blocks_inside_with_new_line",
+          "test_lstrip_blocks_without_new_line",
+          "test_lstrip_trim_blocks_without_new_line",
+          "test_lstrip_blocks_consume_after_without_new_line",
+          "test_lstrip_trim_blocks_consume_before_without_new_line",
+          "test_lstrip_trim_blocks_comment",
+          "test_lstrip_trim_blocks_raw",
+          "test_php_syntax_with_manual",
+          "test_php_syntax",
+          "test_php_syntax_compact",
+          "test_erb_syntax",
+          "test_erb_syntax_with_manual",
+          "test_erb_syntax_no_lstrip",
+          "test_comment_syntax",
+          "TestTrimBlocks::test_trim",
+          "TestTrimBlocks::test_no_trim",
+          "TestTrimBlocks::test_no_trim_outer",
+          "TestTrimBlocks::test_lstrip_no_trim",
+          "TestTrimBlocks::test_trim_blocks_false_with_no_trim",
+          "TestTrimBlocks::test_trim_nested",
+          "TestTrimBlocks::test_no_trim_nested",
+          "TestTrimBlocks::test_comment_trim",
+          "TestTrimBlocks::test_comment_no_trim",
+          "TestTrimBlocks::test_multiple_comment_trim_lstrip",
+          "TestTrimBlocks::test_multiple_comment_no_trim_lstrip",
+          "TestTrimBlocks::test_raw_trim_lstrip",
+          "TestTrimBlocks::test_raw_no_trim_lstrip",
+          "TestTrimBlocks::test_no_trim_angle_bracket",
+          "TestTrimBlocks::test_no_trim_php_syntax"
+        ]
+      },
+      {
+        "path": "tests/test_loader.py",
+        "sha256": "f4d71cbd77e5f8f16fcaff0b755c7c0a49422490048d2b31bb6f0a4da618384c",
+        "test_functions": 34,
+        "assertions": 55,
+        "language": "python",
+        "tests": [
+          "TestLoaders::test_dict_loader",
+          "TestLoaders::test_package_loader",
+          "TestLoaders::test_filesystem_loader_overlapping_names",
+          "TestLoaders::test_choice_loader",
+          "TestLoaders::test_function_loader",
+          "TestLoaders::test_prefix_loader",
+          "TestLoaders::test_caching",
+          "TestLoaders::test_no_cache",
+          "TestLoaders::test_limited_size_cache",
+          "TestLoaders::test_cache_loader_change",
+          "TestLoaders::test_dict_loader_cache_invalidates",
+          "TestLoaders::test_split_template_path",
+          "TestFileSystemLoader::test_searchpath_as_str",
+          "TestFileSystemLoader::test_searchpath_as_pathlib",
+          "TestFileSystemLoader::test_searchpath_as_list_including_pathlib",
+          "TestFileSystemLoader::test_caches_template_based_on_mtime",
+          "TestFileSystemLoader::test_uses_specified_encoding",
+          "TestModuleLoader::test_log",
+          "TestModuleLoader::test_deflated_zip_compile",
+          "TestModuleLoader::test_stored_zip_compile",
+          "TestModuleLoader::test_filesystem_compile",
+          "TestModuleLoader::test_weak_references",
+          "TestModuleLoader::test_choice_loader",
+          "TestModuleLoader::test_prefix_loader",
+          "TestModuleLoader::test_path_as_pathlib",
+          "TestModuleLoader::test_supports_pathlib_in_list_of_paths",
+          "test_package_dir_source",
+          "test_package_dir_list",
+          "test_package_file_source",
+          "test_package_file_list",
+          "test_package_zip_source",
+          "test_package_zip_list",
+          "test_package_zip_omit_curdir",
+          "test_pep_451_import_hook"
+        ]
+      },
+      {
+        "path": "tests/test_nativetypes.py",
+        "sha256": "8bce7953448df81ad593990f8f6bc8e7d40173d62e2e93d5a60ce085deffedb2",
+        "test_functions": 20,
+        "assertions": 30,
+        "language": "python",
+        "tests": [
+          "test_is_defined_native_return",
+          "test_undefined_native_return",
+          "test_adding_undefined_native_return",
+          "test_cast_int",
+          "test_list_add",
+          "test_multi_expression_add",
+          "test_loops",
+          "test_loops_with_ints",
+          "test_loop_look_alike",
+          "test_booleans",
+          "test_variable_dunder",
+          "test_constant_dunder",
+          "test_constant_dunder_to_string",
+          "test_string_literal_var",
+          "test_string_top_level",
+          "test_tuple_of_variable_strings",
+          "test_concat_strings_with_quotes",
+          "test_no_intermediate_eval",
+          "test_spontaneous_env",
+          "test_leading_spaces"
+        ]
+      },
+      {
+        "path": "tests/test_nodes.py",
+        "sha256": "ac2a97a6eb1e43c1ecc742d1a0c1aba30127a77a173b080fdfeacd53df0eddda",
+        "test_functions": 1,
+        "assertions": 0,
+        "language": "python",
+        "tests": [
+          "test_template_hash"
+        ]
+      },
+      {
+        "path": "tests/test_regression.py",
+        "sha256": "64292ea3c6706acea3302fca82c951ad0d26e982313fb181e7114e4b821d06fb",
+        "test_functions": 55,
+        "assertions": 69,
+        "language": "python",
+        "tests": [
+          "TestCorner::test_assigned_scoping",
+          "TestCorner::test_closure_scoping",
+          "TestBug::test_keyword_folding",
+          "TestBug::test_extends_output_bugs",
+          "TestBug::test_urlize_filter_escaping",
+          "TestBug::test_urlize_filter_closing_punctuation",
+          "TestBug::test_loop_call_loop",
+          "TestBug::test_weird_inline_comment",
+          "TestBug::test_old_macro_loop_scoping_bug",
+          "TestBug::test_partial_conditional_assignments",
+          "TestBug::test_stacked_locals_scoping_bug",
+          "TestBug::test_stacked_locals_scoping_bug_twoframe",
+          "TestBug::test_call_with_args",
+          "TestBug::test_empty_if_condition_fails",
+          "TestBug::test_recursive_loop_compile",
+          "TestBug::test_else_loop_bug",
+          "TestBug::test_correct_prefix_loader_name",
+          "TestBug::test_pass_context_callable_class",
+          "TestBug::test_block_set_with_extends",
+          "TestBug::test_nested_for_else",
+          "TestBug::test_macro_var_bug",
+          "TestBug::test_macro_var_bug_advanced",
+          "TestBug::test_callable_defaults",
+          "TestBug::test_macro_escaping",
+          "TestBug::test_macro_scoping",
+          "TestBug::test_scopes_and_blocks",
+          "TestBug::test_scopes_and_include",
+          "TestBug::test_caller_scoping",
+          "TestBug::test_variable_reuse",
+          "TestBug::test_double_caller",
+          "TestBug::test_double_caller_no_default",
+          "TestBug::test_macro_blocks",
+          "TestBug::test_scoped_block",
+          "TestBug::test_recursive_loop_filter",
+          "TestBug::test_empty_if",
+          "TestBug::test_subproperty_if",
+          "TestBug::test_set_and_include",
+          "TestBug::test_loop_include",
+          "TestBug::test_grouper_repr",
+          "TestBug::test_custom_context",
+          "TestBug::test_legacy_custom_context",
+          "TestBug::test_recursive_loop_bug",
+          "TestBug::test_markup_and_chainable_undefined",
+          "TestBug::test_scoped_block_loop_vars",
+          "test_pass_context_loop_vars",
+          "test",
+          "test_pass_context_scoped_loop_vars",
+          "test",
+          "test_pass_context_in_blocks",
+          "test",
+          "test_pass_context_block_and_loop",
+          "test",
+          "test_cached_extends",
+          "test_nested_loop_scoping",
+          "test_unicode_whitespace"
+        ]
+      },
+      {
+        "path": "tests/test_runtime.py",
+        "sha256": "cde73b7d54906c2c24bc9930cf12de0243e7ec0d7d16cc676c419546a44cea10",
+        "test_functions": 7,
+        "assertions": 7,
+        "language": "python",
+        "tests": [
+          "test_loop_idx",
+          "test_loop_idx0",
+          "test_loopcontext0",
+          "test_loopcontext1",
+          "test_loopcontext2",
+          "test_iterator_not_advanced_early",
+          "test_mock_not_pass_arg_marker"
+        ]
+      },
+      {
+        "path": "tests/test_security.py",
+        "sha256": "e2177d2d39c5999b1af06b543e5cb8f5b797876ce34c5b4c3dc57216e8c8b26c",
+        "test_functions": 15,
+        "assertions": 21,
+        "language": "python",
+        "tests": [
+          "TestSandbox::test_unsafe",
+          "TestSandbox::test_immutable_environment",
+          "TestSandbox::test_restricted",
+          "TestSandbox::test_template_data",
+          "TestSandbox::test_attr_filter",
+          "TestSandbox::test_binary_operator_intercepting",
+          "TestSandbox::test_unary_operator_intercepting",
+          "TestStringFormat::test_basic_format_safety",
+          "TestStringFormat::test_basic_format_all_okay",
+          "TestStringFormat::test_safe_format_safety",
+          "TestStringFormat::test_safe_format_all_okay",
+          "TestStringFormat::test_empty_braces_format",
+          "TestStringFormatMap::test_basic_format_safety",
+          "TestStringFormatMap::test_basic_format_all_okay",
+          "TestStringFormatMap::test_safe_format_all_okay"
+        ]
+      },
+      {
+        "path": "tests/test_tests.py",
+        "sha256": "09960cf0364372e6171fac34b1628c590311a2b0b713891beb4c64b11b55499e",
+        "test_functions": 19,
+        "assertions": 21,
+        "language": "python",
+        "tests": [
+          "TestTestsCase::test_defined",
+          "TestTestsCase::test_even",
+          "TestTestsCase::test_odd",
+          "TestTestsCase::test_lower",
+          "TestTestsCase::test_types",
+          "TestTestsCase::test_upper",
+          "TestTestsCase::test_equalto",
+          "TestTestsCase::test_compare_aliases",
+          "TestTestsCase::test_sameas",
+          "TestTestsCase::test_no_paren_for_arg1",
+          "TestTestsCase::test_escaped",
+          "TestTestsCase::test_greaterthan",
+          "TestTestsCase::test_lessthan",
+          "TestTestsCase::test_multiple_tests",
+          "TestTestsCase::test_in",
+          "test_name_undefined",
+          "test_name_undefined_in_if",
+          "test_is_filter",
+          "test_is_test"
+        ]
+      },
+      {
+        "path": "tests/test_utils.py",
+        "sha256": "e36ace5695b196f5b00c5115924fcfc81576f039c962aa29e2f719252e5a6a19",
+        "test_functions": 19,
+        "assertions": 45,
+        "language": "python",
+        "tests": [
+          "TestLRUCache::test_simple",
+          "TestLRUCache::test_values",
+          "TestLRUCache::test_values_empty",
+          "TestLRUCache::test_pickleable",
+          "TestLRUCache::test_copy",
+          "TestLRUCache::test_clear",
+          "TestLRUCache::test_repr",
+          "TestLRUCache::test_items",
+          "TestLRUCache::test_setdefault",
+          "TestHelpers::test_object_type_repr",
+          "TestHelpers::test_autoescape_select",
+          "TestEscapeUrlizeTarget::test_escape_urlize_target",
+          "TestLoremIpsum::test_lorem_ipsum_markup",
+          "TestLoremIpsum::test_lorem_ipsum_html",
+          "TestLoremIpsum::test_lorem_ipsum_n",
+          "TestLoremIpsum::test_lorem_ipsum_min",
+          "TestLoremIpsum::test_lorem_ipsum_max",
+          "test_missing",
+          "test_consume"
+        ]
+      }
+    ]
+  },
+  "reference": {
+    "schema": "upgrade-anything/reference@1",
+    "files": {
+      ".editorconfig": "759961cac46ae6f8b823e4b377435d2e04311e7026e462976ff54c352eee6f2b",
+      ".github/ISSUE_TEMPLATE/bug-report.md": "0f46b2444824ff3153c1f761b0fbe3b964a27abb4ee6d42b28a97600ffb262cb",
+      ".github/ISSUE_TEMPLATE/config.yml": "169878e607a924be2149600f66c187223039b4049f476ed80ad848d24f13c730",
+      ".github/ISSUE_TEMPLATE/feature-request.md": "fe87b74ba7c0a00049c26301e1e13fc1f16a4c46c9d739580052a5d2be06d04b",
+      ".github/dependabot.yml": "1300d1673e4210193af09a31d5837bc8a8c1670b81c07b9954f36191b5f1360a",
+      ".github/pull_request_template.md": "906b5e93ffe652eea7c94c97cdc52973e926d54dcf0918d6e29477587388cd72",
+      ".github/workflows/lock.yaml": "25b761858d2f58b443c1e1a1f47f774f5d36060ab9633759bd677638b5444237",
+      ".github/workflows/tests.yaml": "33a451ea18e296118b54436d5b8cff3a039a2bc8971210390d150dcbc7275b60",
+      ".gitignore": "4554eee8af7abeaa247564cfb4d255ec95ee5190ab8b454336560383b323e008",
+      ".pre-commit-config.yaml": "bae233cec934e8c5dcd3a47887d62edf45edd7fdd9d6f672427633c4a8525c69",
+      ".readthedocs.yaml": "2d40df072aeabc0fdd6532ec7827a55652b223caa183e6c7b16cb7af842c0486",
+      "CHANGES.rst": "c19cd098f016f4c11d40f5a1c790f0bb599e9666558515440eddd0b00152c2a8",
+      "CODE_OF_CONDUCT.md": "3b3eee7b9db5c0c0a27b60a60883dd706dc954b5dcb25264ff1611ef87426c79",
+      "CONTRIBUTING.rst": "d769a2b3dd702026ca657f9228c72c4f713f6aba034c6409a2d77ee7bdeb4d3d",
+      "LICENSE.rst": "3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b",
+      "MANIFEST.in": "95a7df16f72ef8dee3758028c37491741f8804660a2f668a140db63d2536c6d0",
+      "README.rst": "550ee52a3e62e56d8516976e523fc6e45e9ef821cee13e97b67369bf27c4b63d",
+      "artwork/jinjalogo.svg": "74f03d4b375c3412a7d52887ab0d8d70ce106de7d711c6f9f7cd139ff451ff8f",
+      "docs/Makefile": "ffa975e0794eed8baca37b894e2cf2e689c354cd8ea5980dc2c80b18f96ac37b",
+      "docs/_static/jinja-logo-sidebar.png": "c1bf308894f1377d612f1f692a318660f6a6d035ca46a64debb1937fad74a46f",
+      "docs/_static/jinja-logo.png": "2fa25c7e346a7252ce76b557c97a2164bf445e95034d85f1876b793e37437faa",
+      "docs/api.rst": "24c62598fc03336f8b220aeab85d4dc7c7f5d283738e1d16c6b622ecac7b44bf",
+      "docs/changes.rst": "94c7e3657f8795af8f66d20fb6208f83df46bce9cab9b82d2c16ad961a87f7e0",
+      "docs/conf.py": "21cd2b5009183a24951c77e4c181fca2d3c9ef9943be4ae11210d0573bae6d4c",
+      "docs/examples/cache_extension.py": "271a2ecb9388c95327837e47520e736ab95bdb085e8a7a492b86b8596f2ad5ee",
+      "docs/examples/inline_gettext_extension.py": "52e0504ea0ae12369ee21584a9cd333068768fd92d94b19f0f5faf8098fb7d59",
+      "docs/extensions.rst": "a1a9f65f6e2dd62c9283f98965e30be348ce0e9d7091d91261c0c6f7ad8288b5",
+      "docs/faq.rst": "8683ca2f55531f0188d4178e50b458bd6c9f024c6f3005489233ba60a4a37b88",
+      "docs/index.rst": "6f83bd97344a82dee811431fa96758aed22f491b34c5a26a9385174abc17428c",
+      "docs/integration.rst": "074b2811f95ebdc6561972edc16e1db7f992d4e20cb44b0f908b4f853a09edaf",
+      "docs/intro.rst": "7942908de7e6f37be64e4465bd47270e02b18190c38c62cf2b1d4dd4bc29a4e8",
+      "docs/license.rst": "c9362a7258a11c84a8f7e825ccbbb5c425c6fc02368d3aee6494533fb99ba1f4",
+      "docs/make.bat": "ca397ea57efd0fae64b63ba5871577a35b85bd69a79f1a550265b22dadb2296c",
+      "docs/nativetypes.rst": "a2a9d894ed5d2ce85f519a60161a6eff03f68cbe85922b76e44e900afca4d81d",
+      "docs/sandbox.rst": "21e4802a58fed21d0171ce962da55d527c9963584e2f7fa1b8236a2ea6746538",
+      "docs/switching.rst": "7a1bf41426afdfe8860f909667d640b1a26af160b7686d90e8d760910d964b9c",
+      "docs/templates.rst": "b1bfe7d821d8f47db048b26a6b32df4551171f854b4d06bc5d80219b7e982e91",
+      "docs/tricks.rst": "b535ecfb18018f1f67f4070ee11deeb0c50484f700cf4b408ef966279d60e1af",
+      "examples/basic/cycle.py": "bffd8a98805b6f858fa599db97e0af9f9c020a071f7592e4f5cf780e63657b70",
+      "examples/basic/debugger.py": "30bb0e5f05af440032722ffd87ed4d4a4a87901d24ddba6b9db3f01edc29eff2",
+      "examples/basic/inheritance.py": "ba291bba07a3ad692eea345b68d6c5aecdb5ff8eb9888e44629c291bb28650a9",
+      "examples/basic/templates/broken.html": "d38c75f6052d86f9a8fcbb9e60932aa32ca14f7bb574cf1fe2731fc7c71c3ab0",
+      "examples/basic/templates/subbroken.html": "2a1c97f5d61828af346360652dff10f05bac86de56c4053c6c74c8b2eae89b5f",
+      "examples/basic/test.py": "614199fd8e713313459b788a24d4cfcd42f5e6d89ca8d008a19b4fafddcae591",
+      "examples/basic/test_filter_and_linestatements.py": "8d7ac7a6e6167e0c116a62d2a9e75d628b928b58a36891ab7f2ad70dc2e5ff92",
+      "examples/basic/test_loop_filter.py": "2a3e6481397de0d4208e1354ae20c85b4492d8d7124af36c95556fe2ac6393e2",
+      "examples/basic/translate.py": "d7b8790918c1bbcc9164d896a0cdd90ca5d146ffc8c18ed0b2aaeeb1bf7b97c8",
+      "requirements/dev.in": "ffd45026bbac105a0be5a870a0e405a2249bc9557682f0ce33bcfe21dda752ed",
+      "requirements/dev.txt": "5a828fb62c549e4928af55b7bfeda539874f600b139e8e23b6c0cc9ce30e3fc1",
+      "requirements/docs.in": "f3055b0a0237af41169b1bc0a0aa5c7680f2561205a9b0a26294aba71477e04d",
+      "requirements/docs.txt": "67f9f8ee047b97459ee8164ec6df25ccaeafd7b3dd1cd38c894a5509165f882f",
+      "requirements/tests.in": "8004a972c3d5c274d8c808e8d8afe03b9aca8af8eebf3df4298f114d8008b754",
+      "requirements/tests.txt": "ac39322307fdc3078b675c32bb29caae151a89cc28862b7eb39f648da22fdc4f",
+      "requirements/typing.in": "33eff4300845d30859eace31f902fc365134650e4521b5c9cd299db7d426133e",
+      "requirements/typing.txt": "7b5192f51925d8acc90607fbcc9f2a1d41be4a2a1c8fd5e4ccf3942000850c23",
+      "scripts/generate_identifier_pattern.py": "8f755cd90c570021ec18fced4f3b58bfd413ab0ad2f0a6779e446c55c020afcc",
+      "setup.cfg": "66a0c6666bba424705f15c4cb628bfc3f3751dbc75f1e168adc668e05571bbdb",
+      "setup.py": "5d9b76fbc8b7adafb7a791fbc08ba6aefd8deeb3c2dbe34eac52665ee3a34c70",
+      "src/jinja2/__init__.py": "5772639d357e9f220737aaf08f4dcdd4cd757de8231afbfec1e887310c07d699",
+      "src/jinja2/_identifier.py": "11d80624a8bb3b5cafaf8c8596fa8f344a95e8cd6a1f242bf06b7c1a65532953",
+      "src/jinja2/async_utils.py": "8c17094a62e841ad8f8c974d70ea70694981c45344f6b64dc0c17b39bddd3fd2",
+      "src/jinja2/bccache.py": "bf9aca02563122f7c911ad2e1b3002eb2098492dcab974f912a8be9fdaaf362f",
+      "src/jinja2/compiler.py": "bfbccacfe9a04985e67d70fd9919a2d8153407a67ed5119998e5c2aec3cacdcd",
+      "src/jinja2/constants.py": "18ca05c9d045fe476969128fa0ce5c97932f8aab9544b57266d7e9e7ed7a8e0d",
+      "src/jinja2/debug.py": "af424bd2f7ceec73e5c8a64476be9e56583b1e8220d8e406989ed279413201e2",
+      "src/jinja2/defaults.py": "6e805c4b0efc87e969db461b697489b2a900236b8dfe60ff4ed0b27697aae705",
+      "src/jinja2/environment.py": "573db49e9057e7e4941ff7a0b90bb1ad240312c2c58e1a34a9c1cb74c858de10",
+      "src/jinja2/exceptions.py": "8a81de1eb5b009635a5d7d629c798755b96f73885a3bb017b230a9dc67d6bf1d",
+      "src/jinja2/ext.py": "e384a30e3798924c504e9982d817ad393c4414c810e36a7675f4b05e63c5712a",
+      "src/jinja2/filters.py": "8eeb0a4d96ddd1d75931a89b664c4c51528db0eb1a62d3aafc897c226b71e011",
+      "src/jinja2/idtracking.py": "59e91ec4caa5deee67def0f116c43f8bc1d6d23db802d8d64e3acf04b5ab1f0c",
+      "src/jinja2/lexer.py": "a8d110a83430ff33b911a1faac542c111ed0c27d9dbb4a36da9ac1f93475d471",
+      "src/jinja2/loaders.py": "d4c8d724e53aa78572c05aada43661b6fb53fef2259879d928c2871f0e126730",
+      "src/jinja2/meta.py": "18d3c4be27e649a53708cc656e17813998de676efb1d384e3d44dfd51929a4a4",
+      "src/jinja2/nativetypes.py": "282265ef532882b0e287f04706eeb1579a7b0abfe3820020bbeb2129383a2f6f",
+      "src/jinja2/nodes.py": "8b7e063d10197b15cc4fa6f0b9fe52132bdd992f9b442cbd28c8f03793baa639",
+      "src/jinja2/optimizer.py": "b4790cc17c5f6646df0352a62dcaa604c49acfb44b22fbc8b6b25c3e85d3c83f",
+      "src/jinja2/parser.py": "9079d4f2ff761b031891faf43156a45aff149527ff9093f1f0b52c8103287fbd",
+      "src/jinja2/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/jinja2/runtime.py": "c1546590498080d53aec02100ea2ef23a52434b9330eaa4b03ecf8322def9778",
+      "src/jinja2/sandbox.py": "fbccf147a4cef6452472201516c20abbc3aaf82ecf4de604759e53b40e79fa0c",
+      "src/jinja2/tests.py": "026e59e8b99faf65da1ff9e921f249f0c757b56b1b2e33142d926e953023df41",
+      "src/jinja2/utils.py": "b9d43158829aab8403099897377d6780a39a18675a300e5f97424c68cf85e9f8",
+      "src/jinja2/visitor.py": "66678bb938faea2737e7eb851fed66d042978b0e0e6c30dbfd6b84ea1e6f3c58",
+      "tests/conftest.py": "7d139c0ad33b47cebec7d52675352f0da21955f0dbdd21617908b975240d3e98",
+      "tests/res/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tests/res/package.zip": "0cb88c14f3feebd186620a3d065e567c15d937695d80715c2894e2de2cec6659",
+      "tests/res/templates/broken.html": "c9ee19e7bd99a8a08475c5251b0aa84ea9f1c2527770b2aa4a19456b5bebd759",
+      "tests/res/templates/foo/test.html": "1706b5c18e4358041b463995efc30f8f721766fab0e018d50d85978b46df013c",
+      "tests/res/templates/mojibake.txt": "5f070a77e15ed3e1f625f161ef892b4e1de2e01e229a171f58d5655b6d3fb8af",
+      "tests/res/templates/syntaxerror.html": "98efc790f4d599282cf4e03a76b7dd09def72023e6e3680a4f729f6ec31e9732",
+      "tests/res/templates/test.html": "e629cbae1acb296c138795f38149a3efc0eb894e041f2dc588864c8103bc5843",
+      "tests/res/templates2/foo": "c422e6e700d3f06b689d2fceab14c5ff502419ccc0a7fc998637a1f3880abdd4",
+      "tests/test_api.py": "59eb93b08de30b883494429de4469f380fde7775bb3bf7f3ba427db7da757542",
+      "tests/test_async.py": "aa5c53c2d4030b557c6708cc4aff2d250de885fad4ebbce776175f80bfd48384",
+      "tests/test_async_filters.py": "47fc71ffb45722d1580462a6d46f33a78a656777da3b3bacfad8974ba4b2b40b",
+      "tests/test_bytecode_cache.py": "001ef6b3ea0166c12e707686ceee670cf551a86faed5dbdfb31387aae14ed56f",
+      "tests/test_compile.py": "bcdc2f4c8eed85e93b8e0b9b7dcc0993247bf79ad3a057932b3e69be78b9abd1",
+      "tests/test_core_tags.py": "6abe89000193dde4cc0077a9baf39b09e5f7fa7700052bd9ff8fd2def7a98273",
+      "tests/test_debug.py": "052cba8eef495a99cc1fb251fcd98972afcd27627f27b20af5990bf9cfd319b8",
+      "tests/test_ext.py": "2895cb7616c1a9b46ab7103124796e086ff5a231a10700fda822daac0e5e8052",
+      "tests/test_features.py": "09af7c52a8a7900541b37d001f9f1876642825e4869f3b3fae4b9ae356b815d4",
+      "tests/test_filters.py": "f12686a76d06e71a571237c5e14f843eea910dc286416c2db7b39fc4b13b7ed0",
+      "tests/test_idtracking.py": "f29b8e0ab003910d613ae6d050608b7990e0dd04fe2be7011e7d6d25646a8b87",
+      "tests/test_imports.py": "e986eee813edecafdccf49d4af46f251427c7450fa65d903609aa3ef33451f24",
+      "tests/test_inheritance.py": "0b87748c000599dc8ebe5cb74c82f62c9aaefbb1f749d208d732869a590ea6b1",
+      "tests/test_lexnparse.py": "f7f5fbbccd6f9c91d54ff1050ebf28b8ab90e1a7adcf125627e5ddc23ce9214c",
+      "tests/test_loader.py": "f4d71cbd77e5f8f16fcaff0b755c7c0a49422490048d2b31bb6f0a4da618384c",
+      "tests/test_nativetypes.py": "8bce7953448df81ad593990f8f6bc8e7d40173d62e2e93d5a60ce085deffedb2",
+      "tests/test_nodes.py": "ac2a97a6eb1e43c1ecc742d1a0c1aba30127a77a173b080fdfeacd53df0eddda",
+      "tests/test_regression.py": "64292ea3c6706acea3302fca82c951ad0d26e982313fb181e7114e4b821d06fb",
+      "tests/test_runtime.py": "cde73b7d54906c2c24bc9930cf12de0243e7ec0d7d16cc676c419546a44cea10",
+      "tests/test_security.py": "e2177d2d39c5999b1af06b543e5cb8f5b797876ce34c5b4c3dc57216e8c8b26c",
+      "tests/test_tests.py": "09960cf0364372e6171fac34b1628c590311a2b0b713891beb4c64b11b55499e",
+      "tests/test_utils.py": "e36ace5695b196f5b00c5115924fcfc81576f039c962aa29e2f719252e5a6a19",
+      "tox.ini": "a6a59e362b20f0a7877b1e67ec9831b3397281a969186ca0c22a3e1d57ba859b"
+    },
+    "isolated": true
+  }
+}

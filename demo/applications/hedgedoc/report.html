@@ -1,0 +1,79 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Upgrade report</title><style>body{font:16px/1.5 system-ui,sans-serif;max-width:1050px;margin:2rem auto;padding:0 1rem;color:#202124}table{border-collapse:collapse;width:100%;margin:1rem 0}th,td{border:1px solid #bbb;padding:.45rem;text-align:left}pre{overflow:auto;background:#f4f4f4;padding:.8rem;border-radius:4px}code{font-family:ui-monospace,monospace}.verdict{font-size:1.25rem;font-weight:bold}article{border-top:2px solid #888;margin-top:2rem;padding-top:1rem}.finding{border-left:4px solid #b36b00;padding:.4rem .8rem;margin:.8rem 0}.hard{border-color:#b00020}.info{border-color:#287a3d}</style></head><body><h1>Upgrade report</h1><h2>Plan overview</h2><table><thead><tr><th>Rung</th><th>Ecosystem</th><th>Kind</th><th>Subject</th><th>From</th><th>To</th></tr></thead><tbody><tr><td>express@4</td><td>Node</td><td>Package</td><td>express</td><td><code>4.18.2</code></td><td><code>4.22.3</code></td></tr><tr><td>express@5</td><td>Node</td><td>Package</td><td>express</td><td><code>4.22.3</code></td><td><code>5.1.0</code></td></tr></tbody></table><article><h2>express@5</h2><p class="verdict">Verdict: verified</p><h3>Planned upgrade</h3><ul><li>Subject: express (Node Package)</li><li>Version: <code>4.22.3</code> &rarr; <code>5.1.0</code></li><li>Run state: verified</li><li>Release notes: <code>https://github.com/expressjs/express</code></li><li>Branch: <code>upgrade-anything/express@5</code></li></ul><h3>Tests before upgrade</h3><ul><li>Command: <code>npm test</code></li><li>Exit code: 0</li><li>Recorded outcomes: unavailable</li></ul><h4>Baseline output tail</h4><pre><code>    &quot;webpack&quot;: &quot;4.46.0&quot;,
+    &quot;webpack-cli&quot;: &quot;4.10.0&quot;,
+    &quot;webpack-merge&quot;: &quot;5.9.0&quot;,
+    &quot;wurl&quot;: &quot;2.5.4&quot;
+  },
+  &quot;optionalDependencies&quot;: {
+    &quot;bufferutil&quot;: &quot;4.0.7&quot;,
+    &quot;utf-8-validate&quot;: &quot;6.0.3&quot;
+  },
+  &quot;packageManager&quot;: &quot;yarn@3.6.1&quot;
+}
+&gt; HedgeDoc@1.9.9 mocha-suite
+&gt; NODE_ENV=test CMD_DB_URL=&quot;sqlite::memory:&quot; mocha --exit
+2026-12-01T11:02:31.724Z warn: 	Neither &#39;domain&#39; nor &#39;CMD_DOMAIN&#39; is configured. This can cause issues with various components.
+Hint: Make sure &#39;protocolUseSSL&#39; and &#39;urlAddPort&#39; or &#39;CMD_PROTOCOL_USESSL&#39; and &#39;CMD_URL_ADDPORT&#39; are configured properly.
+2026-12-01T11:02:31.726Z warn: 	Session secret not set. Using random generated one. Please set `sessionSecret` in your config.json file. All users will be logged out.
+  Content security policies
+    ✔ Disable Google Analytics
+    ✔ Enable Google Analytics
+    ✔ Disable Disqus
+    ✔ Enable Disqus
+    ✔ Include dropbox if configured
+    ✔ Set ReportURI
+    ✔ Set own directives
+    ✔ Unchanged hash for reveal.js speaker notes plugin
+  generateAvatarURL() gravatar enabled
+    ✔ should return correct urls
+    ✔ should return correct urls for names with spaces
+  generateAvatarURL() gravatar disabled
+    ✔ should return correct urls
+    ✔ should return correct urls for names with spaces
+  User Sequelize model
+    ✔ stores a password hash on creation and verifies that password (157ms)
+    ✔ can cope with password stored in standard scrypt header format
+    ✔ deals with various characters correctly (229ms)
+  15 passing (503ms)
+(node:324005) [DEP0170] DeprecationWarning: The URL sqlite::memory: is invalid. Future versions of Node.js will throw an error.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(sequelize) Warning: SQLite does not support TEXT with options. Plain `TEXT` will be used instead. 
+&gt;&gt; Check: https://www.sqlite.org/datatype3.html</code></pre><h3>Agent rounds and gate evaluations</h3><p>Agent repair rounds started: 1.</p><h4>Evaluation 1 — initial evaluation</h4><ul><li>Verdict: unverified</li><li>Tests: passed (baseline exit 0, current exit 0)</li><li>Oracle: unverified</li><li>Anti-cheat: clean (0 findings)</li></ul><p>No anti-cheat findings.</p><h4>Evaluation 2 — at agent round 0</h4><ul><li>Verdict: unverified</li><li>Tests: passed (baseline exit 0, current exit 0)</li><li>Oracle: unverified</li><li>Anti-cheat: clean (0 findings)</li></ul><p>No anti-cheat findings.</p><h4>Evaluation 3 — at agent round 1</h4><ul><li>Verdict: regression</li><li>Tests: passed (baseline exit 0, current exit 0)</li><li>Oracle: drifted</li><li>Anti-cheat: clean (0 findings)</li></ul><p>No anti-cheat findings.</p><h4>Evaluation 4 — at agent round 1</h4><ul><li>Verdict: verified</li><li>Tests: passed (baseline exit 0, current exit 0)</li><li>Oracle: clean</li><li>Anti-cheat: clean (0 findings)</li></ul><p>No anti-cheat findings.</p><h3>Tests after upgrade</h3><ul><li>Status: passed</li><li>Baseline exit code: 0</li><li>Current exit code: 0</li></ul><h4>Upgraded test output tail</h4><pre><code>    &quot;webpack&quot;: &quot;4.46.0&quot;,
+    &quot;webpack-cli&quot;: &quot;4.10.0&quot;,
+    &quot;webpack-merge&quot;: &quot;5.9.0&quot;,
+    &quot;wurl&quot;: &quot;2.5.4&quot;
+  },
+  &quot;optionalDependencies&quot;: {
+    &quot;bufferutil&quot;: &quot;4.0.7&quot;,
+    &quot;utf-8-validate&quot;: &quot;6.0.3&quot;
+  },
+  &quot;packageManager&quot;: &quot;yarn@3.6.1&quot;
+}
+&gt; HedgeDoc@1.9.9 mocha-suite
+&gt; NODE_ENV=test CMD_DB_URL=&quot;sqlite::memory:&quot; mocha --exit
+2026-12-01T11:28:29.143Z warn: 	Neither &#39;domain&#39; nor &#39;CMD_DOMAIN&#39; is configured. This can cause issues with various components.
+Hint: Make sure &#39;protocolUseSSL&#39; and &#39;urlAddPort&#39; or &#39;CMD_PROTOCOL_USESSL&#39; and &#39;CMD_URL_ADDPORT&#39; are configured properly.
+2026-12-01T11:28:29.145Z warn: 	Session secret not set. Using random generated one. Please set `sessionSecret` in your config.json file. All users will be logged out.
+  Content security policies
+    ✔ Disable Google Analytics
+    ✔ Enable Google Analytics
+    ✔ Disable Disqus
+    ✔ Enable Disqus
+    ✔ Include dropbox if configured
+    ✔ Set ReportURI
+    ✔ Set own directives
+    ✔ Unchanged hash for reveal.js speaker notes plugin
+  generateAvatarURL() gravatar enabled
+    ✔ should return correct urls
+    ✔ should return correct urls for names with spaces
+  generateAvatarURL() gravatar disabled
+    ✔ should return correct urls
+    ✔ should return correct urls for names with spaces
+  User Sequelize model
+    ✔ stores a password hash on creation and verifies that password (186ms)
+    ✔ can cope with password stored in standard scrypt header format (40ms)
+    ✔ deals with various characters correctly (250ms)
+  15 passing (561ms)
+(node:355995) [DEP0170] DeprecationWarning: The URL sqlite::memory: is invalid. Future versions of Node.js will throw an error.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(sequelize) Warning: SQLite does not support TEXT with options. Plain `TEXT` will be used instead. 
+&gt;&gt; Check: https://www.sqlite.org/datatype3.html</code></pre><h3>Behavior drift</h3><p>Oracle status: <strong>clean</strong></p><ul><li><code>http</code>: 2 / 2 cases passed</li></ul><h3>Anti-cheat findings</h3><p>No anti-cheat findings.</p><p>Advisory redhanded check: clean (0 finding(s)).</p><h3>Verdict</h3><p class="verdict">verified</p></article></body></html>

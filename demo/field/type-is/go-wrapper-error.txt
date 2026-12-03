@@ -1,0 +1,8 @@
+agent round 0 failed with exit status exit status: 1: Traceback (most recent call last):
+  File "/work/upgrade-anything/.field/m27-type-is-agent.py", line 16, in <module>
+    with (task.parent / '.upgrade/field-agent.log').open('wb') as output:
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.14/pathlib/__init__.py", line 772, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/work/upgrade-anything/.field/m27-type-is/.upgrade/worktrees/mime-types@3/.upgrade/field-agent.log'

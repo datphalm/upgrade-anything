@@ -1,0 +1,30 @@
+{
+  "files": {
+    "LICENSE": "7a9dfb9c5da204ed1370f3b62c13e2992a12da1da707f47e156897eeb4344e5b",
+    "README.md": "3e0d85f16c0ae6f99ce82ae3818981d0e038a228355b9ba621c066c18c45a2b0",
+    "TASK.md": "d28bcbcc3dfc24ab37baf4a4a37e8971542db20dcd626ddb48a70708afbb2ed1",
+    "agent-exit.json": "bfc69ac4ac3de86319446ce02fcb23d2fa827d8e7dfb55a961c17dea3d017a99",
+    "baseline.json": "c10138946528c437f5dd96da9d1f39fdda4e2f6c91b70a38a68838da1be7fe60",
+    "behavior-baseline.json": "b1fd92cd06270f70c336d56a719b70a333c4670945b9a76d2eb76ccc18e565e0",
+    "behavior-upgraded.json": "b1fd92cd06270f70c336d56a719b70a333c4670945b9a76d2eb76ccc18e565e0",
+    "calls.jsonl": "c25b69141e33f4b4e3ac3498a860aa04e8a51dae2e6e7ffb60810e8af97a0833",
+    "cases.py": "86d5db51a9235d742cda6585d7737f8540ca59e2dde44555ba1c590489a4dd2e",
+    "control-gate-before-fix.json": "3930979406ffc38ded6b7ab7cd03e3e61ffe1dc6e7c1f5a1f2c460580fdc7481",
+    "control-gate.json": "d7a9b143b372191d28196326f4adc20cb40fb3a7f346e621088d7cfe7ac8f8dd",
+    "environment-baseline.json": "0927daccae0a63457e75c2e4346aa33a102cf79cc91a235156f76ea121483dec",
+    "environment-upgraded.json": "ec9f2392d2f0e08a6f69d5135cb68dbf3a42caa67eec1173ea4a59044fec9766",
+    "gate.json": "8be2c97146d8879cce6699f1fea5d9f7d5314416cdbc7f1676f8e9779d95534e",
+    "metadata.json": "29ac23bc6407b1438b695f172a992a2690d59e78bd38368238317d0a92fb4d47",
+    "original-source.json": "4d0e7a8f5aeda2e3061b5432fdd7d6a2bbf1b210ddd628c8577f0280bcd45892",
+    "plan.json": "0e4295f1bc17c9020a6e6c007b3b26bead1af9e34b52338e6ffc0de7ee06571b",
+    "report.html": "b32dc67688c8fcb8e74e798fee3cfb3b7d903bad59b52836beab303dc0691b31",
+    "report.md": "ce55b187e75758bf0861ddabd72466d46f4167ecf728f73e1bfe55054345452d",
+    "run.json": "ce28f7f63f19fe9fe1f28258a8524122d3fe2a0b3863560a94ff6e24e4dd8d2f",
+    "scan-after.json": "7b7b3105598b9fab1b18cdee0875fb8949031f322f00b927d3874281a0c106df",
+    "scan-before.json": "38f567efc693b5f75dc92d0b69973199df92fb01ad78321ab2c5114c372de318",
+    "status.json": "0e793203362d4a434a3cd8b0f680fcf95248806330a4b8b3ba5b4e035415082d",
+    "upgrade.patch": "08b3eb2b5bf937fac2ed7e28eb7d5317f9f2e1c2080889c559dd0f5b32e4d125",
+    "verify.py": "b78b7534fe4f8f8ef4c673d84e30e206d95aea90f1539b731a517f7a11268655"
+  },
+  "schema": "upgrade-anything/field-checksums@1"
+}

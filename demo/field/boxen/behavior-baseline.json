@@ -1,0 +1,41 @@
+{
+  "cases": [
+    {
+      "case": "ascii",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "{\"schema\":\"upgrade-anything/boxen-behavior@1\",\"case\":\"ascii\",\"output\":\"\u256d\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\\n\u2502                                 \u2502\\n\u2502   A reproducible terminal box   \u2502\\n\u2502                                 \u2502\\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\"}\n"
+    },
+    {
+      "case": "wide",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "{\"schema\":\"upgrade-anything/boxen-behavior@1\",\"case\":\"wide\",\"output\":\"\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\\n\u2502 \u4f60\u597d \u4e16\u754c  \u2502\\n\u2502 \u30b3\u30f3\u30bd\u30fc\u30eb \u2502\\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\"}\n"
+    },
+    {
+      "case": "combining",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "{\"schema\":\"upgrade-anything/boxen-behavior@1\",\"case\":\"combining\",\"output\":\"\u250c\u2500\u2500\u2500\u2500\u2500 Accents \u2510\\n\u2502Cafe\u0301 and nai\u0308ve\u2502\\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\"}\n"
+    },
+    {
+      "case": "emoji",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "{\"schema\":\"upgrade-anything/boxen-behavior@1\",\"case\":\"emoji\",\"output\":\"\u2554 Unicode \u2550\u2550\u2550\u2550\u2550\u2557\\n\u2551              \u2551\\n\u2551   \ud83d\udc69\ud83c\udffd\u200d\ud83d\udcbb \ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67\u200d\ud83d\udc66 \ud83c\uddef\ud83c\uddf5   \u2551\\n\u2551              \u2551\\n\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u255d\"}\n"
+    },
+    {
+      "case": "ansi",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "{\"schema\":\"upgrade-anything/boxen-behavior@1\",\"case\":\"ansi\",\"output\":\"\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\\n\u2502         \\u001b[31mRed terminal text\\u001b[39m\u2502\\n\u2502                     plain\u2502\\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\"}\n"
+    },
+    {
+      "case": "wrapping",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "{\"schema\":\"upgrade-anything/boxen-behavior@1\",\"case\":\"wrapping\",\"output\":\"\u250c Wrapping \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\\n\u2502   Unicode \u4f60\u597d and   \u2502\\n\u2502   long words wrap    \u2502\\n\u2502 across several lines \u2502\\n\u2502   of the same box.   \u2502\\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\"}\n"
+    }
+  ],
+  "schema": "upgrade-anything/field-behavior@1"
+}

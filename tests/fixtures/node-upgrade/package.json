@@ -1,0 +1,11 @@
+{
+  "name": "node-upgrade-fixture",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test app.test.js"
+  },
+  "dependencies": {
+    "fake-node-upgrade": "1.0.0"
+  }
+}

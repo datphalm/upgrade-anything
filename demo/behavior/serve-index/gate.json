@@ -1,0 +1,44 @@
+{
+  "schema": "upgrade-anything/gate@1",
+  "verdict": "verified",
+  "tests": {
+    "status": "passed",
+    "baseline_exit_code": 0,
+    "current_exit_code": 0,
+    "changed_tests": [],
+    "output_tail": [
+      "  ․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․․",
+      "  ․․",
+      "  58 passing (143ms)"
+    ],
+    "errors": []
+  },
+  "oracle": {
+    "status": "clean",
+    "drifted": false,
+    "targets": [
+      {
+        "id": "http",
+        "passed": 2,
+        "total": 2,
+        "failing_cases": []
+      }
+    ],
+    "errors": []
+  },
+  "calls": null,
+  "anti_cheat": {
+    "status": "clean",
+    "findings": [],
+    "errors": []
+  },
+  "advisory": {
+    "redhanded": {
+      "status": "clean",
+      "finding_count": 0,
+      "exit_code": 0,
+      "findings": [],
+      "errors": []
+    }
+  }
+}

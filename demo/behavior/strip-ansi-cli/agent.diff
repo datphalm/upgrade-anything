@@ -1,0 +1,28 @@
+diff --git a/cli.js b/cli.js
+index 8f195e3..269689d 100755
+--- a/cli.js
++++ b/cli.js
+@@ -10,7 +10,9 @@ const cli = meow(`
+ 
+ 	Example
+ 	  $ ls --color | strip-ansi
+-`);
++`, {
++	importMeta: import.meta
++});
+ 
+ const input = cli.input[0];
+ 
+diff --git a/package.json b/package.json
+index 9183cdb..833bd3d 100644
+--- a/package.json
++++ b/package.json
+@@ -51,7 +51,7 @@
+ 	],
+ 	"dependencies": {
+ 		"get-stdin": "^9.0.0",
+-		"meow": "^9.0.0",
++		"meow": "10.1.5",
+ 		"strip-ansi": "^7.0.0"
+ 	},
+ 	"devDependencies": {

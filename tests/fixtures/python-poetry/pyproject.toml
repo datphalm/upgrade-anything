@@ -1,0 +1,9 @@
+[tool.poetry]
+name = "poetry-fixture"
+version = "0.1.0"
+
+[tool.poetry.dependencies]
+python = { version = ">=3.10,<4" }
+requests = { version = "^2.31", extras = ["socks"] }
+pydantic = "^1.10"
+local-lib = { path = "./vendor/local-lib", develop = true }

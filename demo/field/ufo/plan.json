@@ -1,0 +1,116 @@
+{
+  "inventory": {
+    "ecosystems": [
+      {
+        "ecosystem": "node",
+        "lockfile": {
+          "kind": "pnpm",
+          "path": "pnpm-lock.yaml"
+        },
+        "packages": [
+          {
+            "manifest": "package.json",
+            "name": "@types/node",
+            "section": "devDependencies",
+            "spec": "^20.14.10"
+          },
+          {
+            "manifest": "package.json",
+            "name": "@vitest/coverage-v8",
+            "section": "devDependencies",
+            "spec": "^2.0.3"
+          },
+          {
+            "manifest": "package.json",
+            "name": "automd",
+            "section": "devDependencies",
+            "spec": "^0.3.8"
+          },
+          {
+            "manifest": "package.json",
+            "name": "changelogen",
+            "section": "devDependencies",
+            "spec": "^0.5.5"
+          },
+          {
+            "manifest": "package.json",
+            "name": "eslint",
+            "section": "devDependencies",
+            "spec": "^9.7.0"
+          },
+          {
+            "manifest": "package.json",
+            "name": "eslint-config-unjs",
+            "section": "devDependencies",
+            "spec": "^0.3.2"
+          },
+          {
+            "manifest": "package.json",
+            "name": "jiti",
+            "section": "devDependencies",
+            "spec": "^1.21.6"
+          },
+          {
+            "manifest": "package.json",
+            "name": "prettier",
+            "section": "devDependencies",
+            "spec": "^3.3.3"
+          },
+          {
+            "manifest": "package.json",
+            "name": "typescript",
+            "section": "devDependencies",
+            "spec": "^5.5.3"
+          },
+          {
+            "manifest": "package.json",
+            "name": "unbuild",
+            "section": "devDependencies",
+            "spec": "^2.0.0"
+          },
+          {
+            "manifest": "package.json",
+            "name": "untyped",
+            "section": "devDependencies",
+            "spec": "^1.4.2"
+          },
+          {
+            "manifest": "package.json",
+            "name": "vitest",
+            "section": "devDependencies",
+            "spec": "^2.0.3"
+          }
+        ],
+        "runtime": null
+      }
+    ],
+    "schema": "upgrade-anything/inventory@1"
+  },
+  "rungs": [
+    {
+      "from": "2.1.9",
+      "id": "vitest@3",
+      "query": {
+        "ecosystem": "node",
+        "kind": "package",
+        "name": "vitest"
+      },
+      "release_notes_url": "https://github.com/vitest-dev/vitest",
+      "to": "3.2.4"
+    }
+  ],
+  "schema": "upgrade-anything/plan@1",
+  "starting_versions": [
+    {
+      "query": {
+        "ecosystem": "node",
+        "kind": "package",
+        "name": "vitest"
+      },
+      "specs": [
+        "^2.0.3"
+      ],
+      "version": "2.1.9"
+    }
+  ]
+}

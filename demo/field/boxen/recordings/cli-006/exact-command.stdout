@@ -1,0 +1,1 @@
+{"schema":"upgrade-anything/boxen-behavior@1","case":"wrapping","output":"┌ Wrapping ────────────┐\n│   Unicode 你好 and   │\n│   long words wrap    │\n│ across several lines │\n│   of the same box.   │\n└──────────────────────┘"}

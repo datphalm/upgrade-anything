@@ -1,0 +1,13 @@
+diff --git a/package.json b/package.json
+index 97ba5f1..ac82525 100644
+--- a/package.json
++++ b/package.json
+@@ -10,7 +10,7 @@
+   "repository": "jshttp/type-is",
+   "dependencies": {
+     "media-typer": "0.3.0",
+-    "mime-types": "~2.1.24"
++    "mime-types": "3.0.2"
+   },
+   "devDependencies": {
+     "eslint": "5.16.0",

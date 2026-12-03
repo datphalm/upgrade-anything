@@ -1,0 +1,9 @@
+verdict: unverified
+tests: passed (baseline 0, current 0)
+anti-cheat: clean (0 finding(s))
+oracle: clean
+Python calls: unverified (6000 / 6000 replayed)
+  calls: 11 of 6000 recorded calls could not replay on the original version; replay coverage is incomplete: rich.pretty:pretty_repr: return value changed
+advisory: redhanded unavailable (0 finding(s))
+branch: upgrade-anything/markdown-it-py@3
+worktree: /work/upgrade-anything/.field/m27-rich/.upgrade/worktrees/markdown-it-py@3

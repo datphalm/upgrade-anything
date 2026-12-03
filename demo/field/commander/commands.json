@@ -1,0 +1,135 @@
+{
+  "commands": {
+    "committed-patch": {
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.004
+    },
+    "control-gate": {
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 14.794
+    },
+    "environment-baseline-case-1": {
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.033
+    },
+    "environment-baseline-case-2": {
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.031
+    },
+    "environment-baseline-case-3": {
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.033
+    },
+    "environment-baseline-case-4": {
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.034
+    },
+    "environment-baseline-case-5": {
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.034
+    },
+    "environment-baseline-node": {
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.005
+    },
+    "environment-baseline-packages": {
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.348
+    },
+    "environment-upgraded-case-1": {
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.029
+    },
+    "environment-upgraded-case-2": {
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.028
+    },
+    "environment-upgraded-case-3": {
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.029
+    },
+    "environment-upgraded-case-4": {
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.03
+    },
+    "environment-upgraded-case-5": {
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.033
+    },
+    "environment-upgraded-node": {
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.003
+    },
+    "environment-upgraded-packages": {
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.325
+    },
+    "freeze": {
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 14.851
+    },
+    "gate": {
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 14.36
+    },
+    "go": {
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 18.894
+    },
+    "plan": {
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.314
+    },
+    "report": {
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.004
+    },
+    "report-html": {
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.004
+    },
+    "scan-after": {
+      "exit": 1,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.003
+    },
+    "scan-before": {
+      "exit": 1,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.003
+    },
+    "status": {
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.024
+    },
+    "upgrade-patch": {
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.002
+    }
+  },
+  "schema": "upgrade-anything/field-commands@1"
+}

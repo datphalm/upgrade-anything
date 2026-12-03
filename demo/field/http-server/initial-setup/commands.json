@@ -1,0 +1,68 @@
+{
+  "commands": {
+    "baseline-test": {
+      "arguments": [
+        "npm",
+        "test",
+        "--",
+        "--no-coverage"
+      ],
+      "exit": 0,
+      "seconds": 5.471
+    },
+    "freeze": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "freeze",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-http-server",
+        "--test-cmd",
+        "npm test -- --no-coverage",
+        "--cli",
+        "node bin/http-server --help",
+        "--cli",
+        "node bin/http-server --version",
+        "--cli",
+        "node /work/upgrade-anything/demo/field/http-server/cases.cjs defaults",
+        "--cli",
+        "node /work/upgrade-anything/demo/field/http-server/cases.cjs custom-file",
+        "--cli",
+        "node /work/upgrade-anything/demo/field/http-server/cases.cjs custom-object",
+        "--http",
+        "node bin/http-server /work/upgrade-anything/demo/field/http-server/public -a 127.0.0.1 -p '{port}' -s -c-1"
+      ],
+      "exit": -15,
+      "seconds": 285.799
+    },
+    "plan": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "plan",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-http-server",
+        "--only",
+        "mime",
+        "--to",
+        "mime@2.6.0",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 1.073
+    },
+    "scan-before": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "plan",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-http-server",
+        "--rung",
+        "mime@2",
+        "--scan",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.065
+    }
+  },
+  "schema": "upgrade-anything/field-commands@1"
+}

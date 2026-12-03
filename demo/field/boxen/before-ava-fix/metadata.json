@@ -1,0 +1,11 @@
+{
+  "changed_files": [
+    "package.json"
+  ],
+  "original_commit": "bbebe45d9aa8f2fd63448150b1ce804ce926e5a6",
+  "original_tracked_status": "",
+  "release": "v7.1.1",
+  "repository": "https://github.com/sindresorhus/boxen",
+  "schema": "upgrade-anything/field-metadata@1",
+  "upgrade_head": "2dc4cfdf5ce46ca4f99715c78ea230662c179a38"
+}

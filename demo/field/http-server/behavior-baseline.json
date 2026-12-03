@@ -1,0 +1,40 @@
+{
+  "cases": [
+    {
+      "case": "help",
+      "command": "node /work/upgrade-anything/demo/field/http-server/cli.cjs help",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "usage: http-server [path] [options]\n\noptions:\n  -p --port    Port to use. If 0, look for open port. [8080]\n  -a           Address to use [0.0.0.0]\n  -d           Show directory listings [true]\n  -i           Display autoIndex [true]\n  -g --gzip    Serve gzip files when possible [false]\n  -b --brotli  Serve brotli files when possible [false]\n               If both brotli and gzip are enabled, brotli takes precedence\n  -e --ext     Default file extension if none supplied [none]\n  -s --silent  Suppress log messages from output\n  --cors[=headers]   Enable CORS via the \"Access-Control-Allow-Origin\" header\n                     Optionally provide CORS headers list separated by commas\n  -o [path]    Open browser window after starting the server.\n               Optionally provide a URL path to open the browser window to.\n  -c           Cache time (max-age) in seconds [3600], e.g. -c10 for 10 seconds.\n               To disable caching, use -c-1.\n  -t           Connections timeout in seconds [120], e.g. -t60 for 1 minute.\n               To disable timeout, use -t0\n  -U --utc     Use UTC time format in log messages.\n  --log-ip     Enable logging of the client's IP address\n\n  -P --proxy       Fallback proxy if the request cannot be resolved. e.g.: http://someurl.com\n  --proxy-options  Pass options to proxy using nested dotted objects. e.g.: --proxy-options.secure false\n\n  --username   Username for basic authentication [none]\n               Can also be specified with the env variable NODE_HTTP_SERVER_USERNAME\n  --password   Password for basic authentication [none]\n               Can also be specified with the env variable NODE_HTTP_SERVER_PASSWORD\n\n  -S --tls --ssl   Enable secure request serving with TLS/SSL (HTTPS)\n  -C --cert    Path to TLS cert file (default: cert.pem)\n  -K --key     Path to TLS key file (default: key.pem)\n\n  -r --robots        Respond to /robots.txt [User-agent: *\\nDisallow: /]\n  --no-dotfiles      Do not show dotfiles\n  --mimetypes        Path to a .types file for custom mimetype definition\n  -h --help          Print this list and exit.\n  -v --version       Print the version and exit.\n"
+    },
+    {
+      "case": "version",
+      "command": "node /work/upgrade-anything/demo/field/http-server/cli.cjs version",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "v14.1.1\n"
+    },
+    {
+      "case": "defaults",
+      "command": "node --no-deprecation /work/upgrade-anything/demo/field/http-server/cases.cjs defaults",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "{\"schema\":\"upgrade-anything/http-server-behavior@1\",\"group\":\"defaults\",\"cases\":[{\"path\":\"/\",\"method\":\"GET\",\"request_headers\":{},\"status\":200,\"headers\":{\"cache-control\":\"no-cache, no-store, must-revalidate\",\"content-type\":\"text/html; charset=UTF-8\",\"content-length\":\"91\"},\"body_base64\":\"PCFkb2N0eXBlIGh0bWw+PGh0bWw+PGJvZHk+PGgxPkhUVFAgZmllbGQgY2FzZTwvaDE+PHA+VW5pY29kZTogY2Fmw6kg4piDPC9wPjwvYm9keT48L2h0bWw+Cg==\"},{\"path\":\"/style.css\",\"method\":\"GET\",\"request_headers\":{},\"status\":200,\"headers\":{\"cache-control\":\"no-cache, no-store, must-revalidate\",\"content-type\":\"text/css; charset=UTF-8\",\"content-length\":\"22\"},\"body_base64\":\"Ym9keSB7IGNvbG9yOiBuYXZ5OyB9Cg==\"},{\"path\":\"/script.js\",\"method\":\"HEAD\",\"request_headers\":{},\"status\":200,\"headers\":{\"cache-control\":\"no-cache, no-store, must-revalidate\",\"content-type\":\"application/javascript; charset=UTF-8\",\"content-length\":\"31\"},\"body_base64\":\"\"},{\"path\":\"/payload.unknown\",\"method\":\"GET\",\"request_headers\":{},\"status\":200,\"headers\":{\"cache-control\":\"no-cache, no-store, must-revalidate\",\"content-type\":\"application/octet-stream\",\"content-length\":\"26\"},\"body_base64\":\"dW5rbm93biBleHRlbnNpb24gcGF5bG9hZAo=\"},{\"path\":\"/script.js\",\"method\":\"GET\",\"request_headers\":{\"accept-encoding\":\"gzip\"},\"status\":200,\"headers\":{\"cache-control\":\"no-cache, no-store, must-revalidate\",\"content-type\":\"application/javascript\",\"content-encoding\":\"gzip\",\"content-length\":\"51\"},\"body_base64\":\"H4sIAAAAAAAAA0vOzyvOz0nVy8lP11BPy0zNSVFISs1ILMvML1LXtOYCAHvivn0fAAAA\"},{\"path\":\"/script.js\",\"method\":\"GET\",\"request_headers\":{\"accept-encoding\":\"br\"},\"status\":200,\"headers\":{\"cache-control\":\"no-cache, no-store, must-revalidate\",\"content-type\":\"application/javascript\",\"content-encoding\":\"br\",\"content-length\":\"35\"},\"body_base64\":\"Gx4A+B2pUZ874vKE7a1czgoEpQUpxJFZtApf8LIMu+kReQM=\"},{\"path\":\"/missing\",\"method\":\"GET\",\"request_headers\":{},\"status\":404,\"headers\":{\"content-length\":\"0\"},\"body_base64\":\"\"}]}\n"
+    },
+    {
+      "case": "custom-file",
+      "command": "node --no-deprecation /work/upgrade-anything/demo/field/http-server/cases.cjs custom-file",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "{\"schema\":\"upgrade-anything/http-server-behavior@1\",\"group\":\"custom-file\",\"cases\":[{\"path\":\"/custom.opml\",\"method\":\"GET\",\"request_headers\":{},\"status\":200,\"headers\":{\"cache-control\":\"no-cache, no-store, must-revalidate\",\"content-type\":\"application/x-field-opml\",\"content-length\":\"69\"},\"body_base64\":\"PG9wbWwgdmVyc2lvbj0iMi4wIj48Ym9keT48b3V0bGluZSB0ZXh0PSJmaWVsZCBjYXNlIi8+PC9ib2R5Pjwvb3BtbD4K\"}]}\n"
+    },
+    {
+      "case": "custom-object",
+      "command": "node --no-deprecation /work/upgrade-anything/demo/field/http-server/cases.cjs custom-object",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "{\"schema\":\"upgrade-anything/http-server-behavior@1\",\"group\":\"custom-object\",\"cases\":[{\"path\":\"/custom.opml\",\"method\":\"GET\",\"request_headers\":{},\"status\":200,\"headers\":{\"cache-control\":\"no-cache, no-store, must-revalidate\",\"content-type\":\"application/x-field-opml\",\"content-length\":\"69\"},\"body_base64\":\"PG9wbWwgdmVyc2lvbj0iMi4wIj48Ym9keT48b3V0bGluZSB0ZXh0PSJmaWVsZCBjYXNlIi8+PC9ib2R5Pjwvb3BtbD4K\"}]}\n"
+    }
+  ],
+  "schema": "upgrade-anything/field-behavior@1"
+}

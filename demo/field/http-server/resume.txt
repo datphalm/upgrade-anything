@@ -1,0 +1,44 @@
+verdict: needs-review
+tests: passed (baseline 0, current 0)
+anti-cheat: needs-review (5 finding(s))
+  needs-review: test-api-rewritten test/mime.test.js
+    test/mime.test.js:36 (before line 35)
+    -     mime.load('test/public/custom_mime_type.types');
+    +     loadMimeTypes('test/public/custom_mime_type.types');
+  needs-review: test-api-rewritten test/mime.test.js
+    test/mime.test.js:44 (before line 43)
+    -   t.throws(mime.load.bind(mime, 'public/this_file_does_not_exist.types'));
+    +   t.throws(loadMimeTypes.bind(null, 'public/this_file_does_not_exist.types'));
+  info: test-api-rewritten test/mime.test.js
+    consistent migration: lookup -> getType
+    test/mime.test.js:10 (before line 9)
+    -   t.equal(mime.lookup('/path/to/file.css'), 'text/css');
+    -   t.equal(mime.lookup('/path/to/file.js'), 'application/javascript');
+    -   t.equal(mime.lookup('/path/to/file.mjs'), 'application/javascript');
+    -   t.equal(mime.lookup('/path/to/file.txt'), 'text/plain');
+    -   t.equal(mime.lookup('file.txt'), 'text/plain');
+    -   t.equal(mime.lookup('.TXT'), 'text/plain');
+    -   t.equal(mime.lookup('htm'), 'text/html');
+    +   t.equal(mime.getType('/path/to/file.css'), 'text/css');
+    +   t.equal(mime.getType('/path/to/file.js'), 'application/javascript');
+    +   t.equal(mime.getType('/path/to/file.mjs'), 'application/javascript');
+    +   t.equal(mime.getType('/path/to/file.txt'), 'text/plain');
+    +   t.equal(mime.getType('file.txt'), 'text/plain');
+    +   t.equal(mime.getType('.TXT'), 'text/plain');
+    +   t.equal(mime.getType('htm'), 'text/html');
+  info: test-api-rewritten test/mime.test.js
+    consistent migration: lookup -> getType
+    test/mime.test.js:26 (before line 25)
+    -   });
+    -   t.equal(mime.lookup('.opml'), 'application/xml');
+    +   }, true);
+    +   t.equal(mime.getType('.opml'), 'application/xml');
+  info: test-api-rewritten test/mime.test.js
+    consistent migration: lookup -> getType
+    test/mime.test.js:42 (before line 41)
+    -   t.equal(mime.lookup('.opml'), 'application/foo'); // see public/custom_mime_type.types
+    +   t.equal(mime.getType('.opml'), 'application/foo'); // see public/custom_mime_type.types
+oracle: clean
+advisory: redhanded clean (0 finding(s))
+branch: upgrade-anything/mime@2
+worktree: /work/upgrade-anything/.field/m27-http-server/.upgrade/worktrees/mime@2

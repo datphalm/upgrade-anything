@@ -1,0 +1,77 @@
+{
+  "actual_agent_attempts": 1,
+  "added_files": [
+    "test/mime-types.js"
+  ],
+  "agent_deadline_seconds": 300,
+  "baseline_test_count": 38,
+  "behavior_matches": {
+    "bodies": true,
+    "invalid": true,
+    "javascript": true,
+    "matching": true,
+    "media": true,
+    "suffix": true
+  },
+  "changed_files": [
+    "README.md",
+    "index.js",
+    "package.json",
+    "test/mime-types.js"
+  ],
+  "date": "2026-12-01",
+  "environment_changes": {
+    "mime-db": {
+      "after": {
+        "name": "mime-db",
+        "version": "1.54.0"
+      },
+      "before": {
+        "name": "mime-db",
+        "version": "1.52.0"
+      }
+    },
+    "mime-types": {
+      "after": {
+        "name": "mime-types",
+        "version": "3.0.2"
+      },
+      "before": {
+        "name": "mime-types",
+        "version": "2.1.35"
+      }
+    }
+  },
+  "gate_verdict": "verified",
+  "go_state": "failed:unverified",
+  "installed_baseline_count": 431,
+  "installed_upgraded_count": 431,
+  "invalid_initial_commit": "d62f0b95c65566c8aecdbb6fc1e665771713e94b",
+  "notes": [
+    "Initial empty-cwd recordings are invalid and excluded from the final verdict.",
+    "The first corrected agent wrapper failed before launching OpenCode; resume used the next cumulative round.",
+    "npm package-lock generation was disabled on both sides; all installed package versions are captured."
+  ],
+  "npm": "10.9.9",
+  "original_commit": "bfebe3d4ac312debccb7dbbc79242e2581dea5f0",
+  "original_head_unchanged": true,
+  "original_subject_tests_unchanged": true,
+  "original_tracked_files_unchanged": true,
+  "original_tracked_status": "",
+  "release": "1.6.18",
+  "repository": "https://github.com/jshttp/type-is",
+  "round": 13,
+  "runtime": "v22.23.5",
+  "schema": "upgrade-anything/field-metadata@1",
+  "test_command": "npm test",
+  "tool_rounds_started": 0,
+  "untracked_files": [
+    ".upgrade/field-agent.log",
+    "TASK.md",
+    "test/mime-types.js"
+  ],
+  "upgrade_commit": null,
+  "upgraded_head": "bfebe3d4ac312debccb7dbbc79242e2581dea5f0",
+  "upgraded_test_count": 46,
+  "wrapper_setup_failures": 1
+}

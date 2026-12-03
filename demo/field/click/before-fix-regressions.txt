@@ -1,0 +1,38 @@
+
+running 2 tests
+retries::runtime_resume_preserves_dependencies_provisioned_in_the_target_environment --- FAILED
+retries::runtime_agent_dependencies_survive_the_next_evaluation --- FAILED
+
+failures:
+
+---- retries::runtime_resume_preserves_dependencies_provisioned_in_the_target_environment stdout ----
+
+thread 'retries::runtime_resume_preserves_dependencies_provisioned_in_the_target_environment' (935138) panicked at tests/support/python_runtime.rs:196:5:
+stdout: verdict: regression
+tests: regression (baseline 0, current 1)
+anti-cheat: clean (0 finding(s))
+advisory: redhanded unavailable (0 finding(s))
+branch: upgrade-anything/python@3.14
+worktree: /tmp/.tmpJwNOej/runtime project/.upgrade/worktrees/python@3.14
+
+stderr:
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- retries::runtime_agent_dependencies_survive_the_next_evaluation stdout ----
+
+thread 'retries::runtime_agent_dependencies_survive_the_next_evaluation' (935137) panicked at tests/support/python_runtime.rs:196:5:
+stdout: verdict: regression
+tests: regression (baseline 0, current 1)
+anti-cheat: clean (0 finding(s))
+advisory: redhanded unavailable (0 finding(s))
+branch: upgrade-anything/python@3.14
+worktree: /tmp/.tmpy3PRxi/runtime project/.upgrade/worktrees/python@3.14
+
+stderr:
+
+
+failures:
+    retries::runtime_agent_dependencies_survive_the_next_evaluation
+    retries::runtime_resume_preserves_dependencies_provisioned_in_the_target_environment
+
+test result: FAILED. 0 passed; 2 failed; 0 ignored; 0 measured; 7 filtered out; finished in 0.89s

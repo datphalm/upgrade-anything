@@ -1,0 +1,23 @@
+{
+  "files": {
+    "UPSTREAM-LICENSE": "2151fd0e0678bea30d9d16230713a470a127d7b8c34999c17dbebbb0a3485f18",
+    "agent-1.json": "054636eee4fdbeaa3dcda0eb20dec8cde4b729fb36efb79f94801a281623bd4e",
+    "agent-2.json": "054636eee4fdbeaa3dcda0eb20dec8cde4b729fb36efb79f94801a281623bd4e",
+    "baseline.json": "eeccd3c08696162c764cffa84339cde12aeabd258265a771354691177e028241",
+    "environment-after.json": "4c5b15f836a71b74a8617aa914451bb282234b35a212e1afef911f1cde308741",
+    "environment-before.json": "1417bf6451e403d80b035f160c00283f2ca9c42c624209aced94021891d99b91",
+    "evidence.json": "35d918652d01e982ba428134a30c2c997d35d16aacb9a7d0e5fb589d63afb5b2",
+    "gate.json": "a0dd80c9732addbfa9bc0d0bc55f0dbaeb181019428106c0030251046c108875",
+    "http-after.json": "dea9ad26182e2b98581fc9c40b16c656af3cae90c38b606fa9d72b7dc12dd667",
+    "http-before.json": "dea9ad26182e2b98581fc9c40b16c656af3cae90c38b606fa9d72b7dc12dd667",
+    "plan.json": "c693921f4e6e9dc88b356dbfaa08737a90e38da7c50d3a3236eb9c3813a205f0",
+    "report.html": "d383ca131e1acd66abc0a8d6c4e5beec50b6695c70f0d10106c8773a1ae387c1",
+    "report.md": "582d6d024cc0076fbfa90c687147c6da278d6447033ee54429fa655e14686111",
+    "scan.json": "f3e44afddac669740710feba285b284e8db077c74a5ab6cef52639b55c727e6f",
+    "server.py": "4e7e8780b19cb782ffb278528d017ae365b3c5224f72ac5b1dcdb230bc72deae",
+    "status.json": "7bffc86d9132c274e86a77210c75e4c7f8145b02c6c304780473908433834e84",
+    "support-pins.txt": "2c99de4075766ad39b1cd76a66c28da742c43da3aad447cca19a03dcd2251c95",
+    "upgrade.diff": "31d1dc3fa0e94080eb39fbd508d82eca7095a6128a33d27cd075be09a70377b9"
+  },
+  "schema": "upgrade-anything/artifact-hashes@1"
+}

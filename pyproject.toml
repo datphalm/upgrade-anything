@@ -1,0 +1,33 @@
+# Packages the Rust CLI as a binary-only Python wheel, so Python users can run
+# `pipx install upgrade-anything` or `uvx upgrade-anything up django@5` without Rust.
+# The version and description come from Cargo.toml.
+
+[build-system]
+requires = ["maturin>=1.7,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "upgrade-anything"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT OR Apache-2.0" }
+keywords = ["upgrade", "dependencies", "dependency-upgrade", "migration", "regression", "python", "node", "pypi", "npm", "dependabot", "renovate", "coding-agents", "ai-agents", "claude-code", "codex", "mcp", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Rust",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Software Development :: Testing",
+]
+dynamic = ["version"]
+
+[project.urls]
+Repository = "https://github.com/datphalm/upgrade-anything"
+
+[tool.maturin]
+bindings = "bin"
+strip = true

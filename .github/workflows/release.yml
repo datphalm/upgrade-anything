@@ -1,0 +1,172 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+  # Dry run: build and upload every binary and wheel as workflow artifacts; publish nothing.
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    uses: ./.github/workflows/ci.yml
+
+  validate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: Check tag and package metadata
+        env:
+          RELEASE_TAG: ${{ github.ref_name }}
+          RELEASE_REPOSITORY: ${{ github.repository }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+            RELEASE_TAG="v$(node -p "require('./npm/package.json').version")"
+          fi
+          node scripts/release.cjs validate "$RELEASE_TAG" "$RELEASE_REPOSITORY"
+
+  build:
+    needs: [checks, validate]
+    name: Build (${{ matrix.target }})
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-24.04
+            target: x86_64-unknown-linux-gnu
+            extension: ''
+            glibc: '2.28'
+          - os: ubuntu-24.04-arm
+            target: aarch64-unknown-linux-gnu
+            extension: ''
+            glibc: '2.28'
+          - os: macos-15-intel
+            target: x86_64-apple-darwin
+            extension: ''
+          - os: macos-15
+            target: aarch64-apple-darwin
+            extension: ''
+          - os: windows-2022
+            target: x86_64-pc-windows-msvc
+            extension: '.exe'
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: Install stable Rust target
+        run: rustup toolchain install stable --profile minimal --target '${{ matrix.target }}' && rustup default stable
+      - uses: actions/setup-python@v6
+        if: matrix.glibc
+        with:
+          python-version: '3.12'
+      # Link Linux binaries against glibc 2.28 (the manylinux_2_28 baseline the wheels use),
+      # not the runner's newer glibc, so they run on Ubuntu 20.04+, Debian 11+ and RHEL 8+.
+      - name: Build release binary
+        run: |
+          if [ -n '${{ matrix.glibc }}' ]; then
+            python -m pip install --quiet ziglang cargo-zigbuild
+            cargo zigbuild --release --locked --target '${{ matrix.target }}.${{ matrix.glibc }}'
+          else
+            cargo build --release --locked --target '${{ matrix.target }}'
+          fi
+      - name: Check the glibc requirement
+        if: matrix.glibc
+        run: |
+          required=$(objdump -T 'target/${{ matrix.target }}/release/upgrade-anything' | grep -o 'GLIBC_[0-9.]*' | sort -uV | tail -1)
+          echo "requires $required"
+          newest=$(printf '%s\n' "$required" 'GLIBC_${{ matrix.glibc }}' | sort -V | tail -1)
+          [ "$newest" = 'GLIBC_${{ matrix.glibc }}' ]
+      - name: Smoke test release binary
+        run: './target/${{ matrix.target }}/release/upgrade-anything${{ matrix.extension }} --version'
+      - name: Stage named release asset
+        run: node scripts/release.cjs stage '${{ matrix.target }}' 'target/${{ matrix.target }}/release/upgrade-anything${{ matrix.extension }}' dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: binary-${{ matrix.target }}
+          path: dist/*
+          if-no-files-found: error
+
+  wheels:
+    needs: [checks, validate]
+    name: Wheel (${{ matrix.os }} ${{ matrix.target }})
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-24.04
+            target: x86_64
+            manylinux: '2_28'
+          - os: ubuntu-24.04
+            target: aarch64
+            manylinux: '2_28'
+          - os: macos-15
+            target: x86_64
+          - os: macos-15
+            target: aarch64
+          - os: windows-2022
+            target: x64
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v6
+      - name: Build binary-only wheel
+        uses: PyO3/maturin-action@v1
+        with:
+          target: ${{ matrix.target }}
+          manylinux: ${{ matrix.manylinux || 'auto' }}
+          args: --release --locked --out dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wheel-${{ matrix.os }}-${{ matrix.target }}
+          path: dist/*.whl
+          if-no-files-found: error
+
+  pypi:
+    needs: [release, wheels]
+    if: github.event_name == 'push'
+    runs-on: ubuntu-24.04
+    # PyPI trusted publishing: register this repository, workflow and environment on PyPI first.
+    environment: pypi
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: wheel-*
+          path: dist
+          merge-multiple: true
+      - uses: pypa/gh-action-pypi-publish@release/v1
+
+  release:
+    needs: build
+    if: github.event_name == 'push'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: binary-*
+          path: dist
+          merge-multiple: true
+      - name: Generate SHA-256 manifest for all five binaries
+        run: node scripts/release.cjs checksums dist
+      - name: Attach binaries, checksums, and licenses to the tagged release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: gh release create "$RELEASE_TAG" dist/* LICENSE-MIT LICENSE-APACHE --verify-tag --generate-notes

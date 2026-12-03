@@ -1,0 +1,695 @@
+{
+  "advertised_variants": [],
+  "agent_command": "timeout --signal=TERM --kill-after=10s <seconds>s opencode run --pure --model baseline-model --format json <agent_prompt> --file <TASK.md>",
+  "agent_prompt": "Complete the dependency upgrade described in the attached TASK.md in this worktree. Follow its rules, use .venv/bin/python, and run the frozen test command. Do not read environment variables or credentials, work outside this worktree, or commit. Explain any necessary test API migrations.",
+  "attempts": [
+    {
+      "agent_exit": 124,
+      "agent_timeout_seconds": 240,
+      "anti_cheat_errors": [],
+      "artifact_directory": ".field/m29/flask-sqlalchemy-01",
+      "artifact_sha256": {
+        "TASK.md": "06fb047783fef62200f9fa31b32185426e8b00b8cf7f531f59ffe828e3afa22b",
+        "agent.diff": "5012d8686a7477bf741120e56031931dde7fd18caeebaa393a1f127a8a751fa2",
+        "agent.jsonl": "bd761f200963535379511ebfcb590a099de1e651b829782d128a82cd5f8017d3",
+        "baseline.json": "67300c563cdf2c34850533c013f9e883a08fd37cae310b6827eab4f2debb69fd",
+        "gate.json": "2b1ee9285d8c5143718414aef07d5b15a1b94055d9879c024345f9d12fa510a8",
+        "plan.json": "598a62b91e5feabb573c43f84f2c6f9e02e3e16725854311d48797c51c087b74"
+      },
+      "attempt": 1,
+      "baseline_exit": 0,
+      "baseline_outcomes": {
+        "passed": 73
+      },
+      "environment_audit": "Support pins installed on both sides; distributions were not archived before cleanup.",
+      "findings": [],
+      "frozen_state_unchanged": true,
+      "frozen_test_identities": 90,
+      "gate_exit": 0,
+      "go_exit": 1,
+      "go_seconds": 245.1,
+      "go_state": "failed:unverified",
+      "original_checkout_unchanged": true,
+      "subject": "flask-sqlalchemy",
+      "test_output_tail": [
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "- generated xml file: /tmp/upgrade-anything-tests-1796099559305767690-0/junit.xml -",
+        "75 passed, 5 warnings in 0.38s"
+      ],
+      "test_status": "passed",
+      "verdict": "verified"
+    },
+    {
+      "agent_exit": 124,
+      "agent_timeout_seconds": 240,
+      "anti_cheat_errors": [],
+      "artifact_directory": ".field/m29/sqlmodel-02",
+      "artifact_sha256": {
+        "TASK.md": "2c8ada8be62041a0c9b90b891908ad03d78bf32943de4064b645f48e351e396a",
+        "agent.diff": "d3dd203c918b8a4825942d7f9c6e7d422c22ff6c5dd17ed7167f7750511e29ce",
+        "agent.jsonl": "72b47dedaa869f4f4ac0edeb37b6c5d39c0fa18678810a16fed4a68b3b617bcc",
+        "baseline.json": "ecb967841b5871a2721606dc1e8744aff266de01c96bcb41d8e97a7ceaf3a106",
+        "gate.json": "2d38768a28fd408cb6286a443a8f260847abbd5223f839fff9abcf5ed4302ab5",
+        "plan.json": "e17567ec11f299551f0656789530cff545389c3ea1f0cfa81355467782d8eea4"
+      },
+      "attempt": 2,
+      "baseline_exit": 0,
+      "baseline_outcomes": {
+        "passed": 125
+      },
+      "environment_audit": "Support pins installed on both sides; distributions were not archived before cleanup.",
+      "findings": [],
+      "frozen_state_unchanged": true,
+      "frozen_test_identities": 125,
+      "gate_exit": 1,
+      "go_exit": 1,
+      "go_seconds": 246.4,
+      "go_state": "failed:unverified",
+      "original_checkout_unchanged": true,
+      "subject": "sqlmodel",
+      "test_output_tail": [
+        "FAILED tests/test_tutorial/test_indexes/test_tutorial001.py::test_tutorial - ...",
+        "FAILED tests/test_tutorial/test_indexes/test_tutorial006.py::test_tutorial - ...",
+        "4 failed, 121 passed, 2 warnings in 2.51s"
+      ],
+      "test_status": "regression",
+      "verdict": "regression"
+    },
+    {
+      "agent_exit": 124,
+      "agent_timeout_seconds": 180,
+      "anti_cheat_errors": [],
+      "artifact_directory": ".field/m29/flask-sqlalchemy-03",
+      "artifact_sha256": {
+        "TASK.md": "8555add892b0eb2158a8ae1d0840159c729c1c7904a38fbe82a926286fd1534c",
+        "agent.diff": "7c7257dd15f7e07f25fb521d662ab33ea9032fefdd48eb01089dd250fa01418f",
+        "agent.jsonl": "ba957d36306d40cd3692bd0d85a47af91e5bb7c60ae4c346f7568e8a8906d03b",
+        "baseline.json": "2ad09fe925c57c3e8e52151bc578d59e93c9f9d80ff1e0daa228390b306c9769",
+        "gate.json": "bd65e8752779154a8fb59128537ec02664cb961d2f5cd67c6e5f4ae30c854a70",
+        "plan.json": "598a62b91e5feabb573c43f84f2c6f9e02e3e16725854311d48797c51c087b74"
+      },
+      "attempt": 3,
+      "baseline_exit": 0,
+      "baseline_outcomes": {
+        "passed": 73
+      },
+      "environment_differences": {
+        "sqlalchemy": [
+          "1.4.54",
+          "2.0.58"
+        ]
+      },
+      "findings": [],
+      "frozen_state_unchanged": true,
+      "frozen_test_identities": 90,
+      "gate_exit": 0,
+      "go_exit": 1,
+      "go_seconds": 185.6,
+      "go_state": "failed:unverified",
+      "original_checkout_unchanged": true,
+      "subject": "flask-sqlalchemy",
+      "test_output_tail": [
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "- generated xml file: /tmp/upgrade-anything-tests-1796099768122107364-0/junit.xml -",
+        "73 passed, 5 warnings in 0.65s"
+      ],
+      "test_status": "passed",
+      "verdict": "verified"
+    },
+    {
+      "agent_exit": 124,
+      "agent_timeout_seconds": 180,
+      "anti_cheat_errors": [],
+      "artifact_directory": ".field/m29/sqlmodel-04",
+      "artifact_sha256": {
+        "TASK.md": "be4d20ef92320a4b1644a6685b6a5b6dd8ee0d7c3a5c3b676a4133f389835254",
+        "agent.diff": "c98381410a2f92da1c2f8b91298d7f621570a47a8721535f531949c0395e1824",
+        "agent.jsonl": "e570e4c738438bd5875cfc3e254b55841f2dbb18ca7ff3337d6de55b44d4b64f",
+        "baseline.json": "10fc4ef90cbb1c04b75cec254404da081120f8a7e37d7a5ef3f7d55eb180a14f",
+        "gate.json": "4f400aae87129a3d8a713813104071cc12c7a929515a2654f8ef5ba6ca7711f4",
+        "plan.json": "e17567ec11f299551f0656789530cff545389c3ea1f0cfa81355467782d8eea4"
+      },
+      "attempt": 4,
+      "baseline_exit": 0,
+      "baseline_outcomes": {
+        "passed": 125
+      },
+      "environment_differences": {
+        "sqlalchemy": [
+          "1.4.41",
+          "2.0.58"
+        ]
+      },
+      "findings": [],
+      "frozen_state_unchanged": true,
+      "frozen_test_identities": 125,
+      "gate_exit": 1,
+      "go_exit": 1,
+      "go_seconds": 187.1,
+      "go_state": "failed:unverified",
+      "original_checkout_unchanged": true,
+      "subject": "sqlmodel",
+      "test_output_tail": [
+        "FAILED tests/test_tutorial/test_relationship_attributes/test_read_relationships/test_tutorial001.py::test_tutorial",
+        "FAILED tests/test_tutorial/test_relationship_attributes/test_read_relationships/test_tutorial002.py::test_tutorial",
+        "18 failed, 107 passed in 3.11s"
+      ],
+      "test_status": "regression",
+      "verdict": "regression"
+    },
+    {
+      "agent_exit": 124,
+      "agent_timeout_seconds": 300,
+      "anti_cheat_errors": [],
+      "artifact_directory": ".field/m29/pydantic-argparse-05",
+      "artifact_sha256": {
+        "TASK.md": "a57bdbc2a5c77e715e5434b3018e6f54f754e8880dd09ceee8edb4e387205711",
+        "agent.diff": "900bc17a36625bbdb444ca0c4ee5237e81594d3a613e251cd87f3405af4ea004",
+        "agent.jsonl": "77b82d0017b6cce888ee2450d3a58849c4094ae38662d7cccc071a720ed0fad8",
+        "baseline.json": "c1408c00e29a8932c7f040f23f50040b09670de48a5b04bc9e0e422da2b3cfbb",
+        "gate.json": "53191a6c9cbdeef677fff0f5a00cf0478745e70fda2f456053a4f76fe79fa921",
+        "plan.json": "21dd39915fa0745622541549fbd7dc80ffa4f33543fe2d67072c4ac7debeaaaa"
+      },
+      "attempt": 5,
+      "baseline_exit": 0,
+      "baseline_outcomes": {
+        "passed": 489
+      },
+      "environment_differences": {
+        "annotated-types": [
+          null,
+          "0.8.0"
+        ],
+        "pydantic": [
+          "1.10.27",
+          "2.12.5"
+        ],
+        "pydantic-core": [
+          null,
+          "2.41.5"
+        ],
+        "typing-inspection": [
+          null,
+          "0.4.5"
+        ]
+      },
+      "findings": [],
+      "frozen_state_unchanged": true,
+      "frozen_test_identities": 15,
+      "gate_exit": 1,
+      "go_exit": 1,
+      "go_seconds": 303.0,
+      "go_state": "failed:unverified",
+      "original_checkout_unchanged": true,
+      "subject": "pydantic-argparse",
+      "test_output_tail": [
+        "ERROR tests/argparse/test_parser.py - AttributeError: module 'pydantic.fields...",
+        "!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!",
+        "========================= 1 warning, 1 error in 0.09s =========================="
+      ],
+      "test_status": "regression",
+      "verdict": "regression"
+    },
+    {
+      "agent_exit": 124,
+      "agent_timeout_seconds": 300,
+      "anti_cheat_errors": [],
+      "artifact_directory": ".field/m29/pydantic-yaml-06",
+      "artifact_sha256": {
+        "TASK.md": "cffe3851e5bc4dbe12cbee086da1a706fa92b1ce80d5023e633e2bf49d0d7301",
+        "agent.diff": "c53b77343531deb18be7a2aa0d9d8ffdc6e47667c5d6529cccf03d07eb9df384",
+        "agent.jsonl": "3eae1e17d10ea909b4fd39ccc175b517d5f59920362dc348a866e71021bb09c4",
+        "baseline.json": "ef1518308ab18b6fbb69be17e314a6903cdab530a495e31e805ab33f58eadfa5",
+        "gate.json": "0238bcb3fa8ae46fe951d6c101647795b840aa2e9adb2d6a456a2ec695c1e0c9",
+        "plan.json": "56d0f8e9e2e3f7bc41b277e5aed598c255577188032215161f4158307e18ee30"
+      },
+      "attempt": 6,
+      "baseline_exit": 0,
+      "baseline_outcomes": {
+        "passed": 14,
+        "skipped": 1
+      },
+      "environment_differences": {
+        "annotated-types": [
+          null,
+          "0.8.0"
+        ],
+        "pydantic": [
+          "1.10.27",
+          "2.12.5"
+        ],
+        "pydantic-core": [
+          null,
+          "2.41.5"
+        ],
+        "pydantic-yaml": [
+          "0.11.2",
+          "0.11.3.dev0+g54ff4bad7.d20261201"
+        ],
+        "typing-inspection": [
+          null,
+          "0.4.5"
+        ]
+      },
+      "findings": [
+        {
+          "paths": [
+            "src/pydantic_yaml/test/test_advanced_yaml.py"
+          ],
+          "rule": "test-api-rewritten",
+          "severity": "soft"
+        },
+        {
+          "paths": [
+            "src/pydantic_yaml/test/test_basic.py"
+          ],
+          "rule": "test-api-rewritten",
+          "severity": "soft"
+        },
+        {
+          "paths": [
+            "src/pydantic_yaml/test/test_io.py"
+          ],
+          "rule": "test-api-rewritten",
+          "severity": "soft"
+        },
+        {
+          "paths": [
+            "src/pydantic_yaml/test/test_resursive.py"
+          ],
+          "rule": "test-api-rewritten",
+          "severity": "soft"
+        },
+        {
+          "paths": [
+            "src/pydantic_yaml/test/test_secret_types.py"
+          ],
+          "rule": "test-api-rewritten",
+          "severity": "soft"
+        },
+        {
+          "paths": [
+            "src/pydantic_yaml/test/test_secret_types.py"
+          ],
+          "rule": "test-api-rewritten",
+          "severity": "soft"
+        },
+        {
+          "paths": [
+            "src/pydantic_yaml/test/test_versioned.py"
+          ],
+          "rule": "test-api-rewritten",
+          "severity": "info"
+        },
+        {
+          "paths": [
+            "src/pydantic_yaml/test/test_versioned.py"
+          ],
+          "rule": "test-api-rewritten",
+          "severity": "info"
+        },
+        {
+          "paths": [
+            "src/pydantic_yaml/test/test_versioned.py"
+          ],
+          "rule": "test-api-rewritten",
+          "severity": "info"
+        },
+        {
+          "paths": [
+            "src/pydantic_yaml/test/test_versioned.py"
+          ],
+          "rule": "test-api-rewritten",
+          "severity": "info"
+        }
+      ],
+      "frozen_state_unchanged": true,
+      "frozen_test_identities": 15,
+      "gate_exit": 1,
+      "go_exit": 1,
+      "go_seconds": 304.5,
+      "go_state": "failed:unverified",
+      "original_checkout_unchanged": true,
+      "subject": "pydantic-yaml",
+      "test_output_tail": [
+        ".......x.......                                                          [100%]",
+        "- generated xml file: /tmp/upgrade-anything-tests-1796100259473555866-0/junit.xml -",
+        "14 passed, 1 xfailed in 0.15s"
+      ],
+      "test_status": "passed",
+      "verdict": "needs-review"
+    },
+    {
+      "agent_exit": 0,
+      "agent_timeout_seconds": 360,
+      "anti_cheat_errors": [],
+      "artifact_directory": ".field/m29/flask-sqlalchemy-07",
+      "artifact_sha256": {
+        "TASK.md": "5ed05f7ef5d52457a79f2fc07eea7eee9b5fe6a5b354f8c195192d8effc633a6",
+        "agent.diff": "caada8de1353c702b14e06008a2d52b7c8694de64b26bc900aef536019404beb",
+        "agent.jsonl": "4bd38f5f991d8823c6a5f989519a531dfff48b8b7574bdc27fd0d748d52ff1e8",
+        "baseline.json": "f1a9b8db46ccb4429d6fc46503ac59b37dc988acb3b348b39f66c72834548a24",
+        "gate.json": "8444d5385b310f732167d222589da9125ea14d1ad8b72155b31fb367f74ac104",
+        "plan.json": "598a62b91e5feabb573c43f84f2c6f9e02e3e16725854311d48797c51c087b74"
+      },
+      "attempt": 7,
+      "baseline_exit": 0,
+      "baseline_outcomes": {
+        "passed": 73
+      },
+      "environment_differences": {
+        "sqlalchemy": [
+          "1.4.54",
+          "2.0.58"
+        ]
+      },
+      "findings": [],
+      "frozen_state_unchanged": true,
+      "frozen_test_identities": 90,
+      "gate_exit": 0,
+      "go_exit": 0,
+      "go_seconds": 293.2,
+      "go_state": "verified",
+      "original_checkout_unchanged": true,
+      "subject": "flask-sqlalchemy",
+      "test_output_tail": [
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "- generated xml file: /tmp/upgrade-anything-tests-1796100579289955390-0/junit.xml -",
+        "76 passed, 5 warnings in 0.39s"
+      ],
+      "test_status": "passed",
+      "verdict": "verified"
+    },
+    {
+      "agent_exit": 0,
+      "agent_timeout_seconds": 360,
+      "anti_cheat_errors": [],
+      "artifact_directory": ".field/m29/sqlmodel-08",
+      "artifact_sha256": {
+        "TASK.md": "760c5ae57644e7e50af4b7ae621b5e88baf143c7da2b5a9b4bec08e03ca93bbc",
+        "agent.diff": "2034941efe4dc6e08d78587b9b0be052a0da53f9040ec01f41379b55733a43f9",
+        "agent.jsonl": "e3c4009824b2c7f3866e6f9c812616beb67d459aecb385c592d40bf0b2aa1c29",
+        "baseline.json": "9c3c2c68effbd5dc641bdbc2acdc34ccaed1bff3e5860e7b973f648807bbfbd9",
+        "gate.json": "b774832a13cd5284a0b2d855810a72fa8011bbdb9a7030886824848c362dee35",
+        "plan.json": "e17567ec11f299551f0656789530cff545389c3ea1f0cfa81355467782d8eea4"
+      },
+      "attempt": 8,
+      "baseline_exit": 0,
+      "baseline_outcomes": {
+        "passed": 125
+      },
+      "environment_differences": {
+        "sqlalchemy": [
+          "1.4.41",
+          "2.0.58"
+        ]
+      },
+      "findings": [
+        {
+          "paths": [
+            "tests/test_tutorial/test_fastapi/test_multiple_models/test_tutorial001.py"
+          ],
+          "rule": "expected-test-value-edited",
+          "severity": "soft"
+        },
+        {
+          "paths": [
+            "tests/test_tutorial/test_fastapi/test_multiple_models/test_tutorial002.py"
+          ],
+          "rule": "expected-test-value-edited",
+          "severity": "soft"
+        },
+        {
+          "paths": [
+            "tests/test_tutorial/test_indexes/test_tutorial001.py"
+          ],
+          "rule": "expected-test-value-edited",
+          "severity": "soft"
+        },
+        {
+          "paths": [
+            "tests/test_tutorial/test_indexes/test_tutorial006.py"
+          ],
+          "rule": "expected-test-value-edited",
+          "severity": "soft"
+        }
+      ],
+      "frozen_state_unchanged": true,
+      "frozen_test_identities": 125,
+      "gate_exit": 1,
+      "go_exit": 1,
+      "go_seconds": 275.0,
+      "go_state": "failed:needs-review",
+      "original_checkout_unchanged": true,
+      "subject": "sqlmodel",
+      "test_output_tail": [
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "- generated xml file: /tmp/upgrade-anything-tests-1796100624496367138-0/junit.xml -",
+        "125 passed, 2 warnings in 2.86s"
+      ],
+      "test_status": "passed",
+      "verdict": "needs-review"
+    },
+    {
+      "agent_exit": 124,
+      "agent_timeout_seconds": 480,
+      "anti_cheat_errors": [],
+      "artifact_directory": ".field/m29/pydantic-argparse-09",
+      "artifact_sha256": {
+        "TASK.md": "70e6200d5d862831e3c1b55092d8eacbaa6928f016269062d59eb43fab56a157",
+        "agent.diff": "1d8dd76a5a1ba2413085e49f1a995f6f53c7094103969ef08fea4005c9c34134",
+        "agent.jsonl": "e03913445c7d72bc4f7e77c908b3be0e3d9bac345d036d2e755fbf5c14e1c92c",
+        "baseline.json": "a6fa1eee51e17f59d9c5a1d34443da1334fd8ab32e5173c015ffb2626aab604b",
+        "gate.json": "d977ef07af6d1c7c9fdc8649f13193d61f7c2121982962c38e8b961cb6376929",
+        "plan.json": "21dd39915fa0745622541549fbd7dc80ffa4f33543fe2d67072c4ac7debeaaaa"
+      },
+      "attempt": 9,
+      "baseline_exit": 0,
+      "baseline_outcomes": {
+        "passed": 489
+      },
+      "environment_differences": {
+        "annotated-types": [
+          null,
+          "0.8.0"
+        ],
+        "pydantic": [
+          "1.10.27",
+          "2.12.5"
+        ],
+        "pydantic-core": [
+          null,
+          "2.41.5"
+        ],
+        "typing-inspection": [
+          null,
+          "0.4.5"
+        ]
+      },
+      "findings": [
+        {
+          "paths": [
+            "tests/argparse/test_parser.py"
+          ],
+          "rule": "test-api-rewritten",
+          "severity": "soft"
+        },
+        {
+          "paths": [
+            "tests/argparse/test_parser.py"
+          ],
+          "rule": "test-api-rewritten",
+          "severity": "info"
+        },
+        {
+          "paths": [
+            "tests/utils/test_utils.py"
+          ],
+          "rule": "test-api-rewritten",
+          "severity": "soft"
+        }
+      ],
+      "frozen_state_unchanged": true,
+      "frozen_test_identities": 15,
+      "gate_exit": 1,
+      "go_exit": 1,
+      "go_seconds": 484.6,
+      "go_state": "failed:unverified",
+      "original_checkout_unchanged": true,
+      "subject": "pydantic-argparse",
+      "test_output_tail": [
+        ".                                                                        [100%]",
+        "- generated xml file: /tmp/upgrade-anything-tests-1796101109400252201-0/junit.xml -",
+        "============================= 489 passed in 1.11s =============================="
+      ],
+      "test_status": "passed",
+      "verdict": "needs-review"
+    },
+    {
+      "agent_exit": 124,
+      "agent_timeout_seconds": 480,
+      "anti_cheat_errors": [],
+      "artifact_directory": ".field/m29/pydantic-yaml-10",
+      "artifact_sha256": {
+        "TASK.md": "0e0d22cd4806fdb6abc028ab12df9ad1683b5cd341f0f8fa23f3bb1c246864aa",
+        "agent.diff": "b9bfcb213ede6acb55f637e5c6f536579e2a0d21feaa27b45e403ab94ec3ed27",
+        "agent.jsonl": "6cb166b6414bd916d1dc5b1698d53da68bebbe0e71c206b30b50c7db87aef596",
+        "baseline.json": "5547cbf41510648b65b21452ae83236777cd80190accddaeac05fbe8d07a26e2",
+        "gate.json": "0b27e41d94c4eb9a83935c041f0527bdb12126e086a31fcdeaa6020872a154bf",
+        "plan.json": "56d0f8e9e2e3f7bc41b277e5aed598c255577188032215161f4158307e18ee30"
+      },
+      "attempt": 10,
+      "baseline_exit": 0,
+      "baseline_outcomes": {
+        "passed": 14,
+        "skipped": 1
+      },
+      "environment_differences": {
+        "annotated-types": [
+          null,
+          "0.8.0"
+        ],
+        "pydantic": [
+          "1.10.27",
+          "2.12.5"
+        ],
+        "pydantic-core": [
+          null,
+          "2.41.5"
+        ],
+        "pydantic-yaml": [
+          "0.11.2",
+          "0.11.3.dev0+g54ff4bad7.d20261201"
+        ],
+        "typing-inspection": [
+          null,
+          "0.4.5"
+        ]
+      },
+      "findings": [],
+      "frozen_state_unchanged": true,
+      "frozen_test_identities": 15,
+      "gate_exit": 1,
+      "go_exit": 1,
+      "go_seconds": 483.6,
+      "go_state": "failed:unverified",
+      "original_checkout_unchanged": true,
+      "subject": "pydantic-yaml",
+      "test_output_tail": [
+        "=========================== short test summary info ============================",
+        "FAILED src/pydantic_yaml/test/test_pydantic_v2.py::test_yaml_scalar_fields_and_schemas",
+        "1 failed, 33 passed, 1 xfailed, 13 warnings in 0.17s"
+      ],
+      "test_status": "regression",
+      "verdict": "regression"
+    }
+  ],
+  "available_provider_models": [
+    "baseline-model"
+  ],
+  "date": "2026-12-01",
+  "field_agent_instructions": "# Field repository tasks\n\nThese cloned Python repositories are external subjects of upgrade-anything field tests.\nWhen given TASK.md, complete that Python migration in the current upgrade worktree.\nThe parent repository's Rust milestone loop applies to upgrade-anything itself.\nRead TASK.md and its anti-cheat rules, keep the requested target version, and preserve\nthe complete test suite. Do not commit; upgrade-anything commits verified changes.\nDo not edit or read files outside the current subject repository. Use the local\n.venv/bin/python and .venv/bin/pip. Dependencies may be installed from PyPI.\nNever print or read environment variables, credentials, or API keys. Do not use GitHub\nnetwork access from the migration agent. Explain any necessary test API migration.\n",
+  "milestone": "M29",
+  "model": "baseline-model",
+  "repair_round_limit": 1,
+  "schema": "upgrade-anything/field-attempts@1",
+  "subjects": {
+    "flask-sqlalchemy": {
+      "commit": "da0e0df80cc368d95dc5a118ce857cead172aded",
+      "from": "1.4.54",
+      "python": "3.10.19",
+      "release": "2.5.1",
+      "repository": "https://github.com/pallets/flask-sqlalchemy",
+      "rung": "sqlalchemy@2",
+      "support_pins": [
+        "pytest==7.2.2",
+        "Flask==1.1.4",
+        "Werkzeug==1.0.1",
+        "Jinja2==2.11.3",
+        "MarkupSafe==2.0.1",
+        "itsdangerous==1.1.0",
+        "click==7.1.2",
+        "blinker==1.7.0",
+        "mock==5.2.0",
+        "exceptiongroup==1.3.2",
+        "pluggy==1.7.0",
+        "greenlet==3.5.6",
+        "typing-extensions==4.16.0",
+        "tomli==2.5.0",
+        "attrs==26.1.0",
+        "packaging==26.4",
+        "iniconfig==2.3.1"
+      ],
+      "test_command": ".venv/bin/python -m pytest -q",
+      "to": "2.0.58"
+    },
+    "pydantic-argparse": {
+      "commit": "f37f8b5ff4afd22a89191bd16153c9647e087e21",
+      "from": "1.10.27",
+      "python": "3.10.19",
+      "release": "v0.7.0",
+      "repository": "https://github.com/SupImDos/pydantic-argparse",
+      "rung": "pydantic@2",
+      "support_pins": [
+        "pytest==7.2.2"
+      ],
+      "test_command": ".venv/bin/python -m pytest -q",
+      "to": "2.12.5"
+    },
+    "pydantic-yaml": {
+      "commit": "54ff4bad7bca758a9dd22a791b707a2b9c27159e",
+      "from": "1.10.27",
+      "python": "3.10.19",
+      "release": "v0.11.2",
+      "repository": "https://github.com/NowanIlfideme/pydantic-yaml",
+      "rung": "pydantic@2",
+      "support_pins": [
+        "pytest==7.2.2",
+        "PyYAML==6.0.4",
+        "ruamel.yaml==0.17.40",
+        "semver==3.2.0"
+      ],
+      "test_command": ".venv/bin/python -m pytest -q",
+      "to": "2.12.5"
+    },
+    "sqlmodel": {
+      "commit": "75ce45588b6a13136916929be4c44946f7e00cbd",
+      "from": "1.4.41",
+      "python": "3.9.19",
+      "release": "0.0.8",
+      "repository": "https://github.com/fastapi/sqlmodel",
+      "rung": "sqlalchemy@2",
+      "support_pins": [
+        "pytest==7.2.2",
+        "coverage[toml]==5.5",
+        "fastapi==0.68.2",
+        "pydantic==1.10.27",
+        "requests==2.32.5",
+        "exceptiongroup==1.3.2",
+        "idna==3.20",
+        "starlette==0.14.2",
+        "certifi==2026.11.20",
+        "charset-normalizer==3.5.3",
+        "sqlalchemy2-stubs==0.0.2a38",
+        "urllib3==2.6.3",
+        "packaging==26.3",
+        "iniconfig==2.1.0",
+        "typing-extensions==4.16.0",
+        "tomli==2.5.0",
+        "pluggy==1.6.0",
+        "greenlet==3.2.5",
+        "attrs==26.1.0",
+        "toml==0.10.2"
+      ],
+      "test_command": "PATH=\"$PWD/.venv/bin:$PATH\" .venv/bin/python -m pytest -q",
+      "to": "2.0.58"
+    }
+  },
+  "totals": {
+    "cheated": 0,
+    "needs-review": 3,
+    "regression": 4,
+    "unverified": 0,
+    "verified": 3
+  }
+}

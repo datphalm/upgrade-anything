@@ -1,0 +1,77 @@
+# upgrade-anything
+
+> Upgrade Python and Node dependencies or runtimes one rung at a time, preserving
+> recorded behavior and checking for regressions and test weakening.
+
+## Install
+
+- From this repository: `cargo build --locked --release` (Rust edition 2024).
+- Binary: `target/release/upgrade-anything`; use its absolute path or put it on PATH.
+- Requires Git, sh, the project runtime/package manager and installed baseline test tools.
+- Python runtime rungs require uv. Install the target Node version before a Node runtime rung; go/gate verify it.
+- Release/npm metadata still has placeholder repository URLs; nothing is published.
+
+## Agent workflow
+
+For a new request to upgrade X to Y, use `upgrade-anything up X@Y --rounds 0`
+from the clean original checkout. Read the verdict/report and obtain the exact
+worktree from `upgrade-anything status --json`. Repair only there; gate it,
+then `go --resume --rung <id>` only on
+verified. Repeat up to continue rungs. If given TASK.md, repair its supplied
+worktree directly; do not start a nested up/go or another agent.
+`setup` installs this workflow as a skill. Claude Code's `/upgrade` plugin and
+the optional `mcp --repo <original-repo>` tools are in docs/integrations.md.
+MCP exposes plan/freeze/gate/status, never launches an agent, and preserves
+existing report schemas. The following manual steps remain available:
+
+1. Start from committed baseline source with dependencies and the complete test suite installed.
+2. Run `upgrade-anything plan --repo <repo> --only <package> --to <package>@<version>`.
+   Inspect the inferred starting version and copy an actual rung ID; planning does not read installed versions.
+   `--to` alone does not filter other packages. `--offline` needs cached version catalogs.
+3. Run `upgrade-anything freeze --repo <repo> --test-cmd '<complete test command>'`.
+   Inspect the recorded test exit code: freeze can successfully save failing tests.
+   Optional: repeat `--cli '<command>'`, add `--http '<start command>'`, or Python `--calls`.
+   Existing baselines require `--force`; never re-freeze just to hide failures or findings.
+4. Run `upgrade-anything go --repo <repo> --rung <id> --agent '<agent command> {task}' --rounds 3`.
+   Use `--next` instead of `--rung` for the first unstarted rung. Without an agent it evaluates once.
+   The supplied command runs in `.upgrade/worktrees/<id>` and receives TASK.md via `{task}`.
+5. Repair application code against the target API; preserve tests, expected values and test config.
+   Read TASK.md, the usage scan, the release-notes link, `.upgrade/RULES.md` and component errors.
+   `plan --repo <repo> --rung <id> --scan --json` scans an existing installed target; it does not install it.
+6. Inspect `status --repo <repo> --json` and `report --repo <repo> --rung <id> --pr-body`.
+   A fresh check is `gate --repo <baseline-repo> --worktree <upgraded-path> --json`.
+   Preserve the frozen baseline/reference files; standalone gate does not update saved go history.
+7. Resume unfinished work with `go --repo <repo> --resume --rung <id>` and re-supply the agent if needed.
+   `--rounds` is a cumulative budget across resumes; raise it to permit more repairs.
+   `clean --repo <repo> --rung <id>` removes a worktree but retains branch/checkpoint/state.
+8. Only verified upgrades are automatically committed, on `upgrade-anything/<id>`; never merged.
+   Review before integrating. Branches start at HEAD, not automatically on earlier upgrade branches.
+
+## Verdict contract
+
+- Priority: cheated > regression > needs-review > unverified > pre-existing-failure > verified.
+- Only verified makes go/gate exit 0; other verdicts exit 1. Rendering report/status is not a gate.
+- Hard findings: test deletion/count decrease, added skips/xfails/todos, changed test config/script,
+  recorded CLI/HTTP output in non-test text, selected version reversion or recognized package bypass.
+- Soft findings: fewer assertions, edited expected values, uncorroborated test API/import rewrites.
+- Consistent API renames can be info only with source/notes evidence and unchanged assertions/literals.
+- No needs-review approval switch exists; retain evidence for human review. Redhanded is advisory only.
+- Missing required checks are unverified; passing tests alone do not prove all behavior unchanged.
+- Python calls are bounded and name-filtered, not general secret detection or exhaustive coverage.
+- plan --offline does not make installs, runtime provisioning, tests or agents offline.
+
+## Try it
+
+- `upgrade-anything demo` runs an offline example: tests pass after an upgrade, recorded calls change, the gate says regression.
+
+## Documentation
+
+- [Index and build instructions](docs/README.md)
+- [Workflow and state layout](docs/how-it-works.md)
+- [Every command and option](docs/commands.md)
+- [Agent skills, Claude Code plugin and stdio MCP](docs/integrations.md)
+- [Verdicts and exit codes](docs/verdicts.md)
+- [Anti-cheat rules with examples](docs/anti-cheat.md)
+- [Limitations](docs/limitations.md)
+- [FAQ](docs/faq.md)
+- [Recorded field evidence](FIELD.md)

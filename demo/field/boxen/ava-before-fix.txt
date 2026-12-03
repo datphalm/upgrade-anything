@@ -1,0 +1,49 @@
+
+running 5 tests
+gate::test_run::summary::ava::tests::ava_uses_the_last_result_and_does_not_count_later_log_lines --- FAILED
+gate::test_run::summary::ava::tests::ava_totals_include_known_failures_skips_and_todos --- FAILED
+. 3/5
+gate::tests::test_execution::ava_counts_reach_the_gate_without_junit --- FAILED
+gate::tests::test_execution::ava_failure_summaries_cannot_hide_behind_a_zero_exit_status --- FAILED
+
+failures:
+
+---- gate::test_run::summary::ava::tests::ava_uses_the_last_result_and_does_not_count_later_log_lines stdout ----
+
+thread 'gate::test_run::summary::ava::tests::ava_uses_the_last_result_and_does_not_count_later_log_lines' (873271) panicked at src/gate/test_run/summary/ava.rs:52:9:
+assertion `left == right` failed
+  left: None
+ right: Some(84)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- gate::test_run::summary::ava::tests::ava_totals_include_known_failures_skips_and_todos stdout ----
+
+thread 'gate::test_run::summary::ava::tests::ava_totals_include_known_failures_skips_and_todos' (873270) panicked at src/gate/test_run/summary/ava.rs:16:9:
+assertion `left == right` failed
+  left: None
+ right: Some(84)
+
+---- gate::tests::test_execution::ava_counts_reach_the_gate_without_junit stdout ----
+
+thread 'gate::tests::test_execution::ava_counts_reach_the_gate_without_junit' (873273) panicked at src/gate/tests/test_execution.rs:193:5:
+assertion `left == right` failed
+  left: None
+ right: Some(84)
+
+---- gate::tests::test_execution::ava_failure_summaries_cannot_hide_behind_a_zero_exit_status stdout ----
+
+thread 'gate::tests::test_execution::ava_failure_summaries_cannot_hide_behind_a_zero_exit_status' (873274) panicked at src/gate/tests/test_execution.rs:205:9:
+assertion `left == right` failed: 1 test failed
+  left: Passed
+ right: "regression"
+
+
+failures:
+    gate::test_run::summary::ava::tests::ava_totals_include_known_failures_skips_and_todos
+    gate::test_run::summary::ava::tests::ava_uses_the_last_result_and_does_not_count_later_log_lines
+    gate::tests::test_execution::ava_counts_reach_the_gate_without_junit
+    gate::tests::test_execution::ava_failure_summaries_cannot_hide_behind_a_zero_exit_status
+
+test result: FAILED. 1 passed; 4 failed; 0 ignored; 0 measured; 219 filtered out; finished in 0.02s
+
+error: test failed, to rerun pass `--bin upgrade-anything`

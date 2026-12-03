@@ -1,0 +1,135 @@
+{
+  "schema": "upgrade-anything/status@1",
+  "plan": {
+    "schema": "upgrade-anything/plan@1",
+    "inventory": {
+      "schema": "upgrade-anything/inventory@1",
+      "ecosystems": [
+        {
+          "ecosystem": "python",
+          "packages": [
+            {
+              "name": "Django",
+              "spec": "==4.1.4",
+              "manifest": "requirements.txt",
+              "section": "requirements"
+            },
+            {
+              "name": "cron-descriptor",
+              "spec": "==1.2.32",
+              "manifest": "requirements.txt",
+              "section": "requirements"
+            },
+            {
+              "name": "cronsim",
+              "spec": "==2.3",
+              "manifest": "requirements.txt",
+              "section": "requirements"
+            },
+            {
+              "name": "django-compressor",
+              "spec": "==4.1",
+              "manifest": "requirements.txt",
+              "section": "requirements"
+            },
+            {
+              "name": "fido2",
+              "spec": "==1.1.0",
+              "manifest": "requirements.txt",
+              "section": "requirements"
+            },
+            {
+              "name": "psycopg2",
+              "spec": "==2.9.5",
+              "manifest": "requirements.txt",
+              "section": "requirements"
+            },
+            {
+              "name": "pycurl",
+              "spec": "==7.45.1",
+              "manifest": "requirements.txt",
+              "section": "requirements"
+            },
+            {
+              "name": "pyotp",
+              "spec": "==2.7.0",
+              "manifest": "requirements.txt",
+              "section": "requirements"
+            },
+            {
+              "name": "segno",
+              "spec": "==1.5.2",
+              "manifest": "requirements.txt",
+              "section": "requirements"
+            },
+            {
+              "name": "statsd",
+              "spec": "==4.0.1",
+              "manifest": "requirements.txt",
+              "section": "requirements"
+            },
+            {
+              "name": "whitenoise",
+              "spec": "==6.2.0",
+              "manifest": "requirements.txt",
+              "section": "requirements"
+            }
+          ],
+          "runtime": null,
+          "lockfile": null
+        }
+      ]
+    },
+    "starting_versions": [
+      {
+        "query": {
+          "ecosystem": "python",
+          "kind": "package",
+          "name": "django"
+        },
+        "specs": [
+          "==4.1.4"
+        ],
+        "version": "4.1.4"
+      }
+    ],
+    "rungs": [
+      {
+        "id": "django@4",
+        "query": {
+          "ecosystem": "python",
+          "kind": "package",
+          "name": "django"
+        },
+        "from": "4.1.4",
+        "to": "4.2.30",
+        "release_notes_url": "https://docs.djangoproject.com/en/stable/releases/"
+      },
+      {
+        "id": "django@5",
+        "query": {
+          "ecosystem": "python",
+          "kind": "package",
+          "name": "django"
+        },
+        "from": "4.2.30",
+        "to": "5.0.14",
+        "release_notes_url": "https://docs.djangoproject.com/en/stable/releases/"
+      }
+    ]
+  },
+  "rungs": [
+    {
+      "id": "django@4",
+      "state": "pending",
+      "branch": null,
+      "worktree": null
+    },
+    {
+      "id": "django@5",
+      "state": "failed:needs-review",
+      "branch": "upgrade-anything/django@5",
+      "worktree": "/work/upgrade-anything/.field/m31-healthchecks/.upgrade/worktrees/django@5"
+    }
+  ]
+}

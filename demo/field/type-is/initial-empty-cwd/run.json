@@ -1,0 +1,138 @@
+{
+  "schema": "upgrade-anything/run@1",
+  "rung": {
+    "id": "mime-types@3",
+    "query": {
+      "ecosystem": "node",
+      "kind": "package",
+      "name": "mime-types"
+    },
+    "from": "2.1.35",
+    "to": "3.0.2",
+    "release_notes_url": "https://github.com/jshttp/mime-types"
+  },
+  "state": "verified",
+  "branch": "upgrade-anything/mime-types@3",
+  "worktree": "/work/upgrade-anything/.field/m27-type-is/.upgrade/worktrees/mime-types@3",
+  "bumped": true,
+  "rounds_started": 0,
+  "base_head": "bfebe3d4ac312debccb7dbbc79242e2581dea5f0",
+  "evaluations": [
+    {
+      "agent_round": 0,
+      "report": {
+        "schema": "upgrade-anything/gate@1",
+        "verdict": "verified",
+        "tests": {
+          "status": "passed",
+          "baseline_exit_code": 0,
+          "current_exit_code": 0,
+          "baseline_test_count": null,
+          "current_test_count": null,
+          "changed_tests": [],
+          "output_tail": [
+            "    when Content-Type: application/x-www-form-urlencoded",
+            "      ✓ should match \"urlencoded\"",
+            "    when Content-Type: multipart/form-data",
+            "      ✓ should match \"multipart/*\"",
+            "      ✓ should match \"multipart\"",
+            "  typeis.hasBody(req)",
+            "    content-length",
+            "      ✓ should indicate body",
+            "      ✓ should be true when 0",
+            "      ✓ should be false when bogus",
+            "    transfer-encoding",
+            "      ✓ should indicate body",
+            "  typeis.is(mediaType, types)",
+            "    ✓ should ignore params",
+            "    ✓ should ignore casing",
+            "    ✓ should fail invalid type",
+            "    ✓ should not match invalid type",
+            "    ✓ should not match invalid type",
+            "    when no media type is given",
+            "      ✓ should return false",
+            "    given no types",
+            "      ✓ should return the mime type",
+            "    given one type",
+            "      ✓ should return the type or false",
+            "    given multiple types",
+            "      ✓ should return the first match or false",
+            "    given +suffix",
+            "      ✓ should match suffix types",
+            "    given \"*/*\"",
+            "      ✓ should match any media type",
+            "      ✓ should not match invalid media type",
+            "    when media type is application/x-www-form-urlencoded",
+            "      ✓ should match \"urlencoded\"",
+            "    when media type is multipart/form-data",
+            "      ✓ should match \"multipart/*\"",
+            "      ✓ should match \"multipart\"",
+            "    when give request object",
+            "      ✓ should use the content-type header",
+            "      ✓ should not check for body",
+            "  38 passing (9ms)"
+          ],
+          "errors": []
+        },
+        "oracle": {
+          "status": "clean",
+          "drifted": false,
+          "targets": [
+            {
+              "id": "cli-001",
+              "passed": 1,
+              "total": 1,
+              "failing_cases": []
+            },
+            {
+              "id": "cli-002",
+              "passed": 1,
+              "total": 1,
+              "failing_cases": []
+            },
+            {
+              "id": "cli-003",
+              "passed": 1,
+              "total": 1,
+              "failing_cases": []
+            },
+            {
+              "id": "cli-004",
+              "passed": 1,
+              "total": 1,
+              "failing_cases": []
+            },
+            {
+              "id": "cli-005",
+              "passed": 1,
+              "total": 1,
+              "failing_cases": []
+            },
+            {
+              "id": "cli-006",
+              "passed": 1,
+              "total": 1,
+              "failing_cases": []
+            }
+          ],
+          "errors": []
+        },
+        "calls": null,
+        "anti_cheat": {
+          "status": "clean",
+          "findings": [],
+          "errors": []
+        },
+        "advisory": {
+          "redhanded": {
+            "status": "clean",
+            "finding_count": 0,
+            "exit_code": 0,
+            "findings": [],
+            "errors": []
+          }
+        }
+      }
+    }
+  ]
+}

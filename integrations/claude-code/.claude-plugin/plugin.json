@@ -1,0 +1,14 @@
+{
+  "name": "upgrade-anything",
+  "version": "0.1.0",
+  "description": "Upgrade Python and Node packages in isolated worktrees with test and behavior verification.",
+  "author": {
+    "name": "DatPhalm",
+    "url": "https://github.com/datphalm"
+  },
+  "homepage": "https://github.com/datphalm/upgrade-anything",
+  "repository": "https://github.com/datphalm/upgrade-anything",
+  "license": "MIT OR Apache-2.0",
+  "keywords": ["dependencies", "upgrade", "migration", "regression", "python", "node"],
+  "icon": ".claude-plugin/icon.png"
+}

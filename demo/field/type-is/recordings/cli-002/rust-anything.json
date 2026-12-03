@@ -1,0 +1,14 @@
+{
+  "schema": "rust-anything/app-cases@1",
+  "name": "cases",
+  "run": [
+    "sh",
+    "-c",
+    "cd '/work/upgrade-anything/.field/m27-type-is/.upgrade/baseline/oracle/cli-002/project' && exec 'node' '/work/upgrade-anything/demo/field/type-is/cases.cjs' 'suffix' \"$@\"",
+    "upgrade-anything-oracle"
+  ],
+  "timeout_secs": 1800,
+  "recorded": [
+    "exact-command"
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "schema": "upgrade-anything/scan@1",
+  "rung": "flask@3",
+  "package": "flask",
+  "target_version": "3.0.3",
+  "detected_version": "2.2.5",
+  "coverage": {
+    "uses": 22,
+    "resolved": 0,
+    "unresolved": 22,
+    "parse_errors": 0
+  },
+  "uses": [
+    {
+      "file": "src/flask_login/login_manager.py",
+      "line": 4,
+      "module": "flask",
+      "symbol": "abort",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask_login/login_manager.py",
+      "line": 5,
+      "module": "flask",
+      "symbol": "current_app",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask_login/login_manager.py",
+      "line": 6,
+      "module": "flask",
+      "symbol": "flash",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask_login/login_manager.py",
+      "line": 7,
+      "module": "flask",
+      "symbol": "g",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask_login/login_manager.py",
+      "line": 8,
+      "module": "flask",
+      "symbol": "has_app_context",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask_login/login_manager.py",
+      "line": 9,
+      "module": "flask",
+      "symbol": "redirect",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask_login/login_manager.py",
+      "line": 10,
+      "module": "flask",
+      "symbol": "request",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask_login/login_manager.py",
+      "line": 11,
+      "module": "flask",
+      "symbol": "session",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask_login/signals.py",
+      "line": 1,
+      "module": "flask.signals",
+      "symbol": "Namespace",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask_login/test_client.py",
+      "line": 1,
+      "module": "flask.testing",
+      "symbol": "FlaskClient",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask_login/utils.py",
+      "line": 7,
+      "module": "flask",
+      "symbol": "current_app",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask_login/utils.py",
+      "line": 8,
+      "module": "flask",
+      "symbol": "g",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask_login/utils.py",
+      "line": 9,
+      "module": "flask",
+      "symbol": "has_request_context",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask_login/utils.py",
+      "line": 10,
+      "module": "flask",
+      "symbol": "request",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask_login/utils.py",
+      "line": 11,
+      "module": "flask",
+      "symbol": "session",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask_login/utils.py",
+      "line": 12,
+      "module": "flask",
+      "symbol": "url_for",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_login.py",
+      "line": 11,
+      "module": "flask",
+      "symbol": "Blueprint",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_login.py",
+      "line": 12,
+      "module": "flask",
+      "symbol": "Flask",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_login.py",
+      "line": 13,
+      "module": "flask",
+      "symbol": "get_flashed_messages",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_login.py",
+      "line": 14,
+      "module": "flask",
+      "symbol": "Response",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_login.py",
+      "line": 15,
+      "module": "flask",
+      "symbol": "session",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_login.py",
+      "line": 16,
+      "module": "flask.views",
+      "symbol": "MethodView",
+      "status": "unresolved"
+    }
+  ],
+  "at_risk": [],
+  "parse_errors": []
+}

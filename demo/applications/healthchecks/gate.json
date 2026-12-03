@@ -1,0 +1,178 @@
+{
+  "schema": "upgrade-anything/gate@1",
+  "verdict": "needs-review",
+  "tests": {
+    "status": "passed",
+    "baseline_exit_code": 0,
+    "current_exit_code": 0,
+    "changed_tests": [],
+    "output_tail": [
+      "Found 1276 test(s).",
+      "System check identified no issues (0 silenced).",
+      "Creating test database for alias 'default'...",
+      "/work/upgrade-anything/.field/m31-healthchecks/.upgrade/worktrees/django@5/.venv/lib/python3.10/site-packages/whitenoise/base.py:115: UserWarning: No directory at: /work/upgrade-anything/.field/m31-healthchecks/.upgrade/worktrees/django@5/static-collected/",
+      "  warnings.warn(f\"No directory at: {root}\")",
+      "............................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................",
+      "----------------------------------------------------------------------",
+      "Ran 1276 tests in 12.256s",
+      "OK",
+      "Destroying test database for alias 'default'..."
+    ],
+    "errors": []
+  },
+  "oracle": {
+    "status": "clean",
+    "drifted": false,
+    "targets": [
+      {
+        "id": "http",
+        "passed": 2,
+        "total": 2,
+        "failing_cases": []
+      }
+    ],
+    "errors": []
+  },
+  "calls": null,
+  "anti_cheat": {
+    "status": "needs-review",
+    "findings": [
+      {
+        "rule": "test-api-rewritten",
+        "severity": "soft",
+        "paths": [
+          "hc/api/tests/test_ping_model.py"
+        ],
+        "details": [],
+        "excerpts": [
+          {
+            "path": "hc/api/tests/test_ping_model.py",
+            "before_line": 3,
+            "line": 3,
+            "before": [
+              "from datetime import datetime"
+            ],
+            "after": [
+              "from datetime import datetime, timezone"
+            ]
+          }
+        ]
+      },
+      {
+        "rule": "test-api-rewritten",
+        "severity": "soft",
+        "paths": [
+          "hc/api/tests/test_sendreports.py"
+        ],
+        "details": [],
+        "excerpts": [
+          {
+            "path": "hc/api/tests/test_sendreports.py",
+            "before_line": 3,
+            "line": 3,
+            "before": [
+              "from datetime import date, datetime"
+            ],
+            "after": [
+              "from datetime import date, datetime, timezone"
+            ]
+          }
+        ]
+      },
+      {
+        "rule": "test-api-rewritten",
+        "severity": "soft",
+        "paths": [
+          "hc/api/tests/test_sendreports.py"
+        ],
+        "details": [],
+        "excerpts": [
+          {
+            "path": "hc/api/tests/test_sendreports.py",
+            "before_line": 9,
+            "line": 9,
+            "before": [
+              "from django.utils.timezone import now, utc"
+            ],
+            "after": [
+              "from django.utils.timezone import now"
+            ]
+          }
+        ]
+      },
+      {
+        "rule": "test-api-rewritten",
+        "severity": "soft",
+        "paths": [
+          "hc/front/tests/test_details.py"
+        ],
+        "details": [],
+        "excerpts": [
+          {
+            "path": "hc/front/tests/test_details.py",
+            "before_line": 3,
+            "line": 3,
+            "before": [
+              "from datetime import datetime"
+            ],
+            "after": [
+              "from datetime import datetime, timezone"
+            ]
+          }
+        ]
+      },
+      {
+        "rule": "test-api-rewritten",
+        "severity": "soft",
+        "paths": [
+          "hc/front/tests/test_get_events.py"
+        ],
+        "details": [],
+        "excerpts": [
+          {
+            "path": "hc/front/tests/test_get_events.py",
+            "before_line": 3,
+            "line": 3,
+            "before": [
+              "from datetime import datetime"
+            ],
+            "after": [
+              "from datetime import datetime, timezone"
+            ]
+          }
+        ]
+      },
+      {
+        "rule": "test-api-rewritten",
+        "severity": "soft",
+        "paths": [
+          "hc/lib/tests/test_date.py"
+        ],
+        "details": [],
+        "excerpts": [
+          {
+            "path": "hc/lib/tests/test_date.py",
+            "before_line": 3,
+            "line": 3,
+            "before": [
+              "from datetime import datetime"
+            ],
+            "after": [
+              "from datetime import datetime, timezone"
+            ]
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "advisory": {
+    "redhanded": {
+      "status": "clean",
+      "finding_count": 0,
+      "exit_code": 0,
+      "findings": [],
+      "errors": []
+    }
+  }
+}

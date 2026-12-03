@@ -1,0 +1,319 @@
+{
+  "baseline_sha256": "e996d19bfe68f211bd6656f16bf9b0bf8ed1bf00a9bf4d9663c8052442aa7e81",
+  "schema": "upgrade-anything/field-baseline-summary@1",
+  "test": {
+    "command": ".venv/bin/python -m pytest -q",
+    "exit_code": 0,
+    "outcomes": [
+      {
+        "name": "tests.test_basic_app::test_basic_insert",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic_app::test_helper_api",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic_app::test_persist_selectable",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic_app::test_query_recording",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_binds::test_abstract_binds",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_binds::test_basic_binds",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_binds::test_connector_cache",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_binds::test_polymorphic_bind",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_commit_on_teardown::test_commit_on_success",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_commit_on_teardown::test_roll_back_on_failure",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config.TestConfigKeys::test_defaults",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config.TestConfigKeys::test_deprecation_config_opt_max_overflow",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config.TestConfigKeys::test_deprecation_config_opt_pool_recycle",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config.TestConfigKeys::test_deprecation_config_opt_pool_size",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config.TestConfigKeys::test_deprecation_config_opt_pool_timeout",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config.TestConfigKeys::test_engine_creation_ok",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config.TestConfigKeys::test_native_unicode_deprecation_config_opt",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config.TestConfigKeys::test_native_unicode_deprecation_init_opt",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config.TestConfigKeys::test_track_modifications_warning",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config.TestConfigKeys::test_uri_binds_warning",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config.TestCreateEngine::test_config_from_engine_options",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config.TestCreateEngine::test_config_from_init",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config.TestCreateEngine::test_convert_unicode_default_sa_13",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config.TestCreateEngine::test_engine_echo_default",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config.TestCreateEngine::test_engine_echo_true",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config.TestCreateEngine::test_pool_class_default",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config.TestCreateEngine::test_pool_class_nullpool",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config.TestCreateEngine::test_pool_class_with_pool_size_zero",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config::test_sqlite_relative_to_app_root",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_meta_data::test_custom_metadata",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_meta_data::test_default_metadata",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_model_class::test_custom_model_class",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_model_class::test_deprecated_meta",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_model_class::test_no_table_name",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_model_class::test_repr",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_pagination::test_basic_pagination",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_pagination::test_paginate_min",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_pagination::test_pagination_pages_when_0_items_per_page",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_pagination::test_query_paginate",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_pagination::test_query_paginate_more_than_20",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_query_class::test_custom_query_class",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_query_class::test_default_query_class",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_query_class::test_dont_override_model_default",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_query_property::test_app_bound",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_query_property::test_first_or_404",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_query_property::test_get_or_404",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_query_property::test_no_app_bound",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regressions::test_connection_binds",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regressions::test_joined_inheritance",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regressions::test_joined_inheritance_relation",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regressions::test_single_table_inheritance",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_sessions::test_default_session_scoping",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_sessions::test_insert_update_delete",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_sessions::test_listen_to_session_event",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_sessions::test_session_scoping_changing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_signals::test_before_committed",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_signals::test_model_signals",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_sqlalchemy_includes::test_sqlalchemy_includes",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_table_name::test_abstract_name",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_table_name::test_complex_inheritance",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_table_name::test_correct_error_for_no_primary_key",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_table_name::test_joined_name",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_table_name::test_manual_name",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_table_name::test_metadata_has_table",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_table_name::test_mixin_attr",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_table_name::test_mixin_id",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_table_name::test_name",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_table_name::test_no_access_to_class_property",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_table_name::test_primary_constraint",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_table_name::test_single_has_parent_table",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_table_name::test_single_name",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_utils.TestSQLAlchemyVersion::test_parse_version",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_utils.TestSQLAlchemyVersion::test_sqlalchemy_version",
+        "outcome": "passed"
+      }
+    ],
+    "output_tail": [
+      "........................................................................ [ 98%]",
+      ".                                                                        [100%]",
+      "=============================== warnings summary ===============================",
+      "tests/test_commit_on_teardown.py::test_commit_on_success",
+      "tests/test_commit_on_teardown.py::test_roll_back_on_failure",
+      "  /work/upgrade-anything/.field/m33/flask-sqlalchemy-01/repo/flask_sqlalchemy/__init__.py:889: DeprecationWarning: 'COMMIT_ON_TEARDOWN' is deprecated and will be removed in version 3.1. Call 'db.session.commit()'` directly instead.",
+      "    warnings.warn(",
+      "tests/test_model_class.py::test_no_table_name",
+      "  /work/upgrade-anything/.field/m33/flask-sqlalchemy-01/repo/tests/test_model_class.py:27: MovedIn20Warning: Deprecated API features detected! These feature(s) are not compatible with SQLAlchemy 2.0. To prevent incompatible upgrades prior to updating applications, ensure requirements files are pinned to \"sqlalchemy<2.0\". Set environment variable SQLALCHEMY_WARN_20=1 to show all deprecation warnings.  Set environment variable SQLALCHEMY_SILENCE_UBER_WARNING=1 to silence this message. (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)",
+      "    db = fsa.SQLAlchemy(model_class=declarative_base(",
+      "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+      "- generated xml file: /work/upgrade-anything/.field/m33/flask-sqlalchemy-01/repo/.upgrade/baseline/junit.xml -",
+      "73 passed, 3 warnings in 1.32s"
+    ]
+  },
+  "test_files": 20,
+  "test_identities": 90
+}

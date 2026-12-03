@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    # Documentation-only changes cannot break the build; skip the three-OS matrix for them.
+    paths-ignore: ['**.md', 'docs/**', 'LICENSE-*']
+  pull_request:
+    paths-ignore: ['**.md', 'docs/**', 'LICENSE-*']
+  workflow_call:
+
+# A newer push to the same branch makes an older run pointless.
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Check (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, macos-15, windows-2022]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: Install stable Rust with checks
+        run: rustup toolchain install stable --profile minimal --component rustfmt --component clippy && rustup default stable
+      - name: Check Rust formatting
+        run: cargo fmt --check
+      - name: Lint all Rust targets
+        run: cargo clippy --locked --all-targets -- -D warnings
+      - name: Run Rust tests
+        run: cargo test --locked --no-fail-fast
+      - name: Test npm installer and release tooling (offline)
+        working-directory: npm
+        run: npm test
+      - name: Check npm package contents
+        working-directory: npm
+        run: npm pack --dry-run

@@ -1,0 +1,18 @@
+{
+  "all_original_tests_unchanged": true,
+  "changed_files": [
+    "dataclasses_json/api.py",
+    "dataclasses_json/mm.py",
+    "pyproject.toml"
+  ],
+  "date": "2026-12-01",
+  "original_commit": "5207d26051c1f387892e1559ef5fa44ef7e611d7",
+  "original_tracked_status": "",
+  "repository": "https://github.com/lidatong/dataclasses-json",
+  "round": 21,
+  "schema": "upgrade-anything/field-metadata@1",
+  "source_python_lines": 4740,
+  "tag": "v0.6.1",
+  "upgrade_head": "a3cc4c566eff099e9f016fe0fe2389133c9b13a6",
+  "upgraded_tracked_status": ""
+}

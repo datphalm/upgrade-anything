@@ -1,0 +1,1 @@
+{"schema":"upgrade-anything/boxen-behavior@1","case":"ansi","output":"┌──────────────────────────┐\n│         \u001b[31mRed terminal text\u001b[39m│\n│                     plain│\n└──────────────────────────┘"}

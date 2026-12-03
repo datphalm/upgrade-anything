@@ -1,0 +1,41 @@
+{
+  "cases": [
+    {
+      "case": "matching",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "{\"schema\":\"upgrade-anything/type-is-behavior@1\",\"case\":\"matching\",\"output\":{\"json\":\"json\",\"first\":\"text/html\",\"mismatch\":false,\"normalized\":\"text/html\"}}\n"
+    },
+    {
+      "case": "suffix",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "{\"schema\":\"upgrade-anything/type-is-behavior@1\",\"case\":\"suffix\",\"output\":{\"json\":\"application/problem+json\",\"xml\":\"application/atom+xml\",\"wildcard\":\"image/svg+xml\",\"mismatch\":false}}\n"
+    },
+    {
+      "case": "bodies",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "{\"schema\":\"upgrade-anything/type-is-behavior@1\",\"case\":\"bodies\",\"output\":{\"absent\":null,\"empty\":\"json\",\"chunked\":\"multipart\",\"form\":\"urlencoded\"}}\n"
+    },
+    {
+      "case": "invalid",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "{\"schema\":\"upgrade-anything/type-is-behavior@1\",\"case\":\"invalid\",\"output\":{\"missing\":false,\"malformed\":false,\"extension\":false,\"nonstring\":false,\"mismatch\":false}}\n"
+    },
+    {
+      "case": "javascript",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "{\"schema\":\"upgrade-anything/type-is-behavior@1\",\"case\":\"javascript\",\"output\":{\"js\":\"application/javascript\",\"mjs\":\"application/javascript\",\"application\":\"js\",\"text\":false}}\n"
+    },
+    {
+      "case": "media",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "{\"schema\":\"upgrade-anything/type-is-behavior@1\",\"case\":\"media\",\"output\":{\"html\":\"text/html\",\"json\":\"application/json\",\"xml\":\"application/xml\",\"wav\":\"audio/wave\",\"woff\":\"font/woff\",\"mp4\":\"video/mp4\",\"ico\":\"image/vnd.microsoft.icon\"}}\n"
+    }
+  ],
+  "schema": "upgrade-anything/field-behavior@1"
+}

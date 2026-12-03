@@ -1,0 +1,2914 @@
+{
+  "schema": "upgrade-anything/baseline@1",
+  "test": {
+    "command": ".venv/bin/python -m pytest -q tests",
+    "exit_code": 0,
+    "outcomes": [
+      {
+        "name": "tests.test_appctx::test_app_context_provides_current_app",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_appctx::test_app_ctx_globals_methods",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_appctx::test_app_tearing_down",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_appctx::test_app_tearing_down_with_handled_exception_by_app_handler",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_appctx::test_app_tearing_down_with_handled_exception_by_except_block",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_appctx::test_app_tearing_down_with_previous_exception",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_appctx::test_app_tearing_down_with_unhandled_exception",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_appctx::test_basic_url_generation",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_appctx::test_clean_pop",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_appctx::test_context_refcounts",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_appctx::test_custom_app_ctx_globals_class",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_appctx::test_request_context_means_app_context",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_appctx::test_url_generation_requires_server_name",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_appctx::test_url_generation_without_context_fails",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async::test_async_before_after_request",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async::test_async_error_handler[/bp/error]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async::test_async_error_handler[/error]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async::test_async_route[/]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async::test_async_route[/bp/]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async::test_async_route[/home]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async::test_async_route[/methodview]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_async::test_async_route[/view]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_after_request_processing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_app_freed_on_zero_refcount",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_baseexception_error_handling",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_before_after_request_order",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_before_first_request_functions",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_before_first_request_functions_concurrent",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_before_request_and_routing_errors",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_build_error_handler",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_build_error_handler_reraise",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_disallow_string_for_allowed_methods",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_enctype_debug_helper",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_endpoint_decorator",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_error_handler_after_processor_error",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_error_handling",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_error_handling_processing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_errorhandler_precedence",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_exception_propagation[DEBUG]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_exception_propagation[None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_exception_propagation[PROPAGATE_EXCEPTIONS]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_exception_propagation[TESTING]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_extended_flashing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_flashes",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_g_iteration_protocol",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_get_method_on_g",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_http_error_subclass_handling",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_inject_blueprint_url_defaults",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_json_dump_dataclass",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_jsonify_args_and_kwargs_check",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_jsonify_mimetype",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_jsonify_no_prettyprint[False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_jsonify_no_prettyprint[True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_make_response",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_make_response_with_response_instance",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_max_content_length",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_max_cookie_size",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_method_route[delete]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_method_route[get]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_method_route[patch]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_method_route[post]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_method_route[put]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_method_route_no_methods",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_missing_session",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_multi_route_class_views",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_multi_route_rules",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_no_setup_after_first_request",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_nonascii_pathinfo",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_options_on_multiple_rules",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_options_work",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_provide_automatic_options_attr",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_provide_automatic_options_kwarg",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_request_dispatching",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_request_locals",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_request_preprocessing_early_return",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_request_processing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_response_type_errors",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_response_types",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_route_decorator_custom_endpoint",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_routing_redirect_debugging",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_run_defaults",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_run_from_config[None-80-pocoo.org:8080-pocoo.org-80]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_run_from_config[None-None-localhost:0-localhost-0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_run_from_config[None-None-localhost:8080-localhost-8080]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_run_from_config[None-None-pocoo.org:8080-pocoo.org-8080]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_run_from_config[localhost-0-localhost:8080-localhost-0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_run_from_config[localhost-80-pocoo.org:8080-localhost-80]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_run_from_config[localhost-None-pocoo.org:8080-localhost-8080]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_run_server_port",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_server_name_subdomain",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_session",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_session_cookie_setting",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_session_expiration",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_session_ip_warning",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_session_localhost_warning",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_session_refresh_vary",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_session_special_types",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_session_stored_last",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_session_using_application_root",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_session_using_samesite_attribute",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_session_using_server_name",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_session_using_server_name_and_port",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_session_using_server_name_port_and_path",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_session_using_session_settings",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_session_vary_cookie",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_static_files",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_static_folder_with_ending_slash",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_static_folder_with_pathlib_path",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_static_route_with_host_matching",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_static_url_empty_path",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_static_url_empty_path_default",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_static_url_path",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_static_url_path_with_ending_slash",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_subdomain_basic_support",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_subdomain_matching",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_subdomain_matching_other_name[False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_subdomain_matching_other_name[True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_subdomain_matching_with_ports",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_teardown_request_handler",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_teardown_request_handler_debug_mode",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_teardown_request_handler_error",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_trap_bad_request_key_error[False-None-True-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_trap_bad_request_key_error[False-True-False-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_trap_bad_request_key_error[True-None-False-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_trapping_of_all_http_exceptions",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_url_for_passes_special_values_to_build_error_handler",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_url_generation",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_url_mapping",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_url_processors",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_user_error_handling",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_werkzeug_passthrough_errors[False-False-False-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_werkzeug_passthrough_errors[False-False-False-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_werkzeug_passthrough_errors[False-False-True-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_werkzeug_passthrough_errors[False-False-True-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_werkzeug_passthrough_errors[False-True-False-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_werkzeug_passthrough_errors[False-True-False-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_werkzeug_passthrough_errors[False-True-True-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_werkzeug_passthrough_errors[False-True-True-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_werkzeug_passthrough_errors[None-False-False-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_werkzeug_passthrough_errors[None-False-False-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_werkzeug_passthrough_errors[None-False-True-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_werkzeug_passthrough_errors[None-False-True-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_werkzeug_passthrough_errors[None-True-False-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_werkzeug_passthrough_errors[None-True-False-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_werkzeug_passthrough_errors[None-True-True-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_werkzeug_passthrough_errors[None-True-True-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_werkzeug_passthrough_errors[True-False-False-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_werkzeug_passthrough_errors[True-False-False-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_werkzeug_passthrough_errors[True-False-True-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_werkzeug_passthrough_errors[True-False-True-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_werkzeug_passthrough_errors[True-True-False-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_werkzeug_passthrough_errors[True-True-False-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_werkzeug_passthrough_errors[True-True-True-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_werkzeug_passthrough_errors[True-True-True-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_basic::test_werkzeug_routing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_add_template_filter",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_add_template_filter_with_name",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_add_template_filter_with_name_and_template",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_add_template_filter_with_template",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_add_template_test",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_add_template_test_with_name",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_add_template_test_with_name_and_template",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_add_template_test_with_template",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_app_request_processing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_app_url_processors",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_blueprint_app_error_handling",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_blueprint_prefix_slash[-/-/]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_blueprint_prefix_slash[-/bar-/bar]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_blueprint_prefix_slash[/--/]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_blueprint_prefix_slash[/-/-/]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_blueprint_prefix_slash[/foo--/foo]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_blueprint_prefix_slash[/foo-/bar-/foo/bar]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_blueprint_prefix_slash[/foo/--/foo/]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_blueprint_prefix_slash[/foo/-//bar-/foo/bar]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_blueprint_prefix_slash[/foo/-/bar-/foo/bar]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_blueprint_prefix_slash[/foo/-bar-/foo/bar]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_blueprint_prefix_slash[/foo//-/bar-/foo/bar]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_blueprint_renaming",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_blueprint_specific_error_handling",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_blueprint_specific_user_error_handling",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_blueprint_url_defaults",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_blueprint_url_processors",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_context_processing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_default_static_max_age",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_dotted_name_not_allowed",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_dotted_names_from_app",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_empty_url_defaults",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_endpoint_decorator",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_nested_blueprint",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_nested_callback_order",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_nesting_url_prefixes[/other-/something-/parent-/child]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_nesting_url_prefixes[/parent-/child-None-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_nesting_url_prefixes[/parent-None-None-/child]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_nesting_url_prefixes[None-None-/parent-/child]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_request_processing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_route_decorator_custom_endpoint",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_route_decorator_custom_endpoint_with_dots",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_self_registration",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_template_filter",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_template_filter_after_route_with_template",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_template_filter_with_name",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_template_filter_with_name_and_template",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_template_filter_with_template",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_template_global",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_template_test",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_template_test_after_route_with_template",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_template_test_with_name",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_template_test_with_name_and_template",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_template_test_with_template",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_templates_and_static",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_templates_list",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_blueprints::test_unique_blueprint_names",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli.TestRoutes::test_all_methods",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli.TestRoutes::test_no_routes",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli.TestRoutes::test_simple",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli.TestRoutes::test_sort",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_app_cli_has_app_context",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_appgroup_app_context",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_cli_blueprints",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_cli_empty",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_cli_name",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_disable_dotenv_from_env",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_dotenv_optional",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_dotenv_path",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_find_best_app",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_flaskgroup_app_context",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_flaskgroup_debug[False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_flaskgroup_debug[True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_flaskgroup_nested",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_get_version",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_help_echo_exception",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_help_echo_loading_error",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_load_dotenv",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_locate_app[cliapp.app-None-testapp]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_locate_app[cliapp.app-testapp-testapp]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_locate_app[cliapp.factory- create_app () -app]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_locate_app[cliapp.factory-None-app]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_locate_app[cliapp.factory-create_app()-app]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_locate_app[cliapp.factory-create_app-app]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_locate_app[cliapp.factory-create_app2(\"foo\", \"bar\")-app2_foo_bar]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_locate_app[cliapp.factory-create_app2(\"foo\", \"bar\", )-app2_foo_bar]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_locate_app_raises[cliapp.app-notanapp]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_locate_app_raises[cliapp.factory-create_app(]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_locate_app_raises[cliapp.factory-create_app2(\"foo\")]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_locate_app_raises[cliapp.factory-no_app]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_locate_app_raises[cliapp.importerrorapp-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_locate_app_raises[cliapp.message.txt-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_locate_app_raises[cliapp/app-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_locate_app_raises[notanapp.py-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_locate_app_suppress_raise",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_no_command_echo_loading_error",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_prepare_import[a/test-path2-test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_prepare_import[test-path0-test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_prepare_import[test.a.b-path7-test.a.b]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_prepare_import[test.py-path1-test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_prepare_import[test/__init__-path4-test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_prepare_import[test/__init__.py-path3-test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_prepare_import[value5-path5-cliapp.inner1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_prepare_import[value6-path6-cliapp.inner1.inner2]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_prepare_import[value8-path8-cliapp.app]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_prepare_import[value9-path9-cliapp.message.txt]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_run_cert_adhoc",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_run_cert_import",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_run_cert_no_ssl",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_run_cert_path",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_scriptinfo",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_cli::test_with_appcontext",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config::test_config_from_class",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config::test_config_from_envvar",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config::test_config_from_envvar_missing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config::test_config_from_file",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config::test_config_from_mapping",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config::test_config_from_object",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config::test_config_from_pyfile",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config::test_config_missing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config::test_config_missing_file",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config::test_custom_config_class",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config::test_from_prefixed_env",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config::test_from_prefixed_env_custom_prefix",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config::test_from_prefixed_env_nested",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config::test_from_pyfile_weird_encoding[iso-8859-15]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config::test_from_pyfile_weird_encoding[latin-1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config::test_from_pyfile_weird_encoding[utf-8]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config::test_get_namespace",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_config::test_session_lifetime",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_converters::test_context_available",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_converters::test_custom_converters",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestHelpers::test_get_debug_flag[-False-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestHelpers::test_get_debug_flag[0-False-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestHelpers::test_get_debug_flag[False-False-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestHelpers::test_get_debug_flag[No-False-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestHelpers::test_get_debug_flag[True-True-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestHelpers::test_make_response",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestHelpers::test_open_resource[r]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestHelpers::test_open_resource[rb]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestHelpers::test_open_resource[rt]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestHelpers::test_open_resource_exceptions[a]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestHelpers::test_open_resource_exceptions[r+]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestHelpers::test_open_resource_exceptions[w]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestHelpers::test_open_resource_exceptions[x]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestNoImports::test_name_with_import_error",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestSendfile::test_send_file",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestSendfile::test_send_from_directory",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestSendfile::test_static_file",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestStreaming::test_stream_keeps_session",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestStreaming::test_streaming_with_context",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestStreaming::test_streaming_with_context_and_custom_close",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestStreaming::test_streaming_with_context_as_decorator",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestUrlFor::test_url_for_with_alternating_schemes",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestUrlFor::test_url_for_with_anchor",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestUrlFor::test_url_for_with_scheme",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestUrlFor::test_url_for_with_scheme_not_external",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers.TestUrlFor::test_url_with_method",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers::test_abort_no_app",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers::test_abort_with_app",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers::test_app_aborter_class",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers::test_redirect_no_app",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_helpers::test_redirect_with_app",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_instance_config::test_egg_installed_paths",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_instance_config::test_explicit_instance_paths",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_instance_config::test_installed_module_paths[False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_instance_config::test_installed_module_paths[True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_instance_config::test_installed_package_paths[False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_instance_config::test_installed_package_paths[True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_instance_config::test_prefix_package_paths[False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_instance_config::test_prefix_package_paths[True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_instance_config::test_uninstalled_module_paths",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_instance_config::test_uninstalled_namespace_paths",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_instance_config::test_uninstalled_package_paths",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_bad_request_debug_message[False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_bad_request_debug_message[True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_html_method",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_json_as_unicode[False-\"\\u2603\"]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_json_as_unicode[True-\"\\\\u2603\"]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_json_attr",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_json_bad_requests",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_json_custom_mimetypes",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_json_customization",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_json_decimal",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_json_dump_to_file",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_json_key_sorting",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_jsonify_arrays",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_jsonify_aware_datetimes[tz0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_jsonify_aware_datetimes[tz1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_jsonify_aware_datetimes[tz2]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_jsonify_basic_types[-1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_jsonify_basic_types[0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_jsonify_basic_types[1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_jsonify_basic_types[23]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_jsonify_basic_types[3.14]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_jsonify_basic_types[False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_jsonify_basic_types[None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_jsonify_basic_types[True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_jsonify_basic_types[longer string]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_jsonify_basic_types[s]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_jsonify_datetime[value0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_jsonify_datetime[value1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_jsonify_dicts",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_jsonify_uuid_types",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json::test_tojson_filter",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json_tag::test_custom_tag",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json_tag::test_dump_load_unchanged[<html>]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json_tag::test_dump_load_unchanged[\\xff]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json_tag::test_dump_load_unchanged[data0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json_tag::test_dump_load_unchanged[data1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json_tag::test_dump_load_unchanged[data2]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json_tag::test_dump_load_unchanged[data3]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json_tag::test_dump_load_unchanged[data4]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json_tag::test_dump_load_unchanged[data5]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json_tag::test_dump_load_unchanged[data8]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json_tag::test_dump_load_unchanged[data9]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json_tag::test_duplicate_tag",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json_tag::test_tag_interface",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_json_tag::test_tag_order",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_logging::test_existing_handler",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_logging::test_has_level_handler",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_logging::test_log_view_exception",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_logging::test_logger",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_logging::test_logger_debug",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_logging::test_wsgi_errors_stream",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_regression::test_aborting",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_reqctx.TestGreenletContextCopying::test_greenlet_context_copying",
+        "outcome": "skipped"
+      },
+      {
+        "name": "tests.test_reqctx.TestGreenletContextCopying::test_greenlet_context_copying_api",
+        "outcome": "skipped"
+      },
+      {
+        "name": "tests.test_reqctx::test_bad_environ_raises_bad_request",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_reqctx::test_context_binding",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_reqctx::test_context_test",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_reqctx::test_environ_for_valid_idna_completes",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_reqctx::test_manual_context_binding",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_reqctx::test_normal_environ_completes",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_reqctx::test_proper_test_request_context",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_reqctx::test_session_dynamic_cookie_name",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_reqctx::test_session_error_pops_context",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_reqctx::test_teardown_on_pop",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_reqctx::test_teardown_with_handled_exception",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_reqctx::test_teardown_with_previous_exception",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_session_interface::test_open_session_with_endpoint",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_signals::test_appcontext_signals",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_signals::test_appcontext_tearing_down_signal",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_signals::test_before_render_template",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_signals::test_flash_signal",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_signals::test_request_exception_signal",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_signals::test_request_signals",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_signals::test_template_rendered",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_subclassing::test_suppressed_exception_logging",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_add_template_filter",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_add_template_filter_with_name",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_add_template_filter_with_name_and_template",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_add_template_filter_with_template",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_add_template_global",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_add_template_test",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_add_template_test_with_name",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_add_template_test_with_name_and_template",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_add_template_test_with_template",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_context_processing",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_custom_jinja_env",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_custom_template_loader",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_escaping",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_escaping_without_template_filename",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_iterable_loader",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_macros",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_no_escaping",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_original_win",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_request_less_rendering",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_simple_stream",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_standard_context",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_template_filter",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_template_filter_with_name",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_template_filter_with_name_and_template",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_template_filter_with_template",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_template_loader_debugging",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_template_test",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_template_test_with_name",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_template_test_with_name_and_template",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_template_test_with_template",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_templates_auto_reload",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_templating::test_templates_auto_reload_debug_run",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_testing::test_blueprint_with_subdomain",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_testing::test_cli_custom_obj",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_testing::test_cli_invoke",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_testing::test_cli_runner_class",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_testing::test_client_json_no_app_context",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_testing::test_client_open_environ",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_testing::test_client_pop_all_preserved",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_testing::test_environ_base_default",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_testing::test_environ_base_modified",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_testing::test_environ_defaults",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_testing::test_environ_defaults_from_config",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_testing::test_environbuilder_json_dumps",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_testing::test_full_url_request",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_testing::test_json_request_and_response",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_testing::test_nosubdomain",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_testing::test_path_is_url",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_testing::test_redirect_keep_session",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_testing::test_reuse_client",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_testing::test_session_transaction_needs_cookies",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_testing::test_session_transactions",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_testing::test_session_transactions_keep_context",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_testing::test_session_transactions_no_null_sessions",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_testing::test_specify_url_scheme",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_testing::test_subdomain",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_testing::test_test_client_context_binding",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_user_error_handler.TestGenericHandlers::test_handle_class_or_code[500]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_user_error_handler.TestGenericHandlers::test_handle_class_or_code[InternalServerError]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_user_error_handler.TestGenericHandlers::test_handle_generic",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_user_error_handler.TestGenericHandlers::test_handle_generic_http",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_user_error_handler::test_default_error_handler",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_user_error_handler::test_error_handler_blueprint",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_user_error_handler::test_error_handler_http_subclass",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_user_error_handler::test_error_handler_no_match",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_user_error_handler::test_error_handler_subclass",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_views::test_basic_view",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_views::test_endpoint_override",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_views::test_explicit_head",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_views::test_implicit_head",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_views::test_init_once",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_views::test_method_based_view",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_views::test_methods_var_inheritance",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_views::test_multiple_inheritance",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_views::test_remove_method_from_parent",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_views::test_view_decorators",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_views::test_view_inheritance",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_views::test_view_patching",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_views::test_view_provide_automatic_options_attr",
+        "outcome": "passed"
+      }
+    ],
+    "output_tail": [
+      "........................................................................ [ 14%]",
+      "........................................................................ [ 29%]",
+      "........................................................................ [ 44%]",
+      "........................................................................ [ 59%]",
+      "........................................................................ [ 74%]",
+      "............................ss.......................................... [ 89%]",
+      "...................................................                      [100%]",
+      "- generated xml file: /work/upgrade-anything/.field/flask-2.2.5/.upgrade/baseline/junit.xml -",
+      "481 passed, 2 skipped in 1.56s"
+    ]
+  },
+  "test_inventory": {
+    "files": [
+      {
+        "path": "examples/javascript/tests/conftest.py",
+        "sha256": "aff1ac8ea5b7c6e4d7adf67a0eae5c13cbb9adf38e1a2434e6cc7e6824c56b11",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "python",
+        "tests": []
+      },
+      {
+        "path": "examples/javascript/tests/test_js_example.py",
+        "sha256": "0668636eada4707d4fdd78185433ed9835bac39f335eebfacb7994d2df60c20e",
+        "test_functions": 2,
+        "assertions": 2,
+        "language": "python",
+        "tests": [
+          "test_index",
+          "test_add"
+        ]
+      },
+      {
+        "path": "examples/tutorial/tests/conftest.py",
+        "sha256": "2778b7c035d917bb0909ec6ee2f9d61ccba030ff8ae635ff65a52c133ec5afca",
+        "test_functions": 0,
+        "assertions": 0,
+        "language": "python",
+        "tests": []
+      },
+      {
+        "path": "examples/tutorial/tests/test_auth.py",
+        "sha256": "cbbe178c9980d8499561d8eae72f01b8abeead2fa10c9d5f71427da4af38a938",
+        "test_functions": 5,
+        "assertions": 10,
+        "language": "python",
+        "tests": [
+          "test_register",
+          "test_register_validate_input",
+          "test_login",
+          "test_login_validate_input",
+          "test_logout"
+        ]
+      },
+      {
+        "path": "examples/tutorial/tests/test_blog.py",
+        "sha256": "a4c01c486e86aed522c3ade398bf4016f6ef59bbada2c7c5f69eb55ce297877c",
+        "test_functions": 8,
+        "assertions": 18,
+        "language": "python",
+        "tests": [
+          "test_index",
+          "test_login_required",
+          "test_author_required",
+          "test_exists_required",
+          "test_create",
+          "test_update",
+          "test_create_update_validate",
+          "test_delete"
+        ]
+      },
+      {
+        "path": "examples/tutorial/tests/test_db.py",
+        "sha256": "324baea21b981575b4e6d92b6517f21ec2ad86a6138010863a9fcfb4f984e649",
+        "test_functions": 2,
+        "assertions": 4,
+        "language": "python",
+        "tests": [
+          "test_get_close_db",
+          "test_init_db_command"
+        ]
+      },
+      {
+        "path": "examples/tutorial/tests/test_factory.py",
+        "sha256": "1906cfed379afe315b6ad7db3c71c951ac87c53b57b28b04b5b6c84df2a79e01",
+        "test_functions": 2,
+        "assertions": 3,
+        "language": "python",
+        "tests": [
+          "test_config",
+          "test_hello"
+        ]
+      },
+      {
+        "path": "src/flask/testing.py",
+        "sha256": "26d1d1418ee6207dfd48ce12e75b2f02bf1eed793cedda8c6f7d19e83caff530",
+        "test_functions": 0,
+        "assertions": 1,
+        "language": "python",
+        "tests": []
+      },
+      {
+        "path": "tests/conftest.py",
+        "sha256": "c33f4702d9c33404e1dd447b162b6f8b79fcf5ed7ad5d95dbbbc5116508f7ea0",
+        "test_functions": 1,
+        "assertions": 1,
+        "language": "python",
+        "tests": [
+          "test_apps"
+        ]
+      },
+      {
+        "path": "tests/test_appctx.py",
+        "sha256": "16dbad01d4ccbc2f811f8718b0bfced28c1d0cde1f8fc357f480dd73b05aef67",
+        "test_functions": 14,
+        "assertions": 28,
+        "language": "python",
+        "tests": [
+          "test_basic_url_generation",
+          "test_url_generation_requires_server_name",
+          "test_url_generation_without_context_fails",
+          "test_request_context_means_app_context",
+          "test_app_context_provides_current_app",
+          "test_app_tearing_down",
+          "test_app_tearing_down_with_previous_exception",
+          "test_app_tearing_down_with_handled_exception_by_except_block",
+          "test_app_tearing_down_with_handled_exception_by_app_handler",
+          "test_app_tearing_down_with_unhandled_exception",
+          "test_app_ctx_globals_methods",
+          "test_custom_app_ctx_globals_class",
+          "test_context_refcounts",
+          "test_clean_pop"
+        ]
+      },
+      {
+        "path": "tests/test_async.py",
+        "sha256": "06763daa6e4826d1639b83bef9ae30cfb78459d2f8ee9da473351f87a2e1a090",
+        "test_functions": 3,
+        "assertions": 8,
+        "language": "python",
+        "tests": [
+          "test_async_route",
+          "test_async_error_handler",
+          "test_async_before_after_request"
+        ]
+      },
+      {
+        "path": "tests/test_basic.py",
+        "sha256": "42b448f3eb860a76dd8f6a16ca4c51661efa9a1bd599407db0fd16ff3ac91d95",
+        "test_functions": 100,
+        "assertions": 302,
+        "language": "python",
+        "tests": [
+          "test_options_work",
+          "test_options_on_multiple_rules",
+          "test_method_route",
+          "test_method_route_no_methods",
+          "test_provide_automatic_options_attr",
+          "test_provide_automatic_options_kwarg",
+          "test_request_dispatching",
+          "test_disallow_string_for_allowed_methods",
+          "test_url_mapping",
+          "test_werkzeug_routing",
+          "test_endpoint_decorator",
+          "test_session",
+          "test_session_using_server_name",
+          "test_session_using_server_name_and_port",
+          "test_session_using_server_name_port_and_path",
+          "test_session_using_application_root",
+          "test_session_using_session_settings",
+          "test_session_using_samesite_attribute",
+          "test_session_localhost_warning",
+          "test_session_ip_warning",
+          "test_missing_session",
+          "test_session_expiration",
+          "test",
+          "test_session_stored_last",
+          "test_session_special_types",
+          "test_session_cookie_setting",
+          "test_session_vary_cookie",
+          "test_session_refresh_vary",
+          "test_flashes",
+          "test_extended_flashing",
+          "test",
+          "test_with_categories",
+          "test_filter",
+          "test_filters",
+          "test_filters2",
+          "test_request_processing",
+          "test_request_preprocessing_early_return",
+          "test_after_request_processing",
+          "test_teardown_request_handler",
+          "test_teardown_request_handler_debug_mode",
+          "test_teardown_request_handler_error",
+          "test_before_after_request_order",
+          "test_error_handling",
+          "test_error_handling_processing",
+          "test_baseexception_error_handling",
+          "test_before_request_and_routing_errors",
+          "test_user_error_handling",
+          "test_http_error_subclass_handling",
+          "test_errorhandler_precedence",
+          "test_trap_bad_request_key_error",
+          "test_trapping_of_all_http_exceptions",
+          "test_error_handler_after_processor_error",
+          "test_enctype_debug_helper",
+          "test_response_types",
+          "test_response_type_errors",
+          "test_make_response",
+          "test_make_response_with_response_instance",
+          "test_jsonify_no_prettyprint",
+          "test_jsonify_mimetype",
+          "test_json_dump_dataclass",
+          "test_jsonify_args_and_kwargs_check",
+          "test_url_generation",
+          "test_build_error_handler",
+          "test_build_error_handler_reraise",
+          "test_url_for_passes_special_values_to_build_error_handler",
+          "test_static_files",
+          "test_static_url_path",
+          "test_static_url_path_with_ending_slash",
+          "test_static_url_empty_path",
+          "test_static_url_empty_path_default",
+          "test_static_folder_with_pathlib_path",
+          "test_static_folder_with_ending_slash",
+          "test_static_route_with_host_matching",
+          "test_request_locals",
+          "test_server_name_subdomain",
+          "test_exception_propagation",
+          "test_werkzeug_passthrough_errors",
+          "test_max_content_length",
+          "test_url_processors",
+          "test_inject_blueprint_url_defaults",
+          "test_nonascii_pathinfo",
+          "test_no_setup_after_first_request",
+          "test_before_first_request_functions",
+          "test_before_first_request_functions_concurrent",
+          "test_routing_redirect_debugging",
+          "test_route_decorator_custom_endpoint",
+          "test_get_method_on_g",
+          "test_g_iteration_protocol",
+          "test_subdomain_basic_support",
+          "test_index",
+          "test_subdomain_matching",
+          "test_subdomain_matching_with_ports",
+          "test_subdomain_matching_other_name",
+          "test_multi_route_rules",
+          "test_multi_route_class_views",
+          "test_run_defaults",
+          "test_run_server_port",
+          "test_run_from_config",
+          "test_max_cookie_size",
+          "test_app_freed_on_zero_refcount"
+        ]
+      },
+      {
+        "path": "tests/test_blueprints.py",
+        "sha256": "d5c9fe27007b086f3995efa1c6adb669a3c813313db2fda3df9e9f40dc1d753b",
+        "test_functions": 44,
+        "assertions": 111,
+        "language": "python",
+        "tests": [
+          "test_blueprint_specific_error_handling",
+          "test_blueprint_specific_user_error_handling",
+          "test_blueprint_app_error_handling",
+          "test_blueprint_prefix_slash",
+          "test_blueprint_url_defaults",
+          "test_blueprint_url_processors",
+          "test_templates_and_static",
+          "test_default_static_max_age",
+          "test_templates_list",
+          "test_dotted_name_not_allowed",
+          "test_dotted_names_from_app",
+          "test_empty_url_defaults",
+          "test_route_decorator_custom_endpoint",
+          "test_route_decorator_custom_endpoint_with_dots",
+          "test_endpoint_decorator",
+          "test_template_filter",
+          "test_add_template_filter",
+          "test_template_filter_with_name",
+          "test_add_template_filter_with_name",
+          "test_template_filter_with_template",
+          "test_template_filter_after_route_with_template",
+          "test_add_template_filter_with_template",
+          "test_template_filter_with_name_and_template",
+          "test_add_template_filter_with_name_and_template",
+          "test_template_test",
+          "test_add_template_test",
+          "test_template_test_with_name",
+          "test_add_template_test_with_name",
+          "test_template_test_with_template",
+          "test_template_test_after_route_with_template",
+          "test_add_template_test_with_template",
+          "test_template_test_with_name_and_template",
+          "test_add_template_test_with_name_and_template",
+          "test_context_processing",
+          "test_template_global",
+          "test_request_processing",
+          "test_app_request_processing",
+          "test_app_url_processors",
+          "test_nested_blueprint",
+          "test_nested_callback_order",
+          "test_nesting_url_prefixes",
+          "test_unique_blueprint_names",
+          "test_self_registration",
+          "test_blueprint_renaming"
+        ]
+      },
+      {
+        "path": "tests/test_cli.py",
+        "sha256": "8be854106ba28dc85ec6e95cde140d7910ba236569efe3bd6327f951860cdbc4",
+        "test_functions": 36,
+        "assertions": 78,
+        "language": "python",
+        "tests": [
+          "test_cli_name",
+          "test_find_best_app",
+          "test_prepare_import",
+          "test_locate_app",
+          "test_locate_app_raises",
+          "test_locate_app_suppress_raise",
+          "test_get_version",
+          "test_scriptinfo",
+          "test_app_cli_has_app_context",
+          "test_with_appcontext",
+          "testcmd",
+          "test_appgroup_app_context",
+          "test",
+          "test2",
+          "test_flaskgroup_app_context",
+          "test",
+          "test_flaskgroup_debug",
+          "test",
+          "test_flaskgroup_nested",
+          "test_no_command_echo_loading_error",
+          "test_help_echo_loading_error",
+          "test_help_echo_exception",
+          "TestRoutes::test_simple",
+          "TestRoutes::test_sort",
+          "TestRoutes::test_all_methods",
+          "TestRoutes::test_no_routes",
+          "test_load_dotenv",
+          "test_dotenv_path",
+          "test_dotenv_optional",
+          "test_disable_dotenv_from_env",
+          "test_run_cert_path",
+          "test_run_cert_adhoc",
+          "test_run_cert_import",
+          "test_run_cert_no_ssl",
+          "test_cli_blueprints",
+          "test_cli_empty"
+        ]
+      },
+      {
+        "path": "tests/test_config.py",
+        "sha256": "2374cf3781c74f5cf17ec4f59023ae2858a5ff0763e4b3017389b830554aa619",
+        "test_functions": 16,
+        "assertions": 41,
+        "language": "python",
+        "tests": [
+          "test_config_from_pyfile",
+          "test_config_from_object",
+          "test_config_from_file",
+          "test_from_prefixed_env",
+          "test_from_prefixed_env_custom_prefix",
+          "test_from_prefixed_env_nested",
+          "test_config_from_mapping",
+          "test_config_from_class",
+          "test_config_from_envvar",
+          "test_config_from_envvar_missing",
+          "test_config_missing",
+          "test_config_missing_file",
+          "test_custom_config_class",
+          "test_session_lifetime",
+          "test_get_namespace",
+          "test_from_pyfile_weird_encoding"
+        ]
+      },
+      {
+        "path": "tests/test_converters.py",
+        "sha256": "4f529ca6ee85a88c487a488807ff30cb8e4672307b9017f348174a67a5984347",
+        "test_functions": 2,
+        "assertions": 5,
+        "language": "python",
+        "tests": [
+          "test_custom_converters",
+          "test_context_available"
+        ]
+      },
+      {
+        "path": "tests/test_helpers.py",
+        "sha256": "f7b0d269f810ac51affdf243e527c1841732c8a29875a69971b36382dfd8b814",
+        "test_functions": 22,
+        "assertions": 37,
+        "language": "python",
+        "tests": [
+          "TestSendfile::test_send_file",
+          "TestSendfile::test_static_file",
+          "TestSendfile::test_send_from_directory",
+          "TestUrlFor::test_url_for_with_anchor",
+          "TestUrlFor::test_url_for_with_scheme",
+          "TestUrlFor::test_url_for_with_scheme_not_external",
+          "TestUrlFor::test_url_for_with_alternating_schemes",
+          "TestUrlFor::test_url_with_method",
+          "test_redirect_no_app",
+          "test_redirect_with_app",
+          "test_abort_no_app",
+          "test_app_aborter_class",
+          "test_abort_with_app",
+          "TestNoImports::test_name_with_import_error",
+          "TestStreaming::test_streaming_with_context",
+          "TestStreaming::test_streaming_with_context_as_decorator",
+          "TestStreaming::test_streaming_with_context_and_custom_close",
+          "TestStreaming::test_stream_keeps_session",
+          "TestHelpers::test_get_debug_flag",
+          "TestHelpers::test_make_response",
+          "TestHelpers::test_open_resource",
+          "TestHelpers::test_open_resource_exceptions"
+        ]
+      },
+      {
+        "path": "tests/test_instance_config.py",
+        "sha256": "863b937b8b215c5243b54f9a80c40601ce63e1032a0cc2fbd71215c6acc94fc6",
+        "test_functions": 8,
+        "assertions": 9,
+        "language": "python",
+        "tests": [
+          "test_explicit_instance_paths",
+          "test_uninstalled_module_paths",
+          "test_uninstalled_package_paths",
+          "test_uninstalled_namespace_paths",
+          "test_installed_module_paths",
+          "test_installed_package_paths",
+          "test_prefix_package_paths",
+          "test_egg_installed_paths"
+        ]
+      },
+      {
+        "path": "tests/test_json.py",
+        "sha256": "bc318eb517da843d4d49fbfdd4e560803ef90809ef1cea9428927037abcd5fbb",
+        "test_functions": 17,
+        "assertions": 24,
+        "language": "python",
+        "tests": [
+          "test_bad_request_debug_message",
+          "test_json_bad_requests",
+          "test_json_custom_mimetypes",
+          "test_json_as_unicode",
+          "test_json_dump_to_file",
+          "test_jsonify_basic_types",
+          "test_jsonify_dicts",
+          "test_jsonify_arrays",
+          "test_jsonify_datetime",
+          "test_jsonify_aware_datetimes",
+          "test_jsonify_uuid_types",
+          "test_json_decimal",
+          "test_json_attr",
+          "test_tojson_filter",
+          "test_json_customization",
+          "test_json_key_sorting",
+          "test_html_method"
+        ]
+      },
+      {
+        "path": "tests/test_json_tag.py",
+        "sha256": "4666e568b64d8d67d373ca9b6901622dee999fa1ec17bf8500bef32221e52180",
+        "test_functions": 5,
+        "assertions": 6,
+        "language": "python",
+        "tests": [
+          "test_dump_load_unchanged",
+          "test_duplicate_tag",
+          "test_custom_tag",
+          "test_tag_interface",
+          "test_tag_order"
+        ]
+      },
+      {
+        "path": "tests/test_logging.py",
+        "sha256": "311ea43751a836c3d585a40f08fa54a60d783a232aa50c5ea1225b689e9ac683",
+        "test_functions": 6,
+        "assertions": 18,
+        "language": "python",
+        "tests": [
+          "test_logger",
+          "test_logger_debug",
+          "test_existing_handler",
+          "test_wsgi_errors_stream",
+          "test_has_level_handler",
+          "test_log_view_exception"
+        ]
+      },
+      {
+        "path": "tests/test_regression.py",
+        "sha256": "2749a17454a9aa8a610a2213d739046488af06fe742da1c06802d00ab28a3bf8",
+        "test_functions": 2,
+        "assertions": 3,
+        "language": "python",
+        "tests": [
+          "test_aborting",
+          "test"
+        ]
+      },
+      {
+        "path": "tests/test_reqctx.py",
+        "sha256": "8c19e1468ed3360efccef5e5ea886377cfe5baf8bb259b34dc84ee993974a764",
+        "test_functions": 14,
+        "assertions": 43,
+        "language": "python",
+        "tests": [
+          "test_teardown_on_pop",
+          "test_teardown_with_previous_exception",
+          "test_teardown_with_handled_exception",
+          "test_proper_test_request_context",
+          "test_context_binding",
+          "test_context_test",
+          "test_manual_context_binding",
+          "TestGreenletContextCopying::test_greenlet_context_copying",
+          "TestGreenletContextCopying::test_greenlet_context_copying_api",
+          "test_session_error_pops_context",
+          "test_session_dynamic_cookie_name",
+          "test_bad_environ_raises_bad_request",
+          "test_environ_for_valid_idna_completes",
+          "test_normal_environ_completes"
+        ]
+      },
+      {
+        "path": "tests/test_session_interface.py",
+        "sha256": "d3990141744f27683503ffc17f46042b9fe0b10119c77e414ea47795079b7dba",
+        "test_functions": 1,
+        "assertions": 2,
+        "language": "python",
+        "tests": [
+          "test_open_session_with_endpoint"
+        ]
+      },
+      {
+        "path": "tests/test_signals.py",
+        "sha256": "c43524c0c0c59d972b39638b5eb96976cfb55a35e2ca7546ead60f3f43e89854",
+        "test_functions": 7,
+        "assertions": 21,
+        "language": "python",
+        "tests": [
+          "test_template_rendered",
+          "test_before_render_template",
+          "test_request_signals",
+          "test_request_exception_signal",
+          "test_appcontext_signals",
+          "test_flash_signal",
+          "test_appcontext_tearing_down_signal"
+        ]
+      },
+      {
+        "path": "tests/test_subclassing.py",
+        "sha256": "0d325f8099e38403287a0cd8f1e184884beb5c345ac894300f2aa469a04cbd10",
+        "test_functions": 1,
+        "assertions": 3,
+        "language": "python",
+        "tests": [
+          "test_suppressed_exception_logging"
+        ]
+      },
+      {
+        "path": "tests/test_templating.py",
+        "sha256": "6f029f64d9e1bf232fb443b8eed433b2a1eb735a882e4e8b070d94319dd471bb",
+        "test_functions": 32,
+        "assertions": 70,
+        "language": "python",
+        "tests": [
+          "test_context_processing",
+          "test_original_win",
+          "test_simple_stream",
+          "test_request_less_rendering",
+          "test_standard_context",
+          "test_escaping",
+          "test_no_escaping",
+          "test_escaping_without_template_filename",
+          "test_macros",
+          "test_template_filter",
+          "test_add_template_filter",
+          "test_template_filter_with_name",
+          "test_add_template_filter_with_name",
+          "test_template_filter_with_template",
+          "test_add_template_filter_with_template",
+          "test_template_filter_with_name_and_template",
+          "test_add_template_filter_with_name_and_template",
+          "test_template_test",
+          "test_add_template_test",
+          "test_template_test_with_name",
+          "test_add_template_test_with_name",
+          "test_template_test_with_template",
+          "test_add_template_test_with_template",
+          "test_template_test_with_name_and_template",
+          "test_add_template_test_with_name_and_template",
+          "test_add_template_global",
+          "test_custom_template_loader",
+          "test_iterable_loader",
+          "test_templates_auto_reload",
+          "test_templates_auto_reload_debug_run",
+          "test_template_loader_debugging",
+          "test_custom_jinja_env"
+        ]
+      },
+      {
+        "path": "tests/test_testing.py",
+        "sha256": "2d4068529339f359c05234ccb82f38d45c1a1ba739d3404174540a20dab0ebb3",
+        "test_functions": 25,
+        "assertions": 64,
+        "language": "python",
+        "tests": [
+          "test_environ_defaults_from_config",
+          "test_environ_defaults",
+          "test_environ_base_default",
+          "test_environ_base_modified",
+          "test_client_open_environ",
+          "test_specify_url_scheme",
+          "test_path_is_url",
+          "test_environbuilder_json_dumps",
+          "test_blueprint_with_subdomain",
+          "test_redirect_keep_session",
+          "test_session_transactions",
+          "test_session_transactions_no_null_sessions",
+          "test_session_transactions_keep_context",
+          "test_session_transaction_needs_cookies",
+          "test_test_client_context_binding",
+          "test_reuse_client",
+          "test_full_url_request",
+          "test_json_request_and_response",
+          "test_client_json_no_app_context",
+          "test_subdomain",
+          "test_nosubdomain",
+          "test_cli_runner_class",
+          "test_cli_invoke",
+          "test_cli_custom_obj",
+          "test_client_pop_all_preserved"
+        ]
+      },
+      {
+        "path": "tests/test_user_error_handler.py",
+        "sha256": "f05213bb275e08d354bf9750eb3a37aeb8fc713a8beee7edcdd3078d11af9d60",
+        "test_functions": 8,
+        "assertions": 44,
+        "language": "python",
+        "tests": [
+          "test_error_handler_no_match",
+          "test_error_handler_subclass",
+          "test_error_handler_http_subclass",
+          "test_error_handler_blueprint",
+          "test_default_error_handler",
+          "TestGenericHandlers::test_handle_class_or_code",
+          "TestGenericHandlers::test_handle_generic_http",
+          "TestGenericHandlers::test_handle_generic"
+        ]
+      },
+      {
+        "path": "tests/test_views.py",
+        "sha256": "46a65aa50e962b7c047485e96f33a8a502a394d5097c5adee1239cba10d24566",
+        "test_functions": 13,
+        "assertions": 28,
+        "language": "python",
+        "tests": [
+          "test_basic_view",
+          "test_method_based_view",
+          "test_view_patching",
+          "test_view_inheritance",
+          "test_view_decorators",
+          "test_view_provide_automatic_options_attr",
+          "test_implicit_head",
+          "test_explicit_head",
+          "test_endpoint_override",
+          "test_methods_var_inheritance",
+          "test_multiple_inheritance",
+          "test_remove_method_from_parent",
+          "test_init_once"
+        ]
+      }
+    ]
+  },
+  "reference": {
+    "schema": "upgrade-anything/reference@1",
+    "files": {
+      ".editorconfig": "759961cac46ae6f8b823e4b377435d2e04311e7026e462976ff54c352eee6f2b",
+      ".flake8": "869445d8583ec77eaf2b3409f550db3262cd30bd2fc1fa96a2bbfe3fb0bdfd2c",
+      ".github/ISSUE_TEMPLATE/bug-report.md": "32b0383ca3cdc7f812aee06b863deb64cb3240c3001a26ac3c46811433b65cc6",
+      ".github/ISSUE_TEMPLATE/config.yml": "59db6f9003216c0477af5278f0bd3dfbb4f46c982f5a13708de58272727ef36e",
+      ".github/ISSUE_TEMPLATE/feature-request.md": "09f7166294a022f7926f32a0c3a785706b3e777f53586dd2cfdf07ee172410b6",
+      ".github/SECURITY.md": "63ed773064a5d44324c4be42661a27ab30a13f323181733b7b42f59504852ab9",
+      ".github/dependabot.yml": "fe27cc0e9c91980474bf2e6c4bbb7c035bb71b781c7fff67a4fa142fbe6c4eed",
+      ".github/pull_request_template.md": "37497840677a8fe41c0e24ec7dde8b298a728fcbf94dc62eee29326bbd49ca84",
+      ".github/workflows/lock.yaml": "de2154d7ca918ebbb767d86be64e847905c540600c50c0cf9d778e5f2352db70",
+      ".github/workflows/publish.yaml": "a8921254dd206d7973dad6b9ec6bc70a213970d2b7609cdd01f6cd65d99187ed",
+      ".github/workflows/tests.yaml": "4c574a5bb79d25b7d761b7d6269a6c3b77f1602d9d277b1719d3df7bf7e1039a",
+      ".gitignore": "ea91eb6582fa6fbd39f24287a2fe6f63353bf3eaea58d0f123704820e95df742",
+      ".pre-commit-config.yaml": "be3f56ca041551736f0c6a1eca68b7cb60d745dac564f6d53954de595df4dad8",
+      ".readthedocs.yaml": "dd47a46c7c3027f89216b0a9c2f2ea91275cc7dd2717f6a271a661a29beb2b1a",
+      ".tools/bin/uv": "bfe31619b549d39d9031cb2cadc5a95d1258efcad746628a3a6212da4ae5dfbf",
+      ".tools/bin/uvx": "844e0e7d7fc19c187ba4e23b256c1b9ae1e72ce02974e719979906d6fe0a76ad",
+      ".tools/lib/python3.14/site-packages/uv-0.13.10.dist-info/INSTALLER": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
+      ".tools/lib/python3.14/site-packages/uv-0.13.10.dist-info/METADATA": "259f224aadba475409cf47e7d1dbf8bb5338fabe2c3435c0c905261bb96a0914",
+      ".tools/lib/python3.14/site-packages/uv-0.13.10.dist-info/RECORD": "aeeb3da85b4ac517b1f7d825eff2aedcf3647e77bf95b9f90775d9ba5d33949d",
+      ".tools/lib/python3.14/site-packages/uv-0.13.10.dist-info/REQUESTED": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      ".tools/lib/python3.14/site-packages/uv-0.13.10.dist-info/WHEEL": "9d1b8ac16650753920001d727880fc6720369d6190678253e69694e8e84c4429",
+      ".tools/lib/python3.14/site-packages/uv-0.13.10.dist-info/licenses/LICENSE-APACHE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      ".tools/lib/python3.14/site-packages/uv-0.13.10.dist-info/licenses/LICENSE-MIT": "860e3d7a86b84e6a7012c7a635fc64df475cebc6cce34dfeb73a5982ec58176c",
+      ".tools/lib/python3.14/site-packages/uv-0.13.10.dist-info/sboms/uv.cyclonedx.json": "4ae72d16d96c8874da3061cc3a4f369afc6f038ea8d8f3c8473b9101378021ca",
+      ".tools/lib/python3.14/site-packages/uv/__init__.py": "0cb03de57e84e374bf3c6fda4a12e01f6331d0eb3f3f7d4e9a8197ad2d8c737d",
+      ".tools/lib/python3.14/site-packages/uv/__main__.py": "02991ca3bf44aab711b3960f44c03835fc24cdb61d9274e0e08c194ddc944907",
+      ".tools/lib/python3.14/site-packages/uv/_find_uv.py": "08ba6cd796dabdf285ac72ce6b0f747f6835f18df2e0b0bdca5237e68fea94a1",
+      ".tools/lib/python3.14/site-packages/uv/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "CHANGES.rst": "d7375d7a6fa87af6e3c4fa1060d4dbd605fe3991b7450cfac6d4975a1a16ff24",
+      "CODE_OF_CONDUCT.md": "3b3eee7b9db5c0c0a27b60a60883dd706dc954b5dcb25264ff1611ef87426c79",
+      "CONTRIBUTING.rst": "bc6a355248755c9e8d519fe8a11af02c8896993435e92046eb655fb375dde7f2",
+      "LICENSE.rst": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea",
+      "MANIFEST.in": "ce56a352e8d1f1fde8a753c15d815888c93e720f7e28452c3ecdeb9aab8e3581",
+      "README.rst": "dfc60b903c5e01d7b3078fc938c362769dc9bfaf1263a817d55690fd5c3e3b03",
+      "artwork/LICENSE.rst": "2e63a3bd3a1f97e2fa9fa33bbf4f61bbb56ee16beb125b5346b0012388dc3b49",
+      "artwork/logo-full.svg": "0fec920ef33dc9ec541c056bc6504e9d78c75c867ffe895f66cee888946dbd92",
+      "artwork/logo-lineart.svg": "c4705ec9f523299ad815780e874be62c3627cea0a67db9a8cbd8b1bc3a78d0f5",
+      "docs/Makefile": "8b6587b859607f200f116e2cb043fc358e1c3a26c326b563bf348453cfc68307",
+      "docs/_static/debugger.png": "2979c9c95ae0fe68a6f5c0055833744daa735f56d3495ee5a41c139ad8567c56",
+      "docs/_static/flask-icon.png": "e115744446f9a617797781fac18f8b92149370a0ce0c648b449b5a55e979384b",
+      "docs/_static/flask-logo.png": "e3b1802e68cdd1ebc02f0132c1f8097c109d38867dc44f1813c064181312ff5f",
+      "docs/_static/no.png": "bc59d3c5cbfe58a7bee295a5d0eb2a200b78201e20c24f393050f2134d9eb10f",
+      "docs/_static/pycharm-run-config.png": "eba3aab19b6969a1268e93b91e19a856430aabe14f90c3ff1228043d88682704",
+      "docs/_static/yes.png": "8e82a0553eb614cce4dca6c60d77626febf3769eb00e0d926f9b54d5a88c5876",
+      "docs/api.rst": "1a5948bb4e02b02572b5ccdc09ed9e4b32c705de37ef4326a33fe2d531175733",
+      "docs/appcontext.rst": "f18b338976b18abb5f0068a76eeb36c70d21d3a47677a48c9e5677d23f34a7a1",
+      "docs/async-await.rst": "739dc650532abd7b1903b85d81248137b45ad25c7b657cc06ace27e93cd0a851",
+      "docs/blueprints.rst": "640afdc9eeff79864e7c82f33b6a40f0e4ecf99683a25a5fb616d53265eebf5f",
+      "docs/changes.rst": "94c7e3657f8795af8f66d20fb6208f83df46bce9cab9b82d2c16ad961a87f7e0",
+      "docs/cli.rst": "339065fe8d3e9e7fdc8175964731c2f8a2d34f789318c759833928d8130f3ada",
+      "docs/conf.py": "313d256d8bb99009fddbb137d6753be041634d3df722e7b01fa35eaa485cc5b5",
+      "docs/config.rst": "05c7e045fa0ccbf0ca4dda98ab9178871f6d4f321800d41b9d22e817538af9f6",
+      "docs/contributing.rst": "87d5c7434971ff248a817426c2a84940b3c3ed51251ddcaed6bb8a7d85afad80",
+      "docs/debugging.rst": "09bf141a35b5dd6ee45531bb77d9af7bfb94b46c8c8c11f36c26317de07e7b0c",
+      "docs/deploying/apache-httpd.rst": "676271e9f5f3b317eb282a8b3888d502813e58e8247791d7a56210e6194d4728",
+      "docs/deploying/asgi.rst": "bb29483e443a2e9325e42b2406a1941bec338358018a25f547dd53d890682a63",
+      "docs/deploying/eventlet.rst": "50e386c0d5aede63e9ded0ad178c106d1b7b455cabed322e2dfd1e40f7e2103c",
+      "docs/deploying/gevent.rst": "fea4136143c16e553bd77d597405c57ba84579f423c5e9fc8dab388fe036a8fe",
+      "docs/deploying/gunicorn.rst": "0d4bb061aa02688d2608aab39f0b04a3f3fbe71c54bfc1f03f45357d561f236c",
+      "docs/deploying/index.rst": "2608f551ae1583260af8248c963db3e78cc71d736c17beb57239aa4e6920d63c",
+      "docs/deploying/mod_wsgi.rst": "2a2431f117facc3ffb8d24f522155842494019139b574b2b346222630bb42237",
+      "docs/deploying/nginx.rst": "baae442b157057d9f331ef8c2de16065cf3de2e5d6f9b0448e8f74912612e666",
+      "docs/deploying/proxy_fix.rst": "d7da21c812c72a8a8b3d8c74240df3593f626c3b285f64488d4dc81365a4b855",
+      "docs/deploying/uwsgi.rst": "8c743ca3f827fc4865ad68ecd3add10e6987e8eec83d64e69890ce5f1b46aa6f",
+      "docs/deploying/waitress.rst": "8e85dec582d856b926cb58f1c7052357b15b4620f7d5c3eda47751c9d741dc3d",
+      "docs/design.rst": "50623cdef4a04bcce46713ed55b5229820b769ecce70ffa5304cea74fa087d74",
+      "docs/errorhandling.rst": "641f43eade9c2e34c1a8809b6bbf8183ef2e40f07e9224129c744d170b213981",
+      "docs/extensiondev.rst": "40fbf588b4b2b66e74ffd7177cb361d46a9d560f77eb1660c7ad56827ea3f812",
+      "docs/extensions.rst": "ccf9b1eb72261ba34b9dd76a483ee3979091916bab0d3b79f7fe4667f418d42d",
+      "docs/index.rst": "ad1156c3cf161fa633b67c8e6dbdc2ab2d6369ef8f84babe8416f74a0e2f3015",
+      "docs/installation.rst": "53b7640dd557bd4412fb40f471dd324ead6aa75d03145a130d977c33ba4bd178",
+      "docs/license.rst": "7535eac513edd12fb8e33f203c6a403549629e34b363418cdbd6c6ea5464515d",
+      "docs/lifecycle.rst": "e056e80bc5cbe46cf616c335b08fc0fd6aad513f3fb1f8fe2d02807dfe0c504c",
+      "docs/logging.rst": "aa114b98ea50fc8c50bc6209d8d645f694b31916df896483c1f17c3d14bdc855",
+      "docs/make.bat": "28aa5a45fae5d43d8a0e7e3d656e42a592b30d05a0838521bef6216d450b93b9",
+      "docs/patterns/appdispatch.rst": "8b1d28d947e89098c60af126db6f3031d147cc762923dcc4ca7df9553194b7ef",
+      "docs/patterns/appfactories.rst": "4e475f0fbcb825a503315fe2d96b6a9e74db7b93b67439b73400eee47f4e4569",
+      "docs/patterns/caching.rst": "69f3d64582f923c04eb89dfd4112bef1173d0a5352b94832c891cb36633bafe1",
+      "docs/patterns/celery.rst": "d38d301a9a97ffba6fbc3d10269c0c07afb9e9974fdc04115abfafb3a3dbd9de",
+      "docs/patterns/deferredcallbacks.rst": "b9d44479bb2af5827b5ee0a953ab3138db11dda8d1cd7ada68963b55b5031adf",
+      "docs/patterns/favicon.rst": "0315c8700dc97bf31359ea8131cac7bbedd07a1d6388ac97f0580314df75dade",
+      "docs/patterns/fileuploads.rst": "1db4e08f5a4435abb41946314bb35d5d0b3e86723db02961ba5bd8f9f9f9a556",
+      "docs/patterns/flashing.rst": "5802f174e23a0392bee1e52bdc90ea6c6d658cc74a6f6401e174661aa2a7c01f",
+      "docs/patterns/index.rst": "e41c5117727b09d67aac1f6917e810484c82ae467f2c9c77bc19e300ed948c9d",
+      "docs/patterns/javascript.rst": "7dbe476916c39b7d17466c3b8ba92d79cdd8987c845b7267781dfeccfb7e8d35",
+      "docs/patterns/jquery.rst": "3bf6ce863472c428f9c3ce23f542b3e8b95ddc7bce64d6a60bd8ca2b93293656",
+      "docs/patterns/lazyloading.rst": "cddcdbf43a1c32ff59d890672cf568770e837f53ff8879f62a5796f3e34c5087",
+      "docs/patterns/methodoverrides.rst": "d5a7d8b280a4e61016ee4be39e8c15e5b209076720e9235b357e48473fa07a56",
+      "docs/patterns/mongoengine.rst": "78490f31e89af2beb6565313c67b41a178e2416c748afe4fa98a194992004f9e",
+      "docs/patterns/packages.rst": "e8fc7c115831872e14bff4442802fe760769f9ece71032427ca63b5b3dddb283",
+      "docs/patterns/requestchecksum.rst": "de35760b81ceb3a402fba66ff4d899aa1efcfdf4f240ce3a075ea3b123aa4a3e",
+      "docs/patterns/singlepageapplications.rst": "363abbdf6ee25f665e6e4ed86da02ba3d79b730f623be082647789123fd2d208",
+      "docs/patterns/sqlalchemy.rst": "60a45ae8047f3aa901d14f6f93063611a0867b4588ef00340e0753d89544be77",
+      "docs/patterns/sqlite3.rst": "6ee6fcaa12dcf1ce11b3883d1e4d1a0f1a413958679649da5ac0ce9d3b06b533",
+      "docs/patterns/streaming.rst": "c21cc62e464fd92e7d37dc62a817d89d5684382b27b1c8613ad3c13bf09fa8ef",
+      "docs/patterns/subclassing.rst": "5f7e400c7970951eb104df5a2d9613c8986a3b05c16bf622d7d1a6ddc69d720b",
+      "docs/patterns/templateinheritance.rst": "f41b40dea855682d9435edf0ff3a27b5f4267492325b8ba447c419e649373e70",
+      "docs/patterns/urlprocessors.rst": "816aa72b588023fbed0f46986cd413132040b8d0a144596781cd3c2fd2a865e5",
+      "docs/patterns/viewdecorators.rst": "2e461ba65df1ba86c01b49f20b5c118d75544796ba637c8bebe8c4789c761144",
+      "docs/patterns/wtforms.rst": "13e7666545c4ed60f7825fe9b5f9237da25d313da7da6ed39418b4f031adfb8c",
+      "docs/quickstart.rst": "903b4dcee11eb1f9274c7cb72876f84b5f11b23fbd11a7a6b6f195914ec81723",
+      "docs/reqcontext.rst": "7caa53bef4158cb84578d917985a4adeb5df891e1b86c0d0d0930d0bae989f2c",
+      "docs/security.rst": "9514dfd9671226820878b75b859af4701fbf6ae72ef762ddb4b02a83ff1bb147",
+      "docs/server.rst": "7e40bf214d31eb88b8a1df96607457398809bca6eb857aba546282c0c76d28db",
+      "docs/shell.rst": "10a86c0b756ee35d77620867255ecc658e05525aba9b987be153dccc607a4dab",
+      "docs/signals.rst": "45236414f96c9297a2a8d60c30abc0b21d03c3155890704e11e739a15a45d86a",
+      "docs/templating.rst": "aeb9cf5ce6899257c7e19433b664d6babcb6965f0aeb64ef3e50523f03e86bed",
+      "docs/testing.rst": "80883af068924f1f8ef959b0c292ab14eac9aa4b055144d9d6a5c634c9e55e6a",
+      "docs/tutorial/blog.rst": "e38d7c41b6cfc3a20ade1f8318ba2a48e6e658ea0be93f5ff4523868e7e83ee4",
+      "docs/tutorial/database.rst": "88b87c26f014c5ab042687afb51ebcb2040019229f95879115ba4dd30fbfdab3",
+      "docs/tutorial/deploy.rst": "98289ec6ff5f13263022a392fe7b881a0e9e330ed7da1b650c77729739fffae0",
+      "docs/tutorial/factory.rst": "47d67dbd5278da36613b7c045a35fc5744563d222d9c4b871c0c07901a844f45",
+      "docs/tutorial/flaskr_edit.png": "5bce7fb2fd68beeb77204b908573e282ad3654a738635803cef2634460bbdbf4",
+      "docs/tutorial/flaskr_index.png": "5bf89de3839acc5b7426ffcc29c3630d367033afa9c47c1f1647bd0d83b92051",
+      "docs/tutorial/flaskr_login.png": "1963095522d1eab0c6dc563d9376eb6ff997879c9895bb41709fe9a309aeb91b",
+      "docs/tutorial/index.rst": "c97b064670686bbb002a720174cbf5feaaa5c615fa317c1cbb901bb214eb81ac",
+      "docs/tutorial/install.rst": "9fc3f9fd075a4bd4072e9b6cf16869dbfd87f2c17759a1745cc75a36a4fc1b0e",
+      "docs/tutorial/layout.rst": "399a898e9082d9b1b4796660a2f05677a9f0f407f22cce86aaed13e91f9ea7ee",
+      "docs/tutorial/next.rst": "035d30c638eb8e2596738efd8033d370bc6642e357d43b24c104b9cba4761ad5",
+      "docs/tutorial/static.rst": "233079012d511e3640b35abfe69014e2cab668027e3ade0e31deb03350f6157b",
+      "docs/tutorial/templates.rst": "3d06b3eeb8bc02a6e30ed95fd579dc4e0fcf59986ecac7f3181648f5611a5f7f",
+      "docs/tutorial/tests.rst": "443694cd2b14510a4e7802cc3e022c4f6f2ce877e6301d075250f334b51c0ff1",
+      "docs/tutorial/views.rst": "7f1856b2432fb9ae865063d1b441fb1f41cabc09f09296ca755ee9152ed2d9af",
+      "docs/views.rst": "908e8886cf2c316fcc6c36c9d5e17b18fa8a618e12e0354b742db6db4be89ff7",
+      "examples/celery/README.md": "c31bd98ee22d28e11f183815dfe5727342260d0582a3a5e89ab552c5611d34c8",
+      "examples/celery/make_celery.py": "ff32ebf85ef8791fc07177ffe2dad6020fad34a4a57831d37a8bd8531f6e6707",
+      "examples/celery/pyproject.toml": "b4ac3540881f44a97e88d52828016761e4ecb9f7802977ed19fd8d84db7f822a",
+      "examples/celery/requirements.txt": "3af0dfc4ded483426be750bb7383c412b98ccc7f8870ee66278781139d68910c",
+      "examples/celery/src/task_app/__init__.py": "172de995eb076d7ea1911f20bf4c2fcb72dbc3d7eee3e5796c4cdfa2dfd486ab",
+      "examples/celery/src/task_app/tasks.py": "d2c365c8ed2f5abf0b5b109361ebe58941559b7d67e57f96d6a6b7bd69970364",
+      "examples/celery/src/task_app/templates/index.html": "2ca135b39b9e685a164001abd6d8acb985fec1e126c2a6f36fffbd59b2117f10",
+      "examples/celery/src/task_app/views.py": "cb9f3c9ebbb359bae6d49f55fd717700062691d2be60f1700e2abf7060082704",
+      "examples/javascript/.gitignore": "ca7821873e359e72524f39bce3dd4d999172ac34bff203c40b36d728df5270a1",
+      "examples/javascript/LICENSE.rst": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea",
+      "examples/javascript/MANIFEST.in": "e246d1d9b5462efbacea58ba34089c07eeb93c6370514b84a79bfa0f290d590a",
+      "examples/javascript/README.rst": "9cf5ddc059edb262beb03fbb2808b987384c45712e3ce6b0fae3498c4266d492",
+      "examples/javascript/js_example/__init__.py": "ea2307cfd406f1b66de1537bc11eecc7d9ff2bf098b65befbe52e99a52ca2b09",
+      "examples/javascript/js_example/templates/base.html": "08d0064958cae81c9b2b30e50ba233195d211316b7e44988fad6ebfa4b42decd",
+      "examples/javascript/js_example/templates/fetch.html": "47c946da9cad2e382ffb69dd9cbde239dce4223e1128cc4b2292d396d3b0a4ca",
+      "examples/javascript/js_example/templates/jquery.html": "4fa2ef87d2f563ff3bfe54429eac4bdbb674aeebe1377efe38b3cba9d96f1643",
+      "examples/javascript/js_example/templates/xhr.html": "e0f2cbefc4be46244d9fc787a47c16dcecaabf26b91409ada20c5669861fa763",
+      "examples/javascript/js_example/views.py": "d8952097a08a6dfae3be6d86359108c8cc62b7d26ab092bec1eb9143cd2a1bb0",
+      "examples/javascript/setup.cfg": "f2e1aa05c88de510e6c895ef4cf7a3b90382effca7685f76964f36b1fca2721a",
+      "examples/javascript/setup.py": "843ac26c38a41abae578250bc0f9419194b320a0f67327d941037a4268f6cfe7",
+      "examples/javascript/tests/conftest.py": "aff1ac8ea5b7c6e4d7adf67a0eae5c13cbb9adf38e1a2434e6cc7e6824c56b11",
+      "examples/javascript/tests/test_js_example.py": "0668636eada4707d4fdd78185433ed9835bac39f335eebfacb7994d2df60c20e",
+      "examples/tutorial/.gitignore": "ca7821873e359e72524f39bce3dd4d999172ac34bff203c40b36d728df5270a1",
+      "examples/tutorial/LICENSE.rst": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea",
+      "examples/tutorial/MANIFEST.in": "888da39f79f0ed0726aef4ebb0d306233e0246e33acccbeec37e052ea62c7aab",
+      "examples/tutorial/README.rst": "fb6388665149aba4409dab427cd0978cc21f86c7d46ffb986ae808f83fd531f7",
+      "examples/tutorial/flaskr/__init__.py": "8b5a321932c3b2ddeb440e5d023c8beae394cd134f4bb3ce5ba80d65038b4281",
+      "examples/tutorial/flaskr/auth.py": "6d77ebafa6443dc1b43ee26f212ad2fa810ceab4a161a164b8ebe4a61184b7c2",
+      "examples/tutorial/flaskr/blog.py": "ffa97ae3827518ea3ef22e8cfcedabb6d757407714fc9ad8e03b4eb05b744bc7",
+      "examples/tutorial/flaskr/db.py": "69fffb53092c30fa0d9b08f12fa970a2c4d3e8adb28727ec62affe237f21bff2",
+      "examples/tutorial/flaskr/schema.sql": "c23021b8a5229cedd3191825850e963f393790a794d31ac2f83846a0c5d559f7",
+      "examples/tutorial/flaskr/static/style.css": "b7724c7981be21b5a13484c8f7eb9df306f06a88406db3dc7619b80aa040e372",
+      "examples/tutorial/flaskr/templates/auth/login.html": "f0d4ee341a19c8f9d51a66c5da624e687e58de7e3fb2ca41c6f5b8d07e20a6c1",
+      "examples/tutorial/flaskr/templates/auth/register.html": "53da308c1d62f057613ec8e445eb70e89404288f503156102d1e3e39ec5b2153",
+      "examples/tutorial/flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+      "examples/tutorial/flaskr/templates/blog/create.html": "f41e3166cfd09d41a88def1896fb93631e707b0d9968b14ccb00953263e20025",
+      "examples/tutorial/flaskr/templates/blog/index.html": "67cdf10979b06f697953477d0ee8043e56a11ebe87b03b307ada12d13a240617",
+      "examples/tutorial/flaskr/templates/blog/update.html": "0e16cd0d933914628e890411dcddd7527fb96b5a7c9113390d93b3e79b44b5ad",
+      "examples/tutorial/setup.cfg": "548e59c9cb44e3bd24d1a3d1f716f9bdfcbcc13c2553703de0fcd29eb0bfa56e",
+      "examples/tutorial/setup.py": "843ac26c38a41abae578250bc0f9419194b320a0f67327d941037a4268f6cfe7",
+      "examples/tutorial/tests/conftest.py": "2778b7c035d917bb0909ec6ee2f9d61ccba030ff8ae635ff65a52c133ec5afca",
+      "examples/tutorial/tests/data.sql": "244a542220a64bdbf9bd3340f8280551b95e6d3248ead974fdd0a07a7dd06a0c",
+      "examples/tutorial/tests/test_auth.py": "cbbe178c9980d8499561d8eae72f01b8abeead2fa10c9d5f71427da4af38a938",
+      "examples/tutorial/tests/test_blog.py": "a4c01c486e86aed522c3ade398bf4016f6ef59bbada2c7c5f69eb55ce297877c",
+      "examples/tutorial/tests/test_db.py": "324baea21b981575b4e6d92b6517f21ec2ad86a6138010863a9fcfb4f984e649",
+      "examples/tutorial/tests/test_factory.py": "1906cfed379afe315b6ad7db3c71c951ac87c53b57b28b04b5b6c84df2a79e01",
+      "requirements/build.in": "f10ec3ffef16a8dace9b58801e0da28819c98af4c8933410d7e7cacc952f9e9b",
+      "requirements/build.txt": "732ef450476d7943e0d3c7bf7a4f2abe02803d0d1564233e13adb26240131d02",
+      "requirements/dev.in": "4a55617a2d5ae90a3dcd50b0bb9055f55e77462c93af8d6b98e6d66c3a683a1c",
+      "requirements/dev.txt": "e2c424a1a94ac19a9b129975f5a5459c4ade4ecca0a87320e2e9666f712d9a03",
+      "requirements/docs.in": "11b236fc3c336a0816687f8c8f907f4cdffe3da1c4e60940e67c1bdad25c4b47",
+      "requirements/docs.txt": "7db8e8e5f90dc5223d1629b6fb617f6f7dfc545b85d3de31e4cd5a556b0cdc45",
+      "requirements/tests-pallets-min.in": "475afbf6cb51d11ee5caa80c3e1db638af005bee1bc740a293a4e0afc6bae052",
+      "requirements/tests-pallets-min.txt": "cdeb7ef9a5553c54f8bd0331e101493c7cce0974bdf9c3f6c096038a54f1213c",
+      "requirements/tests.in": "1ecbca947aa57fbb2f52a6229179cf99226f4ee050ca4063b28edfd9dcf00931",
+      "requirements/tests.txt": "879252e9e8f6ca0791de402d0a810f46710f1a86c9cf383c9c43b1df52986b1a",
+      "requirements/typing.in": "7473c420ff6ad3207f3e7187f04e4b1c62dfbffa40a93d314ff16fafff9945a5",
+      "requirements/typing.txt": "9a3861998020925bcfad66ffa2dda77d4a1b26ebcf4dc484be2928b574ab82cb",
+      "setup.cfg": "8240b66078eb41608a73ef1aea77a16803e14d3dbc01a04a1add8063d238a604",
+      "setup.py": "818eb29aa7040a661a88e510b31415be1422f884721eeebe5f39e170425341f5",
+      "src/Flask.egg-info/PKG-INFO": "c847ec3d43f243fb369af8dcb71faaa46205e7266eedcd89e611d9171fedac1b",
+      "src/Flask.egg-info/SOURCES.txt": "658101033732c01aad75e0642576c990268d98f56a26335239faf7b79ffd3f7e",
+      "src/Flask.egg-info/dependency_links.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "src/Flask.egg-info/entry_points.txt": "b3732a42976e536e72e1dab77ed0580fa6cc55d5676cca593feb14370d33c349",
+      "src/Flask.egg-info/requires.txt": "476ec0319244764becd58b99ec2c03e3fdb6a883e14e8a3cce3d75b0fab67beb",
+      "src/Flask.egg-info/top_level.txt": "76f8bae45e807865955344c1a58882d38c8ceb4f855f58091642b7d48290af97",
+      "src/flask/__init__.py": "18980020b0d6856fc34258eea09e2993dcc1532ef4ccf3eef9567a90bca2548e",
+      "src/flask/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+      "src/flask/app.py": "b9ee2d11e0e7af79be792130cfb389d7fc1a7d2625ddf97a7a8f8d2c580d3494",
+      "src/flask/blueprints.py": "7de9e128ffd2879794eaab5678769c8351957ae9f8a50ccadafabcb0d0ddd616",
+      "src/flask/cli.py": "a4b9a758e6defc6e3f640150761ee4830a8f3314579b8a1485a51206924c7aae",
+      "src/flask/config.py": "51ba3f8eecd262c00aa83daf0f7be6ea68ec3e8dc43890dd484cd8abc94a4c92",
+      "src/flask/ctx.py": "6c611042e176fdc1ea67764d31e31e106f0738b2640e52fcf2ed810710ab45aa",
+      "src/flask/debughelpers.py": "fd1bc02f74d6e65a8c25e0955ad4d4eab483242ee39d16812fa3849159a8a325",
+      "src/flask/globals.py": "117d17757ef705359d545d141c348d7add84477908eac2af7a8dffa3920eb3df",
+      "src/flask/helpers.py": "5d31d180b972c5e13347df3cabadfee0e63c46cc13b1c47ee5ec45c4ad7408b5",
+      "src/flask/json/__init__.py": "4cec257474f7fe415a5c794e44a8bdc825adedd6cf341d28bdd1c74169524736",
+      "src/flask/json/provider.py": "8d708dca97f5d4f3789e042312de8b9d2742590d721c802434b1e55d094207e0",
+      "src/flask/json/tag.py": "7f2b371c12ecb161ee300209b9371fd8ad1b0ada2c78f04a5c85804991048e75",
+      "src/flask/logging.py": "5989e0d1b2d3452fc226ba1c19c08b26989b1dfd65ca01c4fe983e2a8508438c",
+      "src/flask/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/flask/scaffold.py": "10ac7e4ebe415cbcde28abeadd9022ff6a1441566e0b83894894e87320d7b12a",
+      "src/flask/sessions.py": "69d58246725811325c8e386572f520651e52d0332a29072d4b49f3918f60f54b",
+      "src/flask/signals.py": "1fb4300dc88af9db41c629e32a97b1a6094fd04ea4d0c2482e21564c8b5f9aa5",
+      "src/flask/templating.py": "d4fe0ecef4a70367ec253620413dc6e28c152acb8ecfc5dd742891ea3307189d",
+      "src/flask/testing.py": "26d1d1418ee6207dfd48ce12e75b2f02bf1eed793cedda8c6f7d19e83caff530",
+      "src/flask/typing.py": "2a0c5e81317dbfd5afba89e0785f0ba2822fa593dabb31ababd6577f78019587",
+      "src/flask/views.py": "2ee96db562f8a30545960c2b262f0608d3388a70b7c5bb36201958df56dd092e",
+      "src/flask/wrappers.py": "7a5ded9f52e049457478d1a060c8ca2024f923ba862606e9221bdc8b89ebc10f",
+      "tests/conftest.py": "c33f4702d9c33404e1dd447b162b6f8b79fcf5ed7ad5d95dbbbc5116508f7ea0",
+      "tests/static/config.json": "28d7be9c2566e893e5e2da9eec54951032b55485fefc36ab4d53fa97b271c981",
+      "tests/static/index.html": "7f6f02fe6b981005a81f27dab9bc6d8be4cb074c0c8c5647208ddef5346c9ac2",
+      "tests/templates/_macro.html": "5c0daa9f0a49a4eddab928d994a5ce0f3794e057278a6d7689ee6531778bf26b",
+      "tests/templates/context_template.html": "857bc7cdd820b2aa8ed9e5d195be848460d34f33c842271a324d8489bcda8034",
+      "tests/templates/escaping_template.html": "3913ccdd020e22efe55aff4cd74d5b3c766df9b9b2f018aedbaeb7680a0ee748",
+      "tests/templates/mail.txt": "f1ff63d4fc54a3f75e19bae926e0ddae28b5eaa13ec6d57d454ea660f544ffae",
+      "tests/templates/nested/nested.txt": "efa3e5343b700d55a364c3c746506a497f798d8e767bf45664224a65f4569005",
+      "tests/templates/non_escaping_template.txt": "a1bf0b2dc534994c5cd3e2eddee3d81b7c9be229dfc35c57284507576c0fe214",
+      "tests/templates/simple_template.html": "7746a4931590d544240e22f8e5bf2752f084d0aa4be7bf43862a1896fef5ddb1",
+      "tests/templates/template_filter.html": "1e499ffeb7db1bdb46ad1a26ca8b37bd0d87f2e7ebc1ef81d912fed8b7c525a0",
+      "tests/templates/template_test.html": "8376605103743da3a2cf6f3dfc0c4d78fdc809f476f688336d09777c2bf12bff",
+      "tests/test_appctx.py": "16dbad01d4ccbc2f811f8718b0bfced28c1d0cde1f8fc357f480dd73b05aef67",
+      "tests/test_apps/.flaskenv": "8933d1515cd054314d9f79b2295ac7833604768cb91e2762607a5560609ea6ac",
+      "tests/test_apps/blueprintapp/__init__.py": "87622ebc37bcfe87d81be1437e4b97a4c2a8341eb3df38461dd37a0b89db07d3",
+      "tests/test_apps/blueprintapp/apps/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tests/test_apps/blueprintapp/apps/admin/__init__.py": "5e849dc6984b0b3944ea687e40d96da9d5a9f42e32aa5b4035dedef4558ad83d",
+      "tests/test_apps/blueprintapp/apps/admin/static/css/test.css": "1750c6f80056de8eb2003f4d73a23357d89879f65e387867e7dd34f4b3096e86",
+      "tests/test_apps/blueprintapp/apps/admin/static/test.txt": "95c3e2ba78ba2d1febc399b1ca3466cfc88c7227e249236a3c5948ae62cace36",
+      "tests/test_apps/blueprintapp/apps/admin/templates/admin/index.html": "d8e592e9062ac5a6ab9d901690bbda9b43f6412a1d44d900e8cd397843952f0e",
+      "tests/test_apps/blueprintapp/apps/frontend/__init__.py": "1630cefb5d073808e8b4164e4d910f69aee57a93eaee53debb575e7e7aabb83f",
+      "tests/test_apps/blueprintapp/apps/frontend/templates/frontend/index.html": "85c0bb0ce45263118d2b90c0202571d41785565cda6a7c5c2213834309bdaf08",
+      "tests/test_apps/cliapp/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tests/test_apps/cliapp/app.py": "b0c37142ff064f6d7f3ca21b8acec34a0657cf1a7c354178d5e3acc0879c7467",
+      "tests/test_apps/cliapp/factory.py": "3a93cd69f200848e8ffef6b2abdaa5803fb5044981ab64297f8c7d6541820570",
+      "tests/test_apps/cliapp/importerrorapp.py": "5ad812b09337f9699cd2b6aeebfd7d6f14045451de846b0503d746a34ce8a8c4",
+      "tests/test_apps/cliapp/inner1/__init__.py": "d3885f0114c83025a754fb3a8582634946541c9aeb72fe4f90af27554a6d4c83",
+      "tests/test_apps/cliapp/inner1/inner2/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tests/test_apps/cliapp/inner1/inner2/flask.py": "570567aafaf185348cffa097d904b964c44fe1a92c5ec82488b97e3d93dbab38",
+      "tests/test_apps/cliapp/message.txt": "f41c9f8b6285b72bbd8f18a781c679d49741835c0ac49b5cd953768002e191de",
+      "tests/test_apps/cliapp/multiapp.py": "0580225ea4edb705c2e412c5ac6bd27d659cc239f0243467a33eaa9ee74675fc",
+      "tests/test_apps/helloworld/hello.py": "42722083156af9f3eb82e3a88403f4191b9dfcb5f9e1c3432e79f02827b0ccf1",
+      "tests/test_apps/helloworld/wsgi.py": "c1d5a162364e71546a8a8b76eb7fba0381582b8546ad14189f6431e647b7a547",
+      "tests/test_apps/subdomaintestmodule/__init__.py": "441b37bad390ba774ec6f41b2b2c24357aa66dd469633829a415b710f10dccf3",
+      "tests/test_apps/subdomaintestmodule/static/hello.txt": "e4fbc4e56428293f5d5e439367adef7c6f45d22032b324e64935f4740e2e8902",
+      "tests/test_async.py": "06763daa6e4826d1639b83bef9ae30cfb78459d2f8ee9da473351f87a2e1a090",
+      "tests/test_basic.py": "42b448f3eb860a76dd8f6a16ca4c51661efa9a1bd599407db0fd16ff3ac91d95",
+      "tests/test_blueprints.py": "d5c9fe27007b086f3995efa1c6adb669a3c813313db2fda3df9e9f40dc1d753b",
+      "tests/test_cli.py": "8be854106ba28dc85ec6e95cde140d7910ba236569efe3bd6327f951860cdbc4",
+      "tests/test_config.py": "2374cf3781c74f5cf17ec4f59023ae2858a5ff0763e4b3017389b830554aa619",
+      "tests/test_converters.py": "4f529ca6ee85a88c487a488807ff30cb8e4672307b9017f348174a67a5984347",
+      "tests/test_helpers.py": "f7b0d269f810ac51affdf243e527c1841732c8a29875a69971b36382dfd8b814",
+      "tests/test_instance_config.py": "863b937b8b215c5243b54f9a80c40601ce63e1032a0cc2fbd71215c6acc94fc6",
+      "tests/test_json.py": "bc318eb517da843d4d49fbfdd4e560803ef90809ef1cea9428927037abcd5fbb",
+      "tests/test_json_tag.py": "4666e568b64d8d67d373ca9b6901622dee999fa1ec17bf8500bef32221e52180",
+      "tests/test_logging.py": "311ea43751a836c3d585a40f08fa54a60d783a232aa50c5ea1225b689e9ac683",
+      "tests/test_regression.py": "2749a17454a9aa8a610a2213d739046488af06fe742da1c06802d00ab28a3bf8",
+      "tests/test_reqctx.py": "8c19e1468ed3360efccef5e5ea886377cfe5baf8bb259b34dc84ee993974a764",
+      "tests/test_session_interface.py": "d3990141744f27683503ffc17f46042b9fe0b10119c77e414ea47795079b7dba",
+      "tests/test_signals.py": "c43524c0c0c59d972b39638b5eb96976cfb55a35e2ca7546ead60f3f43e89854",
+      "tests/test_subclassing.py": "0d325f8099e38403287a0cd8f1e184884beb5c345ac894300f2aa469a04cbd10",
+      "tests/test_templating.py": "6f029f64d9e1bf232fb443b8eed433b2a1eb735a882e4e8b070d94319dd471bb",
+      "tests/test_testing.py": "2d4068529339f359c05234ccb82f38d45c1a1ba739d3404174540a20dab0ebb3",
+      "tests/test_user_error_handler.py": "f05213bb275e08d354bf9750eb3a37aeb8fc713a8beee7edcdd3078d11af9d60",
+      "tests/test_views.py": "46a65aa50e962b7c047485e96f33a8a502a394d5097c5adee1239cba10d24566",
+      "tests/typing/typing_app_decorators.py": "dac75620ec452dcb01c76c9f7b070a842e0527261f1a255eb7533b583cd7d31e",
+      "tests/typing/typing_error_handler.py": "6ca69ec7b4813dfac97080cfb49b9c2d41acab44351e86620e337e1f25674604",
+      "tests/typing/typing_route.py": "fd0cf3b76c74c40e89a87f98471d59b502425e57791d17bce5331356ec303344",
+      "tox.ini": "94612effcd84167c19208121c1a0404fd88f6fad450deecc048e332743a2ce2e"
+    },
+    "isolated": true
+  },
+  "source_outputs": {
+    "schema": "upgrade-anything/source-outputs@1",
+    "files": {}
+  },
+  "oracle": {
+    "schema": "upgrade-anything/oracle-recording@1",
+    "targets": [
+      {
+        "id": "cli-001",
+        "kind": "cli",
+        "command": ".venv/bin/flask --version",
+        "cases": 1,
+        "examples": 0,
+        "recorded_path": "oracle/cli-001/project/rust/app-cases"
+      }
+    ]
+  }
+}

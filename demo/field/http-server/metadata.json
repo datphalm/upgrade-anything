@@ -1,0 +1,37 @@
+{
+  "changed_files": [
+    "lib/core/index.js",
+    "lib/core/load-mime-types.js",
+    "package-lock.json",
+    "package.json",
+    "test/mime.test.js"
+  ],
+  "environment_changes": {
+    "mime": {
+      "after": {
+        "name": "mime",
+        "version": "2.6.0"
+      },
+      "before": {
+        "name": "mime",
+        "version": "1.6.0"
+      }
+    },
+    "send/node_modules/mime": {
+      "after": {
+        "name": "mime",
+        "version": "1.6.0"
+      },
+      "before": null
+    }
+  },
+  "npm": "10.9.9",
+  "original_commit": "af0ac3e4b9bd5fff55337aee32bf37f6116c7b4f",
+  "original_tracked_status": "",
+  "release": "v14.1.1",
+  "repository": "https://github.com/http-party/http-server",
+  "runtime": "v18.20.8",
+  "schema": "upgrade-anything/field-metadata@1",
+  "tracked_javascript_lines": 3937,
+  "upgrade_head": "af0ac3e4b9bd5fff55337aee32bf37f6116c7b4f"
+}

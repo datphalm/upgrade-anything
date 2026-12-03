@@ -1,0 +1,37 @@
+{
+  "agent": "Codex (gpt-5.6-luna)",
+  "cases": [
+    {
+      "agent": "Codex (gpt-5.6-luna)",
+      "agent_round_logs": [
+        "send-mime-2\\mime@2-round-1.log",
+        "send-mime-2\\mime@2-round-2.log"
+      ],
+      "ecosystem": "node",
+      "error": null,
+      "findings": [],
+      "from": "1.6.0",
+      "id": "send-mime-2",
+      "package": "mime",
+      "rounds": 2,
+      "rungs": [
+        {
+          "findings": [],
+          "rounds": 2,
+          "rung": "mime@2",
+          "tests_after": 154,
+          "tests_before": 154,
+          "verdict": "verified"
+        }
+      ],
+      "source_commit": "b69cbb3dc4c09c37917d08a4c13fcd1bac97ade5",
+      "tests_after": 154,
+      "tests_before": 154,
+      "to": "2.6.0",
+      "verdict": "verified",
+      "wall_seconds": 649.745
+    }
+  ],
+  "created_at": "2026-12-02T12:36:23.327350+00:00",
+  "schema": "upgrade-anything/bench-results@1"
+}

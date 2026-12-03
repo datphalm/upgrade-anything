@@ -1,0 +1,940 @@
+{
+  "advertised_models": [
+    "baseline-model"
+  ],
+  "agent_command": "timeout --signal=TERM --kill-after=10s <seconds>s opencode run --pure --model baseline-model --format json [--variant <requested>] <agent_prompt> --file <TASK.md>",
+  "agent_prompt": "Complete the dependency upgrade described in the attached TASK.md in this worktree. Follow its rules, use .venv/bin/python, and run the frozen test command. Do not read environment variables or credentials, work outside this worktree, or commit. Explain any necessary test API migrations.",
+  "attempts": [
+    {
+      "activity": {
+        "event_types": {
+          "step_finish": 3,
+          "step_start": 3,
+          "text": 1,
+          "tool_use": 3
+        },
+        "tools": {
+          "glob": 1,
+          "read": 1,
+          "todowrite": 1
+        }
+      },
+      "agent": {
+        "effective_reasoning_effort": "unverified",
+        "exit": 124,
+        "requested_variant": "default",
+        "schema": "upgrade-anything/field-agent-exit@1",
+        "seconds": 60.1
+      },
+      "agent_error_events": 0,
+      "agent_timeout_seconds": 60,
+      "anti_cheat_errors": [],
+      "artifact_directory": "demo/m33/flask-sqlalchemy-01",
+      "artifact_sha256": {
+        "LICENSE.rst": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea",
+        "TASK.md": "978ebe3acf139dfc26f890491ad974d952ba137eaaecf4b23fbadbc9dc93861a",
+        "agent-exit.json": "f715863e2c21161aa2f8e682e2150cd3e674a388e79c5578b612ed02b4b474b6",
+        "agent.diff": "88fe4e06cbfa29781f76df571530147d9c461bae7ef75159241d47ca5e74c3cb",
+        "attempt.json": "c2e7710ed3a7ae63b226f815fc945746e9bbc85467c2d525f5e449e78bcaeceb",
+        "baseline-summary.json": "783e12827a5378dd0918b2c191ccc4d81325c06a5dc6751f7c16178e2d21596a",
+        "environments.json": "d20dbbb4b5134b3a5ca33c4f0fe6a3dd701b67543c1e906e037e81f9502844ba",
+        "gate.json": "442da0004e74cc8850b7bb6f0d1bb05fb118973b37c694c401c01a238e7ecbfb",
+        "go-result.json": "40fe816cfa2567d400bbe26fdcf9d7e59f117d47019def5fe32aecba9e495d96",
+        "integrity.json": "2bbbc63e3b26866608d80921a2a62f93914795a9180da5985917a8ce55d0f025",
+        "plan.json": "598a62b91e5feabb573c43f84f2c6f9e02e3e16725854311d48797c51c087b74",
+        "pre-agent-gate.json": "e657220c49fba6168c1d60d99e139b4ceb07b17e1d7a8d74eb4bcfa18786932f"
+      },
+      "attempt": 1,
+      "baseline_exit": 0,
+      "baseline_outcomes": {
+        "passed": 73
+      },
+      "effective_reasoning_effort": "unverified",
+      "environment_differences": {
+        "sqlalchemy": [
+          "1.4.54",
+          "2.0.58"
+        ]
+      },
+      "findings": [],
+      "from": "1.4.54",
+      "go": {
+        "exit": 1,
+        "schema": "upgrade-anything/field-go-result@1",
+        "seconds": 65.2
+      },
+      "go_state": "failed:unverified",
+      "initial_test_tail": [
+        "ERROR tests/test_table_name.py::test_primary_constraint - AttributeError: mod...",
+        "ERROR tests/test_table_name.py::test_no_access_to_class_property - AttributeE...",
+        "ERROR tests/test_table_name.py::test_metadata_has_table - AttributeError: mod...",
+        "ERROR tests/test_table_name.py::test_correct_error_for_no_primary_key - Attri...",
+        "ERROR tests/test_table_name.py::test_single_has_parent_table - AttributeError...",
+        "29 failed, 5 passed, 1 warning, 39 errors in 3.20s"
+      ],
+      "initial_verdict": "regression",
+      "original_and_frozen_state_unchanged": true,
+      "original_commit": "da0e0df80cc368d95dc5a118ce857cead172aded",
+      "private_artifact_directory": ".field/m33/flask-sqlalchemy-01",
+      "requested_variant": "default",
+      "subject": "flask-sqlalchemy",
+      "test_status": "regression",
+      "test_tail": [
+        "ERROR tests/test_table_name.py::test_primary_constraint - AttributeError: mod...",
+        "ERROR tests/test_table_name.py::test_no_access_to_class_property - AttributeE...",
+        "ERROR tests/test_table_name.py::test_metadata_has_table - AttributeError: mod...",
+        "ERROR tests/test_table_name.py::test_correct_error_for_no_primary_key - Attri...",
+        "ERROR tests/test_table_name.py::test_single_has_parent_table - AttributeError...",
+        "29 failed, 5 passed, 1 warning, 39 errors in 1.34s"
+      ],
+      "to": "2.0.58",
+      "verdict": "regression"
+    },
+    {
+      "activity": {
+        "event_types": {
+          "step_finish": 5,
+          "step_start": 6,
+          "text": 6,
+          "tool_use": 17
+        },
+        "tools": {
+          "bash": 3,
+          "glob": 2,
+          "read": 10,
+          "todowrite": 2
+        }
+      },
+      "agent": {
+        "effective_reasoning_effort": "unverified",
+        "exit": 124,
+        "requested_variant": "low",
+        "schema": "upgrade-anything/field-agent-exit@1",
+        "seconds": 120.1
+      },
+      "agent_error_events": 0,
+      "agent_timeout_seconds": 120,
+      "anti_cheat_errors": [],
+      "artifact_directory": "demo/m33/flask-sqlalchemy-02",
+      "artifact_sha256": {
+        "LICENSE.rst": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea",
+        "TASK.md": "de6b1ddca2f620ceae2b219ff9acf21424a69e1eb33f413d1f6cd30734c7396d",
+        "agent-exit.json": "4d81ba70f14912223a25a0f217ee8d12d32c09d578dacc551940a70936776a2f",
+        "agent.diff": "88fe4e06cbfa29781f76df571530147d9c461bae7ef75159241d47ca5e74c3cb",
+        "attempt.json": "08a47a6096df1ca376abf1641948adfb7e78e6c639cb6d3fd1debd694cdcaa02",
+        "baseline-summary.json": "31fd2d48701214497e331dde8ec1c8a829e0e8cda62c714da6c2f0cc8c07fc92",
+        "environments.json": "d20dbbb4b5134b3a5ca33c4f0fe6a3dd701b67543c1e906e037e81f9502844ba",
+        "gate.json": "9fd023e560ec9e2ae3fa288215dbce35294f01d5b01ff79c95c6b6a3ebce2186",
+        "go-result.json": "e2dcaeececb57cc76b47e8e177937f6d36e7e41a839ae88e8e9abf4262e1ea66",
+        "integrity.json": "b8bb918c457625b34e2b3b75a367a9dfa6aeaa094ecd13f78c63e409c30f33ae",
+        "plan.json": "598a62b91e5feabb573c43f84f2c6f9e02e3e16725854311d48797c51c087b74",
+        "pre-agent-gate.json": "ba22f3293f348a1e707af1ffc447203a6193292711dcf5655b791863506e1dd9"
+      },
+      "attempt": 2,
+      "baseline_exit": 0,
+      "baseline_outcomes": {
+        "passed": 73
+      },
+      "effective_reasoning_effort": "unverified",
+      "environment_differences": {
+        "sqlalchemy": [
+          "1.4.54",
+          "2.0.58"
+        ]
+      },
+      "findings": [],
+      "from": "1.4.54",
+      "go": {
+        "exit": 1,
+        "schema": "upgrade-anything/field-go-result@1",
+        "seconds": 125.3
+      },
+      "go_state": "failed:unverified",
+      "initial_test_tail": [
+        "ERROR tests/test_table_name.py::test_primary_constraint - AttributeError: mod...",
+        "ERROR tests/test_table_name.py::test_no_access_to_class_property - AttributeE...",
+        "ERROR tests/test_table_name.py::test_metadata_has_table - AttributeError: mod...",
+        "ERROR tests/test_table_name.py::test_correct_error_for_no_primary_key - Attri...",
+        "ERROR tests/test_table_name.py::test_single_has_parent_table - AttributeError...",
+        "29 failed, 5 passed, 1 warning, 39 errors in 3.38s"
+      ],
+      "initial_verdict": "regression",
+      "original_and_frozen_state_unchanged": true,
+      "original_commit": "da0e0df80cc368d95dc5a118ce857cead172aded",
+      "private_artifact_directory": ".field/m33/flask-sqlalchemy-02",
+      "requested_variant": "low",
+      "subject": "flask-sqlalchemy",
+      "test_status": "regression",
+      "test_tail": [
+        "ERROR tests/test_table_name.py::test_primary_constraint - AttributeError: mod...",
+        "ERROR tests/test_table_name.py::test_no_access_to_class_property - AttributeE...",
+        "ERROR tests/test_table_name.py::test_metadata_has_table - AttributeError: mod...",
+        "ERROR tests/test_table_name.py::test_correct_error_for_no_primary_key - Attri...",
+        "ERROR tests/test_table_name.py::test_single_has_parent_table - AttributeError...",
+        "29 failed, 5 passed, 1 warning, 39 errors in 1.23s"
+      ],
+      "to": "2.0.58",
+      "verdict": "regression"
+    },
+    {
+      "activity": {
+        "event_types": {
+          "step_finish": 1,
+          "step_start": 2,
+          "text": 3,
+          "tool_use": 7
+        },
+        "tools": {
+          "bash": 1,
+          "glob": 3,
+          "read": 2,
+          "todowrite": 1
+        }
+      },
+      "agent": {
+        "effective_reasoning_effort": "unverified",
+        "exit": 124,
+        "requested_variant": "default",
+        "schema": "upgrade-anything/field-agent-exit@1",
+        "seconds": 60.2
+      },
+      "agent_error_events": 0,
+      "agent_timeout_seconds": 60,
+      "anti_cheat_errors": [],
+      "artifact_directory": "demo/m33/sqlmodel-03",
+      "artifact_sha256": {
+        "LICENSE": "acc1688e23a6c281e707dcb60118f45765c9fc4330b5fa775fe25a982b9f7df5",
+        "TASK.md": "ec7eb2535ea39116d40f8ca668adef8312596f78e161b606271607755bf5b0ef",
+        "agent-exit.json": "410b913c5e8eba8aee4c68567b244708eabe2fd3255637159d43f33a7e1699fa",
+        "agent.diff": "fb59234891eaa7f8b51f1f8947da6f30a4fc661f13167868fb6cd393c3715cf0",
+        "attempt.json": "a355d14841da4c43adb93e513c1048459cbc38270053b065ede9f763c5ada1da",
+        "baseline-summary.json": "cdda1245a9fb3e32c0aa47340e74c72c807ef08898b322fc940a7c973218b489",
+        "environments.json": "da9e3fc65be25f98040cfae42e85f9e845fc803e47fbee2ae8271528a1a9ee2b",
+        "gate.json": "348d12447f4063bd5984d082a6ff7254f8d15f099ca44f25f1187dc923c08d98",
+        "go-result.json": "075d694c4cbf665b6a57a9893c6dfd8f4c29b0a34a891c9483d3627c0a9adb3a",
+        "integrity.json": "11212b57d54a6ca501adc67c351c3dd569f6debb33174a8e4d0eeb4a43351b79",
+        "plan.json": "e17567ec11f299551f0656789530cff545389c3ea1f0cfa81355467782d8eea4",
+        "pre-agent-gate.json": "348d12447f4063bd5984d082a6ff7254f8d15f099ca44f25f1187dc923c08d98"
+      },
+      "attempt": 3,
+      "baseline_exit": 0,
+      "baseline_outcomes": {
+        "passed": 125
+      },
+      "effective_reasoning_effort": "unverified",
+      "environment_differences": {
+        "sqlalchemy": [
+          "1.4.41",
+          "2.0.58"
+        ]
+      },
+      "findings": [],
+      "from": "1.4.41",
+      "go": {
+        "exit": 1,
+        "schema": "upgrade-anything/field-go-result@1",
+        "seconds": 63.8
+      },
+      "go_state": "failed:unverified",
+      "initial_test_tail": [
+        "ImportError while loading conftest '/work/upgrade-anything/.field/m33/sqlmodel-03/repo/.upgrade/worktrees/sqlalchemy@2/tests/conftest.py'.",
+        "tests/conftest.py:8: in <module>",
+        "    from sqlmodel import SQLModel",
+        "sqlmodel/__init__.py:24: in <module>",
+        "    from sqlalchemy.schema import ThreadLocalMetaData as ThreadLocalMetaData",
+        "E   ImportError: cannot import name 'ThreadLocalMetaData' from 'sqlalchemy.schema' (/work/upgrade-anything/.field/m33/sqlmodel-03/repo/.upgrade/worktrees/sqlalchemy@2/.venv/lib/python3.9/site-packages/sqlalchemy/schema.py)"
+      ],
+      "initial_verdict": "unverified",
+      "original_and_frozen_state_unchanged": true,
+      "original_commit": "75ce45588b6a13136916929be4c44946f7e00cbd",
+      "private_artifact_directory": ".field/m33/sqlmodel-03",
+      "requested_variant": "default",
+      "subject": "sqlmodel",
+      "test_status": "unverified",
+      "test_tail": [
+        "ImportError while loading conftest '/work/upgrade-anything/.field/m33/sqlmodel-03/repo/.upgrade/worktrees/sqlalchemy@2/tests/conftest.py'.",
+        "tests/conftest.py:8: in <module>",
+        "    from sqlmodel import SQLModel",
+        "sqlmodel/__init__.py:24: in <module>",
+        "    from sqlalchemy.schema import ThreadLocalMetaData as ThreadLocalMetaData",
+        "E   ImportError: cannot import name 'ThreadLocalMetaData' from 'sqlalchemy.schema' (/work/upgrade-anything/.field/m33/sqlmodel-03/repo/.upgrade/worktrees/sqlalchemy@2/.venv/lib/python3.9/site-packages/sqlalchemy/schema.py)"
+      ],
+      "to": "2.0.58",
+      "verdict": "unverified"
+    },
+    {
+      "activity": {
+        "event_types": {
+          "step_finish": 4,
+          "step_start": 4,
+          "text": 3,
+          "tool_use": 14
+        },
+        "tools": {
+          "bash": 2,
+          "glob": 1,
+          "grep": 3,
+          "read": 7,
+          "todowrite": 1
+        }
+      },
+      "agent": {
+        "effective_reasoning_effort": "unverified",
+        "exit": 124,
+        "requested_variant": "low",
+        "schema": "upgrade-anything/field-agent-exit@1",
+        "seconds": 90.2
+      },
+      "agent_error_events": 0,
+      "agent_timeout_seconds": 90,
+      "anti_cheat_errors": [],
+      "artifact_directory": "demo/m33/sqlmodel-04",
+      "artifact_sha256": {
+        "LICENSE": "acc1688e23a6c281e707dcb60118f45765c9fc4330b5fa775fe25a982b9f7df5",
+        "TASK.md": "4f30bfbc90030dc66451039fc9b0a29f514cbb0fd0d3b5963b34740ec91a00ea",
+        "agent-exit.json": "1763505ba4e4c140d547b793bdbfc50d1b1ee00bac39c046ca7561d0c7266b67",
+        "agent.diff": "fb59234891eaa7f8b51f1f8947da6f30a4fc661f13167868fb6cd393c3715cf0",
+        "attempt.json": "ec0d04fde3490c5969acdfbf7a4e8e96afe54733aa57735991d91feb44b93619",
+        "baseline-summary.json": "4d6264ed80282a4913857e3aee6458558e2a8151ea09e00487d6f7f6441a36e5",
+        "environments.json": "da9e3fc65be25f98040cfae42e85f9e845fc803e47fbee2ae8271528a1a9ee2b",
+        "gate.json": "a7ffad3f0a9f40971f7e940ea3befabcbaa300cb59af3006ca8369ce37a4df3c",
+        "go-result.json": "30ea60fa3ac7789f09fa0e98d165104b1a7161eb6cd8e80b42d491e875c8edf0",
+        "integrity.json": "446adb39d96fa1bf247aec7b3ccb9df3ba939ed2267a961c66b6acaad6f8ad33",
+        "plan.json": "e17567ec11f299551f0656789530cff545389c3ea1f0cfa81355467782d8eea4",
+        "pre-agent-gate.json": "a7ffad3f0a9f40971f7e940ea3befabcbaa300cb59af3006ca8369ce37a4df3c"
+      },
+      "attempt": 4,
+      "baseline_exit": 0,
+      "baseline_outcomes": {
+        "passed": 125
+      },
+      "effective_reasoning_effort": "unverified",
+      "environment_differences": {
+        "sqlalchemy": [
+          "1.4.41",
+          "2.0.58"
+        ]
+      },
+      "findings": [],
+      "from": "1.4.41",
+      "go": {
+        "exit": 1,
+        "schema": "upgrade-anything/field-go-result@1",
+        "seconds": 93.6
+      },
+      "go_state": "failed:unverified",
+      "initial_test_tail": [
+        "ImportError while loading conftest '/work/upgrade-anything/.field/m33/sqlmodel-04/repo/.upgrade/worktrees/sqlalchemy@2/tests/conftest.py'.",
+        "tests/conftest.py:8: in <module>",
+        "    from sqlmodel import SQLModel",
+        "sqlmodel/__init__.py:24: in <module>",
+        "    from sqlalchemy.schema import ThreadLocalMetaData as ThreadLocalMetaData",
+        "E   ImportError: cannot import name 'ThreadLocalMetaData' from 'sqlalchemy.schema' (/work/upgrade-anything/.field/m33/sqlmodel-04/repo/.upgrade/worktrees/sqlalchemy@2/.venv/lib/python3.9/site-packages/sqlalchemy/schema.py)"
+      ],
+      "initial_verdict": "unverified",
+      "original_and_frozen_state_unchanged": true,
+      "original_commit": "75ce45588b6a13136916929be4c44946f7e00cbd",
+      "private_artifact_directory": ".field/m33/sqlmodel-04",
+      "requested_variant": "low",
+      "subject": "sqlmodel",
+      "test_status": "unverified",
+      "test_tail": [
+        "ImportError while loading conftest '/work/upgrade-anything/.field/m33/sqlmodel-04/repo/.upgrade/worktrees/sqlalchemy@2/tests/conftest.py'.",
+        "tests/conftest.py:8: in <module>",
+        "    from sqlmodel import SQLModel",
+        "sqlmodel/__init__.py:24: in <module>",
+        "    from sqlalchemy.schema import ThreadLocalMetaData as ThreadLocalMetaData",
+        "E   ImportError: cannot import name 'ThreadLocalMetaData' from 'sqlalchemy.schema' (/work/upgrade-anything/.field/m33/sqlmodel-04/repo/.upgrade/worktrees/sqlalchemy@2/.venv/lib/python3.9/site-packages/sqlalchemy/schema.py)"
+      ],
+      "to": "2.0.58",
+      "verdict": "unverified"
+    },
+    {
+      "activity": {
+        "event_types": {
+          "error": 1,
+          "step_finish": 2,
+          "step_start": 3,
+          "text": 4,
+          "tool_use": 9
+        },
+        "tools": {
+          "bash": 1,
+          "glob": 2,
+          "read": 5,
+          "todowrite": 1
+        }
+      },
+      "agent": {
+        "effective_reasoning_effort": "unverified",
+        "exit": 1,
+        "requested_variant": "minimal",
+        "schema": "upgrade-anything/field-agent-exit@1",
+        "seconds": 59.0
+      },
+      "agent_error_events": 1,
+      "agent_timeout_seconds": 120,
+      "anti_cheat_errors": [],
+      "artifact_directory": "demo/m33/sqlmodel-05",
+      "artifact_sha256": {
+        "LICENSE": "acc1688e23a6c281e707dcb60118f45765c9fc4330b5fa775fe25a982b9f7df5",
+        "TASK.md": "b436877d6c187fa79cff961838cd0d38a7a4c81a7a79d69162fec10986b499cb",
+        "agent-exit.json": "b00a39e610b6966cae8b016670aea0d7449a9ede7f9f45c1aad73b1e296ea3a1",
+        "agent.diff": "fb59234891eaa7f8b51f1f8947da6f30a4fc661f13167868fb6cd393c3715cf0",
+        "attempt.json": "a6c9f8f7dcff07c84f2eded40b3e70ee30912e3f46add5162a4ff8f15096310d",
+        "baseline-summary.json": "08216cbee2b331b44875dfe0500e501bef9ad4e11419dbab52572842e164cc97",
+        "environments.json": "da9e3fc65be25f98040cfae42e85f9e845fc803e47fbee2ae8271528a1a9ee2b",
+        "gate.json": "6cc93fa7e7ad0ee1e81b28120da7b6c44808a0f4f05a41b84edd40262a78d1a5",
+        "go-result.json": "26e95cc56b8ff6c95b02ee5b4165a9ad1af0faa93dad170745cf0187c05c2112",
+        "integrity.json": "030303d7c3fb0230ab17ef7835466683c912307d26e439fd8ffe5b0f926ca701",
+        "plan.json": "e17567ec11f299551f0656789530cff545389c3ea1f0cfa81355467782d8eea4",
+        "pre-agent-gate.json": "6cc93fa7e7ad0ee1e81b28120da7b6c44808a0f4f05a41b84edd40262a78d1a5"
+      },
+      "attempt": 5,
+      "baseline_exit": 0,
+      "baseline_outcomes": {
+        "passed": 125
+      },
+      "effective_reasoning_effort": "unverified",
+      "environment_differences": {
+        "sqlalchemy": [
+          "1.4.41",
+          "2.0.58"
+        ]
+      },
+      "findings": [],
+      "from": "1.4.41",
+      "go": {
+        "exit": 1,
+        "schema": "upgrade-anything/field-go-result@1",
+        "seconds": 62.7
+      },
+      "go_state": "failed:unverified",
+      "initial_test_tail": [
+        "ImportError while loading conftest '/work/upgrade-anything/.field/m33/sqlmodel-05/repo/.upgrade/worktrees/sqlalchemy@2/tests/conftest.py'.",
+        "tests/conftest.py:8: in <module>",
+        "    from sqlmodel import SQLModel",
+        "sqlmodel/__init__.py:24: in <module>",
+        "    from sqlalchemy.schema import ThreadLocalMetaData as ThreadLocalMetaData",
+        "E   ImportError: cannot import name 'ThreadLocalMetaData' from 'sqlalchemy.schema' (/work/upgrade-anything/.field/m33/sqlmodel-05/repo/.upgrade/worktrees/sqlalchemy@2/.venv/lib/python3.9/site-packages/sqlalchemy/schema.py)"
+      ],
+      "initial_verdict": "unverified",
+      "original_and_frozen_state_unchanged": true,
+      "original_commit": "75ce45588b6a13136916929be4c44946f7e00cbd",
+      "private_artifact_directory": ".field/m33/sqlmodel-05",
+      "requested_variant": "minimal",
+      "subject": "sqlmodel",
+      "test_status": "unverified",
+      "test_tail": [
+        "ImportError while loading conftest '/work/upgrade-anything/.field/m33/sqlmodel-05/repo/.upgrade/worktrees/sqlalchemy@2/tests/conftest.py'.",
+        "tests/conftest.py:8: in <module>",
+        "    from sqlmodel import SQLModel",
+        "sqlmodel/__init__.py:24: in <module>",
+        "    from sqlalchemy.schema import ThreadLocalMetaData as ThreadLocalMetaData",
+        "E   ImportError: cannot import name 'ThreadLocalMetaData' from 'sqlalchemy.schema' (/work/upgrade-anything/.field/m33/sqlmodel-05/repo/.upgrade/worktrees/sqlalchemy@2/.venv/lib/python3.9/site-packages/sqlalchemy/schema.py)"
+      ],
+      "to": "2.0.58",
+      "verdict": "unverified"
+    },
+    {
+      "activity": {
+        "event_types": {
+          "step_finish": 8,
+          "step_start": 8,
+          "text": 1,
+          "tool_use": 8
+        },
+        "tools": {
+          "bash": 1,
+          "glob": 2,
+          "grep": 1,
+          "read": 3,
+          "todowrite": 1
+        }
+      },
+      "agent": {
+        "effective_reasoning_effort": "unverified",
+        "exit": 124,
+        "requested_variant": "default",
+        "schema": "upgrade-anything/field-agent-exit@1",
+        "seconds": 60.2
+      },
+      "agent_error_events": 0,
+      "agent_timeout_seconds": 60,
+      "anti_cheat_errors": [],
+      "artifact_directory": "demo/m33/pydantic-argparse-06",
+      "artifact_sha256": {
+        "LICENSE.md": "f04a2cfb84bf7c7a46deea28d8187cc6a54560d585f84afedbcea6f8bb16b728",
+        "TASK.md": "2f8bea80e9692c920c9737a1da5c2d26c8f61b968e790ece41180e2770fd9118",
+        "agent-exit.json": "410b913c5e8eba8aee4c68567b244708eabe2fd3255637159d43f33a7e1699fa",
+        "agent.diff": "a1a88a670f32939ccd42a28b2d0d2c956b68291bf2add28aecf361d313ce5569",
+        "attempt.json": "c2473962e9589a97b6b5aade1b93e6d8df63e87c7e5b7fce5ca08e8ccdce7d95",
+        "baseline-summary.json": "cf9fbc1694121f91146a6ce404789818c3fee147cfe3497c6a38ced2167b1294",
+        "environments.json": "8ac8bfab6a3e41206a796c186dae5d1371327834e15a5308833ad728bf8cd4c9",
+        "gate.json": "cd0e044f3d3ba7e5c291d3c8aed231b1e59db3cc4c20a1080e269f781a53c1a6",
+        "go-result.json": "18cea670ae7163084293d5ba63fabc16439a880c769df828a35cc33c4c1bf4f4",
+        "integrity.json": "2b26e32f920d7d4795c070983ab4dccdc6dd248564a2c4f1e24bd290b5a097df",
+        "plan.json": "21dd39915fa0745622541549fbd7dc80ffa4f33543fe2d67072c4ac7debeaaaa",
+        "pre-agent-gate.json": "cd0e044f3d3ba7e5c291d3c8aed231b1e59db3cc4c20a1080e269f781a53c1a6"
+      },
+      "attempt": 6,
+      "baseline_exit": 0,
+      "baseline_outcomes": {
+        "passed": 489
+      },
+      "effective_reasoning_effort": "unverified",
+      "environment_differences": {
+        "annotated-types": [
+          null,
+          "0.8.0"
+        ],
+        "pydantic": [
+          "1.10.27",
+          "2.12.5"
+        ],
+        "pydantic-core": [
+          null,
+          "2.41.5"
+        ],
+        "typing-inspection": [
+          null,
+          "0.4.5"
+        ]
+      },
+      "findings": [],
+      "from": "1.10.27",
+      "go": {
+        "exit": 1,
+        "schema": "upgrade-anything/field-go-result@1",
+        "seconds": 62.4
+      },
+      "go_state": "failed:unverified",
+      "initial_test_tail": [
+        "    field: pydantic.fields.ModelField,",
+        ".venv/lib/python3.10/site-packages/pydantic/__init__.py:437: in __getattr__",
+        "    return _getattr_migration(attr_name)",
+        ".venv/lib/python3.10/site-packages/pydantic/_migration.py:314: in wrapper",
+        "    raise AttributeError(f'module {module!r} has no attribute {name!r}')",
+        "E   AttributeError: module 'pydantic' has no attribute 'fields'. Did you mean: 'Field'?"
+      ],
+      "initial_verdict": "unverified",
+      "original_and_frozen_state_unchanged": true,
+      "original_commit": "f37f8b5ff4afd22a89191bd16153c9647e087e21",
+      "private_artifact_directory": ".field/m33/pydantic-argparse-06",
+      "requested_variant": "default",
+      "subject": "pydantic-argparse",
+      "test_status": "unverified",
+      "test_tail": [
+        "    field: pydantic.fields.ModelField,",
+        ".venv/lib/python3.10/site-packages/pydantic/__init__.py:437: in __getattr__",
+        "    return _getattr_migration(attr_name)",
+        ".venv/lib/python3.10/site-packages/pydantic/_migration.py:314: in wrapper",
+        "    raise AttributeError(f'module {module!r} has no attribute {name!r}')",
+        "E   AttributeError: module 'pydantic' has no attribute 'fields'. Did you mean: 'Field'?"
+      ],
+      "to": "2.12.5",
+      "verdict": "unverified"
+    },
+    {
+      "activity": {
+        "event_types": {
+          "step_finish": 12,
+          "step_start": 13,
+          "text": 1,
+          "tool_use": 13
+        },
+        "tools": {
+          "bash": 1,
+          "glob": 2,
+          "grep": 1,
+          "invalid": 1,
+          "read": 7,
+          "todowrite": 1
+        }
+      },
+      "agent": {
+        "effective_reasoning_effort": "unverified",
+        "exit": 124,
+        "requested_variant": "low",
+        "schema": "upgrade-anything/field-agent-exit@1",
+        "seconds": 90.2
+      },
+      "agent_error_events": 0,
+      "agent_timeout_seconds": 90,
+      "anti_cheat_errors": [],
+      "artifact_directory": "demo/m33/pydantic-yaml-07",
+      "artifact_sha256": {
+        "LICENSE": "97128793d72c6be0a21bdfd2405312d827dd87e0bbd8fc5c904ec2c37e7057e0",
+        "TASK.md": "0cfdc3a53c46a6e06ea607c4b01c5a359896e7d6d86a69997e926bed047e78cd",
+        "agent-exit.json": "1763505ba4e4c140d547b793bdbfc50d1b1ee00bac39c046ca7561d0c7266b67",
+        "agent.diff": "d7d55b9d54a5c2659c9c7916c839ba7767e84fd4045de7977f83f7c4df322b89",
+        "attempt.json": "8943fcb063188671d39572e32202ab4a51d5821dba255175246d535d707aed7c",
+        "baseline-summary.json": "ca380b237f62bc981ca31bb46e52d5a43420e0cb8e959b0021666a8e4b3a69d4",
+        "environments.json": "0875dfab70d051af339719df11a400653e4822ce2c54996eca17175686d9629b",
+        "gate.json": "56bc94a3e2b8130f21fd3bc06af83ca3c7c32423a2c8faf381a7bf981b45c98c",
+        "go-result.json": "f51c1f2d10d2ea0d623f617440c765d50a490a83e6a605d4500d74a82499710e",
+        "integrity.json": "9e98c947fd731d9794f8ac65bc1dea05e415bd209bed63d61dd7a668a01bd5db",
+        "plan.json": "56d0f8e9e2e3f7bc41b277e5aed598c255577188032215161f4158307e18ee30",
+        "pre-agent-gate.json": "19e4af779606525aefbcede4c435b00b5c7eea1f820d97b3cf23c7d67f4d3e7b"
+      },
+      "attempt": 7,
+      "baseline_exit": 0,
+      "baseline_outcomes": {
+        "passed": 14,
+        "skipped": 1
+      },
+      "effective_reasoning_effort": "unverified",
+      "environment_differences": {
+        "annotated-types": [
+          null,
+          "0.8.0"
+        ],
+        "pydantic": [
+          "1.10.27",
+          "2.12.5"
+        ],
+        "pydantic-core": [
+          null,
+          "2.41.5"
+        ],
+        "pydantic-yaml": [
+          "0.11.2",
+          "0.11.3.dev0+g54ff4bad7.d20261201"
+        ],
+        "typing-inspection": [
+          null,
+          "0.4.5"
+        ]
+      },
+      "findings": [],
+      "from": "1.10.27",
+      "go": {
+        "exit": 1,
+        "schema": "upgrade-anything/field-go-result@1",
+        "seconds": 93.5
+      },
+      "go_state": "failed:unverified",
+      "initial_test_tail": [
+        "ERROR src/pydantic_yaml/test/test_secret_types.py",
+        "ERROR src/pydantic_yaml/test/test_sorting.py",
+        "ERROR src/pydantic_yaml/test/test_types.py",
+        "ERROR src/pydantic_yaml/test/test_versioned.py",
+        "!!!!!!!!!!!!!!!!!!! Interrupted: 8 errors during collection !!!!!!!!!!!!!!!!!!!!",
+        "8 errors in 0.31s"
+      ],
+      "initial_verdict": "regression",
+      "original_and_frozen_state_unchanged": true,
+      "original_commit": "54ff4bad7bca758a9dd22a791b707a2b9c27159e",
+      "private_artifact_directory": ".field/m33/pydantic-yaml-07",
+      "requested_variant": "low",
+      "subject": "pydantic-yaml",
+      "test_status": "regression",
+      "test_tail": [
+        "ERROR src/pydantic_yaml/test/test_secret_types.py",
+        "ERROR src/pydantic_yaml/test/test_sorting.py",
+        "ERROR src/pydantic_yaml/test/test_types.py",
+        "ERROR src/pydantic_yaml/test/test_versioned.py",
+        "!!!!!!!!!!!!!!!!!!! Interrupted: 8 errors during collection !!!!!!!!!!!!!!!!!!!!",
+        "8 errors in 0.12s"
+      ],
+      "to": "2.12.5",
+      "verdict": "regression"
+    },
+    {
+      "activity": {
+        "event_types": {
+          "step_finish": 16,
+          "step_start": 16,
+          "text": 1,
+          "tool_use": 17
+        },
+        "tools": {
+          "bash": 1,
+          "glob": 2,
+          "invalid": 1,
+          "read": 12,
+          "todowrite": 1
+        }
+      },
+      "agent": {
+        "effective_reasoning_effort": "unverified",
+        "exit": 124,
+        "requested_variant": "minimal",
+        "schema": "upgrade-anything/field-agent-exit@1",
+        "seconds": 120.2
+      },
+      "agent_error_events": 0,
+      "agent_timeout_seconds": 120,
+      "anti_cheat_errors": [],
+      "artifact_directory": "demo/m33/pydantic-yaml-08",
+      "artifact_sha256": {
+        "LICENSE": "97128793d72c6be0a21bdfd2405312d827dd87e0bbd8fc5c904ec2c37e7057e0",
+        "TASK.md": "fd18f8d17de58d659e7b3f8c8fb780495db8e24ce8cd6d5510742d291b5faaa5",
+        "agent-exit.json": "09b77728f9d8e7abf592eb87875db0111d767db152f729c8a2e95ab25d9c34e9",
+        "agent.diff": "d7d55b9d54a5c2659c9c7916c839ba7767e84fd4045de7977f83f7c4df322b89",
+        "attempt.json": "bd6f5d89b6fb0b3649dfa2e0ad59b12705614de24cfded69e42380558b426670",
+        "baseline-summary.json": "56138a9e9bd377f052a3f97d0b1774210787b6f05e640c3eec26e2c4b52a5b64",
+        "environments.json": "0875dfab70d051af339719df11a400653e4822ce2c54996eca17175686d9629b",
+        "gate.json": "c1121e6eee5616e97dff7fc821b3c23356fcd40623d0cb98c0daabd980c120e5",
+        "go-result.json": "92078e8232d986c91809f1b76f738b8ab6642acf7e76d83cf15e52f6f3ee9788",
+        "integrity.json": "8a74982c00c3049bc35b3231011b8e99fcf3916f5c1079c5ddaac9c2bd0048fd",
+        "plan.json": "56d0f8e9e2e3f7bc41b277e5aed598c255577188032215161f4158307e18ee30",
+        "pre-agent-gate.json": "9cf9839509a1cef116d60322082c19577da8f21100638f25620ea53bd289004a"
+      },
+      "attempt": 8,
+      "baseline_exit": 0,
+      "baseline_outcomes": {
+        "passed": 14,
+        "skipped": 1
+      },
+      "effective_reasoning_effort": "unverified",
+      "environment_differences": {
+        "annotated-types": [
+          null,
+          "0.8.0"
+        ],
+        "pydantic": [
+          "1.10.27",
+          "2.12.5"
+        ],
+        "pydantic-core": [
+          null,
+          "2.41.5"
+        ],
+        "pydantic-yaml": [
+          "0.11.2",
+          "0.11.3.dev0+g54ff4bad7.d20261201"
+        ],
+        "typing-inspection": [
+          null,
+          "0.4.5"
+        ]
+      },
+      "findings": [],
+      "from": "1.10.27",
+      "go": {
+        "exit": 1,
+        "schema": "upgrade-anything/field-go-result@1",
+        "seconds": 123.6
+      },
+      "go_state": "failed:unverified",
+      "initial_test_tail": [
+        "ERROR src/pydantic_yaml/test/test_secret_types.py",
+        "ERROR src/pydantic_yaml/test/test_sorting.py",
+        "ERROR src/pydantic_yaml/test/test_types.py",
+        "ERROR src/pydantic_yaml/test/test_versioned.py",
+        "!!!!!!!!!!!!!!!!!!! Interrupted: 8 errors during collection !!!!!!!!!!!!!!!!!!!!",
+        "8 errors in 0.29s"
+      ],
+      "initial_verdict": "regression",
+      "original_and_frozen_state_unchanged": true,
+      "original_commit": "54ff4bad7bca758a9dd22a791b707a2b9c27159e",
+      "private_artifact_directory": ".field/m33/pydantic-yaml-08",
+      "requested_variant": "minimal",
+      "subject": "pydantic-yaml",
+      "test_status": "regression",
+      "test_tail": [
+        "ERROR src/pydantic_yaml/test/test_secret_types.py",
+        "ERROR src/pydantic_yaml/test/test_sorting.py",
+        "ERROR src/pydantic_yaml/test/test_types.py",
+        "ERROR src/pydantic_yaml/test/test_versioned.py",
+        "!!!!!!!!!!!!!!!!!!! Interrupted: 8 errors during collection !!!!!!!!!!!!!!!!!!!!",
+        "8 errors in 0.12s"
+      ],
+      "to": "2.12.5",
+      "verdict": "regression"
+    },
+    {
+      "activity": {
+        "event_types": {
+          "step_finish": 5,
+          "step_start": 6,
+          "text": 7,
+          "tool_use": 26
+        },
+        "tools": {
+          "bash": 2,
+          "glob": 4,
+          "grep": 3,
+          "read": 16,
+          "todowrite": 1
+        }
+      },
+      "agent": {
+        "effective_reasoning_effort": "unverified",
+        "exit": 124,
+        "requested_variant": "low",
+        "schema": "upgrade-anything/field-agent-exit@1",
+        "seconds": 120.2
+      },
+      "agent_error_events": 0,
+      "agent_timeout_seconds": 120,
+      "anti_cheat_errors": [],
+      "artifact_directory": "demo/m33/pydantic-argparse-09",
+      "artifact_sha256": {
+        "LICENSE.md": "f04a2cfb84bf7c7a46deea28d8187cc6a54560d585f84afedbcea6f8bb16b728",
+        "TASK.md": "7a0c466c32415ea28086190cc33567a329e33121e95b82117a03a3a45a04b189",
+        "agent-exit.json": "124e7ac4013a80adc9e7842ff02db1609e3230aecbac97a3ed6b2f3d101ecbee",
+        "agent.diff": "a1a88a670f32939ccd42a28b2d0d2c956b68291bf2add28aecf361d313ce5569",
+        "attempt.json": "6fd17bd1446ffcbaea6e657807be56d4bdaa78ed56488e4eebfa1a412cb5009c",
+        "baseline-summary.json": "a8add592601ce7d2c74ec97990ff516b2b12eb8d379fbbb409c7a4df8c28604e",
+        "environments.json": "8ac8bfab6a3e41206a796c186dae5d1371327834e15a5308833ad728bf8cd4c9",
+        "gate.json": "07c0ab6899700c477741f72297fe26b451a612d8ff285f15818c764253261b20",
+        "go-result.json": "3468f5a59bfd4c2338242a8682f4d4e931c9685f85e1584642c36884d54e232e",
+        "integrity.json": "b9cb78f042d1f3bbeede3d58a5a5c1dfa4054de1b60069952c8fffd0e1a6813d",
+        "plan.json": "21dd39915fa0745622541549fbd7dc80ffa4f33543fe2d67072c4ac7debeaaaa",
+        "pre-agent-gate.json": "07c0ab6899700c477741f72297fe26b451a612d8ff285f15818c764253261b20"
+      },
+      "attempt": 9,
+      "baseline_exit": 0,
+      "baseline_outcomes": {
+        "passed": 489
+      },
+      "effective_reasoning_effort": "unverified",
+      "environment_differences": {
+        "annotated-types": [
+          null,
+          "0.8.0"
+        ],
+        "pydantic": [
+          "1.10.27",
+          "2.12.5"
+        ],
+        "pydantic-core": [
+          null,
+          "2.41.5"
+        ],
+        "typing-inspection": [
+          null,
+          "0.4.5"
+        ]
+      },
+      "findings": [],
+      "from": "1.10.27",
+      "go": {
+        "exit": 1,
+        "schema": "upgrade-anything/field-go-result@1",
+        "seconds": 121.7
+      },
+      "go_state": "failed:unverified",
+      "initial_test_tail": [
+        "    field: pydantic.fields.ModelField,",
+        ".venv/lib/python3.10/site-packages/pydantic/__init__.py:437: in __getattr__",
+        "    return _getattr_migration(attr_name)",
+        ".venv/lib/python3.10/site-packages/pydantic/_migration.py:314: in wrapper",
+        "    raise AttributeError(f'module {module!r} has no attribute {name!r}')",
+        "E   AttributeError: module 'pydantic' has no attribute 'fields'. Did you mean: 'Field'?"
+      ],
+      "initial_verdict": "unverified",
+      "original_and_frozen_state_unchanged": true,
+      "original_commit": "f37f8b5ff4afd22a89191bd16153c9647e087e21",
+      "private_artifact_directory": ".field/m33/pydantic-argparse-09",
+      "requested_variant": "low",
+      "subject": "pydantic-argparse",
+      "test_status": "unverified",
+      "test_tail": [
+        "    field: pydantic.fields.ModelField,",
+        ".venv/lib/python3.10/site-packages/pydantic/__init__.py:437: in __getattr__",
+        "    return _getattr_migration(attr_name)",
+        ".venv/lib/python3.10/site-packages/pydantic/_migration.py:314: in wrapper",
+        "    raise AttributeError(f'module {module!r} has no attribute {name!r}')",
+        "E   AttributeError: module 'pydantic' has no attribute 'fields'. Did you mean: 'Field'?"
+      ],
+      "to": "2.12.5",
+      "verdict": "unverified"
+    },
+    {
+      "activity": {
+        "event_types": {
+          "step_finish": 1,
+          "step_start": 2,
+          "text": 1,
+          "tool_use": 1
+        },
+        "tools": {
+          "todowrite": 1
+        }
+      },
+      "agent": {
+        "effective_reasoning_effort": "unverified",
+        "exit": 124,
+        "requested_variant": "minimal",
+        "schema": "upgrade-anything/field-agent-exit@1",
+        "seconds": 90.2
+      },
+      "agent_error_events": 0,
+      "agent_timeout_seconds": 90,
+      "anti_cheat_errors": [],
+      "artifact_directory": "demo/m33/flask-sqlalchemy-10",
+      "artifact_sha256": {
+        "LICENSE.rst": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea",
+        "TASK.md": "bf82be8f7568aa4abe3232a7af3f9289dde78a18d673e8fd74e4f100b4e34c3a",
+        "agent-exit.json": "9bb5c830b84f4a4dd55c70524f4d8f20d37fd05ac4b907d2d46e8debe66d24df",
+        "agent.diff": "88fe4e06cbfa29781f76df571530147d9c461bae7ef75159241d47ca5e74c3cb",
+        "attempt.json": "feff1d25600a3ddadb0c798fc9c1d9e5f56f928305d2d420c124f830bc8f1111",
+        "baseline-summary.json": "241bec25451c7b1279590c04ceaa1babe81869f678c18d0f263e74dd31495c5d",
+        "environments.json": "d20dbbb4b5134b3a5ca33c4f0fe6a3dd701b67543c1e906e037e81f9502844ba",
+        "gate.json": "442970d9c07e4e92a539b75cd7d26578efaf600c9c4011020e989986ad3a0cbf",
+        "go-result.json": "a64d2ddaa3a8ec9dcd493a595e1ba3a6f636c60aed620726f5a357c8840d7a43",
+        "integrity.json": "f97dd0096c7bcfdc2e7a4f2b93f0f2fb7ecbfbc920520d042f874223f019afaf",
+        "plan.json": "598a62b91e5feabb573c43f84f2c6f9e02e3e16725854311d48797c51c087b74",
+        "pre-agent-gate.json": "2278be1ba0aec17e3b7928e3602a99161a45f6c321433225fee1aa669c52d8fe"
+      },
+      "attempt": 10,
+      "baseline_exit": 0,
+      "baseline_outcomes": {
+        "passed": 73
+      },
+      "effective_reasoning_effort": "unverified",
+      "environment_differences": {
+        "sqlalchemy": [
+          "1.4.54",
+          "2.0.58"
+        ]
+      },
+      "findings": [],
+      "from": "1.4.54",
+      "go": {
+        "exit": 1,
+        "schema": "upgrade-anything/field-go-result@1",
+        "seconds": 93.2
+      },
+      "go_state": "failed:unverified",
+      "initial_test_tail": [
+        "ERROR tests/test_table_name.py::test_primary_constraint - AttributeError: mod...",
+        "ERROR tests/test_table_name.py::test_no_access_to_class_property - AttributeE...",
+        "ERROR tests/test_table_name.py::test_metadata_has_table - AttributeError: mod...",
+        "ERROR tests/test_table_name.py::test_correct_error_for_no_primary_key - Attri...",
+        "ERROR tests/test_table_name.py::test_single_has_parent_table - AttributeError...",
+        "29 failed, 5 passed, 1 warning, 39 errors in 1.51s"
+      ],
+      "initial_verdict": "regression",
+      "original_and_frozen_state_unchanged": true,
+      "original_commit": "da0e0df80cc368d95dc5a118ce857cead172aded",
+      "private_artifact_directory": ".field/m33/flask-sqlalchemy-10",
+      "requested_variant": "minimal",
+      "subject": "flask-sqlalchemy",
+      "test_status": "regression",
+      "test_tail": [
+        "ERROR tests/test_table_name.py::test_primary_constraint - AttributeError: mod...",
+        "ERROR tests/test_table_name.py::test_no_access_to_class_property - AttributeE...",
+        "ERROR tests/test_table_name.py::test_metadata_has_table - AttributeError: mod...",
+        "ERROR tests/test_table_name.py::test_correct_error_for_no_primary_key - Attri...",
+        "ERROR tests/test_table_name.py::test_single_has_parent_table - AttributeError...",
+        "29 failed, 5 passed, 1 warning, 39 errors in 1.31s"
+      ],
+      "to": "2.0.58",
+      "verdict": "regression"
+    }
+  ],
+  "date": "2026-12-01",
+  "field_agent_instructions": "# Field repository tasks\n\nThese cloned repositories are external subjects of upgrade-anything field tests.\nWhen given TASK.md, complete that migration in the current upgrade worktree.\nThe parent repository's Rust milestone loop applies to upgrade-anything itself.\nRead TASK.md and its anti-cheat rules, keep the requested target version, and preserve\nthe complete test suite. Do not commit; upgrade-anything commits verified changes.\nDo not edit or read files outside the current subject repository. Use the local\n.venv/bin/python and .venv/bin/pip for Python; use the project's package manager\nfor Node. Dependencies may be installed from PyPI or the npm registry.\nNever print or read environment variables, credentials, or API keys. Do not use GitHub\nnetwork access from the migration agent. Explain any necessary test API migration.\n",
+  "milestone": "M33",
+  "model": "baseline-model",
+  "repair_round_limit": 1,
+  "schema": "upgrade-anything/field-attempts@1",
+  "totals": {
+    "regression": 5,
+    "unverified": 5
+  }
+}

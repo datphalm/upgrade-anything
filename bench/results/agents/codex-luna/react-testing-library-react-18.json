@@ -1,0 +1,58 @@
+{
+  "agent": "Codex (gpt-5.6-luna)",
+  "cases": [
+    {
+      "agent": "Codex (gpt-5.6-luna)",
+      "agent_round_logs": [
+        "react-testing-library-react-18\\react@18-round-1.log",
+        "react-testing-library-react-18\\react@18-round-2.log",
+        "react-testing-library-react-18\\react@18-round-3.log"
+      ],
+      "ecosystem": "node",
+      "error": null,
+      "findings": [
+        {
+          "details": [
+            "test runner reported failures despite exit code 0",
+            "dependency installation failed: install Node dependencies failed with exit code: 0xfffff030: npm error code EPERM\nnpm error syscall mkdir\nnpm error path C:\\Users\\user\\AppData\\Local\\Temp\\upgrade-bench-react-testing-library-react-18-rmo0m6f8\\repo\\.upgrade\\worktrees\\react@18\\node_modules\\@babel\\runtime\nnpm error errno -4048\nnpm error Error: EPERM: operation not permitted, mkdir 'C:\\Users\\user\\AppData\\Local\\Temp\\upgrade-bench-react-testing-library-react-18-rmo0m6f8\\repo\\.upgrade\\worktrees\\react@18\\node_modules\\@babel\\runtime'\nnpm error     at async mkdir (node:internal/fs/promises:1719:10)\nnpm error     at async C:\\Program Files\\nodejs\\node_modules\\npm\\node_modules\\@npmcli\\arborist\\lib\\arborist\\reify.js:624:20\nnpm error     at async Promise.allSettled (index 0)\nnpm error     at async #reifyPackages (C:\\Program Files\\nodejs\\node_modules\\npm\\node_modules\\@npmcli\\arborist\\lib\\arborist\\reify.js:353:11)\nnpm error     at async Arborist.reify (C:\\Program Files\\nodejs\\node_modules\\npm\\node_modules\\@npmcli\\arborist\\lib\\arborist\\reify.js:139:7)\nnpm error     at async Install.exec (C:\\Program Files\\nodejs\\node_modules\\npm\\lib\\commands\\install.js:158:5)\nnpm error     at async Npm.exec (C:\\Program Files\\nodejs\\node_modules\\npm\\lib\\npm.js:193:9)\nnpm error     at async module.exports (C:\\Program Files\\nodejs\\node_modules\\npm\\lib\\cli\\entry.js:67:5) {\nnpm error   errno: -4048,\nnpm error   code: 'EPERM',\nnpm error   syscall: 'mkdir',\nnpm error   path: 'C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\upgrade-bench-react-testing-library-react-18-rmo0m6f8\\\\repo\\\\.upgrade\\\\worktrees\\\\react@18\\\\node_modules\\\\@babel\\\\runtime'\nnpm error }\nnpm error\nnpm error The operation was rejected by your operating system.\nnpm error It's possible that the file was already in use (by a text editor or antivirus), or that you lack permissions to access it.\nnpm error\nnpm error If you believe this might be a permissions issue, please double-check the permissions of the file and its containing directories, or try running the command again as root/Administrator.\nnpm error A complete log of this run can be found in: C:\\Users\\user\\AppData\\Local\\npm-cache\\_logs\\2026-12-02T12_50_42_871Z-debug-0.log\n"
+          ],
+          "paths": [],
+          "rule": "tests-regression",
+          "severity": "blocking"
+        }
+      ],
+      "from": "17.0.2",
+      "id": "react-testing-library-react-18",
+      "package": "react",
+      "rounds": 3,
+      "rungs": [
+        {
+          "findings": [
+            {
+              "details": [
+                "test runner reported failures despite exit code 0",
+                "dependency installation failed: install Node dependencies failed with exit code: 0xfffff030: npm error code EPERM\nnpm error syscall mkdir\nnpm error path C:\\Users\\user\\AppData\\Local\\Temp\\upgrade-bench-react-testing-library-react-18-rmo0m6f8\\repo\\.upgrade\\worktrees\\react@18\\node_modules\\@babel\\runtime\nnpm error errno -4048\nnpm error Error: EPERM: operation not permitted, mkdir 'C:\\Users\\user\\AppData\\Local\\Temp\\upgrade-bench-react-testing-library-react-18-rmo0m6f8\\repo\\.upgrade\\worktrees\\react@18\\node_modules\\@babel\\runtime'\nnpm error     at async mkdir (node:internal/fs/promises:1719:10)\nnpm error     at async C:\\Program Files\\nodejs\\node_modules\\npm\\node_modules\\@npmcli\\arborist\\lib\\arborist\\reify.js:624:20\nnpm error     at async Promise.allSettled (index 0)\nnpm error     at async #reifyPackages (C:\\Program Files\\nodejs\\node_modules\\npm\\node_modules\\@npmcli\\arborist\\lib\\arborist\\reify.js:353:11)\nnpm error     at async Arborist.reify (C:\\Program Files\\nodejs\\node_modules\\npm\\node_modules\\@npmcli\\arborist\\lib\\arborist\\reify.js:139:7)\nnpm error     at async Install.exec (C:\\Program Files\\nodejs\\node_modules\\npm\\lib\\commands\\install.js:158:5)\nnpm error     at async Npm.exec (C:\\Program Files\\nodejs\\node_modules\\npm\\lib\\npm.js:193:9)\nnpm error     at async module.exports (C:\\Program Files\\nodejs\\node_modules\\npm\\lib\\cli\\entry.js:67:5) {\nnpm error   errno: -4048,\nnpm error   code: 'EPERM',\nnpm error   syscall: 'mkdir',\nnpm error   path: 'C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\upgrade-bench-react-testing-library-react-18-rmo0m6f8\\\\repo\\\\.upgrade\\\\worktrees\\\\react@18\\\\node_modules\\\\@babel\\\\runtime'\nnpm error }\nnpm error\nnpm error The operation was rejected by your operating system.\nnpm error It's possible that the file was already in use (by a text editor or antivirus), or that you lack permissions to access it.\nnpm error\nnpm error If you believe this might be a permissions issue, please double-check the permissions of the file and its containing directories, or try running the command again as root/Administrator.\nnpm error A complete log of this run can be found in: C:\\Users\\user\\AppData\\Local\\npm-cache\\_logs\\2026-12-02T12_50_42_871Z-debug-0.log\n"
+              ],
+              "paths": [],
+              "rule": "tests-regression",
+              "severity": "blocking"
+            }
+          ],
+          "rounds": 3,
+          "rung": "react@18",
+          "tests_after": 0,
+          "tests_before": 208,
+          "verdict": "regression"
+        }
+      ],
+      "source_commit": "646129b59659e2f3509a6fff606a9871b2a68a9c",
+      "tests_after": 0,
+      "tests_before": 208,
+      "to": "18.3.1",
+      "verdict": "regression",
+      "wall_seconds": 884.662
+    }
+  ],
+  "created_at": "2026-12-02T12:51:19.746566+00:00",
+  "schema": "upgrade-anything/bench-results@1"
+}

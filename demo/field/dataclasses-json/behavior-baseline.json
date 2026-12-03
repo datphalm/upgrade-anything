@@ -1,0 +1,23 @@
+{
+  "cases": [
+    {
+      "command": ".venv/bin/python -c 'from dataclasses import dataclass\nfrom typing import List\nfrom dataclasses_json import dataclass_json\n@dataclass_json\n@dataclass\nclass Entry:\n    name: str\n    counts: List[int]\nvalue = Entry.schema().loads('\"'\"'{\"name\":\"caf\\u00e9\",\"counts\":[1,2,3]}'\"'\"')\nprint(value)\nprint(Entry.schema().dumps(value, sort_keys=True))'",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "Entry(name='caf\u00e9', counts=[1, 2, 3])\n{\"counts\": [1, 2, 3], \"name\": \"caf\\u00e9\"}\n"
+    },
+    {
+      "command": ".venv/bin/python -c 'from dataclasses import dataclass\nfrom dataclasses_json import dataclass_json\n@dataclass_json\n@dataclass\nclass Entry:\n    count: int\nprint(Entry.schema().validate({\"count\":\"invalid\"}))'",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "{'count': ['Not a valid integer.']}\n"
+    },
+    {
+      "command": ".venv/bin/python -c 'from dataclasses import dataclass\nfrom dataclasses_json import dataclass_json, LetterCase\n@dataclass_json(letter_case=LetterCase.CAMEL)\n@dataclass\nclass Entry:\n    item_count: int\nschema = Entry.schema(many=True)\nvalues = schema.loads('\"'\"'[{\"itemCount\":2},{\"itemCount\":5}]'\"'\"')\nprint(values)\nprint(schema.dumps(values, sort_keys=True))'",
+      "exit": 0,
+      "stderr": "",
+      "stdout": "[Entry(item_count=2), Entry(item_count=5)]\n[{\"itemCount\": 2}, {\"itemCount\": 5}]\n"
+    }
+  ],
+  "schema": "upgrade-anything/field-behavior@1"
+}

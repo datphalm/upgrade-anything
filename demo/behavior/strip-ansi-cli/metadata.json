@@ -1,0 +1,48 @@
+{
+  "schema": "upgrade-anything/field-behavior@1",
+  "date": "2026-12-01",
+  "repository": "https://github.com/chalk/strip-ansi-cli.git",
+  "release": "v3.0.0",
+  "source_commit": "449a1bb08b660969dfa16b6b3116190c3de32c81",
+  "license": "MIT",
+  "rung": "meow@10",
+  "from": "9.0.0",
+  "to": "10.1.5",
+  "runtime": {
+    "node": "22.23.5",
+    "npm": "10.9.9",
+    "git": "2.53.0",
+    "opencode": "1.19.6"
+  },
+  "unchanged_direct_dependencies": {
+    "ava": "3.15.0",
+    "execa": "5.1.1",
+    "get-stdin": "9.0.0",
+    "strip-ansi": "7.2.0",
+    "xo": "0.38.2"
+  },
+  "test_command": "npm test",
+  "baseline_tests_passed": 2,
+  "upgraded_tests_passed": 2,
+  "initial_verdict": "regression",
+  "initial_oracle_passed": 0,
+  "initial_oracle_total": 10,
+  "agent_model": "baseline-model",
+  "agent_timeout_seconds": 240,
+  "agent_rounds": 1,
+  "agent_exit": 0,
+  "go_seconds": 68.93,
+  "go_exit": 1,
+  "gate_exit": 1,
+  "final_verdict": "regression",
+  "final_oracle_passed": 8,
+  "final_oracle_total": 10,
+  "anti_cheat_findings": 0,
+  "upgrade_commit": null,
+  "original_checkout_unchanged": true,
+  "local_evidence": ".field/m30-evidence-exact",
+  "toolkit_bugs_fixed": [
+    "Node version bumps reformatted unrelated package.json bytes",
+    "Discovered example arguments could omit the exact CLI command from recordings"
+  ]
+}

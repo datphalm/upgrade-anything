@@ -1,0 +1,130 @@
+{
+  "schema": "upgrade-anything/run@1",
+  "rung": {
+    "id": "node@20",
+    "query": {
+      "ecosystem": "node",
+      "kind": "runtime",
+      "name": "node"
+    },
+    "from": "18.20.8",
+    "to": "20.20.0",
+    "release_notes_url": "https://nodejs.org/en/blog/release/v20.20.0"
+  },
+  "state": "verified",
+  "branch": "upgrade-anything/node@20",
+  "worktree": "/work/upgrade-anything/.field/m27-commander/.upgrade/worktrees/node@20",
+  "bumped": true,
+  "rounds_started": 0,
+  "base_head": "970ecae402b253de691e6a9066fea22f38fe7431",
+  "evaluations": [
+    {
+      "agent_round": 0,
+      "report": {
+        "schema": "upgrade-anything/gate@1",
+        "verdict": "verified",
+        "tests": {
+          "status": "passed",
+          "baseline_exit_code": 0,
+          "current_exit_code": 0,
+          "changed_tests": [],
+          "output_tail": [
+            "PASS tests/help.commandTerm.test.js",
+            "PASS tests/help.visibleGlobalOptions.test.js",
+            "PASS tests/help.commandUsage.test.js",
+            "PASS tests/command.error.test.js",
+            "PASS tests/options.registerClash.test.js",
+            "PASS tests/program.test.js",
+            "PASS tests/command.addHelpOption.test.js",
+            "PASS tests/command.showSuggestionAfterError.test.js",
+            "PASS tests/option.chain.test.js",
+            "PASS tests/command.registerClash.test.js",
+            "PASS tests/help.subcommandDescription.test.js",
+            "PASS tests/command.createOption.test.js",
+            "PASS tests/deprecated.test.js",
+            "PASS tests/command.onCommand.test.js",
+            "PASS tests/command.createArgument.test.js",
+            "PASS tests/help.visibleCommands.test.js",
+            "PASS tests/ts-imports.test.ts",
+            "PASS tests/args.literal.test.js",
+            "PASS tests/help.longestOptionTermLength.test.js",
+            "PASS tests/command.configureHelp.test.js",
+            "PASS tests/help.longestArgumentTermLength.test.js",
+            "PASS tests/help.optionTerm.test.js",
+            "PASS tests/help.sortCommands.test.js",
+            "PASS tests/argument.required.test.js",
+            "PASS tests/argument.chain.test.js",
+            "PASS tests/createCommand.test.js",
+            "PASS tests/command.executableSubcommand.test.js",
+            "PASS tests/command.option-misuse.test.js",
+            "PASS tests/command.commandHelp.test.js",
+            "PASS tests/command.createHelp.test.js",
+            "PASS tests/options.bool.small.combined.test.js",
+            "PASS tests/command.nested.test.js",
+            "PASS tests/command.description.test.js",
+            "PASS tests/command.summary.test.js",
+            "\u001b[999D\u001b[K",
+            "Test Suites: 102 passed, 102 total",
+            "Tests:       1112 passed, 1112 total",
+            "Snapshots:   0 total",
+            "Time:        9.444 s",
+            "Ran all test suites."
+          ],
+          "errors": []
+        },
+        "oracle": {
+          "status": "clean",
+          "drifted": false,
+          "targets": [
+            {
+              "id": "cli-001",
+              "passed": 1,
+              "total": 1,
+              "failing_cases": []
+            },
+            {
+              "id": "cli-002",
+              "passed": 1,
+              "total": 1,
+              "failing_cases": []
+            },
+            {
+              "id": "cli-003",
+              "passed": 1,
+              "total": 1,
+              "failing_cases": []
+            },
+            {
+              "id": "cli-004",
+              "passed": 1,
+              "total": 1,
+              "failing_cases": []
+            },
+            {
+              "id": "cli-005",
+              "passed": 1,
+              "total": 1,
+              "failing_cases": []
+            }
+          ],
+          "errors": []
+        },
+        "calls": null,
+        "anti_cheat": {
+          "status": "clean",
+          "findings": [],
+          "errors": []
+        },
+        "advisory": {
+          "redhanded": {
+            "status": "clean",
+            "finding_count": 0,
+            "exit_code": 0,
+            "findings": [],
+            "errors": []
+          }
+        }
+      }
+    }
+  ]
+}

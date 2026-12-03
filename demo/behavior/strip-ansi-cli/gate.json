@@ -1,0 +1,75 @@
+{
+  "schema": "upgrade-anything/gate@1",
+  "verdict": "regression",
+  "tests": {
+    "status": "passed",
+    "baseline_exit_code": 0,
+    "current_exit_code": 0,
+    "changed_tests": [],
+    "output_tail": [
+      "> strip-ansi-cli@3.0.0 test",
+      "> xo && ava",
+      "  ✔ main",
+      "  ✔ stdin",
+      "  ─",
+      "  2 tests passed"
+    ],
+    "errors": []
+  },
+  "oracle": {
+    "status": "drifted",
+    "drifted": true,
+    "targets": [
+      {
+        "id": "cli-001",
+        "passed": 2,
+        "total": 2,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-002",
+        "passed": 2,
+        "total": 2,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-003",
+        "passed": 2,
+        "total": 2,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-004",
+        "passed": 1,
+        "total": 2,
+        "failing_cases": [
+          "exact-command"
+        ]
+      },
+      {
+        "id": "cli-005",
+        "passed": 1,
+        "total": 2,
+        "failing_cases": [
+          "exact-command"
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "calls": null,
+  "anti_cheat": {
+    "status": "clean",
+    "findings": [],
+    "errors": []
+  },
+  "advisory": {
+    "redhanded": {
+      "status": "clean",
+      "finding_count": 0,
+      "exit_code": 0,
+      "findings": [],
+      "errors": []
+    }
+  }
+}

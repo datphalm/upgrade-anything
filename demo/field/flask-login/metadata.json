@@ -1,0 +1,37 @@
+{
+  "agent_exit": 124,
+  "agent_patch_edited_by_driver": false,
+  "agent_rounds": 1,
+  "agent_timeout_seconds": 420,
+  "baseline_tests": 113,
+  "calls_recorded": 114,
+  "calls_reproducible": 35,
+  "calls_unverified": 79,
+  "go_agent_seconds": 422.439,
+  "go_final_seconds": 4.196,
+  "go_initial_seconds": 2.78,
+  "original_head": "91541785cec4153cc148485929ec44c1c734b410",
+  "original_tracked_files_unchanged": true,
+  "python": "3.10.19",
+  "release": "0.6.2",
+  "repository": "https://github.com/maxcountryman/flask-login",
+  "rung": "flask@3",
+  "schema": "upgrade-anything/field-evidence@1",
+  "soft_findings": {
+    "expected-test-value-edited": 4,
+    "test-api-rewritten": 7
+  },
+  "upgrade_head": "91541785cec4153cc148485929ec44c1c734b410",
+  "upgraded_tests": 116,
+  "verdict": "needs-review",
+  "version_changes": {
+    "flask": [
+      "2.2.5",
+      "3.0.3"
+    ],
+    "werkzeug": [
+      "2.2.3",
+      "3.0.6"
+    ]
+  }
+}

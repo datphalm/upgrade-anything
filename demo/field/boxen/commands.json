@@ -1,0 +1,164 @@
+{
+  "commands": {
+    "control-gate": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "gate",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-boxen",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 10.445
+    },
+    "freeze": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "freeze",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-boxen",
+        "--test-cmd",
+        "npm test",
+        "--force",
+        "--cli",
+        "node /work/upgrade-anything/demo/field/boxen/cases.mjs ascii",
+        "--cli",
+        "node /work/upgrade-anything/demo/field/boxen/cases.mjs wide",
+        "--cli",
+        "node /work/upgrade-anything/demo/field/boxen/cases.mjs combining",
+        "--cli",
+        "node /work/upgrade-anything/demo/field/boxen/cases.mjs emoji",
+        "--cli",
+        "node /work/upgrade-anything/demo/field/boxen/cases.mjs ansi",
+        "--cli",
+        "node /work/upgrade-anything/demo/field/boxen/cases.mjs wrapping"
+      ],
+      "exit": 0,
+      "seconds": 8.923
+    },
+    "gate": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "gate",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-boxen",
+        "--worktree",
+        "/work/upgrade-anything/.field/m27-boxen/.upgrade/worktrees/string-width@6",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 9.625
+    },
+    "go": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "go",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-boxen",
+        "--rung",
+        "string-width@6",
+        "--rounds",
+        "1",
+        "--agent",
+        "python3 /work/upgrade-anything/.field/m27-boxen-agent.py {task}"
+      ],
+      "exit": 0,
+      "seconds": 33.793
+    },
+    "plan": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "plan",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-boxen",
+        "--only",
+        "string-width",
+        "--to",
+        "string-width@6.1.0",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.821
+    },
+    "report": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "report",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-boxen",
+        "--rung",
+        "string-width@6",
+        "--format",
+        "md"
+      ],
+      "exit": 0,
+      "seconds": 0.004
+    },
+    "report-html": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "report",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-boxen",
+        "--rung",
+        "string-width@6",
+        "--format",
+        "html"
+      ],
+      "exit": 0,
+      "seconds": 0.004
+    },
+    "scan-after": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "plan",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-boxen",
+        "--rung",
+        "string-width@6",
+        "--scan",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.066
+    },
+    "scan-before": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "plan",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-boxen",
+        "--rung",
+        "string-width@6",
+        "--scan",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.065
+    },
+    "status": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "status",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-boxen",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.033
+    },
+    "upgrade-diff": {
+      "arguments": [
+        "git",
+        "-C",
+        "/work/upgrade-anything/.field/m27-boxen/.upgrade/worktrees/string-width@6",
+        "diff",
+        "--binary",
+        "bbebe45d9aa8f2fd63448150b1ce804ce926e5a6"
+      ],
+      "exit": 0,
+      "seconds": 0.004
+    }
+  },
+  "schema": "upgrade-anything/field-commands@1"
+}

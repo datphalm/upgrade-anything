@@ -1,0 +1,220 @@
+{
+  "schema": "upgrade-anything/scan@1",
+  "rung": "markupsafe@3",
+  "package": "markupsafe",
+  "target_version": "3.0.3",
+  "detected_version": "3.0.3",
+  "coverage": {
+    "uses": 29,
+    "resolved": 29,
+    "unresolved": 0,
+    "parse_errors": 0
+  },
+  "uses": [
+    {
+      "file": "src/jinja2/compiler.py",
+      "line": 9,
+      "module": "markupsafe",
+      "symbol": "escape",
+      "status": "available"
+    },
+    {
+      "file": "src/jinja2/compiler.py",
+      "line": 10,
+      "module": "markupsafe",
+      "symbol": "Markup",
+      "status": "available"
+    },
+    {
+      "file": "src/jinja2/environment.py",
+      "line": 15,
+      "module": "markupsafe",
+      "symbol": "Markup",
+      "status": "available"
+    },
+    {
+      "file": "src/jinja2/ext.py",
+      "line": 7,
+      "module": "markupsafe",
+      "symbol": "Markup",
+      "status": "available"
+    },
+    {
+      "file": "src/jinja2/filters.py",
+      "line": 12,
+      "module": "markupsafe",
+      "symbol": "escape",
+      "status": "available"
+    },
+    {
+      "file": "src/jinja2/filters.py",
+      "line": 13,
+      "module": "markupsafe",
+      "symbol": "Markup",
+      "status": "available"
+    },
+    {
+      "file": "src/jinja2/filters.py",
+      "line": 14,
+      "module": "markupsafe",
+      "symbol": "soft_str",
+      "status": "available"
+    },
+    {
+      "file": "src/jinja2/nodes.py",
+      "line": 10,
+      "module": "markupsafe",
+      "symbol": "Markup",
+      "status": "available"
+    },
+    {
+      "file": "src/jinja2/runtime.py",
+      "line": 8,
+      "module": "markupsafe",
+      "symbol": "escape",
+      "status": "available"
+    },
+    {
+      "file": "src/jinja2/runtime.py",
+      "line": 9,
+      "module": "markupsafe",
+      "symbol": "Markup",
+      "status": "available"
+    },
+    {
+      "file": "src/jinja2/runtime.py",
+      "line": 10,
+      "module": "markupsafe",
+      "symbol": "soft_str",
+      "status": "available"
+    },
+    {
+      "file": "src/jinja2/sandbox.py",
+      "line": 12,
+      "module": "markupsafe",
+      "symbol": "EscapeFormatter",
+      "status": "available"
+    },
+    {
+      "file": "src/jinja2/sandbox.py",
+      "line": 13,
+      "module": "markupsafe",
+      "symbol": "Markup",
+      "status": "available"
+    },
+    {
+      "file": "src/jinja2/utils.py",
+      "line": 15,
+      "module": "markupsafe",
+      "symbol": null,
+      "status": "available"
+    },
+    {
+      "file": "src/jinja2/utils.py",
+      "line": 338,
+      "module": "markupsafe",
+      "symbol": "escape",
+      "status": "available"
+    },
+    {
+      "file": "src/jinja2/utils.py",
+      "line": 339,
+      "module": "markupsafe",
+      "symbol": "escape",
+      "status": "available"
+    },
+    {
+      "file": "src/jinja2/utils.py",
+      "line": 340,
+      "module": "markupsafe",
+      "symbol": "escape",
+      "status": "available"
+    },
+    {
+      "file": "src/jinja2/utils.py",
+      "line": 458,
+      "module": "markupsafe",
+      "symbol": "Markup",
+      "status": "available"
+    },
+    {
+      "file": "src/jinja2/utils.py",
+      "line": 459,
+      "module": "markupsafe",
+      "symbol": "escape",
+      "status": "available"
+    },
+    {
+      "file": "src/jinja2/utils.py",
+      "line": 706,
+      "module": "markupsafe",
+      "symbol": "Markup",
+      "status": "available"
+    },
+    {
+      "file": "src/jinja2/utils.py",
+      "line": 735,
+      "module": "markupsafe",
+      "symbol": "Markup",
+      "status": "available"
+    },
+    {
+      "file": "src/jinja2/utils.py",
+      "line": 836,
+      "module": "markupsafe",
+      "symbol": "Markup",
+      "status": "available"
+    },
+    {
+      "file": "src/jinja2/utils.py",
+      "line": 854,
+      "module": "markupsafe",
+      "symbol": "escape",
+      "status": "available"
+    },
+    {
+      "file": "tests/test_async_filters.py",
+      "line": 4,
+      "module": "markupsafe",
+      "symbol": "Markup",
+      "status": "available"
+    },
+    {
+      "file": "tests/test_filters.py",
+      "line": 5,
+      "module": "markupsafe",
+      "symbol": "Markup",
+      "status": "available"
+    },
+    {
+      "file": "tests/test_regression.py",
+      "line": 618,
+      "module": "markupsafe",
+      "symbol": "Markup",
+      "status": "available"
+    },
+    {
+      "file": "tests/test_security.py",
+      "line": 2,
+      "module": "markupsafe",
+      "symbol": "escape",
+      "status": "available"
+    },
+    {
+      "file": "tests/test_tests.py",
+      "line": 2,
+      "module": "markupsafe",
+      "symbol": "Markup",
+      "status": "available"
+    },
+    {
+      "file": "tests/test_utils.py",
+      "line": 7,
+      "module": "markupsafe",
+      "symbol": "Markup",
+      "status": "available"
+    }
+  ],
+  "at_risk": [],
+  "parse_errors": []
+}

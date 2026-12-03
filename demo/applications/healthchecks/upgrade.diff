@@ -1,0 +1,254 @@
+diff --git a/hc/api/migrations/0004_auto_20150616_1319.py b/hc/api/migrations/0004_auto_20150616_1319.py
+index 1790ca9..19b77e4 100644
+--- a/hc/api/migrations/0004_auto_20150616_1319.py
++++ b/hc/api/migrations/0004_auto_20150616_1319.py
+@@ -2,7 +2,6 @@
+ from __future__ import unicode_literals
+ 
+ from django.db import models, migrations
+-from django.utils.timezone import utc
+ import datetime
+ 
+ 
+@@ -17,7 +16,9 @@ class Migration(migrations.Migration):
+             name="created",
+             field=models.DateTimeField(
+                 auto_now_add=True,
+-                default=datetime.datetime(2015, 6, 16, 13, 19, 17, 218278, tzinfo=utc),
++                default=datetime.datetime(
++                    2015, 6, 16, 13, 19, 17, 218278, tzinfo=datetime.timezone.utc
++                ),
+             ),
+             preserve_default=False,
+         ),
+diff --git a/hc/api/tests/test_check_model.py b/hc/api/tests/test_check_model.py
+index a1e4d20..a4317d1 100644
+--- a/hc/api/tests/test_check_model.py
++++ b/hc/api/tests/test_check_model.py
+@@ -2,6 +2,7 @@ from __future__ import annotations
+ 
+ from datetime import datetime
+ from datetime import timedelta as td
++from datetime import timezone as dt_timezone
+ from unittest.mock import Mock, patch
+ 
+ from django.test.utils import override_settings
+@@ -10,7 +11,7 @@ from django.utils import timezone
+ from hc.api.models import Channel, Check, Flip, Notification, Ping
+ from hc.test import BaseTestCase
+ 
+-CURRENT_TIME = datetime(2020, 1, 15, tzinfo=timezone.utc)
++CURRENT_TIME = datetime(2020, 1, 15, tzinfo=dt_timezone.utc)
+ MOCK_NOW = Mock(return_value=CURRENT_TIME)
+ 
+ 
+@@ -42,7 +43,7 @@ class CheckModelTestCase(BaseTestCase):
+         self.assertEqual(check.get_status(), "paused")
+ 
+     def test_status_works_with_cron_syntax(self):
+-        dt = timezone.make_aware(datetime(2000, 1, 1), timezone=timezone.utc)
++        dt = timezone.make_aware(datetime(2000, 1, 1), timezone=dt_timezone.utc)
+ 
+         # Expect ping every midnight, default grace is 1 hour
+         check = Check()
+@@ -67,7 +68,7 @@ class CheckModelTestCase(BaseTestCase):
+             self.assertEqual(check.get_status(), "down")
+ 
+     def test_status_works_with_timezone(self):
+-        dt = timezone.make_aware(datetime(2000, 1, 1), timezone=timezone.utc)
++        dt = timezone.make_aware(datetime(2000, 1, 1), timezone=dt_timezone.utc)
+ 
+         # Expect ping every day at 10am, default grace is 1 hour
+         check = Check()
+@@ -162,7 +163,7 @@ class CheckModelTestCase(BaseTestCase):
+         self.assertEqual(check.get_status(), "down")
+ 
+     def test_next_ping_with_cron_syntax(self):
+-        dt = timezone.make_aware(datetime(2000, 1, 1), timezone=timezone.utc)
++        dt = timezone.make_aware(datetime(2000, 1, 1), timezone=dt_timezone.utc)
+ 
+         # Expect ping every round hour
+         check = Check(project=self.project)
+@@ -180,7 +181,7 @@ class CheckModelTestCase(BaseTestCase):
+     @patch("hc.lib.date.timezone.now", MOCK_NOW)
+     def test_downtimes_handles_no_flips(self):
+         check = Check(project=self.project)
+-        check.created = datetime(2019, 1, 1, tzinfo=timezone.utc)
++        check.created = datetime(2019, 1, 1, tzinfo=dt_timezone.utc)
+         check.save()
+ 
+         nov, dec, jan = check.downtimes(3, "UTC")
+@@ -204,7 +205,7 @@ class CheckModelTestCase(BaseTestCase):
+     @patch("hc.lib.date.timezone.now", MOCK_NOW)
+     def test_downtimes_handles_currently_down_check(self):
+         check = Check(project=self.project, status="down")
+-        check.created = datetime(2019, 1, 1, tzinfo=timezone.utc)
++        check.created = datetime(2019, 1, 1, tzinfo=dt_timezone.utc)
+         check.save()
+ 
+         r = check.downtimes(10, "UTC")
+@@ -216,10 +217,10 @@ class CheckModelTestCase(BaseTestCase):
+     @patch("hc.lib.date.timezone.now", MOCK_NOW)
+     def test_downtimes_handles_flip_one_day_ago(self):
+         check = Check.objects.create(project=self.project, status="down")
+-        check.created = datetime(2019, 1, 1, tzinfo=timezone.utc)
++        check.created = datetime(2019, 1, 1, tzinfo=dt_timezone.utc)
+ 
+         flip = Flip(owner=check)
+-        flip.created = datetime(2020, 1, 14, tzinfo=timezone.utc)
++        flip.created = datetime(2020, 1, 14, tzinfo=dt_timezone.utc)
+         flip.old_status = "up"
+         flip.new_status = "down"
+         flip.save()
+@@ -238,10 +239,10 @@ class CheckModelTestCase(BaseTestCase):
+     @patch("hc.lib.date.timezone.now", MOCK_NOW)
+     def test_downtimes_handles_flip_two_months_ago(self):
+         check = Check.objects.create(project=self.project, status="down")
+-        check.created = datetime(2019, 1, 1, tzinfo=timezone.utc)
++        check.created = datetime(2019, 1, 1, tzinfo=dt_timezone.utc)
+ 
+         flip = Flip(owner=check)
+-        flip.created = datetime(2019, 11, 15, tzinfo=timezone.utc)
++        flip.created = datetime(2019, 11, 15, tzinfo=dt_timezone.utc)
+         flip.old_status = "up"
+         flip.new_status = "down"
+         flip.save()
+@@ -268,10 +269,10 @@ class CheckModelTestCase(BaseTestCase):
+     @patch("hc.lib.date.timezone.now", MOCK_NOW)
+     def test_downtimes_handles_non_utc_timezone(self):
+         check = Check.objects.create(project=self.project, status="down")
+-        check.created = datetime(2019, 1, 1, tzinfo=timezone.utc)
++        check.created = datetime(2019, 1, 1, tzinfo=dt_timezone.utc)
+ 
+         flip = Flip(owner=check)
+-        flip.created = datetime(2019, 12, 31, 23, tzinfo=timezone.utc)
++        flip.created = datetime(2019, 12, 31, 23, tzinfo=dt_timezone.utc)
+         flip.old_status = "up"
+         flip.new_status = "down"
+         flip.save()
+@@ -293,7 +294,7 @@ class CheckModelTestCase(BaseTestCase):
+     @patch("hc.lib.date.timezone.now", MOCK_NOW)
+     def test_downtimes_handles_months_when_check_did_not_exist(self):
+         check = Check(project=self.project)
+-        check.created = datetime(2020, 1, 1, 9, tzinfo=timezone.utc)
++        check.created = datetime(2020, 1, 1, 9, tzinfo=dt_timezone.utc)
+         check.save()
+ 
+         nov, dec, jan = check.downtimes(3, "UTC")
+diff --git a/hc/api/tests/test_ping_model.py b/hc/api/tests/test_ping_model.py
+index 77138cb..360e041 100644
+--- a/hc/api/tests/test_ping_model.py
++++ b/hc/api/tests/test_ping_model.py
+@@ -1,10 +1,8 @@
+ from __future__ import annotations
+ 
+-from datetime import datetime
++from datetime import datetime, timezone
+ from datetime import timedelta as td
+ 
+-from django.utils import timezone
+-
+ from hc.api.models import Check, Ping
+ from hc.test import BaseTestCase
+ 
+diff --git a/hc/api/tests/test_sendreports.py b/hc/api/tests/test_sendreports.py
+index 5acebbe..f4bdef3 100644
+--- a/hc/api/tests/test_sendreports.py
++++ b/hc/api/tests/test_sendreports.py
+@@ -1,18 +1,18 @@
+ from __future__ import annotations
+ 
+-from datetime import date, datetime
++from datetime import date, datetime, timezone
+ from datetime import timedelta as td
+ from unittest.mock import Mock, patch
+ 
+ from django.core import mail
+ from django.test.utils import override_settings
+-from django.utils.timezone import now, utc
++from django.utils.timezone import now
+ 
+ from hc.api.management.commands.sendreports import Command
+ from hc.api.models import Check
+ from hc.test import BaseTestCase
+ 
+-CURRENT_TIME = datetime(2020, 1, 13, 2, tzinfo=utc)
++CURRENT_TIME = datetime(2020, 1, 13, 2, tzinfo=timezone.utc)
+ MOCK_NOW = Mock(return_value=CURRENT_TIME)
+ 
+ 
+diff --git a/hc/front/tests/test_details.py b/hc/front/tests/test_details.py
+index 1b7f2c7..d8e14dd 100644
+--- a/hc/front/tests/test_details.py
++++ b/hc/front/tests/test_details.py
+@@ -1,11 +1,9 @@
+ from __future__ import annotations
+ 
+-from datetime import datetime
++from datetime import datetime, timezone
+ from datetime import timedelta as td
+ from unittest.mock import patch
+ 
+-from django.utils import timezone
+-
+ from hc.api.models import Check, Flip, Ping
+ from hc.test import BaseTestCase
+ 
+diff --git a/hc/front/tests/test_get_events.py b/hc/front/tests/test_get_events.py
+index d9de670..44719cf 100644
+--- a/hc/front/tests/test_get_events.py
++++ b/hc/front/tests/test_get_events.py
+@@ -1,11 +1,9 @@
+ from __future__ import annotations
+ 
+-from datetime import datetime
++from datetime import datetime, timezone
+ from datetime import timedelta as td
+ from uuid import uuid4
+ 
+-from django.utils import timezone
+-
+ from hc.api.models import Check, Ping
+ from hc.front.views import _get_events
+ from hc.test import BaseTestCase
+diff --git a/hc/lib/tests/test_date.py b/hc/lib/tests/test_date.py
+index 6a4c2df..ea40abe 100644
+--- a/hc/lib/tests/test_date.py
++++ b/hc/lib/tests/test_date.py
+@@ -1,15 +1,14 @@
+ from __future__ import annotations
+ 
+-from datetime import datetime
++from datetime import datetime, timezone
+ from datetime import timedelta as td
+ from unittest.mock import Mock, patch
+ 
+ from django.test import TestCase
+-from django.utils.timezone import utc
+ 
+ from hc.lib.date import format_hms, month_boundaries, week_boundaries
+ 
+-CURRENT_TIME = datetime(2020, 1, 15, tzinfo=utc)
++CURRENT_TIME = datetime(2020, 1, 15, tzinfo=timezone.utc)
+ MOCK_NOW = Mock(return_value=CURRENT_TIME)
+ 
+ 
+diff --git a/requirements.txt b/requirements.txt
+index 63658a6..e60efa2 100644
+--- a/requirements.txt
++++ b/requirements.txt
+@@ -1,6 +1,6 @@
+ cron-descriptor==1.2.32
+ cronsim==2.3
+-Django==4.1.4
++Django==5.0.14
+ django-compressor==4.1
+ fido2==1.1.0
+ psycopg2==2.9.5
+@@ -8,4 +8,4 @@ pycurl==7.45.1
+ pyotp==2.7.0
+ segno==1.5.2
+ statsd==4.0.1
+-whitenoise==6.2.0
+\ No newline at end of file
++whitenoise==6.2.0

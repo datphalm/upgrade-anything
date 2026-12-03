@@ -1,0 +1,140 @@
+diff --git a/flask_sqlalchemy/__init__.py b/flask_sqlalchemy/__init__.py
+index 8667fe5..5aaf856 100644
+--- a/flask_sqlalchemy/__init__.py
++++ b/flask_sqlalchemy/__init__.py
+@@ -109,13 +109,20 @@ def _wrap_with_default_query_class(fn, cls):
+ 
+ def _include_sqlalchemy(obj, cls):
+     for module in sqlalchemy, sqlalchemy.orm:
+-        for key in module.__all__:
+-            if not hasattr(obj, key):
++        keys = getattr(module, '__all__', None)
++        if keys is None:
++            # SQLAlchemy 2 no longer defines __all__.
++            keys = (key for key in dir(module) if not key.startswith('_'))
++        for key in keys:
++            # Check class attributes first to avoid evaluating properties
++            # such as engine before the extension has initialized the app.
++            if not hasattr(type(obj), key) and not hasattr(obj, key):
+                 setattr(obj, key, getattr(module, key))
+     # Note: obj.Table does not attempt to be a SQLAlchemy Table class.
+     obj.Table = _make_table(obj)
+     obj.relationship = _wrap_with_default_query_class(obj.relationship, cls)
+-    obj.relation = _wrap_with_default_query_class(obj.relation, cls)
++    if hasattr(obj, 'relation'):
++        obj.relation = _wrap_with_default_query_class(obj.relation, cls)
+     obj.dynamic_loader = _wrap_with_default_query_class(obj.dynamic_loader, cls)
+     obj.event = event
+ 
+@@ -184,12 +191,16 @@ class SignallingSession(SessionBase):
+             bind=bind, binds=binds, **options
+         )
+ 
+-    def get_bind(self, mapper=None, clause=None):
++    def get_bind(self, mapper=None, clause=None, bind=None, **kwargs):
+         """Return the engine or connection for a given model or
+         table, using the ``__bind_key__`` if it is set.
+         """
++        if bind is not None:
++            return bind
++
+         # mapper is None if someone tries to just get a connection
+         if mapper is not None:
++            mapper = inspect(mapper)
+             try:
+                 # SA >= 1.3
+                 persist_selectable = mapper.persist_selectable
+@@ -202,7 +213,9 @@ class SignallingSession(SessionBase):
+             if bind_key is not None:
+                 state = get_state(self.app)
+                 return state.db.get_engine(self.app, bind=bind_key)
+-        return SessionBase.get_bind(self, mapper, clause)
++        return SessionBase.get_bind(
++            self, mapper=mapper, clause=clause, **kwargs
++        )
+ 
+ 
+ class _SessionSignalEvents(object):
+diff --git a/setup.py b/setup.py
+index 45f8b27..2819df5 100644
+--- a/setup.py
++++ b/setup.py
+@@ -28,7 +28,7 @@ setup(
+     packages=["flask_sqlalchemy"],
+     include_package_data=True,
+     python_requires=">= 2.7, != 3.0.*, != 3.1.*, != 3.2.*, != 3.3.*",
+-    install_requires=["Flask>=0.10", "SQLAlchemy>=0.8.0"],
++    install_requires=["Flask>=0.10", "SQLAlchemy==2.0.58"],
+     classifiers=[
+         "Development Status :: 5 - Production/Stable",
+         "Environment :: Web Environment",
+diff --git a/tests/test_binds.py b/tests/test_binds.py
+index 9fd8a16..b075232 100644
+--- a/tests/test_binds.py
++++ b/tests/test_binds.py
+@@ -123,3 +123,43 @@ def test_polymorphic_bind(app, db):
+ 
+     assert Base.__table__.info['bind_key'] == bind_key
+     assert Child1.__table__.info['bind_key'] == bind_key
++
++
++def test_session_bind_routing(app, db):
++    app.config['SQLALCHEMY_BINDS'] = {'foo': 'sqlite://'}
++
++    class Foo(db.Model):
++        __bind_key__ = 'foo'
++        id = db.Column(db.Integer, primary_key=True)
++
++    with app.app_context():
++        db.create_all()
++        engine = db.get_engine(bind='foo')
++        session = db.session()
++
++        assert session.get_bind(mapper=Foo) is engine
++        assert session.get_bind(mapper=db.inspect(Foo)) is engine
++        assert session.get_bind(clause=Foo.__table__.select()) is engine
++
++        foo = Foo()
++        session.add(foo)
++        session.commit()
++        assert session.scalars(db.select(Foo)).one() is foo
++
++
++def test_explicit_session_bind(app, db):
++    app.config['SQLALCHEMY_BINDS'] = {'foo': 'sqlite://'}
++
++    class Foo(db.Model):
++        __bind_key__ = 'foo'
++        id = db.Column(db.Integer, primary_key=True)
++
++    with app.app_context():
++        session = db.session()
++        assert session.get_bind(mapper=Foo, bind=db.engine) is db.engine
++
++        with db.engine.connect() as connection:
++            assert session.get_bind(mapper=Foo, bind=connection) is connection
++            assert session.connection(bind_arguments={
++                'mapper': Foo, 'bind': connection
++            }) is connection
+diff --git a/tests/test_sqlalchemy_includes.py b/tests/test_sqlalchemy_includes.py
+index 954cbd8..4958380 100644
+--- a/tests/test_sqlalchemy_includes.py
++++ b/tests/test_sqlalchemy_includes.py
+@@ -11,3 +11,17 @@ def test_sqlalchemy_includes():
+ 
+     # The Query object we expose is actually our own subclass.
+     assert db.Query == fsa.BaseQuery
++
++
++def test_select_with_mapped_column(app, db):
++    class User(db.Model):
++        id = db.mapped_column(db.Integer, primary_key=True)
++
++    with app.app_context():
++        db.create_all()
++        user = User()
++        db.session.add(user)
++        db.session.commit()
++
++        assert db.session.scalars(db.select(User)).one() is user
++        assert db.session.get(User, user.id) is user

@@ -1,0 +1,13 @@
+diff --git a/package.json b/package.json
+index 6ebca0f..76b296f 100644
+--- a/package.json
++++ b/package.json
+@@ -39,7 +39,7 @@
+ 		"camelcase": "^7.0.1",
+ 		"chalk": "^5.2.0",
+ 		"cli-boxes": "^3.0.0",
+-		"string-width": "^5.1.2",
++		"string-width": "6.1.0",
+ 		"type-fest": "^2.13.0",
+ 		"widest-line": "^4.0.1",
+ 		"wrap-ansi": "^8.1.0"

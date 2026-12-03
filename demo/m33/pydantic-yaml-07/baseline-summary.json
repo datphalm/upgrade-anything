@@ -1,0 +1,77 @@
+{
+  "baseline_sha256": "b1abc78d6e1dbd7fd21b6d63891947cc9608c1c8eabd6c4e465b5bd7071289dd",
+  "schema": "upgrade-anything/field-baseline-summary@1",
+  "test": {
+    "command": ".venv/bin/python -m pytest -q",
+    "exit_code": 0,
+    "outcomes": [
+      {
+        "name": "src.pydantic_yaml.test.test_advanced_yaml::test_yaml_refs[\\n# Thanks to https://stackoverflow.com/a/2063741\\nbill-to: &id001\\n    given  : Chris\\n    family : Dumars\\nship-to: *id001\\n-UsesRefs]",
+        "outcome": "passed"
+      },
+      {
+        "name": "src.pydantic_yaml.test.test_basic::test_nested_models",
+        "outcome": "passed"
+      },
+      {
+        "name": "src.pydantic_yaml.test.test_basic::test_readme",
+        "outcome": "passed"
+      },
+      {
+        "name": "src.pydantic_yaml.test.test_basic::test_simple",
+        "outcome": "passed"
+      },
+      {
+        "name": "src.pydantic_yaml.test.test_io::test_file_io",
+        "outcome": "passed"
+      },
+      {
+        "name": "src.pydantic_yaml.test.test_resursive::test_recursive_yaml",
+        "outcome": "passed"
+      },
+      {
+        "name": "src.pydantic_yaml.test.test_secret_types::test_secret_types_no_rt",
+        "outcome": "passed"
+      },
+      {
+        "name": "src.pydantic_yaml.test.test_secret_types::test_secret_types_roundtrippable",
+        "outcome": "skipped"
+      },
+      {
+        "name": "src.pydantic_yaml.test.test_sorting::test_sorting",
+        "outcome": "passed"
+      },
+      {
+        "name": "src.pydantic_yaml.test.test_types::test_int",
+        "outcome": "passed"
+      },
+      {
+        "name": "src.pydantic_yaml.test.test_types::test_int_enum",
+        "outcome": "passed"
+      },
+      {
+        "name": "src.pydantic_yaml.test.test_types::test_str",
+        "outcome": "passed"
+      },
+      {
+        "name": "src.pydantic_yaml.test.test_types::test_str_enum",
+        "outcome": "passed"
+      },
+      {
+        "name": "src.pydantic_yaml.test.test_versioned::test_versioned_docs",
+        "outcome": "passed"
+      },
+      {
+        "name": "src.pydantic_yaml.test.test_versioned::test_versioned_yaml",
+        "outcome": "passed"
+      }
+    ],
+    "output_tail": [
+      ".......x.......                                                          [100%]",
+      "- generated xml file: /work/upgrade-anything/.field/m33/pydantic-yaml-07/repo/.upgrade/baseline/junit.xml -",
+      "14 passed, 1 xfailed in 0.25s"
+    ]
+  },
+  "test_files": 8,
+  "test_identities": 15
+}

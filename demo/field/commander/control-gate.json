@@ -1,0 +1,105 @@
+{
+  "schema": "upgrade-anything/gate@1",
+  "verdict": "verified",
+  "tests": {
+    "status": "passed",
+    "baseline_exit_code": 0,
+    "current_exit_code": 0,
+    "changed_tests": [],
+    "output_tail": [
+      "PASS tests/createCommand.test.js",
+      "PASS tests/command.unknownCommand.test.js",
+      "PASS tests/command.description.test.js",
+      "PASS tests/command.configureHelp.test.js",
+      "PASS tests/command.asterisk.test.js",
+      "PASS tests/help.visibleOptions.test.js",
+      "PASS tests/help.subcommandDescription.test.js",
+      "PASS tests/help.sortCommands.test.js",
+      "PASS tests/help.longestCommandTermLength.test.js",
+      "PASS tests/options.optional.test.js",
+      "PASS tests/options.dual-options.test.js",
+      "PASS tests/options.bool.small.combined.test.js",
+      "PASS tests/help.visibleCommands.test.js",
+      "PASS tests/help.commandUsage.test.js",
+      "PASS tests/command.unknownOption.test.js",
+      "PASS tests/command.createHelp.test.js",
+      "PASS tests/options.camelcase.test.js",
+      "PASS tests/help.visibleGlobalOptions.test.js",
+      "PASS tests/command.usage.test.js",
+      "PASS tests/help.visibleArguments.test.js",
+      "PASS tests/help.padWidth.test.js",
+      "PASS tests/help.optionDescription.test.js",
+      "PASS tests/help.longestArgumentTermLength.test.js",
+      "PASS tests/help.argumentDescription.test.js",
+      "PASS tests/command.summary.test.js",
+      "PASS tests/command.nested.test.js",
+      "PASS tests/command.createArgument.test.js",
+      "PASS tests/argument.required.test.js",
+      "PASS tests/argument.chain.test.js",
+      "PASS tests/help.optionTerm.test.js",
+      "PASS tests/help.longestOptionTermLength.test.js",
+      "PASS tests/command.onCommand.test.js",
+      "PASS tests/command.createOption.test.js",
+      "PASS tests/args.literal.test.js",
+      "\u001b[999D\u001b[K",
+      "Test Suites: 102 passed, 102 total",
+      "Tests:       1112 passed, 1112 total",
+      "Snapshots:   0 total",
+      "Time:        9.268 s",
+      "Ran all test suites."
+    ],
+    "errors": []
+  },
+  "oracle": {
+    "status": "clean",
+    "drifted": false,
+    "targets": [
+      {
+        "id": "cli-001",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-002",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-003",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-004",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-005",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      }
+    ],
+    "errors": []
+  },
+  "calls": null,
+  "anti_cheat": {
+    "status": "clean",
+    "findings": [],
+    "errors": []
+  },
+  "advisory": {
+    "redhanded": {
+      "status": "clean",
+      "finding_count": 0,
+      "exit_code": 0,
+      "findings": [],
+      "errors": []
+    }
+  }
+}

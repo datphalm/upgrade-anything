@@ -1,0 +1,411 @@
+{
+  "commands": {
+    "baseline-blocks": {
+      "command": [
+        "/work/upgrade-anything/.field/m27-rich/.venv/bin/python",
+        "/work/upgrade-anything/demo/field/rich/cases.py",
+        "blocks"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.081
+    },
+    "baseline-code": {
+      "command": [
+        "/work/upgrade-anything/.field/m27-rich/.venv/bin/python",
+        "/work/upgrade-anything/demo/field/rich/cases.py",
+        "code"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.119
+    },
+    "baseline-links": {
+      "command": [
+        "/work/upgrade-anything/.field/m27-rich/.venv/bin/python",
+        "/work/upgrade-anything/demo/field/rich/cases.py",
+        "links"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.095
+    },
+    "baseline-lists": {
+      "command": [
+        "/work/upgrade-anything/.field/m27-rich/.venv/bin/python",
+        "/work/upgrade-anything/demo/field/rich/cases.py",
+        "lists"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.083
+    },
+    "baseline-table": {
+      "command": [
+        "/work/upgrade-anything/.field/m27-rich/.venv/bin/python",
+        "/work/upgrade-anything/demo/field/rich/cases.py",
+        "table"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.09
+    },
+    "baseline-tests": {
+      "command": [
+        "/work/upgrade-anything/.field/m27-rich/.venv/bin/python",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 5.122
+    },
+    "before-fix-control-gate": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "gate",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-rich",
+        "--json"
+      ],
+      "exit": 1,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 5.577
+    },
+    "before-fix-freeze": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "freeze",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-rich",
+        "--force",
+        "--calls",
+        "--test-cmd",
+        ".venv/bin/python -m pytest -q",
+        "--cli",
+        ".venv/bin/python /work/upgrade-anything/demo/field/rich/cases.py blocks",
+        "--cli",
+        ".venv/bin/python /work/upgrade-anything/demo/field/rich/cases.py lists",
+        "--cli",
+        ".venv/bin/python /work/upgrade-anything/demo/field/rich/cases.py links",
+        "--cli",
+        ".venv/bin/python /work/upgrade-anything/demo/field/rich/cases.py code",
+        "--cli",
+        ".venv/bin/python /work/upgrade-anything/demo/field/rich/cases.py table"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 132.399
+    },
+    "before-fix-scan-before": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "plan",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-rich",
+        "--rung",
+        "markdown-it-py@3",
+        "--scan",
+        "--json"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.267
+    },
+    "control-gate": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "gate",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-rich",
+        "--json"
+      ],
+      "exit": 1,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 7.083
+    },
+    "environment-baseline": {
+      "command": [
+        "/work/upgrade-anything/.field/m27-rich/.venv/bin/python",
+        "-c",
+        "import importlib.metadata as m, json, sys; print(json.dumps({\"schema\":\"upgrade-anything/field-environment@1\", \"python\":sys.version.split()[0], \"packages\":dict(sorted((d.metadata[\"Name\"].lower(),d.version) for d in m.distributions()))}, sort_keys=True))"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.041
+    },
+    "environment-upgraded": {
+      "command": [
+        "/work/upgrade-anything/.field/m27-rich/.upgrade/worktrees/markdown-it-py@3/.venv/bin/python",
+        "-c",
+        "import importlib.metadata as m, json, sys; print(json.dumps({\"schema\":\"upgrade-anything/field-environment@1\", \"python\":sys.version.split()[0], \"packages\":dict(sorted((d.metadata[\"Name\"].lower(),d.version) for d in m.distributions()))}, sort_keys=True))"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.046
+    },
+    "freeze": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "freeze",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-rich",
+        "--force",
+        "--calls",
+        "--test-cmd",
+        ".venv/bin/python -m pytest -q",
+        "--cli",
+        ".venv/bin/python /work/upgrade-anything/demo/field/rich/cases.py blocks",
+        "--cli",
+        ".venv/bin/python /work/upgrade-anything/demo/field/rich/cases.py lists",
+        "--cli",
+        ".venv/bin/python /work/upgrade-anything/demo/field/rich/cases.py links",
+        "--cli",
+        ".venv/bin/python /work/upgrade-anything/demo/field/rich/cases.py code",
+        "--cli",
+        ".venv/bin/python /work/upgrade-anything/demo/field/rich/cases.py table"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 139.299
+    },
+    "gate": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "gate",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-rich",
+        "--worktree",
+        "/work/upgrade-anything/.field/m27-rich/.upgrade/worktrees/markdown-it-py@3",
+        "--json"
+      ],
+      "exit": 1,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 5.543
+    },
+    "go": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "go",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-rich",
+        "--rung",
+        "markdown-it-py@3",
+        "--resume",
+        "--rounds",
+        "0"
+      ],
+      "exit": 1,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 7.115
+    },
+    "go-initial": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "go",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-rich",
+        "--rung",
+        "markdown-it-py@3",
+        "--rounds",
+        "0"
+      ],
+      "exit": 1,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 2.642
+    },
+    "original-diff": {
+      "command": [
+        "git",
+        "diff",
+        "--exit-code",
+        "HEAD"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.044
+    },
+    "original-head": {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.002
+    },
+    "report": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "report",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-rich",
+        "--rung",
+        "markdown-it-py@3"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.014
+    },
+    "report-html": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "report",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-rich",
+        "--rung",
+        "markdown-it-py@3",
+        "--format",
+        "html"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.014
+    },
+    "scan-after": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "plan",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-rich",
+        "--rung",
+        "markdown-it-py@3",
+        "--scan",
+        "--json"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.347
+    },
+    "scan-before": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "plan",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-rich",
+        "--rung",
+        "markdown-it-py@3",
+        "--scan",
+        "--json"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.288
+    },
+    "status": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "status",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-rich",
+        "--json"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.025
+    },
+    "upgrade-diff": {
+      "command": [
+        "git",
+        "diff",
+        "6d30ad0f30028210124c149811cbbe2b183711f9",
+        "--"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.048
+    },
+    "upgrade-head": {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.003
+    },
+    "upgrade-support": {
+      "command": [
+        "/work/upgrade-anything/.field/m17-tools/bin/uv",
+        "pip",
+        "install",
+        "--python",
+        "/work/upgrade-anything/.field/m27-rich/.upgrade/worktrees/markdown-it-py@3/.venv/bin/python",
+        "--no-config",
+        "--index-url",
+        "https://pypi.org/simple",
+        "mdurl==0.1.2",
+        "Pygments==2.13.0",
+        "pytest==7.4.4",
+        "attrs==21.4.0",
+        "setuptools==75.8.0",
+        "exceptiongroup==1.3.2",
+        "iniconfig==2.3.1",
+        "packaging==26.4",
+        "pluggy==1.7.0",
+        "tomli==2.5.0",
+        "typing-extensions==4.16.0",
+        "markdown-it-py==3.0.0",
+        "-e",
+        "/work/upgrade-anything/.field/m27-rich/.upgrade/worktrees/markdown-it-py@3"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.993
+    },
+    "upgraded-blocks": {
+      "command": [
+        "/work/upgrade-anything/.field/m27-rich/.upgrade/worktrees/markdown-it-py@3/.venv/bin/python",
+        "/work/upgrade-anything/demo/field/rich/cases.py",
+        "blocks"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.094
+    },
+    "upgraded-code": {
+      "command": [
+        "/work/upgrade-anything/.field/m27-rich/.upgrade/worktrees/markdown-it-py@3/.venv/bin/python",
+        "/work/upgrade-anything/demo/field/rich/cases.py",
+        "code"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.135
+    },
+    "upgraded-links": {
+      "command": [
+        "/work/upgrade-anything/.field/m27-rich/.upgrade/worktrees/markdown-it-py@3/.venv/bin/python",
+        "/work/upgrade-anything/demo/field/rich/cases.py",
+        "links"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.094
+    },
+    "upgraded-lists": {
+      "command": [
+        "/work/upgrade-anything/.field/m27-rich/.upgrade/worktrees/markdown-it-py@3/.venv/bin/python",
+        "/work/upgrade-anything/demo/field/rich/cases.py",
+        "lists"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.093
+    },
+    "upgraded-table": {
+      "command": [
+        "/work/upgrade-anything/.field/m27-rich/.upgrade/worktrees/markdown-it-py@3/.venv/bin/python",
+        "/work/upgrade-anything/demo/field/rich/cases.py",
+        "table"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.091
+    }
+  },
+  "schema": "upgrade-anything/field-commands@1"
+}

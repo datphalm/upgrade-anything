@@ -1,0 +1,30 @@
+name: Dependency gate
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  dependency-gate:
+    if: >-
+      github.event.pull_request.user.login == 'dependabot[bot]' ||
+      github.event.pull_request.user.login == 'renovate[bot]'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - uses: datphalm/upgrade-anything@<commit-sha>
+        id: upgrade
+        with:
+          install-command: npm ci --no-audit --no-fund
+          test-command: npm test
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() && steps.upgrade.outputs.artifact-path != '' }}
+        with:
+          name: upgrade-anything-pr-report-${{ github.run_attempt }}
+          path: ${{ steps.upgrade.outputs.artifact-path }}
+          if-no-files-found: error
+          retention-days: 14

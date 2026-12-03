@@ -1,0 +1,26 @@
+name: upgrade-anything PR comment
+description: Validate a dependency gate artifact and update one sticky pull request comment
+inputs:
+  artifact-path:
+    description: Directory downloaded from the triggering gate run
+    required: true
+  token:
+    description: GitHub token with actions read and pull-requests write
+    required: true
+  workflow-path:
+    description: Expected gate workflow path
+    default: .github/workflows/dependency-gate.yml
+  bot-logins:
+    description: Comma-separated dependency-bot PR author logins
+    default: dependabot[bot],renovate[bot]
+runs:
+  using: composite
+  steps:
+    - name: Validate report and update sticky comment
+      shell: bash
+      env:
+        GITHUB_TOKEN: ${{ inputs.token }}
+        INPUT_ARTIFACT_PATH: ${{ inputs.artifact-path }}
+        INPUT_WORKFLOW_PATH: ${{ inputs.workflow-path }}
+        INPUT_BOT_LOGINS: ${{ inputs.bot-logins }}
+      run: node "$GITHUB_ACTION_PATH/../scripts/action-comment.cjs"

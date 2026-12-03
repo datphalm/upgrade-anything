@@ -1,0 +1,19 @@
+{
+  "private_agent_log_sha256": "1b9e084be4205a9f73f2e432ac6ee62e89f815a4b56996f009a04d7cd6bc30a2",
+  "private_baseline_sha256": "92b79011a4966d7e825a55cb245512f9217e2ea21f9dbb6e8a4c5c2f148e2cce",
+  "schema": "upgrade-anything/field-artifacts@1",
+  "sha256": {
+    "LICENSE": "acc1688e23a6c281e707dcb60118f45765c9fc4330b5fa775fe25a982b9f7df5",
+    "TASK.md": "4f30bfbc90030dc66451039fc9b0a29f514cbb0fd0d3b5963b34740ec91a00ea",
+    "agent-exit.json": "1763505ba4e4c140d547b793bdbfc50d1b1ee00bac39c046ca7561d0c7266b67",
+    "agent.diff": "fb59234891eaa7f8b51f1f8947da6f30a4fc661f13167868fb6cd393c3715cf0",
+    "attempt.json": "ec0d04fde3490c5969acdfbf7a4e8e96afe54733aa57735991d91feb44b93619",
+    "baseline-summary.json": "4d6264ed80282a4913857e3aee6458558e2a8151ea09e00487d6f7f6441a36e5",
+    "environments.json": "da9e3fc65be25f98040cfae42e85f9e845fc803e47fbee2ae8271528a1a9ee2b",
+    "gate.json": "a7ffad3f0a9f40971f7e940ea3befabcbaa300cb59af3006ca8369ce37a4df3c",
+    "go-result.json": "30ea60fa3ac7789f09fa0e98d165104b1a7161eb6cd8e80b42d491e875c8edf0",
+    "integrity.json": "446adb39d96fa1bf247aec7b3ccb9df3ba939ed2267a961c66b6acaad6f8ad33",
+    "plan.json": "e17567ec11f299551f0656789530cff545389c3ea1f0cfa81355467782d8eea4",
+    "pre-agent-gate.json": "a7ffad3f0a9f40971f7e940ea3befabcbaa300cb59af3006ca8369ce37a4df3c"
+  }
+}

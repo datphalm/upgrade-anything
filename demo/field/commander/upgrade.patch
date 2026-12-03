@@ -1,0 +1,26 @@
+diff --git a/package-lock.json b/package-lock.json
+index ab0f522..d34fa1f 100644
+--- a/package-lock.json
++++ b/package-lock.json
+@@ -26,7 +26,7 @@
+         "typescript-eslint": "^7.0.1"
+       },
+       "engines": {
+-        "node": ">=18"
++        "node": "20.20.0"
+       }
+     },
+     "node_modules/@aashutoshrathi/word-wrap": {
+diff --git a/package.json b/package.json
+index 668e311..a7d425a 100644
+--- a/package.json
++++ b/package.json
+@@ -78,7 +78,7 @@
+   },
+   "types": "typings/index.d.ts",
+   "engines": {
+-    "node": ">=18"
++    "node": "20.20.0"
+   },
+   "support": true
+ }

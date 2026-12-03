@@ -1,0 +1,1 @@
+{"case": "table", "output": "| Name | Count | | :--- | ---: | | Alpha | 12 | |   \nBeta | 345 |                                        \n\nA long paragraph wraps across the fixed console     \nwidth without relying on the real terminal size.    \n", "schema": "upgrade-anything/rich-behavior@1"}

@@ -1,0 +1,525 @@
+{
+  "commands": {
+    "baseline-cli-0": {
+      "command": [
+        "sh",
+        "-c",
+        ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")'"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.034
+    },
+    "baseline-cli-1": {
+      "command": [
+        "sh",
+        "-c",
+        ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' --help"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.035
+    },
+    "baseline-cli-2": {
+      "command": [
+        "sh",
+        "-c",
+        ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' ship --help"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.036
+    },
+    "baseline-cli-3": {
+      "command": [
+        "sh",
+        "-c",
+        ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' ship new 'Sea Wolf'"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.033
+    },
+    "baseline-cli-4": {
+      "command": [
+        "sh",
+        "-c",
+        ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' ship move 'Sea Wolf' 1.5 2.5 --speed 12"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.032
+    },
+    "baseline-cli-5": {
+      "command": [
+        "sh",
+        "-c",
+        ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' mine set 3 4 --drifting"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.032
+    },
+    "baseline-cli-6": {
+      "command": [
+        "sh",
+        "-c",
+        ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' ship move 'Sea Wolf' invalid 2"
+      ],
+      "exit": 2,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.035
+    },
+    "baseline-environment": {
+      "command": [
+        "/work/upgrade-anything/.field/m27-click/.venv/bin/python",
+        "-c",
+        "import importlib.metadata as m,json,sys; print(json.dumps({\"schema\":\"upgrade-anything/field-environment@1\", \"python\":sys.version.split()[0], \"packages\":dict(sorted((d.metadata[\"Name\"].lower().replace(\"_\",\"-\"), d.version) for d in m.distributions()))},sort_keys=True))"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.035
+    },
+    "baseline-tests": {
+      "command": [
+        "/work/upgrade-anything/.field/m27-click/.venv/bin/python",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 1.297
+    },
+    "before-fix-go-resume": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "go",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-click",
+        "--rung",
+        "python@3.10",
+        "--rounds",
+        "0",
+        "--resume"
+      ],
+      "exit": 1,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 2.283
+    },
+    "before-fix-install-upgraded-support": {
+      "command": [
+        "/work/upgrade-anything/.field/m17-tools/bin/uv",
+        "pip",
+        "install",
+        "--python",
+        "/work/upgrade-anything/.field/m27-click/.upgrade/worktrees/python@3.10/.venv/bin/python",
+        "pytest==7.4.0",
+        "iniconfig==2.0.0",
+        "packaging==23.1",
+        "pluggy==1.2.0",
+        "exceptiongroup==1.1.3",
+        "tomli==2.0.1",
+        "setuptools==68.0.0",
+        "wheel==0.41.2"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.061
+    },
+    "before-fix-provisioned-gate": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "gate",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-click",
+        "--worktree",
+        "/work/upgrade-anything/.field/m27-click/.upgrade/worktrees/python@3.10",
+        "--json"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 2.918
+    },
+    "before-fix-regressions": {
+      "command": [
+        "cargo",
+        "test",
+        "-q",
+        "--test",
+        "go_python_runtime",
+        "retries"
+      ],
+      "exit": 101,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.981
+    },
+    "control-gate": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "gate",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-click",
+        "--json"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 1.345
+    },
+    "create-baseline-environment": {
+      "command": [
+        "/work/upgrade-anything/.field/m17-tools/bin/uv",
+        "venv",
+        "--python",
+        "/work/upgrade-anything/.field/python/cpython-3.9.19-linux-x86_64-gnu/bin/python3.9",
+        "/work/upgrade-anything/.field/m27-click/.venv"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.063
+    },
+    "freeze": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "freeze",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-click",
+        "--test-cmd",
+        ".venv/bin/python -m pytest -q",
+        "--cli",
+        ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")'",
+        "--cli",
+        ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' --help",
+        "--cli",
+        ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' ship --help",
+        "--cli",
+        ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' ship new 'Sea Wolf'",
+        "--cli",
+        ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' ship move 'Sea Wolf' 1.5 2.5 --speed 12",
+        "--cli",
+        ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' mine set 3 4 --drifting",
+        "--cli",
+        ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' ship move 'Sea Wolf' invalid 2"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 1.67
+    },
+    "gate": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "gate",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-click",
+        "--worktree",
+        "/work/upgrade-anything/.field/m27-click/.upgrade/worktrees/python@3.10",
+        "--json"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 1.427
+    },
+    "go": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "go",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-click",
+        "--rung",
+        "python@3.10",
+        "--rounds",
+        "0"
+      ],
+      "exit": 1,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 2.831
+    },
+    "go-resume": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "go",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-click",
+        "--rung",
+        "python@3.10",
+        "--rounds",
+        "0",
+        "--resume"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 3.274
+    },
+    "install-baseline": {
+      "command": [
+        "/work/upgrade-anything/.field/m17-tools/bin/uv",
+        "pip",
+        "install",
+        "--python",
+        "/work/upgrade-anything/.field/m27-click/.venv/bin/python",
+        "pytest==7.4.0",
+        "iniconfig==2.0.0",
+        "packaging==23.1",
+        "pluggy==1.2.0",
+        "exceptiongroup==1.1.3",
+        "tomli==2.0.1",
+        "setuptools==68.0.0",
+        "wheel==0.41.2",
+        "-e",
+        "/work/upgrade-anything/.field/m27-click"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 1.027
+    },
+    "install-upgraded-support": {
+      "command": [
+        "/work/upgrade-anything/.field/m17-tools/bin/uv",
+        "pip",
+        "install",
+        "--python",
+        "/work/upgrade-anything/.field/m27-click/.upgrade/worktrees/python@3.10/.venv/bin/python",
+        "pytest==7.4.0",
+        "iniconfig==2.0.0",
+        "packaging==23.1",
+        "pluggy==1.2.0",
+        "exceptiongroup==1.1.3",
+        "tomli==2.0.1",
+        "setuptools==68.0.0",
+        "wheel==0.41.2"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.061
+    },
+    "original-clean": {
+      "command": [
+        "git",
+        "diff",
+        "--exit-code",
+        "HEAD"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.004
+    },
+    "plan": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "plan",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-click",
+        "--only",
+        "runtime:python",
+        "--to",
+        "python@3.10.19",
+        "--json"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.686
+    },
+    "provisioned-gate": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "gate",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-click",
+        "--worktree",
+        "/work/upgrade-anything/.field/m27-click/.upgrade/worktrees/python@3.10",
+        "--json"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 2.582
+    },
+    "report": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "report",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-click",
+        "--rung",
+        "python@3.10"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.006
+    },
+    "report-html": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "report",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-click",
+        "--rung",
+        "python@3.10",
+        "--format",
+        "html"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.005
+    },
+    "scan": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "plan",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-click",
+        "--rung",
+        "python@3.10",
+        "--scan",
+        "--json"
+      ],
+      "exit": 1,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.003
+    },
+    "source-head": {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.002
+    },
+    "status": {
+      "command": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "status",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-click",
+        "--json"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.025
+    },
+    "upgrade-clean": {
+      "command": [
+        "git",
+        "diff",
+        "--exit-code",
+        "HEAD"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.003
+    },
+    "upgrade-head": {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.002
+    },
+    "upgrade-patch": {
+      "command": [
+        "git",
+        "diff",
+        "--unified=0",
+        "874ca2bc1c30d93a4ac6e36a15ed685eafe89097",
+        "HEAD"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.003
+    },
+    "upgraded-cli-0": {
+      "command": [
+        "sh",
+        "-c",
+        ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")'"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.033
+    },
+    "upgraded-cli-1": {
+      "command": [
+        "sh",
+        "-c",
+        ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' --help"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.034
+    },
+    "upgraded-cli-2": {
+      "command": [
+        "sh",
+        "-c",
+        ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' ship --help"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.034
+    },
+    "upgraded-cli-3": {
+      "command": [
+        "sh",
+        "-c",
+        ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' ship new 'Sea Wolf'"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.031
+    },
+    "upgraded-cli-4": {
+      "command": [
+        "sh",
+        "-c",
+        ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' ship move 'Sea Wolf' 1.5 2.5 --speed 12"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.031
+    },
+    "upgraded-cli-5": {
+      "command": [
+        "sh",
+        "-c",
+        ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' mine set 3 4 --drifting"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.03
+    },
+    "upgraded-cli-6": {
+      "command": [
+        "sh",
+        "-c",
+        ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' ship move 'Sea Wolf' invalid 2"
+      ],
+      "exit": 2,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.035
+    },
+    "upgraded-environment": {
+      "command": [
+        "/work/upgrade-anything/.field/m27-click/.upgrade/worktrees/python@3.10/.venv/bin/python",
+        "-c",
+        "import importlib.metadata as m,json,sys; print(json.dumps({\"schema\":\"upgrade-anything/field-environment@1\", \"python\":sys.version.split()[0], \"packages\":dict(sorted((d.metadata[\"Name\"].lower().replace(\"_\",\"-\"), d.version) for d in m.distributions()))},sort_keys=True))"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.036
+    },
+    "uv-version": {
+      "command": [
+        "/work/upgrade-anything/.field/m17-tools/bin/uv",
+        "--version"
+      ],
+      "exit": 0,
+      "schema": "upgrade-anything/field-command@1",
+      "seconds": 0.004
+    }
+  },
+  "schema": "upgrade-anything/field-commands@1"
+}

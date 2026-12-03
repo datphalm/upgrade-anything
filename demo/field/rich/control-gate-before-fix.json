@@ -1,0 +1,93 @@
+{
+  "schema": "upgrade-anything/gate@1",
+  "verdict": "unverified",
+  "tests": {
+    "status": "passed",
+    "baseline_exit_code": 0,
+    "current_exit_code": 0,
+    "changed_tests": [],
+    "output_tail": [
+      "........................................................................ [  9%]",
+      "........................................................................ [ 18%]",
+      "........................................................................ [ 27%]",
+      "........................................................s...s.s......... [ 36%]",
+      "........................................................................ [ 45%]",
+      "........................................................................ [ 54%]",
+      "s....................................................................... [ 63%]",
+      "........................................................................ [ 72%]",
+      "............................................ss.......................... [ 81%]",
+      "........................................................................ [ 90%]",
+      "........................................................s.s.ssssssssssss [ 99%]",
+      "sssss                                                                    [100%]",
+      "=============================== warnings summary ===============================",
+      "tests/test_syntax.py:6",
+      "  /work/upgrade-anything/.field/m27-rich/tests/test_syntax.py:6: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html",
+      "    import pkg_resources",
+      "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+      "- generated xml file: /tmp/upgrade-anything-tests-1796138516896491191-0/junit.xml -",
+      "772 passed, 25 skipped, 1 warning in 4.45s"
+    ],
+    "errors": []
+  },
+  "oracle": {
+    "status": "clean",
+    "drifted": false,
+    "targets": [
+      {
+        "id": "cli-001",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-002",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-003",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-004",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-005",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      }
+    ],
+    "errors": []
+  },
+  "calls": {
+    "status": "unverified",
+    "recorded": 6000,
+    "replayed": 0,
+    "truncated": false,
+    "failing_calls": [],
+    "errors": [
+      "Python call replay: baseline call validation: parsing Python call replay results: expected ident at line 1 column 2"
+    ]
+  },
+  "anti_cheat": {
+    "status": "clean",
+    "findings": [],
+    "errors": []
+  },
+  "advisory": {
+    "redhanded": {
+      "status": "unavailable",
+      "finding_count": 0,
+      "exit_code": null,
+      "findings": [],
+      "errors": []
+    }
+  }
+}

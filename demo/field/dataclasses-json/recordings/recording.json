@@ -1,0 +1,29 @@
+{
+  "schema": "upgrade-anything/oracle-recording@1",
+  "targets": [
+    {
+      "id": "cli-001",
+      "kind": "cli",
+      "command": ".venv/bin/python -c 'from dataclasses import dataclass\nfrom typing import List\nfrom dataclasses_json import dataclass_json\n@dataclass_json\n@dataclass\nclass Entry:\n    name: str\n    counts: List[int]\nvalue = Entry.schema().loads('\"'\"'{\"name\":\"caf\\u00e9\",\"counts\":[1,2,3]}'\"'\"')\nprint(value)\nprint(Entry.schema().dumps(value, sort_keys=True))'",
+      "cases": 1,
+      "examples": 0,
+      "recorded_path": "oracle/cli-001/project/rust/app-cases"
+    },
+    {
+      "id": "cli-002",
+      "kind": "cli",
+      "command": ".venv/bin/python -c 'from dataclasses import dataclass\nfrom dataclasses_json import dataclass_json\n@dataclass_json\n@dataclass\nclass Entry:\n    count: int\nprint(Entry.schema().validate({\"count\":\"invalid\"}))'",
+      "cases": 1,
+      "examples": 0,
+      "recorded_path": "oracle/cli-002/project/rust/app-cases"
+    },
+    {
+      "id": "cli-003",
+      "kind": "cli",
+      "command": ".venv/bin/python -c 'from dataclasses import dataclass\nfrom dataclasses_json import dataclass_json, LetterCase\n@dataclass_json(letter_case=LetterCase.CAMEL)\n@dataclass\nclass Entry:\n    item_count: int\nschema = Entry.schema(many=True)\nvalues = schema.loads('\"'\"'[{\"itemCount\":2},{\"itemCount\":5}]'\"'\"')\nprint(values)\nprint(schema.dumps(values, sort_keys=True))'",
+      "cases": 1,
+      "examples": 0,
+      "recorded_path": "oracle/cli-003/project/rust/app-cases"
+    }
+  ]
+}

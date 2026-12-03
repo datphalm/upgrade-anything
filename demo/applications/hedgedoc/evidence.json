@@ -1,0 +1,52 @@
+{
+  "agent_exits": [
+    0,
+    1
+  ],
+  "agent_rounds": 2,
+  "application_javascript_lines": 17097,
+  "baseline_tests": 15,
+  "commit": "f52475dc4f3e3e27927a073754ff86fe6ff1e01a",
+  "date": "2026-12-01",
+  "direct_dependency_changes": {
+    "express": [
+      "4.18.2",
+      "5.1.0"
+    ]
+  },
+  "http_clock_utc": "2026-12-01T00:00:00Z",
+  "http_direct_comparisons": [
+    {
+      "changed_fields": [],
+      "equal": true,
+      "method": "GET",
+      "path": "/_health"
+    },
+    {
+      "changed_fields": [
+        "content_type"
+      ],
+      "equal": false,
+      "method": "GET",
+      "path": "/default.md"
+    },
+    {
+      "changed_fields": [
+        "content_type"
+      ],
+      "equal": false,
+      "method": "HEAD",
+      "path": "/default.md"
+    }
+  ],
+  "original_tracked_diff": false,
+  "postcommit_drift": "homepage source revision link",
+  "precommit_verdict": "verified",
+  "release": "1.9.9",
+  "repository": "https://github.com/hedgedoc/hedgedoc",
+  "schema": "upgrade-anything/application-evidence@1",
+  "tracked_javascript_lines": 21725,
+  "upgrade_head": "c99b1110d0c514c4375f150f434f23ab390febb1 upgrade-anything: express@5",
+  "upgraded_tests": 15,
+  "verdict": "regression"
+}

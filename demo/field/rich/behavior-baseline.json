@@ -1,0 +1,30 @@
+{
+  "cases": {
+    "blocks": {
+      "case": "blocks",
+      "output": "\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503                  Upgrade proof                   \u2503\n\u2517\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u251b\n\nA bold word and emphasis.                           \n\n\u258c A quoted paragraph.                             \n\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nLast line.                                          \n",
+      "schema": "upgrade-anything/rich-behavior@1"
+    },
+    "code": {
+      "case": "code",
+      "output": "                                                    \n def greet(name):                                   \n     return f'Hello, {name}!'                       \n                                                    \n\n                                                    \n indented code                                      \n second line                                        \n                                                    \n",
+      "schema": "upgrade-anything/rich-behavior@1"
+    },
+    "links": {
+      "case": "links",
+      "output": "Documentation (https://example.invalid/docs) and    \ninline_code()                                       \n\n\ud83c\udf06 Alt text                                         \n\nEscaped *asterisks* & entities.                     \n",
+      "schema": "upgrade-anything/rich-behavior@1"
+    },
+    "lists": {
+      "case": "lists",
+      "output": "\n 1 First item                                       \n 2 Second item                                      \n    \u2022 Nested strong                                 \n    \u2022 Another entry                                 \n\n \u2022 Unordered                                        \n \u2022 Final item                                       \n",
+      "schema": "upgrade-anything/rich-behavior@1"
+    },
+    "table": {
+      "case": "table",
+      "output": "| Name | Count | | :--- | ---: | | Alpha | 12 | |   \nBeta | 345 |                                        \n\nA long paragraph wraps across the fixed console     \nwidth without relying on the real terminal size.    \n",
+      "schema": "upgrade-anything/rich-behavior@1"
+    }
+  },
+  "schema": "upgrade-anything/rich-behavior-cases@1"
+}

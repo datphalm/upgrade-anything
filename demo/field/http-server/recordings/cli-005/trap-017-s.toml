@@ -1,0 +1,4 @@
+bin.name = "cases"
+args = ["-S", "-C", "👨‍👩‍👧 family"]
+status.code = 0
+fs.sandbox = true

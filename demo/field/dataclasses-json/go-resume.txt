@@ -1,0 +1,7 @@
+verdict: verified
+tests: passed (baseline 0, current 0)
+anti-cheat: clean (0 finding(s))
+oracle: clean
+Python calls: clean (88 / 88 replayed)
+advisory: redhanded clean (0 finding(s))
+branch: upgrade-anything/marshmallow@4

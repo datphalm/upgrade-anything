@@ -1,0 +1,60 @@
+{
+  "cases": {
+    "anonymous": {
+      "case": "anonymous",
+      "result": {
+        "body": "<!doctype html>\n<html lang=en>\n<title>Redirecting...</title>\n<h1>Redirecting...</h1>\n<p>You should be redirected automatically to the target URL: <a href=\"/login?next=%2Fprivate\">/login?next=%2Fprivate</a>. If not, click the link.\n",
+        "content_type": "text/html; charset=utf-8",
+        "location": "/login?next=%2Fprivate",
+        "session_fresh": null,
+        "session_user": null,
+        "status": 302
+      },
+      "schema": "upgrade-anything/flask-login-behavior@1"
+    },
+    "authenticated": {
+      "case": "authenticated",
+      "result": {
+        "body": "{\"fresh\":true,\"user\":\"field-user\"}\n",
+        "content_type": "application/json",
+        "location": null,
+        "session_fresh": true,
+        "session_user": "field-user",
+        "status": 200
+      },
+      "schema": "upgrade-anything/flask-login-behavior@1"
+    },
+    "logout": {
+      "case": "logout",
+      "result": {
+        "body": "<!doctype html>\n<html lang=en>\n<title>Redirecting...</title>\n<h1>Redirecting...</h1>\n<p>You should be redirected automatically to the target URL: <a href=\"/login?next=%2Fprivate\">/login?next=%2Fprivate</a>. If not, click the link.\n",
+        "content_type": "text/html; charset=utf-8",
+        "location": "/login?next=%2Fprivate",
+        "session_fresh": null,
+        "session_user": null,
+        "status": 302
+      },
+      "schema": "upgrade-anything/flask-login-behavior@1"
+    },
+    "redirect": {
+      "case": "redirect",
+      "result": {
+        "url": "/login?next=%2Fprivate%3Fmode%3Dfull"
+      },
+      "schema": "upgrade-anything/flask-login-behavior@1"
+    },
+    "remembered": {
+      "case": "remembered",
+      "result": {
+        "body": "{\"fresh\":false,\"user\":\"field-user\"}\n",
+        "content_type": "application/json",
+        "location": null,
+        "session_fresh": false,
+        "session_user": "field-user",
+        "status": 200
+      },
+      "schema": "upgrade-anything/flask-login-behavior@1"
+    }
+  },
+  "schema": "upgrade-anything/field-behavior@1"
+}

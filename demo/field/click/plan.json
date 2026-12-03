@@ -1,0 +1,79 @@
+{
+  "schema": "upgrade-anything/plan@1",
+  "inventory": {
+    "schema": "upgrade-anything/inventory@1",
+    "ecosystems": [
+      {
+        "ecosystem": "python",
+        "packages": [
+          {
+            "name": "colorama",
+            "spec": "; platform_system == 'Windows'",
+            "manifest": "setup.py",
+            "section": "install_requires"
+          },
+          {
+            "name": "importlib-metadata",
+            "spec": "; python_version < '3.8'",
+            "manifest": "setup.py",
+            "section": "install_requires"
+          }
+        ],
+        "runtime": {
+          "spec": ">= 3.7",
+          "manifest": "setup.cfg",
+          "field": "python_requires"
+        },
+        "lockfile": null
+      }
+    ]
+  },
+  "starting_versions": [
+    {
+      "query": {
+        "ecosystem": "python",
+        "kind": "runtime",
+        "name": "python"
+      },
+      "specs": [
+        ">= 3.7"
+      ],
+      "version": "3.7.17"
+    }
+  ],
+  "rungs": [
+    {
+      "id": "python@3.8",
+      "query": {
+        "ecosystem": "python",
+        "kind": "runtime",
+        "name": "python"
+      },
+      "from": "3.7.17",
+      "to": "3.8.20",
+      "release_notes_url": "https://docs.python.org/3/whatsnew/3.8.html"
+    },
+    {
+      "id": "python@3.9",
+      "query": {
+        "ecosystem": "python",
+        "kind": "runtime",
+        "name": "python"
+      },
+      "from": "3.8.20",
+      "to": "3.9.25",
+      "release_notes_url": "https://docs.python.org/3/whatsnew/3.9.html"
+    },
+    {
+      "id": "python@3.10",
+      "query": {
+        "ecosystem": "python",
+        "kind": "runtime",
+        "name": "python"
+      },
+      "from": "3.9.25",
+      "to": "3.10.19",
+      "release_notes_url": "https://docs.python.org/3/whatsnew/3.10.html"
+    }
+  ]
+}

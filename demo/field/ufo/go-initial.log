@@ -1,0 +1,7 @@
+verdict: regression
+tests: regression (baseline 0, current 1)
+anti-cheat: clean (0 finding(s))
+advisory: redhanded clean (0 finding(s))
+tests: dependency installation failed: install Node dependencies failed with exit status: 1: 
+branch: upgrade-anything/vitest@3
+worktree: /work/upgrade-anything/.field/m27-ufo/.upgrade/worktrees/vitest@3

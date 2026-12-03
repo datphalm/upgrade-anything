@@ -1,0 +1,12 @@
+{
+  "action": "synchronize",
+  "number": 42,
+  "repository": {"id": 100, "full_name": "example/project"},
+  "pull_request": {
+    "number": 42,
+    "state": "open",
+    "user": {"login": "dependabot[bot]", "type": "Bot"},
+    "base": {"sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "ref": "main", "repo": {"id": 100, "full_name": "example/project"}},
+    "head": {"sha": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "ref": "dependabot/npm_and_yarn/library-2", "repo": {"id": 100, "full_name": "example/project"}}
+  }
+}

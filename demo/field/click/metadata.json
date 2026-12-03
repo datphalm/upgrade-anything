@@ -1,0 +1,32 @@
+{
+  "agent_rounds": 0,
+  "all_original_tests_unchanged": true,
+  "baseline_python": "3.9.19",
+  "changed_files": [
+    "setup.cfg"
+  ],
+  "cli_cases": 7,
+  "date": "2026-12-01",
+  "license": "BSD-3-Clause",
+  "original_commit": "874ca2bc1c30d93a4ac6e36a15ed685eafe89097",
+  "original_tracked_status": "",
+  "plan_inference_limit": "The planner infers the previous runtime patch from release metadata; the exercised original interpreter is Python 3.9.19, not the inferred 3.9.25.",
+  "plan_inferred_from": "3.9.25",
+  "release": "8.1.7",
+  "repository": "https://github.com/pallets/click",
+  "required_checks": [
+    "cargo fmt",
+    "cargo fmt --check",
+    "cargo clippy --all-targets -- -D warnings",
+    "cargo test -q"
+  ],
+  "round": 18,
+  "rust_tests_ignored": 1,
+  "rust_tests_passed": 332,
+  "schema": "upgrade-anything/field-metadata@1",
+  "toolkit_bug_categories_fixed": 1,
+  "upgrade_commit": "691ff12934e0210137b7c8922071d2891b5f4552",
+  "upgraded_python": "3.10.19",
+  "upgraded_tracked_status": "",
+  "uv": "uv 0.13.10 (x86_64-unknown-linux-gnu)"
+}

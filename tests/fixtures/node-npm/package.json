@@ -1,0 +1,13 @@
+{
+  "name": "node-fixture",
+  "engines": { "node": ">=18 <23" },
+  "dependencies": {
+    "react": "^18.3.0",
+    "local-lib": "file:./vendor/local-lib",
+    "@scope/widget": "~2.4.0"
+  },
+  "devDependencies": {
+    "vitest": "^2.0.0",
+    "@types/node": "^20.0.0"
+  }
+}

@@ -1,0 +1,9 @@
+verdict: unverified
+tests: unverified (baseline 0, current 0)
+anti-cheat: clean (0 finding(s))
+oracle: clean
+advisory: redhanded clean (0 finding(s))
+tests: dependency installation failed: creating Python virtual environment failed with exit status: 1: /work/upgrade-anything/.field/yamllint/.venv/bin/python: No module named venv
+
+branch: upgrade-anything/pathspec@1
+worktree: /work/upgrade-anything/.field/yamllint/.upgrade/worktrees/pathspec@1

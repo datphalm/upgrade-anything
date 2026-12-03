@@ -1,0 +1,74 @@
+{
+  "schema": "upgrade-anything/plan@1",
+  "inventory": {
+    "schema": "upgrade-anything/inventory@1",
+    "ecosystems": [
+      {
+        "ecosystem": "python",
+        "packages": [
+          {
+            "name": "SQLAlchemy",
+            "spec": ">=1.4.17,<=1.4.41",
+            "manifest": "pyproject.toml",
+            "section": "tool.poetry.dependencies"
+          },
+          {
+            "name": "pydantic",
+            "spec": "^1.8.2",
+            "manifest": "pyproject.toml",
+            "section": "tool.poetry.dependencies"
+          },
+          {
+            "name": "sqlalchemy2-stubs",
+            "spec": "*",
+            "manifest": "pyproject.toml",
+            "section": "tool.poetry.dependencies"
+          }
+        ],
+        "runtime": {
+          "spec": "^3.6.1",
+          "manifest": "pyproject.toml",
+          "field": "tool.poetry.dependencies.python"
+        },
+        "lockfile": null
+      }
+    ]
+  },
+  "starting_versions": [
+    {
+      "query": {
+        "ecosystem": "python",
+        "kind": "package",
+        "name": "sqlalchemy"
+      },
+      "specs": [
+        ">=1.4.17,<=1.4.41"
+      ],
+      "version": "1.4.41"
+    }
+  ],
+  "rungs": [
+    {
+      "id": "sqlalchemy@1",
+      "query": {
+        "ecosystem": "python",
+        "kind": "package",
+        "name": "sqlalchemy"
+      },
+      "from": "1.4.41",
+      "to": "1.4.54",
+      "release_notes_url": "https://docs.sqlalchemy.org/latest/changelog/index.html"
+    },
+    {
+      "id": "sqlalchemy@2",
+      "query": {
+        "ecosystem": "python",
+        "kind": "package",
+        "name": "sqlalchemy"
+      },
+      "from": "1.4.54",
+      "to": "2.0.58",
+      "release_notes_url": "https://docs.sqlalchemy.org/latest/changelog/index.html"
+    }
+  ]
+}

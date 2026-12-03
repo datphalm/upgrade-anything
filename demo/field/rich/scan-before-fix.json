@@ -1,0 +1,16 @@
+{
+  "schema": "upgrade-anything/scan@1",
+  "rung": "markdown-it-py@3",
+  "package": "markdown-it-py",
+  "target_version": "3.0.0",
+  "detected_version": "2.2.0",
+  "coverage": {
+    "uses": 0,
+    "resolved": 0,
+    "unresolved": 0,
+    "parse_errors": 0
+  },
+  "uses": [],
+  "at_risk": [],
+  "parse_errors": []
+}

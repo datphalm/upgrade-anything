@@ -1,0 +1,121 @@
+diff --git a/setup.py b/setup.py
+index 6717546..767f7b0 100644
+--- a/setup.py
++++ b/setup.py
+@@ -4,7 +4,7 @@ from setuptools import setup
+ setup(
+     name="Flask",
+     install_requires=[
+-        "Werkzeug >= 2.2.2",
++        "Werkzeug==3.1.9",
+         "Jinja2 >= 3.0",
+         "itsdangerous >= 2.0",
+         "click >= 8.0",
+diff --git a/src/flask/cli.py b/src/flask/cli.py
+index 37a15ff..1feeedc 100644
+--- a/src/flask/cli.py
++++ b/src/flask/cli.py
+@@ -241,13 +241,17 @@ def get_version(ctx, param, value):
+     if not value or ctx.resilient_parsing:
+         return
+ 
+-    import werkzeug
+     from . import __version__
+ 
++    if sys.version_info >= (3, 10):
++        from importlib import metadata
++    else:
++        import importlib_metadata as metadata
++
+     click.echo(
+         f"Python {platform.python_version()}\n"
+         f"Flask {__version__}\n"
+-        f"Werkzeug {werkzeug.__version__}",
++        f"Werkzeug {metadata.version('werkzeug')}",
+         color=ctx.color,
+     )
+     ctx.exit()
+diff --git a/src/flask/testing.py b/src/flask/testing.py
+index b78ec6d..dfc83ba 100644
+--- a/src/flask/testing.py
++++ b/src/flask/testing.py
+@@ -1,3 +1,4 @@
++import sys
+ import typing as t
+ from contextlib import contextmanager
+ from contextlib import ExitStack
+@@ -111,9 +112,15 @@ class FlaskClient(Client):
+         self.preserve_context = False
+         self._new_contexts: t.List[t.ContextManager[t.Any]] = []
+         self._context_stack = ExitStack()
++
++        if sys.version_info >= (3, 10):
++            from importlib import metadata
++        else:
++            import importlib_metadata as metadata
++
+         self.environ_base = {
+             "REMOTE_ADDR": "127.0.0.1",
+-            "HTTP_USER_AGENT": f"werkzeug/{werkzeug.__version__}",
++            "HTTP_USER_AGENT": f"werkzeug/{metadata.version('werkzeug')}",
+         }
+ 
+     @contextmanager
+diff --git a/tests/test_cli.py b/tests/test_cli.py
+index 0d9625b..eff2b99 100644
+--- a/tests/test_cli.py
++++ b/tests/test_cli.py
+@@ -227,10 +227,16 @@ def test_locate_app_suppress_raise(test_apps):
+ 
+ 
+ def test_get_version(test_apps, capsys):
++    import sys
++
+     from flask import __version__ as flask_version
+-    from werkzeug import __version__ as werkzeug_version
+     from platform import python_version
+ 
++    if sys.version_info >= (3, 10):
++        from importlib import metadata
++    else:
++        import importlib_metadata as metadata
++
+     class MockCtx:
+         resilient_parsing = False
+         color = None
+@@ -243,7 +249,7 @@ def test_get_version(test_apps, capsys):
+     out, err = capsys.readouterr()
+     assert f"Python {python_version()}" in out
+     assert f"Flask {flask_version}" in out
+-    assert f"Werkzeug {werkzeug_version}" in out
++    assert f"Werkzeug {metadata.version('werkzeug')}" in out
+ 
+ 
+ def test_scriptinfo(test_apps, monkeypatch):
+diff --git a/tests/test_testing.py b/tests/test_testing.py
+index 14c5ade..6320be3 100644
+--- a/tests/test_testing.py
++++ b/tests/test_testing.py
+@@ -1,6 +1,7 @@
++import sys
++
+ import click
+ import pytest
+-import werkzeug
+ 
+ import flask
+ from flask import appcontext_popped
+@@ -51,7 +52,12 @@ def test_environ_base_default(app, client, app_ctx):
+ 
+     rv = client.get("/")
+     assert rv.data == b"127.0.0.1"
+-    assert flask.g.user_agent == f"werkzeug/{werkzeug.__version__}"
++    if sys.version_info >= (3, 10):
++        from importlib import metadata
++    else:
++        import importlib_metadata as metadata
++
++    assert flask.g.user_agent == f"werkzeug/{metadata.version('werkzeug')}"
+ 
+ 
+ def test_environ_base_modified(app, client, app_ctx):

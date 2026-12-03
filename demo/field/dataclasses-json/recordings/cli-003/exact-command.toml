@@ -1,0 +1,14 @@
+bin.name = """
+python'\\'' '\\''-c'\\'' '\\''from dataclasses import dataclass
+from dataclasses_json import dataclass_json, lettercase
+@dataclass_json(letter_case=lettercase.camel)
+@dataclass
+class entry:
+    item_count: int
+schema = entry.schema(many=true)
+values = schema.loads('\\''\\'\\'''\\''[{"itemcount":2},{"itemcount":5}]'\\''\\'\\'''\\'')
+print(values)
+print(schema"""
+args = []
+status.code = 0
+fs.sandbox = true

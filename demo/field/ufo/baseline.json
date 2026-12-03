@@ -1,0 +1,267 @@
+{
+  "reference": {
+    "files": {
+      ".editorconfig": "b7e66239e90c0d75c06bc7042dbc8192106de56b6d83c444324c68020381f31d",
+      ".github/banner.svg": "e40640bb1c74285d824b670ab8a6bcd775f0dfc3fd931ad4e4058a8a3f1399fa",
+      ".github/workflows/autofix.yml": "dbc0ebbb54cf29b541da59746cc3d3e0b09279b1714ca651c58ed0640365b4c7",
+      ".github/workflows/ci.yml": "7f36077bf13a5ae15e2e69a181744246b8ee8d6018d395be10833a4c0b43e75e",
+      ".gitignore": "d8ff5318157a0d309e319a8943e1d5743f6caff7c5e6adc08d812985a3ff659d",
+      ".prettierrc": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "CHANGELOG.md": "3b9917643192429c589f79afb831c834c8ed879b0dc85f1ebd8b3d55d65c6e4c",
+      "LICENSE": "46231df5a7733c3f52f11b71f3df61813007745b62b09031acfb45fb42d75082",
+      "README.md": "f9237afee44d5b370369fc2d45bb3a5b9c38e309303d33ddb7243bbb67645e5f",
+      "SECURITY.md": "d5435df9ec66cd997552ccfb5961c7be912f80964b30d4271dbb4a09b7bbe8e3",
+      "eslint.config.mjs": "b7cc14e83d2435e8bf7e868525827add678ceebc27eac141857bdf15f6cced43",
+      "package.json": "9ea748fec899a3db34d9e87413bb805f3f21a4162bcab0ca68d01bcf7e97d6c8",
+      "pnpm-lock.yaml": "7072f88894430f825b185c7f5a9abeec394910359400791880202e46a08b632b",
+      "renovate.json": "3d856e8cb2b6391882a8f299239a27b45c84620c1fdb79a7f7cadef833265f76",
+      "src/encoding.ts": "1bb6312d790a065bddec49cfaa64b693ea75d5e2bcff96d10ae57e203eabbfad",
+      "src/index.ts": "42486fac22b82f8b6be79c8941e3b1827dde1a8103e9772f6ccddf2d7fdd50d3",
+      "src/parse.ts": "c4185b004227aa885174c8f5ff1df88338f31158a8c85b6d402f9e4328b14c40",
+      "src/punycode.ts": "c7f66bed30393acd9dbbb5acb9705fe4a4bf3a38430c8db98ebc5b4358a01d1b",
+      "src/query.ts": "4ad99f55136dca2826289fd06cb89017905ec25c43d426bd36a461df7e95b9ab",
+      "src/url.ts": "ddf9f468f1f1c169ea6fd6bc72b746c9fc4d928ee59bb08968f894452e64feca",
+      "src/utils.ts": "f9194d3d269bf72bf7c522eb6dae886b968364c4cfd240e13bcacec5efec5d21",
+      "test/base.test.ts": "b9ea4b917c05f65110764015793ad9234cb417b38d8354bbad5ddb2a9d1fa8e9",
+      "test/double-slash.test.ts": "0d74a005885353f2f7c495e8038a547be8b23e4e17b23c7fac37e9d87ea7cd91",
+      "test/encoding.test.ts": "4466ea91db001d790acd41601b0d9f8bed9398a3a0af6763315e8cef5769bb37",
+      "test/fixture/README.md": "6e61a898b8a07074a0ce5b42fff358ce4527baf7720f0b5012d06c05f633ae59",
+      "test/fixture/toascii.json": "b34ef529ba37f1d9e2d17f824036c3d72e69f8fbc400a8643108f5a6f13b3228",
+      "test/fixture/urltestdata.json": "90f21981c78ba66b13d50ce10d4281a10e2a5f45cfff3dbe511c8cb18e6cd710",
+      "test/is-same.test.ts": "d2521317f27eb5262027aad0e0d9c7bee60e78b88f10ae0cea8de13d9e1552fa",
+      "test/join.test.ts": "e7ee8f97e478bffe238118341010a783a571f0407a4c4b3d277187d046ad843c",
+      "test/normalize.test.ts": "435455abd729f4c1392ac560d32e4aed179af2c359019ddfba32073fcb6ff5a4",
+      "test/parse.test.ts": "12ffe7438b9ec67658b10f3785ab077f9929deb1ad2d0118853c58f721f01d70",
+      "test/punycode.test.ts": "f235b4b0b5351026e677a3e9ca74898043098b18f2f9a828b37163d978b2fe5e",
+      "test/query.test.ts": "4700d6dca3a97f0b98fbfca4ef8e2a2ff6cc8474b9d797d84c22229a10001685",
+      "test/resolve.test.ts": "fbf618880884791149c68a599ab7ffd0f116dd8fc2e8bd9365493a229d376704",
+      "test/trailing-slash.test.ts": "536c5d4ecd12afd0018d044abaf9acea22187c918ef4f588333555444ea1dc46",
+      "test/types.test-d.ts": "5a78ae712f6bc87a38c31fb03d33ef3dc6f70e0291bc514e5f9e7915072aa3f2",
+      "test/url.test.ts": "aa9ea0b3a44ee556de94c261b696ead660c543ac270f50932d02bbcf086a6720",
+      "test/utilities.test.ts": "0d7f595f6caa7a76ca2acde2f272b1af2161cd97d3360a7e82b52ab6cc079500",
+      "tsconfig.json": "614ed9080b786cec5c8630b462682279e5d57d5a922ab92a40795cc3e6691957"
+    },
+    "isolated": true,
+    "schema": "upgrade-anything/reference@1"
+  },
+  "schema": "upgrade-anything/baseline@1",
+  "test": {
+    "command": "pnpm test",
+    "exit_code": 0,
+    "outcomes": [],
+    "output_tail": [
+      "> ufo@1.5.4 test /work/upgrade-anything/.field/m27-ufo",
+      "> pnpm lint && vitest run --typecheck",
+      "> ufo@1.5.4 lint /work/upgrade-anything/.field/m27-ufo",
+      "> eslint . && prettier -c src test",
+      "Checking formatting...",
+      "All matched files use Prettier code style!",
+      "\u001b[7m\u001b[1m\u001b[36m RUN \u001b[39m\u001b[22m\u001b[27m \u001b[36mv2.0.3\u001b[39m \u001b[90m/work/upgrade-anything/.field/m27-ufo\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/query.test.ts \u001b[2m (\u001b[22m\u001b[2m29 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[90m 8\u001b[2mms\u001b[22m\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/parse.test.ts \u001b[2m (\u001b[22m\u001b[2m55 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[90m 12\u001b[2mms\u001b[22m\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/encoding.test.ts \u001b[2m (\u001b[22m\u001b[2m58 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[90m 19\u001b[2mms\u001b[22m\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/utilities.test.ts \u001b[2m (\u001b[22m\u001b[2m98 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[90m 29\u001b[2mms\u001b[22m\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/normalize.test.ts \u001b[2m (\u001b[22m\u001b[2m65 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[90m 37\u001b[2mms\u001b[22m\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/trailing-slash.test.ts \u001b[2m (\u001b[22m\u001b[2m45 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[90m 20\u001b[2mms\u001b[22m\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/url.test.ts \u001b[2m (\u001b[22m\u001b[2m6 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[90m 9\u001b[2mms\u001b[22m\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/resolve.test.ts \u001b[2m (\u001b[22m\u001b[2m12 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[90m 12\u001b[2mms\u001b[22m\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/join.test.ts \u001b[2m (\u001b[22m\u001b[2m45 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[90m 6\u001b[2mms\u001b[22m\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/base.test.ts \u001b[2m (\u001b[22m\u001b[2m24 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[90m 9\u001b[2mms\u001b[22m\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/double-slash.test.ts \u001b[2m (\u001b[22m\u001b[2m5 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[90m 2\u001b[2mms\u001b[22m\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/is-same.test.ts \u001b[2m (\u001b[22m\u001b[2m5 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[90m 2\u001b[2mms\u001b[22m\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/types.test-d.ts \u001b[2m (\u001b[22m\u001b[2m2 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[90m 5\u001b[2mms\u001b[22m\u001b[39m",
+      " \u001b[32m\u2713\u001b[39m test/punycode.test.ts \u001b[2m (\u001b[22m\u001b[2m24 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[90m 13\u001b[2mms\u001b[22m\u001b[39m",
+      "\u001b[2m Test Files \u001b[22m \u001b[1m\u001b[32m14 passed\u001b[39m\u001b[22m\u001b[90m (14)\u001b[39m",
+      "\u001b[2m      Tests \u001b[22m \u001b[1m\u001b[32m473 passed\u001b[39m\u001b[22m\u001b[90m (473)\u001b[39m",
+      "\u001b[2mType Errors \u001b[22m \u001b[2mno errors\u001b[22m",
+      "\u001b[2m   Start at \u001b[22m 13:42:41",
+      "\u001b[2m   Duration \u001b[22m 1.15s\u001b[2m (transform 395ms, setup 1ms, collect 1.03s, tests 183ms, environment 3ms, prepare 1.05s)\u001b[22m",
+      "\u001b[33mTesting types with tsc and vue-tsc is an experimental feature.",
+      "Breaking changes might not follow SemVer, please pin Vitest's version when using it.\u001b[39m"
+    ]
+  },
+  "test_inventory": {
+    "files": [
+      {
+        "assertions": 2,
+        "language": "typescript",
+        "path": "test/base.test.ts",
+        "sha256": "b9ea4b917c05f65110764015793ad9234cb417b38d8354bbad5ddb2a9d1fa8e9",
+        "test_functions": 2,
+        "tests": [
+          "<dynamic>",
+          "<dynamic>"
+        ]
+      },
+      {
+        "assertions": 2,
+        "language": "typescript",
+        "path": "test/double-slash.test.ts",
+        "sha256": "0d74a005885353f2f7c495e8038a547be8b23e4e17b23c7fac37e9d87ea7cd91",
+        "test_functions": 2,
+        "tests": [
+          "<dynamic>",
+          "no input"
+        ]
+      },
+      {
+        "assertions": 8,
+        "language": "typescript",
+        "path": "test/encoding.test.ts",
+        "sha256": "4466ea91db001d790acd41601b0d9f8bed9398a3a0af6763315e8cef5769bb37",
+        "test_functions": 8,
+        "tests": [
+          "<dynamic>",
+          "<dynamic>",
+          "<dynamic>",
+          "<dynamic>",
+          "<dynamic>",
+          "<dynamic>",
+          "<dynamic>",
+          "<dynamic>"
+        ]
+      },
+      {
+        "assertions": 2,
+        "language": "typescript",
+        "path": "test/is-same.test.ts",
+        "sha256": "d2521317f27eb5262027aad0e0d9c7bee60e78b88f10ae0cea8de13d9e1552fa",
+        "test_functions": 2,
+        "tests": [
+          "<dynamic>",
+          "<dynamic>"
+        ]
+      },
+      {
+        "assertions": 2,
+        "language": "typescript",
+        "path": "test/join.test.ts",
+        "sha256": "e7ee8f97e478bffe238118341010a783a571f0407a4c4b3d277187d046ad843c",
+        "test_functions": 2,
+        "tests": [
+          "joinURL(${t.input.map((i) => JSON.stringify(i)).join(\", \")}) === ${JSON.stringify(t.out)}",
+          "joinRelativeURL(${t.input.map((i) => JSON.stringify(i)).join(\", \")}) === ${JSON.stringify(t.out)}"
+        ]
+      },
+      {
+        "assertions": 2,
+        "language": "typescript",
+        "path": "test/normalize.test.ts",
+        "sha256": "435455abd729f4c1392ac560d32e4aed179af2c359019ddfba32073fcb6ff5a4",
+        "test_functions": 2,
+        "tests": [
+          "<dynamic>",
+          "<dynamic>"
+        ]
+      },
+      {
+        "assertions": 3,
+        "language": "typescript",
+        "path": "test/parse.test.ts",
+        "sha256": "12ffe7438b9ec67658b10f3785ab077f9929deb1ad2d0118853c58f721f01d70",
+        "test_functions": 3,
+        "tests": [
+          "<dynamic>",
+          "<dynamic>",
+          "<dynamic>"
+        ]
+      },
+      {
+        "assertions": 1,
+        "language": "typescript",
+        "path": "test/punycode.test.ts",
+        "sha256": "f235b4b0b5351026e677a3e9ca74898043098b18f2f9a828b37163d978b2fe5e",
+        "test_functions": 1,
+        "tests": [
+          "<dynamic>"
+        ]
+      },
+      {
+        "assertions": 2,
+        "language": "typescript",
+        "path": "test/query.test.ts",
+        "sha256": "4700d6dca3a97f0b98fbfca4ef8e2a2ff6cc8474b9d797d84c22229a10001685",
+        "test_functions": 2,
+        "tests": [
+          "<dynamic>",
+          "<dynamic>"
+        ]
+      },
+      {
+        "assertions": 4,
+        "language": "typescript",
+        "path": "test/resolve.test.ts",
+        "sha256": "fbf618880884791149c68a599ab7ffd0f116dd8fc2e8bd9365493a229d376704",
+        "test_functions": 4,
+        "tests": [
+          "<each>",
+          "invalid URL (null)",
+          "invalid URL (array)",
+          "no arguments"
+        ]
+      },
+      {
+        "assertions": 8,
+        "language": "typescript",
+        "path": "test/trailing-slash.test.ts",
+        "sha256": "536c5d4ecd12afd0018d044abaf9acea22187c918ef4f588333555444ea1dc46",
+        "test_functions": 8,
+        "tests": [
+          "<dynamic>",
+          "falsy value",
+          "<dynamic>",
+          "falsy value",
+          "<dynamic>",
+          "falsy value",
+          "<dynamic>",
+          "falsy value"
+        ]
+      },
+      {
+        "assertions": 0,
+        "language": "typescript",
+        "path": "test/types.test-d.ts",
+        "sha256": "5a78ae712f6bc87a38c31fb03d33ef3dc6f70e0291bc514e5f9e7915072aa3f2",
+        "test_functions": 2,
+        "tests": [
+          "getQuery generic type support",
+          "parseQuery generic type support"
+        ]
+      },
+      {
+        "assertions": 9,
+        "language": "typescript",
+        "path": "test/url.test.ts",
+        "sha256": "aa9ea0b3a44ee556de94c261b696ead660c543ac270f50932d02bbcf086a6720",
+        "test_functions": 4,
+        "tests": [
+          "getters",
+          "append",
+          "throws error if appending with another url with protocol",
+          "<dynamic>"
+        ]
+      },
+      {
+        "assertions": 15,
+        "language": "typescript",
+        "path": "test/utilities.test.ts",
+        "sha256": "0d7f595f6caa7a76ca2acde2f272b1af2161cd97d3360a7e82b52ab6cc079500",
+        "test_functions": 12,
+        "tests": [
+          "<dynamic>",
+          "<dynamic>",
+          "<dynamic>",
+          "<dynamic>",
+          "<dynamic>",
+          "<dynamic>",
+          "<dynamic>",
+          "<dynamic>",
+          "${t.input[0]} == ${t.input[1]} ${",
+          "${JSON.stringify(t.input)} + ${JSON.stringify(t.fragment)}",
+          "${t.input}",
+          "${t.input}"
+        ]
+      }
+    ]
+  }
+}

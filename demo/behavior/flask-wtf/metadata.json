@@ -1,0 +1,98 @@
+{
+  "agent_deadline_seconds": 300,
+  "agent_exit": 0,
+  "agent_rounds": 1,
+  "baseline_environment": {
+    "packages": {
+      "Flask": "1.1.4",
+      "Flask-Babel": "2.0.0",
+      "Flask-Uploads": "0.2.1",
+      "Flask-WTF": "0.15.1",
+      "Jinja2": "2.11.3",
+      "MarkupSafe": "2.0.1",
+      "WTForms": "2.3.3",
+      "Werkzeug": "1.0.1",
+      "babel": "2.17.0",
+      "click": "7.1.2",
+      "exceptiongroup": "1.3.2",
+      "iniconfig": "2.1.0",
+      "itsdangerous": "1.1.0",
+      "packaging": "26.3",
+      "pluggy": "1.6.0",
+      "pytest": "7.4.4",
+      "pytz": "2025.2",
+      "setuptools": "75.8.0",
+      "tomli": "2.5.0",
+      "typing_extensions": "4.16.0"
+    },
+    "python": "3.9.19",
+    "schema": "upgrade-anything/field-environment@1"
+  },
+  "behavior_coverage": "four CLI harness invocations of library forms and CSRF; no real server or upstream CLI",
+  "commit": "98b86db675b04c413a5d3d51fede69656501fb87",
+  "date": "2026-12-01",
+  "from": "2.3.3",
+  "license": "BSD-3-Clause",
+  "original_checkout_unchanged": true,
+  "python_lines": 2256,
+  "repair_go_seconds": 250.12,
+  "repository": "https://github.com/pallets-eco/flask-wtf",
+  "round": 4,
+  "rung": "wtforms@3",
+  "saved_patch_replay": {
+    "agent_invoked": false,
+    "all_eight_stdout_hashes_match": true,
+    "control_verdict": "verified",
+    "environments_match": true,
+    "registry": "cached catalog, offline planning",
+    "source": "fresh local clone of the same source commit, detached before planning",
+    "upgraded_verdict": "regression"
+  },
+  "scan_coverage": {
+    "parse_errors": 0,
+    "resolved": 54,
+    "unresolved": 0,
+    "uses": 54
+  },
+  "schema": "upgrade-anything/field-evidence@1",
+  "tag": "v0.15.1",
+  "tests": {
+    "baseline_assertions": 114,
+    "passed": 54,
+    "skipped": 1,
+    "static_functions": 54
+  },
+  "to": "3.2.1",
+  "toolkit_bugs_fixed": [
+    "bare-python-requirement-starting-version",
+    "python-assertion-alignment"
+  ],
+  "upgrade_committed": false,
+  "upgraded_environment": {
+    "packages": {
+      "Flask": "1.1.4",
+      "Flask-Babel": "2.0.0",
+      "Flask-Uploads": "0.2.1",
+      "Flask-WTF": "0.15.1",
+      "Jinja2": "2.11.3",
+      "MarkupSafe": "2.0.1",
+      "WTForms": "3.2.1",
+      "Werkzeug": "1.0.1",
+      "babel": "2.17.0",
+      "click": "7.1.2",
+      "exceptiongroup": "1.3.2",
+      "iniconfig": "2.1.0",
+      "itsdangerous": "1.1.0",
+      "packaging": "26.3",
+      "pluggy": "1.6.0",
+      "pytest": "7.4.4",
+      "pytz": "2025.2",
+      "setuptools": "75.8.0",
+      "tomli": "2.5.0",
+      "typing_extensions": "4.16.0"
+    },
+    "python": "3.9.19",
+    "schema": "upgrade-anything/field-environment@1"
+  },
+  "verdict": "regression"
+}

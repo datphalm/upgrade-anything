@@ -1,0 +1,25 @@
+{
+  "agent_timeout_seconds": 90,
+  "attempt": 7,
+  "commit": "54ff4ba",
+  "effective_reasoning_effort": "unverified",
+  "from": "1.10.27",
+  "milestone": "M33",
+  "model": "baseline-model",
+  "python": "3.10.19",
+  "release": "v0.11.2",
+  "repository": "https://github.com/NowanIlfideme/pydantic-yaml",
+  "requested_variant": "low",
+  "rounds": 1,
+  "rung": "pydantic@2",
+  "schema": "upgrade-anything/field-attempt-config@1",
+  "subject": "pydantic-yaml",
+  "support_pins": [
+    "pytest==7.2.2",
+    "PyYAML==6.0.4",
+    "ruamel.yaml==0.17.40",
+    "semver==3.2.0"
+  ],
+  "test_command": ".venv/bin/python -m pytest -q",
+  "to": "2.12.5"
+}

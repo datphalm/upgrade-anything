@@ -1,0 +1,16 @@
+{
+  "agent_exit": 0,
+  "attempt": 7,
+  "go_exit": 0,
+  "original_commit": "da0e0df80cc368d95dc5a118ce857cead172aded",
+  "outcome": "verified",
+  "schema": "upgrade-anything/field-artifacts@1",
+  "sha256": {
+    "LICENSE.rst": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea",
+    "TASK.md": "5ed05f7ef5d52457a79f2fc07eea7eee9b5fe6a5b354f8c195192d8effc633a6",
+    "agent.diff": "caada8de1353c702b14e06008a2d52b7c8694de64b26bc900aef536019404beb",
+    "attempt.json": "9ebcee6d653c725db5d02bfdcfd87ff07371aa9d399640d5943e581815714b13",
+    "gate.json": "8444d5385b310f732167d222589da9125ea14d1ad8b72155b31fb367f74ac104"
+  },
+  "upgrade_commit": "cce7d6ad338c92f39940229a9292b3a706d47f2c"
+}

@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Upgrade report</title><style>body{font:16px/1.5 system-ui,sans-serif;max-width:1050px;margin:2rem auto;padding:0 1rem;color:#202124}table{border-collapse:collapse;width:100%;margin:1rem 0}th,td{border:1px solid #bbb;padding:.45rem;text-align:left}pre{overflow:auto;background:#f4f4f4;padding:.8rem;border-radius:4px}code{font-family:ui-monospace,monospace}.verdict{font-size:1.25rem;font-weight:bold}article{border-top:2px solid #888;margin-top:2rem;padding-top:1rem}.finding{border-left:4px solid #b36b00;padding:.4rem .8rem;margin:.8rem 0}.hard{border-color:#b00020}.info{border-color:#287a3d}</style></head><body><h1>Upgrade report</h1><h2>Plan overview</h2><table><thead><tr><th>Rung</th><th>Ecosystem</th><th>Kind</th><th>Subject</th><th>From</th><th>To</th></tr></thead><tbody><tr><td>markdown-it-py@3</td><td>Python</td><td>Package</td><td>markdown-it-py</td><td><code>2.2.0</code></td><td><code>3.0.0</code></td></tr></tbody></table><article><h2>markdown-it-py@3</h2><p class="verdict">Verdict: unverified</p><h3>Planned upgrade</h3><ul><li>Subject: markdown-it-py (Python Package)</li><li>Version: <code>2.2.0</code> &rarr; <code>3.0.0</code></li><li>Run state: failed:unverified</li><li>Branch: <code>upgrade-anything/markdown-it-py@3</code></li></ul><h3>Tests before upgrade</h3><ul><li>Command: <code>.venv/bin/python -m pytest -q</code></li><li>Exit code: 0</li><li>Recorded outcomes: passed: 772, skipped: 25</li></ul><h4>Baseline output tail</h4><pre><code>........................................................................ [  9%]
+........................................................................ [ 18%]
+........................................................................ [ 27%]
+........................................................s...s.s......... [ 36%]
+........................................................................ [ 45%]
+........................................................................ [ 54%]
+s....................................................................... [ 63%]
+........................................................................ [ 72%]
+............................................ss.......................... [ 81%]
+........................................................................ [ 90%]
+........................................................s.s.ssssssssssss [ 99%]
+sssss                                                                    [100%]
+=============================== warnings summary ===============================
+tests/test_syntax.py:6
+  /work/upgrade-anything/.field/m27-rich/tests/test_syntax.py:6: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html
+    import pkg_resources
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /work/upgrade-anything/.field/m27-rich/.upgrade/baseline/junit.xml -
+772 passed, 25 skipped, 1 warning in 133.88s (0:02:13)</code></pre><h3>Agent rounds and gate evaluations</h3><p>Agent repair rounds started: 0.</p><h4>Evaluation 1 — initial evaluation</h4><ul><li>Verdict: unverified</li><li>Tests: unverified (baseline exit 0, current exit 1)</li><li>Oracle: clean</li><li>Anti-cheat: clean (0 findings)</li></ul><p>No anti-cheat findings.</p><h4>Evaluation 2 — at agent round 0</h4><ul><li>Verdict: unverified</li><li>Tests: passed (baseline exit 0, current exit 0)</li><li>Oracle: clean</li><li>Anti-cheat: clean (0 findings)</li></ul><p>No anti-cheat findings.</p><h3>Tests after upgrade</h3><ul><li>Status: passed</li><li>Baseline exit code: 0</li><li>Current exit code: 0</li></ul><h4>Upgraded test output tail</h4><pre><code>........................................................................ [  9%]
+........................................................................ [ 18%]
+........................................................................ [ 27%]
+........................................................s...s.s......... [ 36%]
+........................................................................ [ 45%]
+........................................................................ [ 54%]
+s....................................................................... [ 63%]
+........................................................................ [ 72%]
+............................................ss.......................... [ 81%]
+........................................................................ [ 90%]
+........................................................s.s.ssssssssssss [ 99%]
+sssss                                                                    [100%]
+=============================== warnings summary ===============================
+tests/test_syntax.py:6
+  /work/upgrade-anything/.field/m27-rich/.upgrade/worktrees/markdown-it-py@3/tests/test_syntax.py:6: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html
+    import pkg_resources
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /tmp/upgrade-anything-tests-1796138933035015124-0/junit.xml -
+772 passed, 25 skipped, 1 warning in 4.88s</code></pre><h3>Behavior drift</h3><p>Oracle status: <strong>clean</strong></p><ul><li><code>cli-001</code>: 1 / 1 cases passed</li><li><code>cli-002</code>: 1 / 1 cases passed</li><li><code>cli-003</code>: 1 / 1 cases passed</li><li><code>cli-004</code>: 1 / 1 cases passed</li><li><code>cli-005</code>: 1 / 1 cases passed</li></ul><h3>Python call replay</h3><p>Status: <strong>unverified</strong>; 6000 / 6000 calls replayed; recording truncated: false</p><h4>Call replay errors</h4><ul><li>11 of 6000 recorded calls could not replay on the original version; replay coverage is incomplete: rich.pretty:pretty_repr: return value changed</li></ul><h3>Anti-cheat findings</h3><p>No anti-cheat findings.</p><p>Advisory redhanded check: unavailable (0 finding(s)).</p><h3>Verdict</h3><p class="verdict">unverified</p></article></body></html>

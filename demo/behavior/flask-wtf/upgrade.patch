@@ -1,0 +1,147 @@
+diff --git a/docs/conf.py b/docs/conf.py
+index 19e9132..f7ec740 100644
+--- a/docs/conf.py
++++ b/docs/conf.py
+@@ -337,6 +337,6 @@ intersphinx_mapping = {
+     'python': ('https://docs.python.org/3/', None),
+     'flask': ('https://flask.palletsprojects.com/en/1.1.x/', None),
+     'werkzeug': ('https://werkzeug.palletsprojects.com/en/1.0.x/', None),
+-    'wtforms': ('https://wtforms.readthedocs.io/en/2.3.x/', None),
++    'wtforms': ('https://wtforms.readthedocs.io/en/3.2.x/', None),
+     'flask_uploads': ('https://pythonhosted.org/Flask-Uploads', None),
+ }
+diff --git a/docs/form.rst b/docs/form.rst
+index 69fb79f..610060c 100644
+--- a/docs/form.rst
++++ b/docs/form.rst
+@@ -117,10 +117,10 @@ Recaptcha
+ Flask-WTF also provides Recaptcha support through a :class:`RecaptchaField`::
+ 
+     from flask_wtf import FlaskForm, RecaptchaField
+-    from wtforms import TextField
++    from wtforms import StringField
+ 
+     class SignupForm(FlaskForm):
+-        username = TextField('Username')
++        username = StringField('Username')
+         recaptcha = RecaptchaField()
+ 
+ This comes with a number of configuration variables, some of which you have to configure.
+diff --git a/docs/upgrade.rst b/docs/upgrade.rst
+index c6ad0d8..67a8127 100644
+--- a/docs/upgrade.rst
++++ b/docs/upgrade.rst
+@@ -27,7 +27,7 @@ Dropping the imports of wtforms is a big change, it may be lots of pain for
+ you, but the imports are hard to maintain. Instead of importing ``Fields``
+ from Flask-WTF, you need to import them from the original wtforms::
+ 
+-    from wtforms import TextField
++    from wtforms import StringField
+ 
+ Configuration name of ``CSRF_ENABLED`` is changed to ``WTF_CSRF_ENABLED``.
+ There is a chance that you don't need to do anything if you haven't set any
+diff --git a/examples/babel/app.py b/examples/babel/app.py
+index cb9373d..f5cf863 100644
+--- a/examples/babel/app.py
++++ b/examples/babel/app.py
+@@ -1,5 +1,5 @@
+ from flask import Flask, render_template, request
+-from wtforms import TextField
++from wtforms import StringField
+ from wtforms.validators import DataRequired
+ from flask_wtf import FlaskForm
+ from flask_babel import Babel
+@@ -7,7 +7,7 @@ from flask_babel import lazy_gettext as _
+ 
+ 
+ class BabelForm(FlaskForm):
+-    name = TextField(_('Name'), validators=[DataRequired()])
++    name = StringField(_('Name'), validators=[DataRequired()])
+ 
+ 
+ DEBUG = True
+diff --git a/flask_wtf/html5.py b/flask_wtf/html5.py
+index a80cf67..66f2f7f 100644
+--- a/flask_wtf/html5.py
++++ b/flask_wtf/html5.py
+@@ -4,9 +4,17 @@ from ._compat import FlaskWTFDeprecationWarning
+ 
+ warnings.warn(FlaskWTFDeprecationWarning(
+     '"flask_wtf.html5" will be removed in 1.0.  '
+-    'Import directly from "wtforms.fields.html5" '
+-    'and "wtforms.widgets.html5".'
++    'Import directly from "wtforms.fields" '
++    'and "wtforms.widgets".'
+ ), stacklevel=2)
+ 
+-from wtforms.widgets.html5 import *
+-from wtforms.fields.html5 import *
++from wtforms.widgets import (
++    ColorInput, DateInput, DateTimeInput, DateTimeLocalInput, EmailInput,
++    MonthInput, NumberInput, RangeInput, SearchInput, TelInput, TimeInput,
++    URLInput, WeekInput,
++)
++from wtforms.fields import (
++    DateField, DateTimeField, DateTimeLocalField, DecimalField, DecimalRangeField,
++    EmailField, IntegerField, IntegerRangeField, SearchField, TelField, TimeField,
++    URLField,
++)
+diff --git a/setup.py b/setup.py
+index 3157ada..ac22dbc 100755
+--- a/setup.py
++++ b/setup.py
+@@ -18,10 +18,10 @@ setup(
+     packages=find_packages(exclude=('tests',)),
+     zip_safe=False,
+     platforms='any',
+-    python_requires=">= 3.6",
++    python_requires=">= 3.9",
+     install_requires=[
+         'Flask',
+-        'WTForms',
++        'WTForms==3.2.1',
+         'itsdangerous',
+     ],
+     extras_require={'email': ['email-validator']},
+@@ -34,9 +34,6 @@ setup(
+         'Operating System :: OS Independent',
+         'Programming Language :: Python',
+         'Programming Language :: Python :: 3',
+-        'Programming Language :: Python :: 3.6',
+-        'Programming Language :: Python :: 3.7',
+-        'Programming Language :: Python :: 3.8',
+         'Programming Language :: Python :: 3.9',
+         'Programming Language :: Python :: Implementation :: CPython',
+         'Programming Language :: Python :: Implementation :: PyPy',
+diff --git a/tests/test_form.py b/tests/test_form.py
+index 12d439a..d059f8d 100644
+--- a/tests/test_form.py
++++ b/tests/test_form.py
+@@ -2,7 +2,6 @@ from io import BytesIO
+ 
+ from flask import json, request
+ from wtforms import FileField, HiddenField, IntegerField, StringField
+-from wtforms.compat import with_metaclass
+ from wtforms.form import FormMeta
+ from wtforms.validators import DataRequired
+ from wtforms.widgets import HiddenInput
+@@ -119,7 +118,7 @@ def test_custom_meta_with_deprecated_form(req_ctx, recwarn):
+     class FMeta(FormMeta):
+         pass
+ 
+-    class F(with_metaclass(FMeta, Form)):
++    class F(Form, metaclass=FMeta):
+         pass
+ 
+     F()
+diff --git a/tests/test_html5.py b/tests/test_html5.py
+index b4ced05..192602b 100644
+--- a/tests/test_html5.py
++++ b/tests/test_html5.py
+@@ -4,4 +4,5 @@ from flask_wtf._compat import FlaskWTFDeprecationWarning
+ def test_deprecated_html5(recwarn):
+     __import__('flask_wtf.html5')
+     w = recwarn.pop(FlaskWTFDeprecationWarning)
+-    assert 'wtforms.fields.html5' in str(w.message)
++    assert '"wtforms.fields"' in str(w.message)
++    assert '"wtforms.widgets"' in str(w.message)

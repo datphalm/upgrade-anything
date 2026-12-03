@@ -1,0 +1,14 @@
+flake8==7.5.0
+flake8_import_order==0.19.2
+iniconfig==2.3.1
+mccabe==0.7.0
+packaging==26.4
+pathspec==1.1.1
+pluggy==1.7.0
+pycodestyle==2.15.0
+pyflakes==4.1.0
+Pygments==2.21.0
+pytest==8.4.2
+PyYAML==6.0.4
+setuptools==84.2.1
+-e git+https://github.com/adrienverge/yamllint.git@b8b5cb8409376e3937e1a4ad5279d54c8de94d2d#egg=yamllint&subdirectory=../../.upgrade/worktrees/pathspec@1

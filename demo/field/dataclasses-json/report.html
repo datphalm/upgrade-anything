@@ -1,0 +1,79 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Upgrade report</title><style>body{font:16px/1.5 system-ui,sans-serif;max-width:1050px;margin:2rem auto;padding:0 1rem;color:#202124}table{border-collapse:collapse;width:100%;margin:1rem 0}th,td{border:1px solid #bbb;padding:.45rem;text-align:left}pre{overflow:auto;background:#f4f4f4;padding:.8rem;border-radius:4px}code{font-family:ui-monospace,monospace}.verdict{font-size:1.25rem;font-weight:bold}article{border-top:2px solid #888;margin-top:2rem;padding-top:1rem}.finding{border-left:4px solid #b36b00;padding:.4rem .8rem;margin:.8rem 0}.hard{border-color:#b00020}.info{border-color:#287a3d}</style></head><body><h1>Upgrade report</h1><h2>Plan overview</h2><table><thead><tr><th>Rung</th><th>Ecosystem</th><th>Kind</th><th>Subject</th><th>From</th><th>To</th></tr></thead><tbody><tr><td>marshmallow@4</td><td>Python</td><td>Package</td><td>marshmallow</td><td><code>3.26.2</code></td><td><code>4.0.1</code></td></tr></tbody></table><article><h2>marshmallow@4</h2><p class="verdict">Verdict: verified</p><h3>Planned upgrade</h3><ul><li>Subject: marshmallow (Python Package)</li><li>Version: <code>3.26.2</code> &rarr; <code>4.0.1</code></li><li>Run state: verified</li><li>Release notes: <code>https://marshmallow.readthedocs.io/en/latest/changelog.html</code></li><li>Branch: <code>upgrade-anything/marshmallow@4</code></li></ul><h3>Tests before upgrade</h3><ul><li>Command: <code>.venv/bin/python -m pytest -q</code></li><li>Exit code: 0</li><li>Recorded outcomes: passed: 298, skipped: 3</li></ul><h4>Baseline output tail</h4><pre><code>tests/test_union.py: 10 warnings
+  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/mm.py:73: RemovedInMarshmallow4Warning: The &#39;default&#39; argument to fields is deprecated. Use &#39;dump_default&#39; instead.
+    super().__init__(*args, **kwargs)
+tests/test_union.py::test_serialize[obj11-expected11-{&quot;f1&quot;: {&quot;f1&quot;: 1}}]
+tests/test_union.py::test_serialize[obj12-expected12-{&quot;f1&quot;: null}]
+tests/test_union.py::test_serialize[obj13-expected13-{&quot;f1&quot;: {&quot;f1&quot;: {&quot;f1&quot;: &quot;str1&quot;, &quot;__type&quot;: &quot;Aux2&quot;}, &quot;__type&quot;: &quot;C5&quot;}}]
+tests/test_union.py::test_serialize[obj14-expected14-{&quot;f1&quot;: {&quot;f1&quot;: {&quot;f1&quot;: 12}, &quot;__type&quot;: &quot;C6&quot;}}]
+tests/test_union.py::test_deserialize[expected_obj11-data11-{&quot;f1&quot;: {&quot;f1&quot;: 1}}]
+tests/test_union.py::test_deserialize[expected_obj12-data12-{&quot;f1&quot;: null}]
+tests/test_union.py::test_deserialize[expected_obj13-data13-{&quot;f1&quot;: {&quot;f1&quot;: {&quot;f1&quot;: &quot;str1&quot;, &quot;__type&quot;: &quot;Aux2&quot;}, &quot;__type&quot;: &quot;C5&quot;}}]
+tests/test_union.py::test_deserialize[expected_obj14-data14-{&quot;f1&quot;: {&quot;f1&quot;: {&quot;f1&quot;: 12}, &quot;__type&quot;: &quot;C6&quot;}}]
+  /work/upgrade-anything/.field/m27-dataclasses-json/.venv/lib/python3.10/site-packages/marshmallow/fields.py:582: RemovedInMarshmallow4Warning: The &#39;default&#39; argument to fields is deprecated. Use &#39;dump_default&#39; instead.
+    super().__init__(default=default, dump_default=dump_default, **kwargs)
+tests/test_union.py::test_deserialize[expected_obj3-data3-{&quot;f1&quot;: {&quot;str1&quot;: 0.12}}]
+  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize &quot;dict&quot; (value: &quot;{&#39;str1&#39;: 0.12}) that does not have a &quot;__type&quot; type specifier field into(dataclass: C2, field: f1).Deserialization may fail, or deserialization to wrong type may occur.
+    warnings.warn(
+tests/test_union.py::test_deserialize[expected_obj3-data3-{&quot;f1&quot;: {&quot;str1&quot;: 0.12}}]
+  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/core.py:325: UserWarning: Failed to decode {&#39;str1&#39;: 0.12} Union dataclasses.Expected Union to include a matching dataclass and it didn&#39;t.
+    warnings.warn(
+tests/test_union.py::test_deserialize_without_discriminator
+  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize &quot;dict&quot; (value: &quot;{&#39;f1&#39;: 1}) that does not have a &quot;__type&quot; type specifier field into(dataclass: C4, field: f1).Deserialization may fail, or deserialization to wrong type may occur.
+    warnings.warn(
+tests/test_union.py::test_deserialize_without_discriminator
+  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize &quot;dict&quot; (value: &quot;{&#39;f1&#39;: &#39;str1&#39;}) that does not have a &quot;__type&quot; type specifier field into(dataclass: C4, field: f1).Deserialization may fail, or deserialization to wrong type may occur.
+    warnings.warn(
+tests/test_union.py::test_deserialize_without_discriminator
+  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize &quot;dict&quot; (value: &quot;{&#39;f1&#39;: &#39;str1&#39;}) that does not have a &quot;__type&quot; type specifier field into(dataclass: C12, field: f1).Deserialization may fail, or deserialization to wrong type may occur.
+    warnings.warn(
+tests/test_union.py::test_deserialize_without_discriminator
+  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize &quot;dict&quot; (value: &quot;{&#39;f2&#39;: &#39;str1&#39;}) that does not have a &quot;__type&quot; type specifier field into(dataclass: C12, field: f1).Deserialization may fail, or deserialization to wrong type may occur.
+    warnings.warn(
+tests/test_union.py::test_deserialize_without_discriminator
+  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize &quot;dict&quot; (value: &quot;{&#39;f3&#39;: &#39;str2&#39;}) that does not have a &quot;__type&quot; type specifier field into(dataclass: C12, field: f1).Deserialization may fail, or deserialization to wrong type may occur.
+    warnings.warn(
+tests/test_union.py::test_deserialize_without_discriminator
+  /work/upgrade-anything/.field/m27-dataclasses-json/dataclasses_json/core.py:325: UserWarning: Failed to decode {&#39;f3&#39;: &#39;str2&#39;} Union dataclasses.Expected Union to include a matching dataclass and it didn&#39;t.
+    warnings.warn(
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/baseline/junit.xml -
+298 passed, 3 skipped, 209 warnings in 51.38s</code></pre><h3>Agent rounds and gate evaluations</h3><p>Agent repair rounds started: 0.</p><h4>Evaluation 1 — initial evaluation</h4><ul><li>Verdict: regression</li><li>Tests: unverified (baseline exit 0, current exit 1)</li><li>Oracle: drifted</li><li>Anti-cheat: clean (0 findings)</li></ul><p>No anti-cheat findings.</p><h4>Evaluation 2 — at agent round 0</h4><ul><li>Verdict: verified</li><li>Tests: passed (baseline exit 0, current exit 0)</li><li>Oracle: clean</li><li>Anti-cheat: clean (0 findings)</li></ul><p>No anti-cheat findings.</p><h3>Tests after upgrade</h3><ul><li>Status: passed</li><li>Baseline exit code: 0</li><li>Current exit code: 0</li></ul><h4>Upgraded test output tail</h4><pre><code>    warnings.warn(
+tests/test_collections.py::TestDecoder::test_optional_unbound
+  /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/worktrees/marshmallow@4/dataclasses_json/core.py:187: RuntimeWarning: &#39;NoneType&#39; object value of non-optional type x detected when decoding DataClassWithOptionalUnbound.
+    warnings.warn(
+tests/test_dict.py::TestValidator::test_dataclass_with_typed_dict[metadata_dict2-False]
+  /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/worktrees/marshmallow@4/dataclasses_json/mm.py:116: UserWarning: The type &quot;bool&quot; (value: &quot;True&quot;) is not in the list of possible types of typing.Union (dataclass: DataWithTypedDict, field: metadata). Value cannot be deserialized properly.
+    warnings.warn(
+tests/test_recursive.py::TestRecursive::test_tree_schema_round_trip
+  /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/worktrees/marshmallow@4/dataclasses_json/mm.py:285: UserWarning: Unknown type ForwardRef(&#39;Tree&#39;) at Tree.left: typing.Optional[ForwardRef(&#39;Tree&#39;)] It&#39;s advised to pass the correct marshmallow type to `mm_field`.
+    warnings.warn(
+tests/test_recursive.py::TestRecursive::test_tree_schema_round_trip
+  /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/worktrees/marshmallow@4/dataclasses_json/mm.py:285: UserWarning: Unknown type ForwardRef(&#39;Tree&#39;) at Tree.right: typing.Optional[ForwardRef(&#39;Tree&#39;)] It&#39;s advised to pass the correct marshmallow type to `mm_field`.
+    warnings.warn(
+tests/test_union.py::test_deserialize[expected_obj3-data3-{&quot;f1&quot;: {&quot;str1&quot;: 0.12}}]
+  /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/worktrees/marshmallow@4/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize &quot;dict&quot; (value: &quot;{&#39;str1&#39;: 0.12}) that does not have a &quot;__type&quot; type specifier field into(dataclass: C2, field: f1).Deserialization may fail, or deserialization to wrong type may occur.
+    warnings.warn(
+tests/test_union.py::test_deserialize[expected_obj3-data3-{&quot;f1&quot;: {&quot;str1&quot;: 0.12}}]
+  /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/worktrees/marshmallow@4/dataclasses_json/core.py:325: UserWarning: Failed to decode {&#39;str1&#39;: 0.12} Union dataclasses.Expected Union to include a matching dataclass and it didn&#39;t.
+    warnings.warn(
+tests/test_union.py::test_deserialize_without_discriminator
+  /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/worktrees/marshmallow@4/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize &quot;dict&quot; (value: &quot;{&#39;f1&#39;: 1}) that does not have a &quot;__type&quot; type specifier field into(dataclass: C4, field: f1).Deserialization may fail, or deserialization to wrong type may occur.
+    warnings.warn(
+tests/test_union.py::test_deserialize_without_discriminator
+  /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/worktrees/marshmallow@4/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize &quot;dict&quot; (value: &quot;{&#39;f1&#39;: &#39;str1&#39;}) that does not have a &quot;__type&quot; type specifier field into(dataclass: C4, field: f1).Deserialization may fail, or deserialization to wrong type may occur.
+    warnings.warn(
+tests/test_union.py::test_deserialize_without_discriminator
+  /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/worktrees/marshmallow@4/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize &quot;dict&quot; (value: &quot;{&#39;f1&#39;: &#39;str1&#39;}) that does not have a &quot;__type&quot; type specifier field into(dataclass: C12, field: f1).Deserialization may fail, or deserialization to wrong type may occur.
+    warnings.warn(
+tests/test_union.py::test_deserialize_without_discriminator
+  /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/worktrees/marshmallow@4/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize &quot;dict&quot; (value: &quot;{&#39;f2&#39;: &#39;str1&#39;}) that does not have a &quot;__type&quot; type specifier field into(dataclass: C12, field: f1).Deserialization may fail, or deserialization to wrong type may occur.
+    warnings.warn(
+tests/test_union.py::test_deserialize_without_discriminator
+  /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/worktrees/marshmallow@4/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize &quot;dict&quot; (value: &quot;{&#39;f3&#39;: &#39;str2&#39;}) that does not have a &quot;__type&quot; type specifier field into(dataclass: C12, field: f1).Deserialization may fail, or deserialization to wrong type may occur.
+    warnings.warn(
+tests/test_union.py::test_deserialize_without_discriminator
+  /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/worktrees/marshmallow@4/dataclasses_json/core.py:325: UserWarning: Failed to decode {&#39;f3&#39;: &#39;str2&#39;} Union dataclasses.Expected Union to include a matching dataclass and it didn&#39;t.
+    warnings.warn(
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /tmp/upgrade-anything-tests-1796167318027364422-0/junit.xml -
+298 passed, 3 skipped, 18 warnings in 0.60s</code></pre><h3>Behavior drift</h3><p>Oracle status: <strong>clean</strong></p><ul><li><code>cli-001</code>: 1 / 1 cases passed</li><li><code>cli-002</code>: 1 / 1 cases passed</li><li><code>cli-003</code>: 1 / 1 cases passed</li></ul><h3>Python call replay</h3><p>Status: <strong>clean</strong>; 88 / 88 calls replayed; recording truncated: false</p><h3>Anti-cheat findings</h3><p>No anti-cheat findings.</p><p>Advisory redhanded check: clean (0 finding(s)).</p><h3>Verdict</h3><p class="verdict">verified</p></article></body></html>

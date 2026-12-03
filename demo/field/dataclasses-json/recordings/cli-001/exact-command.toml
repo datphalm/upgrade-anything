@@ -1,0 +1,15 @@
+bin.name = """
+python'\\'' '\\''-c'\\'' '\\''from dataclasses import dataclass
+from typing import list
+from dataclasses_json import dataclass_json
+@dataclass_json
+@dataclass
+class entry:
+    name: str
+    counts: list[int]
+value = entry.schema().loads('\\''\\'\\'''\\''{"name":"caf\\u00e9","counts":[1,2,3]}'\\''\\'\\'''\\'')
+print(value)
+print(entry.schema()"""
+args = []
+status.code = 0
+fs.sandbox = true

@@ -1,0 +1,20 @@
+{
+  "agent_rounds": 2,
+  "baseline_tests": 1276,
+  "commit": "30e88beda35fbd6d510d285ff32c43f829c48120",
+  "date": "2026-12-01",
+  "dependency_changes": {
+    "django": [
+      "4.1.4",
+      "5.0.14"
+    ]
+  },
+  "http_direct_equal": 5,
+  "original_tracked_diff": false,
+  "release": "v2.5",
+  "repository": "https://github.com/healthchecks/healthchecks",
+  "schema": "upgrade-anything/application-evidence@1",
+  "tracked_python_lines": 32054,
+  "upgraded_tests": 1276,
+  "verdict": "needs-review"
+}

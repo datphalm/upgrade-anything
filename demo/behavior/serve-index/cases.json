@@ -1,0 +1,68 @@
+{
+  "schema": "upgrade-anything/field-http-cases@1",
+  "matching": 10,
+  "total": 10,
+  "comparison": "Identical status, response headers excluding date/connection/keep-alive, and exact response body bytes on baseline and upgrade.",
+  "cases": [
+    {
+      "name": "html", "method": "GET", "path": "/", "headers": {},
+      "status": 200, "content_type": "text/html; charset=utf-8", "bytes": 10642,
+      "body_sha256": "74d23729bfd1e8e1018f5ad9097850786b7cd9077d63419dde068e2e2189fcd8",
+      "frozen_oracle": true
+    },
+    {
+      "name": "json", "method": "GET", "path": "/", "headers": {"Accept": "application/json"},
+      "status": 200, "content_type": "application/json; charset=utf-8", "bytes": 118,
+      "body_sha256": "128e804c8210ac9c1528d8f1302186176ede22676d0425d909541d8e590edc72",
+      "frozen_oracle": false
+    },
+    {
+      "name": "text", "method": "GET", "path": "/", "headers": {"Accept": "text/plain"},
+      "status": 200, "content_type": "text/plain; charset=utf-8", "bytes": 99,
+      "body_sha256": "bac0fa18871778db761345d3ce78f997fc4e8a890067578f360c3af3d03266f0",
+      "frozen_oracle": false
+    },
+    {
+      "name": "unacceptable", "method": "GET", "path": "/", "headers": {"Accept": "application/xml"},
+      "status": 406, "content_type": null, "bytes": 14,
+      "body_sha256": "e41e45f8e465e3f5edf3f9074174cdce0c3729088aa43cf6fef154ab069c0f7d",
+      "frozen_oracle": false
+    },
+    {
+      "name": "missing", "method": "GET", "path": "/rust-anything-missing", "headers": {},
+      "status": 404, "content_type": null, "bytes": 9,
+      "body_sha256": "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5",
+      "frozen_oracle": true
+    },
+    {
+      "name": "head", "method": "HEAD", "path": "/", "headers": {},
+      "status": 200, "content_type": "text/html; charset=utf-8", "bytes": 0,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "frozen_oracle": false
+    },
+    {
+      "name": "options", "method": "OPTIONS", "path": "/", "headers": {},
+      "status": 200, "content_type": null, "bytes": 0,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "frozen_oracle": false
+    },
+    {
+      "name": "post", "method": "POST", "path": "/", "headers": {},
+      "status": 405, "content_type": null, "bytes": 0,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "frozen_oracle": false
+    },
+    {
+      "name": "nested", "method": "GET", "path": "/users/", "headers": {"Accept": "application/json"},
+      "status": 200, "content_type": "application/json; charset=utf-8", "bytes": 32,
+      "body_sha256": "73e2f848fbd706690bde12b8306ceb4263704fbe1e71d3942fd4757c59face54",
+      "frozen_oracle": false
+    },
+    {
+      "name": "unicode", "method": "GET", "path": "/%E3%81%95%E3%81%8F%E3%82%89", "headers": {},
+      "status": 404, "content_type": null, "bytes": 9,
+      "body_sha256": "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5",
+      "frozen_oracle": false
+    }
+  ]
+}

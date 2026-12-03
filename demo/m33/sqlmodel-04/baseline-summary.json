@@ -1,0 +1,523 @@
+{
+  "baseline_sha256": "92b79011a4966d7e825a55cb245512f9217e2ea21f9dbb6e8a4c5c2f148e2cce",
+  "schema": "upgrade-anything/field-baseline-summary@1",
+  "test": {
+    "command": "PATH=\"$PWD/.venv/bin:$PATH\" .venv/bin/python -m pytest -q",
+    "exit_code": 0,
+    "outcomes": [
+      {
+        "name": "docs_src.tutorial.fastapi.app_testing.tutorial001.test_main::test_create_hero",
+        "outcome": "passed"
+      },
+      {
+        "name": "docs_src.tutorial.fastapi.app_testing.tutorial001.test_main::test_create_hero_incomplete",
+        "outcome": "passed"
+      },
+      {
+        "name": "docs_src.tutorial.fastapi.app_testing.tutorial001.test_main::test_create_hero_invalid",
+        "outcome": "passed"
+      },
+      {
+        "name": "docs_src.tutorial.fastapi.app_testing.tutorial001.test_main::test_delete_hero",
+        "outcome": "passed"
+      },
+      {
+        "name": "docs_src.tutorial.fastapi.app_testing.tutorial001.test_main::test_read_hero",
+        "outcome": "passed"
+      },
+      {
+        "name": "docs_src.tutorial.fastapi.app_testing.tutorial001.test_main::test_read_heroes",
+        "outcome": "passed"
+      },
+      {
+        "name": "docs_src.tutorial.fastapi.app_testing.tutorial001.test_main::test_update_hero",
+        "outcome": "passed"
+      },
+      {
+        "name": "docs_src.tutorial.fastapi.app_testing.tutorial001.test_main_001::test_create_hero",
+        "outcome": "passed"
+      },
+      {
+        "name": "docs_src.tutorial.fastapi.app_testing.tutorial001.test_main_002::test_create_hero",
+        "outcome": "passed"
+      },
+      {
+        "name": "docs_src.tutorial.fastapi.app_testing.tutorial001.test_main_003::test_create_hero",
+        "outcome": "passed"
+      },
+      {
+        "name": "docs_src.tutorial.fastapi.app_testing.tutorial001.test_main_004::test_create_hero",
+        "outcome": "passed"
+      },
+      {
+        "name": "docs_src.tutorial.fastapi.app_testing.tutorial001.test_main_005::test_create_hero",
+        "outcome": "passed"
+      },
+      {
+        "name": "docs_src.tutorial.fastapi.app_testing.tutorial001.test_main_006::test_create_hero",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_advanced.test_decimal.test_tutorial001::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_default::test_default_bool",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_default::test_equality",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_default::test_not_equality",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_default::test_not_equality_other",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enums::test_postgres_ddl_sql",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_enums::test_sqlite_ddl_sql",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_fields_set::test_fields_set",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_instance_no_args::test_allow_instantiation_without_arguments",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_main::test_should_allow_duplicate_row_if_unique_constraint_is_false",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_main::test_should_allow_duplicate_row_if_unique_constraint_is_not_passed",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_main::test_should_raise_exception_when_try_to_duplicate_row_if_unique_constraint_is_true",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_missing_type::test_missing_sql_type",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nullable::test_non_nullable_optional_field_with_no_default_set",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nullable::test_nullable_fields",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_nullable::test_nullable_primary_key",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_query::test_query",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_automatic_id_none_refresh.test_tutorial001_tutorial002::test_tutorial_001",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_automatic_id_none_refresh.test_tutorial001_tutorial002::test_tutorial_002",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_code_structure.test_tutorial001::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_code_structure.test_tutorial002::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_connect.test_create_connected_tables.test_tutorial001::test_tutorial001",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_connect.test_delete.test_tutorial001::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_connect.test_insert.test_tutorial001::test_tutorial001",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_connect.test_select.test_tutorial001_tutorial002::test_tutorial001",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_connect.test_select.test_tutorial001_tutorial002::test_tutorial002",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_connect.test_select.test_tutorial003::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_connect.test_select.test_tutorial004::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_connect.test_select.test_tutorial005::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_connect.test_update.test_tutorial001::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_create_db_and_table.test_tutorial001::test_create_db_and_table",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_create_db_and_table.test_tutorial002::test_create_db_and_table",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_create_db_and_table.test_tutorial003::test_create_db_and_table",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_delete.test_tutorial001_tutorial002::test_tutorial001",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_delete.test_tutorial001_tutorial002::test_tutorial002",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_app_testing.test_tutorial001_tests001::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_app_testing.test_tutorial001_tests002::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_app_testing.test_tutorial001_tests003::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_app_testing.test_tutorial001_tests004::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_app_testing.test_tutorial001_tests005::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_app_testing.test_tutorial001_tests006::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_app_testing.test_tutorial001_tests_main::test_create_hero",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_app_testing.test_tutorial001_tests_main::test_create_hero_incomplete",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_app_testing.test_tutorial001_tests_main::test_create_hero_invalid",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_app_testing.test_tutorial001_tests_main::test_delete_hero",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_app_testing.test_tutorial001_tests_main::test_delete_hero_not_found",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_app_testing.test_tutorial001_tests_main::test_get_session",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_app_testing.test_tutorial001_tests_main::test_read_hero",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_app_testing.test_tutorial001_tests_main::test_read_hero_not_found",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_app_testing.test_tutorial001_tests_main::test_read_heroes",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_app_testing.test_tutorial001_tests_main::test_startup",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_app_testing.test_tutorial001_tests_main::test_update_hero",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_app_testing.test_tutorial001_tests_main::test_update_hero_not_found",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_delete.test_tutorial001::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_limit_and_offset.test_tutorial001::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_multiple_models.test_tutorial001::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_multiple_models.test_tutorial002::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_read_one.test_tutorial001::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_relationships.test_tutorial001::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_response_model.test_tutorial001::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_session_with_dependency.test_tutorial001::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_simple_hero_api.test_tutorial001::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_teams.test_tutorial001::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_fastapi.test_update.test_tutorial001::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_indexes.test_tutorial001::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_indexes.test_tutorial006::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_insert.test_tutorial001::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_insert.test_tutorial002::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_insert.test_tutorial003::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_limit_and_offset.test_tutorial001::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_limit_and_offset.test_tutorial002::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_limit_and_offset.test_tutorial003::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_limit_and_offset.test_tutorial004::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_many_to_many.test_tutorial001::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_many_to_many.test_tutorial002::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_many_to_many.test_tutorial003::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_one.test_tutorial001::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_one.test_tutorial002::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_one.test_tutorial003::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_one.test_tutorial004::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_one.test_tutorial005::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_one.test_tutorial006::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_one.test_tutorial007::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_one.test_tutorial008::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_one.test_tutorial009::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_relationship_attributes.test_back_populates.test_tutorial001::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_relationship_attributes.test_back_populates.test_tutorial002::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_relationship_attributes.test_back_populates.test_tutorial003::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_relationship_attributes.test_create_and_update_relationships.test_tutorial001::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_relationship_attributes.test_define_relationship_attributes.test_tutorial001::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_relationship_attributes.test_read_relationships.test_tutorial001::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_relationship_attributes.test_read_relationships.test_tutorial002::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_select.test_tutorial001_tutorial002::test_tutorial_001",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_select.test_tutorial001_tutorial002::test_tutorial_002",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_select.test_tutorial003_tutorial004::test_tutorial_002",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_select.test_tutorial003_tutorial004::test_tutorial_003",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_update.test_tutorial001_tutorial002::test_tutorial001",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_update.test_tutorial001_tutorial002::test_tutorial002",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_update.test_tutorial003_tutorial004::test_tutorial003",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_update.test_tutorial003_tutorial004::test_tutorial004",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_where.test_tutorial001::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_where.test_tutorial002::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_where.test_tutorial003::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_where.test_tutorial004::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_where.test_tutorial005::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_where.test_tutorial006::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_where.test_tutorial007::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_where.test_tutorial008::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_where.test_tutorial009::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_where.test_tutorial010::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_tutorial.test_where.test_tutorial011::test_tutorial",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.test_validation::test_validation",
+        "outcome": "passed"
+      }
+    ],
+    "output_tail": [
+      "........................................................................ [ 57%]",
+      ".....................................................                    [100%]",
+      "=============================== warnings summary ===============================",
+      "tests/test_advanced/test_decimal/test_tutorial001.py::test_tutorial",
+      "  /work/upgrade-anything/.field/m33/sqlmodel-04/repo/sqlmodel/orm/session.py:60: SAWarning: Dialect sqlite+pysqlite does *not* support Decimal objects natively, and SQLAlchemy must convert from floating point - rounding errors and other issues may occur. Please consider storing Decimal numbers as strings or integers on this platform for lossless storage.",
+      "    results = super().execute(",
+      "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+      "- generated xml file: /work/upgrade-anything/.field/m33/sqlmodel-04/repo/.upgrade/baseline/junit.xml -",
+      "125 passed, 1 warning in 4.24s"
+    ]
+  },
+  "test_files": 94,
+  "test_identities": 125
+}

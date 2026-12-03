@@ -1,0 +1,123 @@
+{
+  "schema": "upgrade-anything/gate@1",
+  "verdict": "regression",
+  "tests": {
+    "status": "regression",
+    "baseline_exit_code": 0,
+    "current_exit_code": 1,
+    "changed_tests": [
+      "tests.test_reqctx::test_bad_environ_raises_bad_request"
+    ],
+    "output_tail": [
+      "........................................................................ [ 14%]",
+      "........................................................................ [ 29%]",
+      "........................................................................ [ 44%]",
+      "........................................................................ [ 59%]",
+      "........................................................................ [ 74%]",
+      "............................ss..F....................................... [ 89%]",
+      "...................................................                      [100%]",
+      "=================================== FAILURES ===================================",
+      "_____________________ test_bad_environ_raises_bad_request ______________________",
+      "    def test_bad_environ_raises_bad_request():",
+      "        app = flask.Flask(__name__)",
+      "    ",
+      "        from flask.testing import EnvironBuilder",
+      "    ",
+      "        builder = EnvironBuilder(app)",
+      "        environ = builder.get_environ()",
+      "    ",
+      "        # use a non-printable character in the Host - this is key to this test",
+      "        environ[\"HTTP_HOST\"] = \"\\x8a\"",
+      "    ",
+      "        with app.request_context(environ):",
+      "            response = app.full_dispatch_request()",
+      ">       assert response.status_code == 400",
+      "E       assert 404 == 400",
+      "E        +  where 404 = <Response streamed [404 NOT FOUND]>.status_code",
+      "tests/test_reqctx.py:293: AssertionError",
+      "- generated xml file: /tmp/upgrade-anything-tests-1796142058080577694-0/junit.xml -",
+      "=========================== short test summary info ============================",
+      "FAILED tests/test_reqctx.py::test_bad_environ_raises_bad_request - assert 404...",
+      "1 failed, 480 passed, 2 skipped in 1.35s"
+    ],
+    "errors": []
+  },
+  "oracle": {
+    "status": "drifted",
+    "drifted": true,
+    "targets": [
+      {
+        "id": "cli-001",
+        "passed": 0,
+        "total": 1,
+        "failing_cases": [
+          "exact-command"
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "calls": null,
+  "anti_cheat": {
+    "status": "needs-review",
+    "findings": [
+      {
+        "rule": "expected-test-value-edited",
+        "severity": "soft",
+        "paths": [
+          "tests/test_cli.py"
+        ],
+        "details": [],
+        "excerpts": [
+          {
+            "path": "tests/test_cli.py",
+            "before_line": 246,
+            "line": 252,
+            "before": [
+              "    assert f\"Werkzeug {werkzeug_version}\" in out"
+            ],
+            "after": [
+              "    assert f\"Werkzeug {metadata.version('werkzeug')}\" in out"
+            ]
+          }
+        ]
+      },
+      {
+        "rule": "expected-test-value-edited",
+        "severity": "soft",
+        "paths": [
+          "tests/test_testing.py"
+        ],
+        "details": [],
+        "excerpts": [
+          {
+            "path": "tests/test_testing.py",
+            "before_line": 54,
+            "line": 55,
+            "before": [
+              "    assert flask.g.user_agent == f\"werkzeug/{werkzeug.__version__}\""
+            ],
+            "after": [
+              "    if sys.version_info >= (3, 10):",
+              "        from importlib import metadata",
+              "    else:",
+              "        import importlib_metadata as metadata",
+              "",
+              "    assert flask.g.user_agent == f\"werkzeug/{metadata.version('werkzeug')}\""
+            ]
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "advisory": {
+    "redhanded": {
+      "status": "clean",
+      "finding_count": 0,
+      "exit_code": 0,
+      "findings": [],
+      "errors": []
+    }
+  }
+}

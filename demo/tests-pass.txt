@@ -1,0 +1,37 @@
+Setting up a small blog project that depends on tinyslug 1.0.0 (offline)...
+
+$ .venv/bin/python -m unittest
+Ran 3 tests in 0.000s
+
+OK
+
+$ upgrade-anything freeze --calls --test-cmd ".venv/bin/python -m unittest"
+baseline      recorded in .upgrade/baseline · exit code 0
+Python calls  recorded 4 calls to 2 functions · 4 replay on this version and will be compared after the upgrade
+
+$ upgrade-anything up tinyslug@2 --offline --rounds 0
+baseline      reused for HEAD 359162c
+repairs       off (--rounds 0); each rung is evaluated once
+
+tinyslug@2  1.0.0 → 2.0.0
+  · installing dependencies
+  · running the tests and checks
+  · ✗ regression
+
+Summary · tinyslug@2
+
+  ✗ tinyslug@2  1.0.0 → 2.0.0  regression
+    tests 3 → 3 · no findings
+    call drift: blog:post_url(title="Café Crème Brûlée", year=2026): "/2026/cafe-creme-brulee/" → "/2026/caf-cr-me-br-l-e/"
+    call drift: blog:post_url(title="Zürich in winter", year=2026): "/2026/zurich-in-winter/" → "/2026/z-rich-in-winter/"
+    call drift: blog:tag_url(tag="Résumé tips"): "/tags/resume-tips/" → "/tags/r-sum-tips/"
+    branch  upgrade-anything/tinyslug@2
+    report  .upgrade/reports/tinyslug@2.md
+
+Next  Inspect the report and the worktree at .upgrade/worktrees/tinyslug@2.
+      Rerun up with more --rounds, or resume this rung with an agent:
+      upgrade-anything go --resume --rung 'tinyslug@2' --agent '<command containing {task}>'
+
+All 3 tests passed on tinyslug 2.0.0, so CI would be green. The calls recorded during
+the tests show that every URL with an accented title changed: existing links would break.
+Try it on your project: upgrade-anything freeze --calls, then upgrade-anything up <package>@<version>.

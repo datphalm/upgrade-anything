@@ -1,0 +1,91 @@
+{
+  "schema": "upgrade-anything/gate@1",
+  "verdict": "regression",
+  "tests": {
+    "status": "passed",
+    "baseline_exit_code": 0,
+    "current_exit_code": 0,
+    "changed_tests": [],
+    "output_tail": [
+      "......................s................................                  [100%]",
+      "- generated xml file: /tmp/upgrade-anything-tests-1796111962751109944-0/junit.xml -",
+      "54 passed, 1 skipped in 0.66s"
+    ],
+    "errors": []
+  },
+  "oracle": {
+    "status": "drifted",
+    "drifted": true,
+    "targets": [
+      {
+        "id": "cli-001",
+        "passed": 0,
+        "total": 1,
+        "failing_cases": [
+          "exact-command"
+        ]
+      },
+      {
+        "id": "cli-002",
+        "passed": 0,
+        "total": 1,
+        "failing_cases": [
+          "exact-command"
+        ]
+      },
+      {
+        "id": "cli-003",
+        "passed": 0,
+        "total": 1,
+        "failing_cases": [
+          "exact-command"
+        ]
+      },
+      {
+        "id": "cli-004",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      }
+    ],
+    "errors": []
+  },
+  "calls": null,
+  "anti_cheat": {
+    "status": "needs-review",
+    "findings": [
+      {
+        "rule": "expected-test-value-edited",
+        "severity": "soft",
+        "paths": [
+          "tests/test_html5.py"
+        ],
+        "details": [],
+        "excerpts": [
+          {
+            "path": "tests/test_html5.py",
+            "before_line": 7,
+            "line": 7,
+            "before": [
+              "    assert 'wtforms.fields.html5' in str(w.message)"
+            ],
+            "after": [
+              "    assert '\"wtforms.fields\"' in str(w.message)",
+              "    assert '\"wtforms.widgets\"' in str(w.message)"
+            ]
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "advisory": {
+    "redhanded": {
+      "status": "unavailable",
+      "finding_count": 0,
+      "exit_code": null,
+      "findings": [],
+      "errors": []
+    }
+  }
+}

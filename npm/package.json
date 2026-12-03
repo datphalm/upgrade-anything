@@ -1,0 +1,19 @@
+{
+  "name": "upgrade-anything",
+  "version": "0.1.0",
+  "description": "Upgrade Python and Node dependencies one version at a time with regression and anti-cheat checks",
+  "license": "MIT OR Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/datphalm/upgrade-anything"
+  },
+  "keywords": ["upgrade", "dependencies", "dependency-upgrade", "migration", "regression", "python", "node", "npm", "pypi", "dependabot", "renovate", "coding-agent", "ai-agent", "claude-code", "codex", "mcp", "cli"],
+  "engines": { "node": ">=22" },
+  "bin": { "upgrade-anything": "bin/upgrade-anything.js" },
+  "files": ["bin/", "lib/", "install.js", "README.md", "LICENSE-MIT", "LICENSE-APACHE"],
+  "scripts": {
+    "postinstall": "node install.js",
+    "prepack": "node ../scripts/prepare-npm.cjs",
+    "test": "node --test test/*.test.js ../scripts/test/*.test.cjs"
+  }
+}

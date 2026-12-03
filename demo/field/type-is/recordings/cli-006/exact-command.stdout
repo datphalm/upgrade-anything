@@ -1,0 +1,1 @@
+{"schema":"upgrade-anything/type-is-behavior@1","case":"media","output":{"html":"text/html","json":"application/json","xml":"application/xml","wav":"audio/wave","woff":"font/woff","mp4":"video/mp4","ico":"image/vnd.microsoft.icon"}}

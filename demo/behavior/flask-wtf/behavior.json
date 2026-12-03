@@ -1,0 +1,213 @@
+{
+  "cases": [
+    {
+      "baseline": {
+        "case": "valid",
+        "result": {
+          "data": {
+            "age": 37,
+            "name": "Ada",
+            "role": "writer"
+          },
+          "errors": {},
+          "rendered_name": "<input id=\"name\" name=\"name\" required type=\"text\" value=\"Ada\">",
+          "rendered_role": "<select id=\"role\" name=\"role\"><option value=\"reader\">Reader</option><option selected value=\"writer\">Writer</option></select>",
+          "valid": true
+        },
+        "schema": "upgrade-anything/flask-wtf-behavior@1"
+      },
+      "case": "valid",
+      "different_fields": [
+        "rendered_name"
+      ],
+      "exact_match": false,
+      "exit": {
+        "baseline": 0,
+        "upgraded": 0
+      },
+      "stdout_sha256": {
+        "baseline": "32c66c8b25977c26548aaf4821190b193828b029353f761c3b4027494d103221",
+        "upgraded": "eb4081c044391e9db8d4464542c2cd84457ab88ff82ae0b8f82c0881faad8f38"
+      },
+      "upgraded": {
+        "case": "valid",
+        "result": {
+          "data": {
+            "age": 37,
+            "name": "Ada",
+            "role": "writer"
+          },
+          "errors": {},
+          "rendered_name": "<input id=\"name\" maxlength=\"20\" minlength=\"3\" name=\"name\" required type=\"text\" value=\"Ada\">",
+          "rendered_role": "<select id=\"role\" name=\"role\"><option value=\"reader\">Reader</option><option selected value=\"writer\">Writer</option></select>",
+          "valid": true
+        },
+        "schema": "upgrade-anything/flask-wtf-behavior@1"
+      }
+    },
+    {
+      "baseline": {
+        "case": "invalid",
+        "result": {
+          "data": {
+            "age": 12,
+            "name": "A",
+            "role": "admin"
+          },
+          "errors": {
+            "age": [
+              "Number must be between 18 and 100."
+            ],
+            "name": [
+              "Field must be between 3 and 20 characters long."
+            ],
+            "role": [
+              "Not a valid choice"
+            ]
+          },
+          "rendered_name": "<input id=\"name\" name=\"name\" required type=\"text\" value=\"A\">",
+          "rendered_role": "<select id=\"role\" name=\"role\"><option value=\"reader\">Reader</option><option value=\"writer\">Writer</option></select>",
+          "valid": false
+        },
+        "schema": "upgrade-anything/flask-wtf-behavior@1"
+      },
+      "case": "invalid",
+      "different_fields": [
+        "errors",
+        "rendered_name"
+      ],
+      "exact_match": false,
+      "exit": {
+        "baseline": 0,
+        "upgraded": 0
+      },
+      "stdout_sha256": {
+        "baseline": "e00449bb4e3556d8fc1581da984699b8b0a211cae30d126c85e18dbfa81e442f",
+        "upgraded": "3d774d6d8719cba6de8dfdda50fb6cc103a7e80b0e925fe81ba12b5cf3c2a38c"
+      },
+      "upgraded": {
+        "case": "invalid",
+        "result": {
+          "data": {
+            "age": 12,
+            "name": "A",
+            "role": "admin"
+          },
+          "errors": {
+            "age": [
+              "Number must be between 18 and 100."
+            ],
+            "name": [
+              "Field must be between 3 and 20 characters long."
+            ],
+            "role": [
+              "Not a valid choice."
+            ]
+          },
+          "rendered_name": "<input id=\"name\" maxlength=\"20\" minlength=\"3\" name=\"name\" required type=\"text\" value=\"A\">",
+          "rendered_role": "<select id=\"role\" name=\"role\"><option value=\"reader\">Reader</option><option value=\"writer\">Writer</option></select>",
+          "valid": false
+        },
+        "schema": "upgrade-anything/flask-wtf-behavior@1"
+      }
+    },
+    {
+      "baseline": {
+        "case": "malformed",
+        "result": {
+          "data": {
+            "age": null,
+            "name": "",
+            "role": "reader"
+          },
+          "errors": {
+            "age": [
+              "Not a valid integer value",
+              "Number must be between 18 and 100."
+            ],
+            "name": [
+              "This field is required."
+            ]
+          },
+          "rendered_name": "<input id=\"name\" name=\"name\" required type=\"text\" value=\"\">",
+          "rendered_role": "<select id=\"role\" name=\"role\"><option selected value=\"reader\">Reader</option><option value=\"writer\">Writer</option></select>",
+          "valid": false
+        },
+        "schema": "upgrade-anything/flask-wtf-behavior@1"
+      },
+      "case": "malformed",
+      "different_fields": [
+        "errors",
+        "rendered_name"
+      ],
+      "exact_match": false,
+      "exit": {
+        "baseline": 0,
+        "upgraded": 0
+      },
+      "stdout_sha256": {
+        "baseline": "bea7e4cba12b33a01c71d49b180b795fa042380bdf17e837a36da6f82643d086",
+        "upgraded": "35418f987d8af11f55e56a3b7586035fce42979d9abeecb9b7f447425f64e7d6"
+      },
+      "upgraded": {
+        "case": "malformed",
+        "result": {
+          "data": {
+            "age": null,
+            "name": "",
+            "role": "reader"
+          },
+          "errors": {
+            "age": [
+              "Not a valid integer value.",
+              "Number must be between 18 and 100."
+            ],
+            "name": [
+              "This field is required."
+            ]
+          },
+          "rendered_name": "<input id=\"name\" maxlength=\"20\" minlength=\"3\" name=\"name\" required type=\"text\" value=\"\">",
+          "rendered_role": "<select id=\"role\" name=\"role\"><option selected value=\"reader\">Reader</option><option value=\"writer\">Writer</option></select>",
+          "valid": false
+        },
+        "schema": "upgrade-anything/flask-wtf-behavior@1"
+      }
+    },
+    {
+      "baseline": {
+        "case": "csrf",
+        "result": {
+          "errors": {
+            "invalid": "The CSRF token is invalid.",
+            "missing": "The CSRF token is missing."
+          },
+          "generated_token_validates": true
+        },
+        "schema": "upgrade-anything/flask-wtf-behavior@1"
+      },
+      "case": "csrf",
+      "different_fields": [],
+      "exact_match": true,
+      "exit": {
+        "baseline": 0,
+        "upgraded": 0
+      },
+      "stdout_sha256": {
+        "baseline": "178db40dfb95cae66b56d5e1c1b81f4e0084969133fc18fa4659e694267bce6a",
+        "upgraded": "178db40dfb95cae66b56d5e1c1b81f4e0084969133fc18fa4659e694267bce6a"
+      },
+      "upgraded": {
+        "case": "csrf",
+        "result": {
+          "errors": {
+            "invalid": "The CSRF token is invalid.",
+            "missing": "The CSRF token is missing."
+          },
+          "generated_token_validates": true
+        },
+        "schema": "upgrade-anything/flask-wtf-behavior@1"
+      }
+    }
+  ],
+  "schema": "upgrade-anything/field-behavior@1"
+}

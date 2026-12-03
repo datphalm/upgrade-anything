@@ -1,0 +1,15 @@
+[request]
+method = "GET"
+path = "/rust-anything-missing"
+
+[response]
+status = 404
+
+[response.headers]
+content-security-policy = "default-src 'none';base-uri 'self';connect-src 'self' ws://localhost;font-src 'self';manifest-src 'self';frame-src 'self' https://player.vimeo.com https://www.slideshare.net/slideshow/embed_code/key/ https://www.youtube.com *;img-src *;script-src http://localhost/build/ http://localhost/js/ http://localhost/config https://gist.github.com/ https://vimeo.com/api/oembed.json https://www.slideshare.net/api/oembed/2 'unsafe-inline' 'nonce-[..]' 'sha256-81acLZNZISnyGYZrSuoYhpzwDTTxi7vC1YM4uNxqWaM=';style-src http://localhost/build/ http://localhost/css/ 'unsafe-inline' https://github.githubassets.com;object-src * *;form-action 'self';media-src *"
+content-type = "text/html; charset=utf-8"
+hedgedoc-version = "1.9.9"
+referrer-policy = "same-origin"
+set-cookie = "[..]"
+strict-transport-security = "max-age=31536000; includeSubDomains; preload"
+vary = "Accept-Encoding"

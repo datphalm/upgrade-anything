@@ -1,0 +1,13 @@
+diff --git a/pyproject.toml b/pyproject.toml
+index 7f5e7f8..40737c9 100644
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -31,7 +31,7 @@ classifiers = [
+ 
+ [tool.poetry.dependencies]
+ python = "^3.6.1"
+-SQLAlchemy = ">=1.4.17,<=1.4.41"
++SQLAlchemy = "==2.0.58"
+ pydantic = "^1.8.2"
+ sqlalchemy2-stubs = {version = "*", allow-prereleases = true}
+ 

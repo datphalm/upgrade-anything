@@ -1,0 +1,128 @@
+{
+  "schema": "upgrade-anything/status@1",
+  "plan": {
+    "schema": "upgrade-anything/plan@1",
+    "inventory": {
+      "schema": "upgrade-anything/inventory@1",
+      "ecosystems": [
+        {
+          "ecosystem": "node",
+          "packages": [
+            {
+              "name": "ansi-align",
+              "spec": "^3.0.1",
+              "manifest": "package.json",
+              "section": "dependencies"
+            },
+            {
+              "name": "ava",
+              "spec": "^5.2.0",
+              "manifest": "package.json",
+              "section": "devDependencies"
+            },
+            {
+              "name": "camelcase",
+              "spec": "^7.0.1",
+              "manifest": "package.json",
+              "section": "dependencies"
+            },
+            {
+              "name": "chalk",
+              "spec": "^5.2.0",
+              "manifest": "package.json",
+              "section": "dependencies"
+            },
+            {
+              "name": "cli-boxes",
+              "spec": "^3.0.0",
+              "manifest": "package.json",
+              "section": "dependencies"
+            },
+            {
+              "name": "nyc",
+              "spec": "^15.1.0",
+              "manifest": "package.json",
+              "section": "devDependencies"
+            },
+            {
+              "name": "string-width",
+              "spec": "^5.1.2",
+              "manifest": "package.json",
+              "section": "dependencies"
+            },
+            {
+              "name": "tsd",
+              "spec": "^0.28.1",
+              "manifest": "package.json",
+              "section": "devDependencies"
+            },
+            {
+              "name": "type-fest",
+              "spec": "^2.13.0",
+              "manifest": "package.json",
+              "section": "dependencies"
+            },
+            {
+              "name": "widest-line",
+              "spec": "^4.0.1",
+              "manifest": "package.json",
+              "section": "dependencies"
+            },
+            {
+              "name": "wrap-ansi",
+              "spec": "^8.1.0",
+              "manifest": "package.json",
+              "section": "dependencies"
+            },
+            {
+              "name": "xo",
+              "spec": "^0.54.2",
+              "manifest": "package.json",
+              "section": "devDependencies"
+            }
+          ],
+          "runtime": {
+            "spec": ">=14.16",
+            "manifest": "package.json",
+            "field": "engines.node"
+          },
+          "lockfile": null
+        }
+      ]
+    },
+    "starting_versions": [
+      {
+        "query": {
+          "ecosystem": "node",
+          "kind": "package",
+          "name": "string-width"
+        },
+        "specs": [
+          "^5.1.2"
+        ],
+        "version": "5.1.2"
+      }
+    ],
+    "rungs": [
+      {
+        "id": "string-width@6",
+        "query": {
+          "ecosystem": "node",
+          "kind": "package",
+          "name": "string-width"
+        },
+        "from": "5.1.2",
+        "to": "6.1.0",
+        "release_notes_url": "https://github.com/sindresorhus/string-width"
+      }
+    ]
+  },
+  "rungs": [
+    {
+      "id": "string-width@6",
+      "state": "verified",
+      "branch": "upgrade-anything/string-width@6",
+      "worktree": "/work/upgrade-anything/.field/m27-boxen/.upgrade/worktrees/string-width@6"
+    }
+  ]
+}

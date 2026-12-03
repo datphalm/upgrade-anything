@@ -1,0 +1,42 @@
+{
+  "agent": "Codex (gpt-5.6-luna)",
+  "cases": [
+    {
+      "agent": "Codex (gpt-5.6-luna)",
+      "agent_round_logs": [],
+      "ecosystem": "node",
+      "error": null,
+      "findings": [],
+      "from": "4.16.3",
+      "id": "cors-express-5",
+      "package": "express",
+      "rounds": 0,
+      "rungs": [
+        {
+          "findings": [],
+          "rounds": 0,
+          "rung": "express@4",
+          "tests_after": 49,
+          "tests_before": 49,
+          "verdict": "verified"
+        },
+        {
+          "findings": [],
+          "rounds": 0,
+          "rung": "express@5",
+          "tests_after": 49,
+          "tests_before": 49,
+          "verdict": "verified"
+        }
+      ],
+      "source_commit": "9158a8686d64bf567440d030873378c429ad60b0",
+      "tests_after": 49,
+      "tests_before": 49,
+      "to": "5.1.0",
+      "verdict": "verified",
+      "wall_seconds": 42.266
+    }
+  ],
+  "created_at": "2026-12-02T10:25:01.119394+00:00",
+  "schema": "upgrade-anything/bench-results@1"
+}

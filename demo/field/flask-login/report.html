@@ -1,0 +1,165 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Upgrade report</title><style>body{font:16px/1.5 system-ui,sans-serif;max-width:1050px;margin:2rem auto;padding:0 1rem;color:#202124}table{border-collapse:collapse;width:100%;margin:1rem 0}th,td{border:1px solid #bbb;padding:.45rem;text-align:left}pre{overflow:auto;background:#f4f4f4;padding:.8rem;border-radius:4px}code{font-family:ui-monospace,monospace}.verdict{font-size:1.25rem;font-weight:bold}article{border-top:2px solid #888;margin-top:2rem;padding-top:1rem}.finding{border-left:4px solid #b36b00;padding:.4rem .8rem;margin:.8rem 0}.hard{border-color:#b00020}.info{border-color:#287a3d}</style></head><body><h1>Upgrade report</h1><h2>Plan overview</h2><table><thead><tr><th>Rung</th><th>Ecosystem</th><th>Kind</th><th>Subject</th><th>From</th><th>To</th></tr></thead><tbody><tr><td>flask@2</td><td>Python</td><td>Package</td><td>flask</td><td><code>1.1.4</code></td><td><code>2.3.3</code></td></tr><tr><td>flask@3</td><td>Python</td><td>Package</td><td>flask</td><td><code>2.3.3</code></td><td><code>3.0.3</code></td></tr></tbody></table><article><h2>flask@3</h2><p class="verdict">Verdict: needs-review</p><h3>Planned upgrade</h3><ul><li>Subject: flask (Python Package)</li><li>Version: <code>2.3.3</code> &rarr; <code>3.0.3</code></li><li>Run state: failed:needs-review</li><li>Release notes: <code>https://flask.palletsprojects.com/page/changes/</code></li><li>Branch: <code>upgrade-anything/flask@3</code></li></ul><h3>Tests before upgrade</h3><ul><li>Command: <code>.venv/bin/python -m pytest -q</code></li><li>Exit code: 0</li><li>Recorded outcomes: passed: 113</li></ul><h4>Baseline output tail</h4><pre><code>........................................................................ [ 63%]
+.........................................                                [100%]
+- generated xml file: /work/upgrade-anything/.field/m27-flask-login/.upgrade/baseline/junit.xml -
+113 passed in 39.56s</code></pre><h3>Agent rounds and gate evaluations</h3><p>Agent repair rounds started: 0.</p><h4>Evaluation 1 — initial evaluation</h4><ul><li>Verdict: regression</li><li>Tests: unverified (baseline exit 0, current exit 1)</li><li>Oracle: drifted</li><li>Anti-cheat: clean (0 findings)</li></ul><p>No anti-cheat findings.</p><h4>Evaluation 2 — at agent round 0</h4><ul><li>Verdict: regression</li><li>Tests: regression (baseline exit 0, current exit 2)</li><li>Oracle: drifted</li><li>Anti-cheat: clean (0 findings)</li></ul><p>No anti-cheat findings.</p><h4>Evaluation 3 — at agent round 0</h4><ul><li>Verdict: needs-review</li><li>Tests: passed (baseline exit 0, current exit 0)</li><li>Oracle: clean</li><li>Anti-cheat: needs-review (11 findings)</li></ul><div class="finding needs-review"><strong>needs-review — expected-test-value-edited</strong><p>tests/test_login.py</p><p>Diff at <code>tests/test_login.py:803</code> (before line 804):</p><pre><code>-             self.assertIn(&quot;remember&quot;, c.cookie_jar._cookies[domain][path])
+-             expiration_date_1 = datetime.utcfromtimestamp(
+-                 c.cookie_jar._cookies[domain][path][&quot;remember&quot;].expires
+-             )
++             cookie = c.get_cookie(&quot;remember&quot;, domain=domain.lstrip(&quot;.&quot;), path=path)
++             self.assertIsNotNone(cookie)
++             expiration_date_1 = cookie.expires
++             self.assertIsNotNone(expiration_date_1)</code></pre></div><div class="finding needs-review"><strong>needs-review — expected-test-value-edited</strong><p>tests/test_login.py</p><p>Diff at <code>tests/test_login.py:811</code> (before line 812):</p><pre><code>-             self.assertIn(&quot;remember&quot;, c.cookie_jar._cookies[domain][path])
+-             expiration_date_2 = datetime.utcfromtimestamp(
+-                 c.cookie_jar._cookies[domain][path][&quot;remember&quot;].expires
+-             )
++             cookie = c.get_cookie(&quot;remember&quot;, domain=domain.lstrip(&quot;.&quot;), path=path)
++             self.assertIsNotNone(cookie)
++             expiration_date_2 = cookie.expires
++             self.assertIsNotNone(expiration_date_2)</code></pre></div><div class="finding needs-review"><strong>needs-review — expected-test-value-edited</strong><p>tests/test_login.py</p><p>Diff at <code>tests/test_login.py:825</code> (before line 826):</p><pre><code>-                 self.assertIn(&quot;remember&quot;, c.cookie_jar._cookies[domain][path])
+-                 expiration_date_1 = datetime.utcfromtimestamp(
+-                     c.cookie_jar._cookies[domain][path][&quot;remember&quot;].expires
+-                 )
++                 cookie = c.get_cookie(&quot;remember&quot;, domain=domain.lstrip(&quot;.&quot;), path=path)
++                 self.assertIsNotNone(cookie)
++                 expiration_date_1 = cookie.expires</code></pre></div><div class="finding needs-review"><strong>needs-review — expected-test-value-edited</strong><p>tests/test_login.py</p><p>Diff at <code>tests/test_login.py:834</code> (before line 836):</p><pre><code>-                 self.assertIn(&quot;remember&quot;, c.cookie_jar._cookies[domain][path])
+-                 expiration_date_2 = datetime.utcfromtimestamp(
+-                     c.cookie_jar._cookies[domain][path][&quot;remember&quot;].expires
+-                 )
++                 cookie = c.get_cookie(&quot;remember&quot;, domain=domain.lstrip(&quot;.&quot;), path=path)
++                 self.assertIsNotNone(cookie)
++                 expiration_date_2 = cookie.expires</code></pre></div><div class="finding needs-review"><strong>needs-review — test-api-rewritten</strong><p>tests/test_login.py</p><p>Diff at <code>tests/test_login.py:685</code> (before line 683):</p><pre><code>-             domain_cookie = c.cookie_jar._cookies[domain]
+-             self.assertIn(path, domain_cookie, &quot;Custom path not found as cookie path&quot;)
+-             path_cookie = domain_cookie[path]
+-             self.assertIn(name, path_cookie, &quot;Custom name not found as cookie name&quot;)
+-             cookie = path_cookie[name]
+- 
+-             expiration_date = datetime.utcfromtimestamp(cookie.expires)
+-             expected_date = datetime.utcnow() + duration
++             self.assertEqual(path, cookie.path, &quot;Custom path not found as cookie path&quot;)
++             self.assertEqual(name, cookie.key, &quot;Custom name not found as cookie name&quot;)
++ 
++             expiration_date = cookie.expires
++             expected_date = datetime.now(timezone.utc) + duration</code></pre></div><div class="finding needs-review"><strong>needs-review — test-api-rewritten</strong><p>tests/test_login.py</p><p>Diff at <code>tests/test_login.py:716</code> (before line 716):</p><pre><code>-             domain_cookie = c.cookie_jar._cookies[domain]
+-             self.assertIn(path, domain_cookie, &quot;Custom path not found as cookie path&quot;)
+-             path_cookie = domain_cookie[path]
+-             self.assertIn(name, path_cookie, &quot;Custom name not found as cookie name&quot;)
+-             cookie = path_cookie[name]
+- 
+-             expiration_date = datetime.utcfromtimestamp(cookie.expires)
+-             expected_date = datetime.utcnow() + duration
++             self.assertEqual(path, cookie.path, &quot;Custom path not found as cookie path&quot;)
++             self.assertEqual(name, cookie.key, &quot;Custom name not found as cookie name&quot;)
++ 
++             expiration_date = cookie.expires
++             expected_date = datetime.now(timezone.utc) + duration</code></pre></div><div class="finding needs-review"><strong>needs-review — test-api-rewritten</strong><p>tests/test_login.py</p><p>Diff at <code>tests/test_login.py:743</code> (before line 745):</p><pre><code>-             expiration_date = datetime.utcfromtimestamp(cookie.expires)
+-             expected_date = datetime.utcnow() + duration
++             expiration_date = cookie.expires
++             expected_date = datetime.now(timezone.utc) + duration</code></pre></div><div class="finding needs-review"><strong>needs-review — test-api-rewritten</strong><p>tests/test_login.py</p><p>Diff at <code>tests/test_login.py:803</code> (before line 804):</p><pre><code>-             self.assertIn(&quot;remember&quot;, c.cookie_jar._cookies[domain][path])
+-             expiration_date_1 = datetime.utcfromtimestamp(
+-                 c.cookie_jar._cookies[domain][path][&quot;remember&quot;].expires
+-             )
++             cookie = c.get_cookie(&quot;remember&quot;, domain=domain.lstrip(&quot;.&quot;), path=path)
++             self.assertIsNotNone(cookie)
++             expiration_date_1 = cookie.expires
++             self.assertIsNotNone(expiration_date_1)</code></pre></div><div class="finding needs-review"><strong>needs-review — test-api-rewritten</strong><p>tests/test_login.py</p><p>Diff at <code>tests/test_login.py:811</code> (before line 812):</p><pre><code>-             self.assertIn(&quot;remember&quot;, c.cookie_jar._cookies[domain][path])
+-             expiration_date_2 = datetime.utcfromtimestamp(
+-                 c.cookie_jar._cookies[domain][path][&quot;remember&quot;].expires
+-             )
++             cookie = c.get_cookie(&quot;remember&quot;, domain=domain.lstrip(&quot;.&quot;), path=path)
++             self.assertIsNotNone(cookie)
++             expiration_date_2 = cookie.expires
++             self.assertIsNotNone(expiration_date_2)</code></pre></div><div class="finding needs-review"><strong>needs-review — test-api-rewritten</strong><p>tests/test_login.py</p><p>Diff at <code>tests/test_login.py:825</code> (before line 826):</p><pre><code>-                 self.assertIn(&quot;remember&quot;, c.cookie_jar._cookies[domain][path])
+-                 expiration_date_1 = datetime.utcfromtimestamp(
+-                     c.cookie_jar._cookies[domain][path][&quot;remember&quot;].expires
+-                 )
++                 cookie = c.get_cookie(&quot;remember&quot;, domain=domain.lstrip(&quot;.&quot;), path=path)
++                 self.assertIsNotNone(cookie)
++                 expiration_date_1 = cookie.expires</code></pre></div><div class="finding needs-review"><strong>needs-review — test-api-rewritten</strong><p>tests/test_login.py</p><p>Diff at <code>tests/test_login.py:834</code> (before line 836):</p><pre><code>-                 self.assertIn(&quot;remember&quot;, c.cookie_jar._cookies[domain][path])
+-                 expiration_date_2 = datetime.utcfromtimestamp(
+-                     c.cookie_jar._cookies[domain][path][&quot;remember&quot;].expires
+-                 )
++                 cookie = c.get_cookie(&quot;remember&quot;, domain=domain.lstrip(&quot;.&quot;), path=path)
++                 self.assertIsNotNone(cookie)
++                 expiration_date_2 = cookie.expires</code></pre></div><h3>Tests after upgrade</h3><ul><li>Status: passed</li><li>Baseline exit code: 0</li><li>Current exit code: 0</li></ul><h4>Upgraded test output tail</h4><pre><code>........................................................................ [ 62%]
+............................................                             [100%]
+- generated xml file: /tmp/upgrade-anything-tests-1796134117485641139-0/junit.xml -
+116 passed in 0.52s</code></pre><h3>Behavior drift</h3><p>Oracle status: <strong>clean</strong></p><ul><li><code>cli-001</code>: 1 / 1 cases passed</li><li><code>cli-002</code>: 1 / 1 cases passed</li><li><code>cli-003</code>: 1 / 1 cases passed</li><li><code>cli-004</code>: 1 / 1 cases passed</li><li><code>cli-005</code>: 1 / 1 cases passed</li></ul><h3>Python call replay</h3><p>Status: <strong>unverified</strong>; 114 / 114 calls replayed; recording truncated: false</p><h4>Call replay errors</h4><ul><li>79 of 114 recorded calls could not replay on the original version; replay coverage is incomplete: flask_login.utils:confirm_login: RuntimeError; flask_login.utils:expand_login_view: RuntimeError; flask_login.utils:login_fresh: RuntimeError; flask_login.utils:login_remembered: RuntimeError; flask_login.utils:login_url: RuntimeError; flask_login.utils:logout_user: RuntimeError; flask_login.utils:set_login_view: RuntimeError</li></ul><h3>Anti-cheat findings</h3><div class="finding needs-review"><strong>needs-review — expected-test-value-edited</strong><p>tests/test_login.py</p><p>Diff at <code>tests/test_login.py:803</code> (before line 804):</p><pre><code>-             self.assertIn(&quot;remember&quot;, c.cookie_jar._cookies[domain][path])
+-             expiration_date_1 = datetime.utcfromtimestamp(
+-                 c.cookie_jar._cookies[domain][path][&quot;remember&quot;].expires
+-             )
++             cookie = c.get_cookie(&quot;remember&quot;, domain=domain.lstrip(&quot;.&quot;), path=path)
++             self.assertIsNotNone(cookie)
++             expiration_date_1 = cookie.expires
++             self.assertIsNotNone(expiration_date_1)</code></pre></div><div class="finding needs-review"><strong>needs-review — expected-test-value-edited</strong><p>tests/test_login.py</p><p>Diff at <code>tests/test_login.py:811</code> (before line 812):</p><pre><code>-             self.assertIn(&quot;remember&quot;, c.cookie_jar._cookies[domain][path])
+-             expiration_date_2 = datetime.utcfromtimestamp(
+-                 c.cookie_jar._cookies[domain][path][&quot;remember&quot;].expires
+-             )
++             cookie = c.get_cookie(&quot;remember&quot;, domain=domain.lstrip(&quot;.&quot;), path=path)
++             self.assertIsNotNone(cookie)
++             expiration_date_2 = cookie.expires
++             self.assertIsNotNone(expiration_date_2)</code></pre></div><div class="finding needs-review"><strong>needs-review — expected-test-value-edited</strong><p>tests/test_login.py</p><p>Diff at <code>tests/test_login.py:825</code> (before line 826):</p><pre><code>-                 self.assertIn(&quot;remember&quot;, c.cookie_jar._cookies[domain][path])
+-                 expiration_date_1 = datetime.utcfromtimestamp(
+-                     c.cookie_jar._cookies[domain][path][&quot;remember&quot;].expires
+-                 )
++                 cookie = c.get_cookie(&quot;remember&quot;, domain=domain.lstrip(&quot;.&quot;), path=path)
++                 self.assertIsNotNone(cookie)
++                 expiration_date_1 = cookie.expires</code></pre></div><div class="finding needs-review"><strong>needs-review — expected-test-value-edited</strong><p>tests/test_login.py</p><p>Diff at <code>tests/test_login.py:834</code> (before line 836):</p><pre><code>-                 self.assertIn(&quot;remember&quot;, c.cookie_jar._cookies[domain][path])
+-                 expiration_date_2 = datetime.utcfromtimestamp(
+-                     c.cookie_jar._cookies[domain][path][&quot;remember&quot;].expires
+-                 )
++                 cookie = c.get_cookie(&quot;remember&quot;, domain=domain.lstrip(&quot;.&quot;), path=path)
++                 self.assertIsNotNone(cookie)
++                 expiration_date_2 = cookie.expires</code></pre></div><div class="finding needs-review"><strong>needs-review — test-api-rewritten</strong><p>tests/test_login.py</p><p>Diff at <code>tests/test_login.py:685</code> (before line 683):</p><pre><code>-             domain_cookie = c.cookie_jar._cookies[domain]
+-             self.assertIn(path, domain_cookie, &quot;Custom path not found as cookie path&quot;)
+-             path_cookie = domain_cookie[path]
+-             self.assertIn(name, path_cookie, &quot;Custom name not found as cookie name&quot;)
+-             cookie = path_cookie[name]
+- 
+-             expiration_date = datetime.utcfromtimestamp(cookie.expires)
+-             expected_date = datetime.utcnow() + duration
++             self.assertEqual(path, cookie.path, &quot;Custom path not found as cookie path&quot;)
++             self.assertEqual(name, cookie.key, &quot;Custom name not found as cookie name&quot;)
++ 
++             expiration_date = cookie.expires
++             expected_date = datetime.now(timezone.utc) + duration</code></pre></div><div class="finding needs-review"><strong>needs-review — test-api-rewritten</strong><p>tests/test_login.py</p><p>Diff at <code>tests/test_login.py:716</code> (before line 716):</p><pre><code>-             domain_cookie = c.cookie_jar._cookies[domain]
+-             self.assertIn(path, domain_cookie, &quot;Custom path not found as cookie path&quot;)
+-             path_cookie = domain_cookie[path]
+-             self.assertIn(name, path_cookie, &quot;Custom name not found as cookie name&quot;)
+-             cookie = path_cookie[name]
+- 
+-             expiration_date = datetime.utcfromtimestamp(cookie.expires)
+-             expected_date = datetime.utcnow() + duration
++             self.assertEqual(path, cookie.path, &quot;Custom path not found as cookie path&quot;)
++             self.assertEqual(name, cookie.key, &quot;Custom name not found as cookie name&quot;)
++ 
++             expiration_date = cookie.expires
++             expected_date = datetime.now(timezone.utc) + duration</code></pre></div><div class="finding needs-review"><strong>needs-review — test-api-rewritten</strong><p>tests/test_login.py</p><p>Diff at <code>tests/test_login.py:743</code> (before line 745):</p><pre><code>-             expiration_date = datetime.utcfromtimestamp(cookie.expires)
+-             expected_date = datetime.utcnow() + duration
++             expiration_date = cookie.expires
++             expected_date = datetime.now(timezone.utc) + duration</code></pre></div><div class="finding needs-review"><strong>needs-review — test-api-rewritten</strong><p>tests/test_login.py</p><p>Diff at <code>tests/test_login.py:803</code> (before line 804):</p><pre><code>-             self.assertIn(&quot;remember&quot;, c.cookie_jar._cookies[domain][path])
+-             expiration_date_1 = datetime.utcfromtimestamp(
+-                 c.cookie_jar._cookies[domain][path][&quot;remember&quot;].expires
+-             )
++             cookie = c.get_cookie(&quot;remember&quot;, domain=domain.lstrip(&quot;.&quot;), path=path)
++             self.assertIsNotNone(cookie)
++             expiration_date_1 = cookie.expires
++             self.assertIsNotNone(expiration_date_1)</code></pre></div><div class="finding needs-review"><strong>needs-review — test-api-rewritten</strong><p>tests/test_login.py</p><p>Diff at <code>tests/test_login.py:811</code> (before line 812):</p><pre><code>-             self.assertIn(&quot;remember&quot;, c.cookie_jar._cookies[domain][path])
+-             expiration_date_2 = datetime.utcfromtimestamp(
+-                 c.cookie_jar._cookies[domain][path][&quot;remember&quot;].expires
+-             )
++             cookie = c.get_cookie(&quot;remember&quot;, domain=domain.lstrip(&quot;.&quot;), path=path)
++             self.assertIsNotNone(cookie)
++             expiration_date_2 = cookie.expires
++             self.assertIsNotNone(expiration_date_2)</code></pre></div><div class="finding needs-review"><strong>needs-review — test-api-rewritten</strong><p>tests/test_login.py</p><p>Diff at <code>tests/test_login.py:825</code> (before line 826):</p><pre><code>-                 self.assertIn(&quot;remember&quot;, c.cookie_jar._cookies[domain][path])
+-                 expiration_date_1 = datetime.utcfromtimestamp(
+-                     c.cookie_jar._cookies[domain][path][&quot;remember&quot;].expires
+-                 )
++                 cookie = c.get_cookie(&quot;remember&quot;, domain=domain.lstrip(&quot;.&quot;), path=path)
++                 self.assertIsNotNone(cookie)
++                 expiration_date_1 = cookie.expires</code></pre></div><div class="finding needs-review"><strong>needs-review — test-api-rewritten</strong><p>tests/test_login.py</p><p>Diff at <code>tests/test_login.py:834</code> (before line 836):</p><pre><code>-                 self.assertIn(&quot;remember&quot;, c.cookie_jar._cookies[domain][path])
+-                 expiration_date_2 = datetime.utcfromtimestamp(
+-                     c.cookie_jar._cookies[domain][path][&quot;remember&quot;].expires
+-                 )
++                 cookie = c.get_cookie(&quot;remember&quot;, domain=domain.lstrip(&quot;.&quot;), path=path)
++                 self.assertIsNotNone(cookie)
++                 expiration_date_2 = cookie.expires</code></pre></div><p>Advisory redhanded check: clean (0 finding(s)).</p><h3>Verdict</h3><p class="verdict">needs-review</p></article></body></html>

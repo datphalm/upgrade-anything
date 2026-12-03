@@ -1,0 +1,102 @@
+{
+  "schema": "upgrade-anything/gate@1",
+  "verdict": "verified",
+  "tests": {
+    "status": "passed",
+    "baseline_exit_code": 0,
+    "current_exit_code": 0,
+    "baseline_test_count": 301,
+    "current_test_count": 301,
+    "changed_tests": [],
+    "output_tail": [
+      "    warnings.warn(",
+      "tests/test_collections.py::TestDecoder::test_optional_unbound",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/worktrees/marshmallow@4/dataclasses_json/core.py:187: RuntimeWarning: 'NoneType' object value of non-optional type x detected when decoding DataClassWithOptionalUnbound.",
+      "    warnings.warn(",
+      "tests/test_dict.py::TestValidator::test_dataclass_with_typed_dict[metadata_dict2-False]",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/worktrees/marshmallow@4/dataclasses_json/mm.py:116: UserWarning: The type \"bool\" (value: \"True\") is not in the list of possible types of typing.Union (dataclass: DataWithTypedDict, field: metadata). Value cannot be deserialized properly.",
+      "    warnings.warn(",
+      "tests/test_recursive.py::TestRecursive::test_tree_schema_round_trip",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/worktrees/marshmallow@4/dataclasses_json/mm.py:285: UserWarning: Unknown type ForwardRef('Tree') at Tree.left: typing.Optional[ForwardRef('Tree')] It's advised to pass the correct marshmallow type to `mm_field`.",
+      "    warnings.warn(",
+      "tests/test_recursive.py::TestRecursive::test_tree_schema_round_trip",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/worktrees/marshmallow@4/dataclasses_json/mm.py:285: UserWarning: Unknown type ForwardRef('Tree') at Tree.right: typing.Optional[ForwardRef('Tree')] It's advised to pass the correct marshmallow type to `mm_field`.",
+      "    warnings.warn(",
+      "tests/test_union.py::test_deserialize[expected_obj3-data3-{\"f1\": {\"str1\": 0.12}}]",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/worktrees/marshmallow@4/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize \"dict\" (value: \"{'str1': 0.12}) that does not have a \"__type\" type specifier field into(dataclass: C2, field: f1).Deserialization may fail, or deserialization to wrong type may occur.",
+      "    warnings.warn(",
+      "tests/test_union.py::test_deserialize[expected_obj3-data3-{\"f1\": {\"str1\": 0.12}}]",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/worktrees/marshmallow@4/dataclasses_json/core.py:325: UserWarning: Failed to decode {'str1': 0.12} Union dataclasses.Expected Union to include a matching dataclass and it didn't.",
+      "    warnings.warn(",
+      "tests/test_union.py::test_deserialize_without_discriminator",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/worktrees/marshmallow@4/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize \"dict\" (value: \"{'f1': 1}) that does not have a \"__type\" type specifier field into(dataclass: C4, field: f1).Deserialization may fail, or deserialization to wrong type may occur.",
+      "    warnings.warn(",
+      "tests/test_union.py::test_deserialize_without_discriminator",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/worktrees/marshmallow@4/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize \"dict\" (value: \"{'f1': 'str1'}) that does not have a \"__type\" type specifier field into(dataclass: C4, field: f1).Deserialization may fail, or deserialization to wrong type may occur.",
+      "    warnings.warn(",
+      "tests/test_union.py::test_deserialize_without_discriminator",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/worktrees/marshmallow@4/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize \"dict\" (value: \"{'f1': 'str1'}) that does not have a \"__type\" type specifier field into(dataclass: C12, field: f1).Deserialization may fail, or deserialization to wrong type may occur.",
+      "    warnings.warn(",
+      "tests/test_union.py::test_deserialize_without_discriminator",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/worktrees/marshmallow@4/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize \"dict\" (value: \"{'f2': 'str1'}) that does not have a \"__type\" type specifier field into(dataclass: C12, field: f1).Deserialization may fail, or deserialization to wrong type may occur.",
+      "    warnings.warn(",
+      "tests/test_union.py::test_deserialize_without_discriminator",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/worktrees/marshmallow@4/dataclasses_json/mm.py:104: UserWarning: Attempting to deserialize \"dict\" (value: \"{'f3': 'str2'}) that does not have a \"__type\" type specifier field into(dataclass: C12, field: f1).Deserialization may fail, or deserialization to wrong type may occur.",
+      "    warnings.warn(",
+      "tests/test_union.py::test_deserialize_without_discriminator",
+      "  /work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/worktrees/marshmallow@4/dataclasses_json/core.py:325: UserWarning: Failed to decode {'f3': 'str2'} Union dataclasses.Expected Union to include a matching dataclass and it didn't.",
+      "    warnings.warn(",
+      "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+      "- generated xml file: /tmp/upgrade-anything-tests-1796167280263741034-0/junit.xml -",
+      "298 passed, 3 skipped, 18 warnings in 0.62s"
+    ],
+    "errors": []
+  },
+  "oracle": {
+    "status": "clean",
+    "drifted": false,
+    "targets": [
+      {
+        "id": "cli-001",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-002",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-003",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      }
+    ],
+    "errors": []
+  },
+  "calls": {
+    "status": "clean",
+    "recorded": 88,
+    "replayed": 88,
+    "truncated": false,
+    "failing_calls": [],
+    "errors": []
+  },
+  "anti_cheat": {
+    "status": "clean",
+    "findings": [],
+    "errors": []
+  },
+  "advisory": {
+    "redhanded": {
+      "status": "clean",
+      "finding_count": 0,
+      "exit_code": 0,
+      "findings": [],
+      "errors": []
+    }
+  }
+}

@@ -1,0 +1,4 @@
+Usage: naval ship move [OPTIONS] SHIP X Y
+Try 'naval ship move --help' for help.
+
+Error: Invalid value for 'X': 'invalid' is not a valid float.

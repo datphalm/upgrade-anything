@@ -1,0 +1,143 @@
+{
+  "schema": "upgrade-anything/scan@1",
+  "rung": "mime@2",
+  "package": "mime",
+  "target_version": "2.6.0",
+  "detected_version": "2.6.0",
+  "coverage": {
+    "uses": 18,
+    "resolved": 18,
+    "unresolved": 0,
+    "parse_errors": 0
+  },
+  "uses": [
+    {
+      "file": "lib/core/index.js",
+      "line": 10,
+      "module": "mime",
+      "symbol": null,
+      "status": "available"
+    },
+    {
+      "file": "lib/core/index.js",
+      "line": 132,
+      "module": "mime",
+      "symbol": "define",
+      "status": "available"
+    },
+    {
+      "file": "lib/core/index.js",
+      "line": 234,
+      "module": "mime",
+      "symbol": "getType",
+      "status": "available"
+    },
+    {
+      "file": "lib/core/index.js",
+      "line": 257,
+      "module": "mime",
+      "symbol": "getType",
+      "status": "available"
+    },
+    {
+      "file": "lib/core/index.js",
+      "line": 261,
+      "module": "mime",
+      "symbol": "getType",
+      "status": "available"
+    },
+    {
+      "file": "lib/core/load-mime-types.js",
+      "line": 4,
+      "module": "mime",
+      "symbol": null,
+      "status": "available"
+    },
+    {
+      "file": "lib/core/load-mime-types.js",
+      "line": 21,
+      "module": "mime",
+      "symbol": "define",
+      "status": "available"
+    },
+    {
+      "file": "test/mime.test.js",
+      "line": 4,
+      "module": "mime",
+      "symbol": null,
+      "status": "available"
+    },
+    {
+      "file": "test/mime.test.js",
+      "line": 10,
+      "module": "mime",
+      "symbol": "getType",
+      "status": "available"
+    },
+    {
+      "file": "test/mime.test.js",
+      "line": 11,
+      "module": "mime",
+      "symbol": "getType",
+      "status": "available"
+    },
+    {
+      "file": "test/mime.test.js",
+      "line": 12,
+      "module": "mime",
+      "symbol": "getType",
+      "status": "available"
+    },
+    {
+      "file": "test/mime.test.js",
+      "line": 13,
+      "module": "mime",
+      "symbol": "getType",
+      "status": "available"
+    },
+    {
+      "file": "test/mime.test.js",
+      "line": 14,
+      "module": "mime",
+      "symbol": "getType",
+      "status": "available"
+    },
+    {
+      "file": "test/mime.test.js",
+      "line": 15,
+      "module": "mime",
+      "symbol": "getType",
+      "status": "available"
+    },
+    {
+      "file": "test/mime.test.js",
+      "line": 16,
+      "module": "mime",
+      "symbol": "getType",
+      "status": "available"
+    },
+    {
+      "file": "test/mime.test.js",
+      "line": 24,
+      "module": "mime",
+      "symbol": "define",
+      "status": "available"
+    },
+    {
+      "file": "test/mime.test.js",
+      "line": 27,
+      "module": "mime",
+      "symbol": "getType",
+      "status": "available"
+    },
+    {
+      "file": "test/mime.test.js",
+      "line": 42,
+      "module": "mime",
+      "symbol": "getType",
+      "status": "available"
+    }
+  ],
+  "at_risk": [],
+  "parse_errors": []
+}

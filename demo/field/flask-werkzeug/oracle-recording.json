@@ -1,0 +1,13 @@
+{
+  "schema": "upgrade-anything/oracle-recording@1",
+  "targets": [
+    {
+      "id": "cli-001",
+      "kind": "cli",
+      "command": ".venv/bin/flask --version",
+      "cases": 1,
+      "examples": 0,
+      "recorded_path": "oracle/cli-001/project/rust/app-cases"
+    }
+  ]
+}

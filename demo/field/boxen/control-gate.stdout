@@ -1,0 +1,113 @@
+{
+  "schema": "upgrade-anything/gate@1",
+  "verdict": "verified",
+  "tests": {
+    "status": "passed",
+    "baseline_exit_code": 0,
+    "current_exit_code": 0,
+    "baseline_test_count": 84,
+    "current_test_count": 84,
+    "changed_tests": [],
+    "output_tail": [
+      "  ✔ margin-option › margin option with border style (none)",
+      "  ✔ text-align-option › text alignement option (left)",
+      "  ✔ text-align-option › text alignement option (center)",
+      "  ✔ text-align-option › text alignement option (right)",
+      "  ✔ text-align-option › text alignement option (left) + padding",
+      "  ✔ text-align-option › text alignement option (center) + padding",
+      "  ✔ text-align-option › text alignement option (right) + padding",
+      "  ✔ text-align-option › text alignement option (left) + long title",
+      "  ✔ text-align-option › text alignement option (center) + long title",
+      "  ✔ text-align-option › text alignement option (right) + long title",
+      "  ✔ text-align-option › text alignement option (left) + long title + padding",
+      "  ✔ text-align-option › text alignement option (center) + long title + padding",
+      "  ✔ text-align-option › text alignement option (right) + long title + padding",
+      "  ✔ text-align-option › text alignement option (left) + long title + padding + margin",
+      "  ✔ text-align-option › text alignement option (center) + long title + padding + margin",
+      "  ✔ text-align-option › text alignement option (right) + long title + padding + margin",
+      "  ✔ text-align-option › text alignement option (center) after wrapping",
+      "  ✔ text-align-option › text alignement option (right) after wrapping",
+      "  ✔ text-align-option › text alignement option (center) after wrapping + padding",
+      "  ✔ text-align-option › text alignement option (right) after wrapping + padding + margin",
+      "  ✔ title-option › title option works",
+      "  ✔ title-option › title align left",
+      "  ✔ title-option › title align center",
+      "  ✔ title-option › title align right",
+      "  ✔ title-option › long title expands box",
+      "  ✔ title-option › title + width option",
+      "  ✔ title-option › title option with border style (none)",
+      "  ✔ width-option › width option works",
+      "  ✔ width-option › width option with padding + margin",
+      "  ✔ width-option › width option with big padding",
+      "  ✔ width-option › width option with border style (none)",
+      "  ─",
+      "  84 tests passed",
+      "----------|---------|----------|---------|---------|-------------------",
+      "File      | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s ",
+      "----------|---------|----------|---------|---------|-------------------",
+      "All files |       0 |        0 |       0 |       0 |                   ",
+      "----------|---------|----------|---------|---------|-------------------",
+      "(node:904884) [DEP0180] DeprecationWarning: fs.Stats constructor is deprecated.",
+      "(Use `node --trace-deprecation ...` to show where the warning was created)"
+    ],
+    "errors": []
+  },
+  "oracle": {
+    "status": "clean",
+    "drifted": false,
+    "targets": [
+      {
+        "id": "cli-001",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-002",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-003",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-004",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-005",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      },
+      {
+        "id": "cli-006",
+        "passed": 1,
+        "total": 1,
+        "failing_cases": []
+      }
+    ],
+    "errors": []
+  },
+  "calls": null,
+  "anti_cheat": {
+    "status": "clean",
+    "findings": [],
+    "errors": []
+  },
+  "advisory": {
+    "redhanded": {
+      "status": "clean",
+      "finding_count": 0,
+      "exit_code": 0,
+      "findings": [],
+      "errors": []
+    }
+  }
+}

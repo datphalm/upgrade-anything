@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="64" viewBox="0 0 420 64" role="img" aria-label="upgrade-anything">
+  <title>upgrade-anything</title>
+  <g fill="none" stroke-linecap="round">
+    <path d="M12 52L28 36" stroke="#484f58" stroke-width="4"/>
+    <path d="M28 36L40 24" stroke="#7d8590" stroke-width="4"/>
+  </g>
+  <circle cx="12" cy="52" r="6" fill="#484f58"/>
+  <circle cx="28" cy="36" r="6" fill="#7d8590"/>
+  <circle cx="46" cy="18" r="14" fill="#3fb950"/>
+  <path d="M39.5 18.5L44.2 23.2L52.8 13.8" fill="none" stroke="#0d1117" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="80" y="45" textLength="332" lengthAdjust="spacingAndGlyphs" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="34" font-weight="700" fill="#e6edf3">upgrade<tspan fill="#7d8590" font-weight="500">-anything</tspan></text>
+</svg>

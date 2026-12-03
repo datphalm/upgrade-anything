@@ -1,0 +1,1 @@
+{"schema":"upgrade-anything/type-is-behavior@1","case":"bodies","output":{"absent":null,"empty":"json","chunked":"multipart","form":"urlencoded"}}

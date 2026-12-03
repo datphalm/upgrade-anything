@@ -1,0 +1,68 @@
+{
+  "schema": "upgrade-anything/status@1",
+  "plan": {
+    "schema": "upgrade-anything/plan@1",
+    "inventory": {
+      "schema": "upgrade-anything/inventory@1",
+      "ecosystems": [
+        {
+          "ecosystem": "python",
+          "packages": [
+            {
+              "name": "marshmallow",
+              "spec": ">=3.18.0,<4.0.0",
+              "manifest": "pyproject.toml",
+              "section": "tool.poetry.dependencies"
+            },
+            {
+              "name": "typing-inspect",
+              "spec": ">=0.4.0, <1",
+              "manifest": "pyproject.toml",
+              "section": "tool.poetry.dependencies"
+            }
+          ],
+          "runtime": {
+            "spec": "^3.7",
+            "manifest": "pyproject.toml",
+            "field": "tool.poetry.dependencies.python"
+          },
+          "lockfile": null
+        }
+      ]
+    },
+    "starting_versions": [
+      {
+        "query": {
+          "ecosystem": "python",
+          "kind": "package",
+          "name": "marshmallow"
+        },
+        "specs": [
+          ">=3.18.0,<4.0.0"
+        ],
+        "version": "3.26.2"
+      }
+    ],
+    "rungs": [
+      {
+        "id": "marshmallow@4",
+        "query": {
+          "ecosystem": "python",
+          "kind": "package",
+          "name": "marshmallow"
+        },
+        "from": "3.26.2",
+        "to": "4.0.1",
+        "release_notes_url": "https://marshmallow.readthedocs.io/en/latest/changelog.html"
+      }
+    ]
+  },
+  "rungs": [
+    {
+      "id": "marshmallow@4",
+      "state": "verified",
+      "branch": "upgrade-anything/marshmallow@4",
+      "worktree": "/work/upgrade-anything/.field/m27-dataclasses-json/.upgrade/worktrees/marshmallow@4"
+    }
+  ]
+}

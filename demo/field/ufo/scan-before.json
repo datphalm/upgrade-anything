@@ -1,0 +1,311 @@
+{
+  "at_risk": [],
+  "coverage": {
+    "parse_errors": 0,
+    "resolved": 0,
+    "unresolved": 42,
+    "uses": 42
+  },
+  "detected_version": "2.0.3",
+  "package": "vitest",
+  "parse_errors": [],
+  "rung": "vitest@3",
+  "schema": "upgrade-anything/scan@1",
+  "target_version": "3.2.4",
+  "uses": [
+    {
+      "file": "test/base.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "describe"
+    },
+    {
+      "file": "test/base.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "expect"
+    },
+    {
+      "file": "test/base.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "test"
+    },
+    {
+      "file": "test/double-slash.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "describe"
+    },
+    {
+      "file": "test/double-slash.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "expect"
+    },
+    {
+      "file": "test/double-slash.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "test"
+    },
+    {
+      "file": "test/encoding.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "describe"
+    },
+    {
+      "file": "test/encoding.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "expect"
+    },
+    {
+      "file": "test/encoding.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "test"
+    },
+    {
+      "file": "test/is-same.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "describe"
+    },
+    {
+      "file": "test/is-same.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "expect"
+    },
+    {
+      "file": "test/is-same.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "test"
+    },
+    {
+      "file": "test/join.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "describe"
+    },
+    {
+      "file": "test/join.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "expect"
+    },
+    {
+      "file": "test/join.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "test"
+    },
+    {
+      "file": "test/normalize.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "describe"
+    },
+    {
+      "file": "test/normalize.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "expect"
+    },
+    {
+      "file": "test/normalize.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "test"
+    },
+    {
+      "file": "test/parse.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "describe"
+    },
+    {
+      "file": "test/parse.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "expect"
+    },
+    {
+      "file": "test/parse.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "test"
+    },
+    {
+      "file": "test/punycode.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "describe"
+    },
+    {
+      "file": "test/punycode.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "expect"
+    },
+    {
+      "file": "test/punycode.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "test"
+    },
+    {
+      "file": "test/query.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "describe"
+    },
+    {
+      "file": "test/query.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "expect"
+    },
+    {
+      "file": "test/query.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "test"
+    },
+    {
+      "file": "test/resolve.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "describe"
+    },
+    {
+      "file": "test/resolve.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "expect"
+    },
+    {
+      "file": "test/resolve.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "test"
+    },
+    {
+      "file": "test/trailing-slash.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "describe"
+    },
+    {
+      "file": "test/trailing-slash.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "expect"
+    },
+    {
+      "file": "test/trailing-slash.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "test"
+    },
+    {
+      "file": "test/types.test-d.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "describe"
+    },
+    {
+      "file": "test/types.test-d.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "expectTypeOf"
+    },
+    {
+      "file": "test/types.test-d.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "test"
+    },
+    {
+      "file": "test/url.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "describe"
+    },
+    {
+      "file": "test/url.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "expect"
+    },
+    {
+      "file": "test/url.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "test"
+    },
+    {
+      "file": "test/utilities.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "describe"
+    },
+    {
+      "file": "test/utilities.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "expect"
+    },
+    {
+      "file": "test/utilities.test.ts",
+      "line": 1,
+      "module": "vitest",
+      "status": "unresolved",
+      "symbol": "test"
+    }
+  ]
+}

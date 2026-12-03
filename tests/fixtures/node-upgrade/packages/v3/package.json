@@ -1,0 +1,5 @@
+{
+  "name": "fake-node-upgrade",
+  "version": "3.0.0",
+  "main": "index.js"
+}

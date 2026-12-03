@@ -1,0 +1,654 @@
+{
+  "schema": "upgrade-anything/scan@1",
+  "rung": "werkzeug@3",
+  "package": "werkzeug",
+  "target_version": "3.1.9",
+  "detected_version": "2.2.3",
+  "coverage": {
+    "uses": 91,
+    "resolved": 0,
+    "unresolved": 91,
+    "parse_errors": 0
+  },
+  "uses": [
+    {
+      "file": "examples/tutorial/flaskr/auth.py",
+      "line": 11,
+      "module": "werkzeug.security",
+      "symbol": "check_password_hash",
+      "status": "unresolved"
+    },
+    {
+      "file": "examples/tutorial/flaskr/auth.py",
+      "line": 12,
+      "module": "werkzeug.security",
+      "symbol": "generate_password_hash",
+      "status": "unresolved"
+    },
+    {
+      "file": "examples/tutorial/flaskr/blog.py",
+      "line": 8,
+      "module": "werkzeug.exceptions",
+      "symbol": "abort",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/app.py",
+      "line": 17,
+      "module": "werkzeug.datastructures",
+      "symbol": "Headers",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/app.py",
+      "line": 18,
+      "module": "werkzeug.datastructures",
+      "symbol": "ImmutableDict",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/app.py",
+      "line": 19,
+      "module": "werkzeug.exceptions",
+      "symbol": "Aborter",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/app.py",
+      "line": 20,
+      "module": "werkzeug.exceptions",
+      "symbol": "BadRequest",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/app.py",
+      "line": 21,
+      "module": "werkzeug.exceptions",
+      "symbol": "BadRequestKeyError",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/app.py",
+      "line": 22,
+      "module": "werkzeug.exceptions",
+      "symbol": "HTTPException",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/app.py",
+      "line": 23,
+      "module": "werkzeug.exceptions",
+      "symbol": "InternalServerError",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/app.py",
+      "line": 24,
+      "module": "werkzeug.routing",
+      "symbol": "BuildError",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/app.py",
+      "line": 25,
+      "module": "werkzeug.routing",
+      "symbol": "Map",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/app.py",
+      "line": 26,
+      "module": "werkzeug.routing",
+      "symbol": "MapAdapter",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/app.py",
+      "line": 27,
+      "module": "werkzeug.routing",
+      "symbol": "RequestRedirect",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/app.py",
+      "line": 28,
+      "module": "werkzeug.routing",
+      "symbol": "RoutingException",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/app.py",
+      "line": 29,
+      "module": "werkzeug.routing",
+      "symbol": "Rule",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/app.py",
+      "line": 30,
+      "module": "werkzeug.serving",
+      "symbol": "is_running_from_reloader",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/app.py",
+      "line": 31,
+      "module": "werkzeug.utils",
+      "symbol": "redirect",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/app.py",
+      "line": 32,
+      "module": "werkzeug.wrappers",
+      "symbol": "Response",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/app.py",
+      "line": 1188,
+      "module": "werkzeug.serving",
+      "symbol": "run_simple",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/cli.py",
+      "line": 16,
+      "module": "werkzeug",
+      "symbol": "run_simple",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/cli.py",
+      "line": 17,
+      "module": "werkzeug.serving",
+      "symbol": "is_running_from_reloader",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/cli.py",
+      "line": 18,
+      "module": "werkzeug.utils",
+      "symbol": "import_string",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/cli.py",
+      "line": 244,
+      "module": "werkzeug",
+      "symbol": null,
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/cli.py",
+      "line": 250,
+      "module": "werkzeug",
+      "symbol": "__version__",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/config.py",
+      "line": 7,
+      "module": "werkzeug.utils",
+      "symbol": "import_string",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/ctx.py",
+      "line": 7,
+      "module": "werkzeug.exceptions",
+      "symbol": "HTTPException",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/globals.py",
+      "line": 4,
+      "module": "werkzeug.local",
+      "symbol": "LocalProxy",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/helpers.py",
+      "line": 11,
+      "module": "werkzeug.utils",
+      "symbol": null,
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/helpers.py",
+      "line": 12,
+      "module": "werkzeug.exceptions",
+      "symbol": "abort",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/helpers.py",
+      "line": 13,
+      "module": "werkzeug.utils",
+      "symbol": "redirect",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/helpers.py",
+      "line": 23,
+      "module": "werkzeug.wrappers",
+      "symbol": "Response",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/helpers.py",
+      "line": 537,
+      "module": "werkzeug",
+      "symbol": "utils",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/helpers.py",
+      "line": 590,
+      "module": "werkzeug",
+      "symbol": "utils",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/helpers.py",
+      "line": 644,
+      "module": "werkzeug",
+      "symbol": "utils",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/json/provider.py",
+      "line": 11,
+      "module": "werkzeug.http",
+      "symbol": "http_date",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/json/tag.py",
+      "line": 50,
+      "module": "werkzeug.http",
+      "symbol": "http_date",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/json/tag.py",
+      "line": 51,
+      "module": "werkzeug.http",
+      "symbol": "parse_date",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/logging.py",
+      "line": 5,
+      "module": "werkzeug.local",
+      "symbol": "LocalProxy",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/scaffold.py",
+      "line": 13,
+      "module": "werkzeug.exceptions",
+      "symbol": "default_exceptions",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/scaffold.py",
+      "line": 14,
+      "module": "werkzeug.exceptions",
+      "symbol": "HTTPException",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/sessions.py",
+      "line": 10,
+      "module": "werkzeug.datastructures",
+      "symbol": "CallbackDict",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/testing.py",
+      "line": 8,
+      "module": "werkzeug.test",
+      "symbol": null,
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/testing.py",
+      "line": 10,
+      "module": "werkzeug.test",
+      "symbol": "Client",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/testing.py",
+      "line": 11,
+      "module": "werkzeug.wrappers",
+      "symbol": "Request",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/testing.py",
+      "line": 17,
+      "module": "werkzeug.test",
+      "symbol": "TestResponse",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/testing.py",
+      "line": 22,
+      "module": "werkzeug",
+      "symbol": "test",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/testing.py",
+      "line": 116,
+      "module": "werkzeug",
+      "symbol": "__version__",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/testing.py",
+      "line": 215,
+      "module": "werkzeug",
+      "symbol": "test",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/testing.py",
+      "line": 217,
+      "module": "werkzeug",
+      "symbol": "test",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/typing.py",
+      "line": 5,
+      "module": "werkzeug.datastructures",
+      "symbol": "Headers",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/typing.py",
+      "line": 6,
+      "module": "werkzeug.wrappers",
+      "symbol": "Response",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/wrappers.py",
+      "line": 3,
+      "module": "werkzeug.exceptions",
+      "symbol": "BadRequest",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/wrappers.py",
+      "line": 4,
+      "module": "werkzeug.wrappers",
+      "symbol": "Request",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/wrappers.py",
+      "line": 5,
+      "module": "werkzeug.wrappers",
+      "symbol": "Response",
+      "status": "unresolved"
+    },
+    {
+      "file": "src/flask/wrappers.py",
+      "line": 12,
+      "module": "werkzeug.routing",
+      "symbol": "Rule",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_basic.py",
+      "line": 13,
+      "module": "werkzeug.serving",
+      "symbol": null,
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_basic.py",
+      "line": 14,
+      "module": "werkzeug.exceptions",
+      "symbol": "BadRequest",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_basic.py",
+      "line": 15,
+      "module": "werkzeug.exceptions",
+      "symbol": "Forbidden",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_basic.py",
+      "line": 16,
+      "module": "werkzeug.exceptions",
+      "symbol": "NotFound",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_basic.py",
+      "line": 17,
+      "module": "werkzeug.http",
+      "symbol": "parse_date",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_basic.py",
+      "line": 18,
+      "module": "werkzeug.routing",
+      "symbol": "BuildError",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_basic.py",
+      "line": 19,
+      "module": "werkzeug.routing",
+      "symbol": "RequestRedirect",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_basic.py",
+      "line": 194,
+      "module": "werkzeug.routing",
+      "symbol": "Rule",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_basic.py",
+      "line": 194,
+      "module": "werkzeug.routing",
+      "symbol": "Submount",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_basic.py",
+      "line": 214,
+      "module": "werkzeug.routing",
+      "symbol": "Rule",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_basic.py",
+      "line": 214,
+      "module": "werkzeug.routing",
+      "symbol": "Submount",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_basic.py",
+      "line": 1593,
+      "module": "werkzeug",
+      "symbol": "serving",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_basic.py",
+      "line": 1900,
+      "module": "werkzeug",
+      "symbol": "serving",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_basic.py",
+      "line": 1912,
+      "module": "werkzeug",
+      "symbol": "serving",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_basic.py",
+      "line": 1937,
+      "module": "werkzeug",
+      "symbol": "serving",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_blueprints.py",
+      "line": 3,
+      "module": "werkzeug.http",
+      "symbol": "parse_cache_control_header",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_blueprints.py",
+      "line": 341,
+      "module": "werkzeug.routing",
+      "symbol": "Rule",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_cli.py",
+      "line": 231,
+      "module": "werkzeug",
+      "symbol": "__version__",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_converters.py",
+      "line": 1,
+      "module": "werkzeug.routing",
+      "symbol": "BaseConverter",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_helpers.py",
+      "line": 5,
+      "module": "werkzeug.exceptions",
+      "symbol": null,
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_helpers.py",
+      "line": 182,
+      "module": "werkzeug",
+      "symbol": "exceptions",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_helpers.py",
+      "line": 190,
+      "module": "werkzeug",
+      "symbol": "exceptions",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_helpers.py",
+      "line": 201,
+      "module": "werkzeug",
+      "symbol": "exceptions",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_json.py",
+      "line": 7,
+      "module": "werkzeug.http",
+      "symbol": "http_date",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_templating.py",
+      "line": 4,
+      "module": "werkzeug.serving",
+      "symbol": null,
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_templating.py",
+      "line": 397,
+      "module": "werkzeug",
+      "symbol": "serving",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_testing.py",
+      "line": 3,
+      "module": "werkzeug",
+      "symbol": null,
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_testing.py",
+      "line": 54,
+      "module": "werkzeug",
+      "symbol": "__version__",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_user_error_handler.py",
+      "line": 2,
+      "module": "werkzeug.exceptions",
+      "symbol": "Forbidden",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_user_error_handler.py",
+      "line": 3,
+      "module": "werkzeug.exceptions",
+      "symbol": "HTTPException",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_user_error_handler.py",
+      "line": 4,
+      "module": "werkzeug.exceptions",
+      "symbol": "InternalServerError",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_user_error_handler.py",
+      "line": 5,
+      "module": "werkzeug.exceptions",
+      "symbol": "NotFound",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_views.py",
+      "line": 2,
+      "module": "werkzeug.http",
+      "symbol": "parse_set_header",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/typing/typing_error_handler.py",
+      "line": 5,
+      "module": "werkzeug.exceptions",
+      "symbol": "BadRequest",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/typing/typing_error_handler.py",
+      "line": 6,
+      "module": "werkzeug.exceptions",
+      "symbol": "NotFound",
+      "status": "unresolved"
+    }
+  ],
+  "at_risk": [],
+  "parse_errors": []
+}

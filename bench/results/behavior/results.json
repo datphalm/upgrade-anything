@@ -1,0 +1,482 @@
+{
+ "schema": "upgrade-anything/behavior-bench@1",
+ "date": "2026-12-03",
+ "method": "freeze --calls on the pinned commit with the old version installed, then up <package>@<to> --rounds 0 (no agent); Linux, Python 3.14",
+ "cases": [
+  {
+   "id": "healthchecks-cronsim-2.8",
+   "repository": "https://github.com/healthchecks/healthchecks",
+   "commit": "9fdd0394a09bd821db23339a5ef1dee4e40e2ff4",
+   "package": "cronsim",
+   "from": "2.7",
+   "to": "2.8",
+   "verdict": "verified",
+   "tests": [
+    1778,
+    1778
+   ],
+   "tests_status": "passed",
+   "calls_status": "clean",
+   "calls_recorded": 444,
+   "calls_comparable": 286,
+   "calls_changed": 0,
+   "kind": "app"
+  },
+  {
+   "id": "healthchecks-cronsim-2.9",
+   "repository": "https://github.com/healthchecks/healthchecks",
+   "commit": "ac59dec93c5179cdff471894704f360d6ee5e02a",
+   "package": "cronsim",
+   "from": "2.8",
+   "to": "2.9",
+   "verdict": "verified",
+   "tests": [
+    1789,
+    1789
+   ],
+   "tests_status": "passed",
+   "calls_status": "clean",
+   "calls_recorded": 442,
+   "calls_comparable": 288,
+   "calls_changed": 0,
+   "kind": "app"
+  },
+  {
+   "id": "healthchecks-django-6.1",
+   "repository": "https://github.com/healthchecks/healthchecks",
+   "commit": "5086d282ea33831e8c86eb9d0802dc2602c66ef7",
+   "package": "django",
+   "from": "6.0.7",
+   "to": "6.1",
+   "verdict": "verified",
+   "tests": [
+    1750,
+    1750
+   ],
+   "tests_status": "passed",
+   "calls_status": "clean",
+   "calls_recorded": 438,
+   "calls_comparable": 193,
+   "calls_changed": 0,
+   "kind": "app"
+  },
+  {
+   "id": "healthchecks-oncalendar-1.2",
+   "repository": "https://github.com/healthchecks/healthchecks",
+   "commit": "9fdd0394a09bd821db23339a5ef1dee4e40e2ff4",
+   "package": "oncalendar",
+   "from": "1.1",
+   "to": "1.2",
+   "verdict": "verified",
+   "tests": [
+    1778,
+    1778
+   ],
+   "tests_status": "passed",
+   "calls_status": "clean",
+   "calls_recorded": 443,
+   "calls_comparable": 286,
+   "calls_changed": 0,
+   "kind": "app"
+  },
+  {
+   "id": "healthchecks-pyjwt-2.12",
+   "repository": "https://github.com/healthchecks/healthchecks",
+   "commit": "e7280043fdec490caf8f04f51af0b2a71acb575e",
+   "package": "pyjwt",
+   "from": "2.10.1",
+   "to": "2.12.1",
+   "verdict": "verified",
+   "tests": [
+    1690,
+    1690
+   ],
+   "tests_status": "passed",
+   "calls_status": "clean",
+   "calls_recorded": 414,
+   "calls_comparable": 177,
+   "calls_changed": 0,
+   "kind": "app"
+  },
+  {
+   "id": "healthchecks-pyotp-2.12",
+   "repository": "https://github.com/healthchecks/healthchecks",
+   "commit": "4b0fd38b7a57be0bba8964191713914e02599362",
+   "package": "pyotp",
+   "from": "2.10.0",
+   "to": "2.12.1",
+   "verdict": "regression",
+   "tests": [
+    1787,
+    1787
+   ],
+   "tests_status": "regression",
+   "calls_status": "clean",
+   "calls_recorded": 444,
+   "calls_comparable": 288,
+   "calls_changed": 0,
+   "kind": "app"
+  },
+  {
+   "id": "searxng-dateutil-3",
+   "repository": "https://github.com/searxng/searxng",
+   "commit": "28423d332d660bc1c4ab2177adf24938244c8d06",
+   "package": "python-dateutil",
+   "from": "2.9.0.post0",
+   "to": "3.0.0",
+   "verdict": "verified",
+   "tests": [
+    359,
+    359
+   ],
+   "tests_status": "passed",
+   "calls_status": "clean",
+   "calls_recorded": 733,
+   "calls_comparable": 644,
+   "calls_changed": 0,
+   "kind": "app"
+  },
+  {
+   "id": "searxng-lxml-6.1",
+   "repository": "https://github.com/searxng/searxng",
+   "commit": "616d6f4818229f7a8f38c21b369c0603389c9d70",
+   "package": "lxml",
+   "from": "6.0.4",
+   "to": "6.1.0",
+   "verdict": "verified",
+   "tests": [
+    339,
+    339
+   ],
+   "tests_status": "passed",
+   "calls_status": "clean",
+   "calls_recorded": 729,
+   "calls_comparable": 641,
+   "calls_changed": 0,
+   "kind": "app"
+  },
+  {
+   "id": "searxng-markdown-it-4.2",
+   "repository": "https://github.com/searxng/searxng",
+   "commit": "849e17e4317fc514d2834bf2d71b594fe6072fea",
+   "package": "markdown-it-py",
+   "from": "4.0.0",
+   "to": "4.2.0",
+   "verdict": "verified",
+   "tests": [
+    339,
+    339
+   ],
+   "tests_status": "passed",
+   "calls_status": "clean",
+   "calls_recorded": 728,
+   "calls_comparable": 641,
+   "calls_changed": 0,
+   "kind": "app"
+  },
+  {
+   "id": "searxng-markdown-it-4.3",
+   "repository": "https://github.com/searxng/searxng",
+   "commit": "d756ba75fa375ae53e2dac92980f280ced20e1e2",
+   "package": "markdown-it-py",
+   "from": "4.2.0",
+   "to": "4.3.0",
+   "verdict": "verified",
+   "tests": [
+    363,
+    363
+   ],
+   "tests_status": "passed",
+   "calls_status": "clean",
+   "calls_recorded": 734,
+   "calls_comparable": 646,
+   "calls_changed": 0,
+   "kind": "app"
+  },
+  {
+   "id": "searxng-pyyaml-6.0.4",
+   "repository": "https://github.com/searxng/searxng",
+   "commit": "b5605b8f2fa2591108ab8e3f4fc16e88f7d66fe4",
+   "package": "pyyaml",
+   "from": "6.0.3",
+   "to": "6.0.4",
+   "verdict": "verified",
+   "tests": [
+    363,
+    363
+   ],
+   "tests_status": "passed",
+   "calls_status": "clean",
+   "calls_recorded": 735,
+   "calls_comparable": 646,
+   "calls_changed": 0,
+   "kind": "app"
+  },
+  {
+   "id": "searxng-typer-0.29",
+   "repository": "https://github.com/searxng/searxng",
+   "commit": "de722ab1bc957fd2e648bc2404b9155db69c617f",
+   "package": "typer",
+   "from": "0.27.3",
+   "to": "0.29.0",
+   "verdict": "verified",
+   "tests": [
+    362,
+    362
+   ],
+   "tests_status": "passed",
+   "calls_status": "clean",
+   "calls_recorded": 736,
+   "calls_comparable": 646,
+   "calls_changed": 0,
+   "kind": "app"
+  },
+  {
+   "id": "arrow-dateutil",
+   "repository": "https://github.com/arrow-py/arrow",
+   "commit": "2224255c4acc594d734cef0bbc83360452a67983",
+   "package": "python-dateutil",
+   "from": "2.9.0.post0",
+   "to": "4.0.0",
+   "verdict": "verified",
+   "tests": [
+    1904,
+    1904
+   ],
+   "tests_status": "passed",
+   "calls_status": "clean",
+   "calls_recorded": 58,
+   "calls_comparable": 55,
+   "calls_changed": 0,
+   "kind": "library"
+  },
+  {
+   "id": "clean-text-emoji",
+   "repository": "https://github.com/jfilter/clean-text",
+   "commit": "9fb193424fa1166afb439c89ef797edc0737f6ec",
+   "package": "emoji",
+   "from": "2.1.0",
+   "to": "2.15.0",
+   "verdict": "verified",
+   "tests": [
+    73,
+    73
+   ],
+   "tests_status": "passed",
+   "calls_status": "clean",
+   "calls_recorded": 422,
+   "calls_comparable": 422,
+   "calls_changed": 0,
+   "kind": "library"
+  },
+  {
+   "id": "clean-text-ftfy",
+   "repository": "https://github.com/jfilter/clean-text",
+   "commit": "9fb193424fa1166afb439c89ef797edc0737f6ec",
+   "package": "ftfy",
+   "from": "6.0.3",
+   "to": "6.3.1",
+   "verdict": "verified",
+   "tests": [
+    73,
+    73
+   ],
+   "tests_status": "passed",
+   "calls_status": "clean",
+   "calls_recorded": 422,
+   "calls_comparable": 422,
+   "calls_changed": 0,
+   "kind": "library"
+  },
+  {
+   "id": "csvkit-agate",
+   "repository": "https://github.com/wireservice/csvkit",
+   "commit": "43d09bf1f39382bc2d66c4f892c9814901179ff8",
+   "package": "agate",
+   "from": "1.12.0",
+   "to": "1.14.2",
+   "verdict": "verified",
+   "tests": [
+    371,
+    371
+   ],
+   "tests_status": "passed",
+   "calls_status": "clean",
+   "calls_recorded": 136,
+   "calls_comparable": 123,
+   "calls_changed": 0,
+   "kind": "library"
+  },
+  {
+   "id": "email-validator-idna",
+   "repository": "https://github.com/JoshData/python-email-validator",
+   "commit": "47b3a303b73bd3086cd40e0de9ccba93bc5d7153",
+   "package": "idna",
+   "from": "3.3",
+   "to": "3.10",
+   "verdict": "verified",
+   "tests": [
+    344,
+    344
+   ],
+   "tests_status": "passed",
+   "calls_status": "clean",
+   "calls_recorded": 351,
+   "calls_comparable": 351,
+   "calls_changed": 0,
+   "kind": "library"
+  },
+  {
+   "id": "flask-wtf-wtforms",
+   "repository": "https://github.com/pallets-eco/flask-wtf",
+   "commit": "a69cdabcb5917e6f76440a53ca24c4263737e380",
+   "package": "WTForms",
+   "from": "3.0.1",
+   "to": "3.3.2",
+   "verdict": "verified",
+   "tests": [
+    85,
+    85
+   ],
+   "tests_status": "passed",
+   "calls_status": "clean",
+   "calls_recorded": 4,
+   "calls_comparable": 4,
+   "calls_changed": 0,
+   "kind": "library"
+  },
+  {
+   "id": "ftfy-wcwidth",
+   "repository": "https://github.com/rspeer/python-ftfy",
+   "commit": "74dd0452b48286a3770013b3a02755313bd5575e",
+   "package": "wcwidth",
+   "from": "0.2.5",
+   "to": "0.2.13",
+   "verdict": "verified",
+   "tests": [
+    346,
+    346
+   ],
+   "tests_status": "passed",
+   "calls_status": "clean",
+   "calls_recorded": 806,
+   "calls_comparable": 802,
+   "calls_changed": 0,
+   "kind": "library"
+  },
+  {
+   "id": "markdownify-bs4",
+   "repository": "https://github.com/matthewwithanm/python-markdownify",
+   "commit": "dc6ad25cf1f7f4925b202f141d9de4c464d479c6",
+   "package": "beautifulsoup4",
+   "from": "4.10.0",
+   "to": "4.15.0",
+   "verdict": "verified",
+   "tests": [
+    95,
+    95
+   ],
+   "tests_status": "passed",
+   "calls_status": "clean",
+   "calls_recorded": 83,
+   "calls_comparable": 83,
+   "calls_changed": 0,
+   "kind": "library"
+  },
+  {
+   "id": "markdownify-soupsieve-bs4-4.12",
+   "repository": "https://github.com/matthewwithanm/python-markdownify",
+   "commit": "dc6ad25cf1f7f4925b202f141d9de4c464d479c6",
+   "package": "beautifulsoup4",
+   "from": "4.12.3",
+   "to": "4.13.4",
+   "verdict": "verified",
+   "tests": [
+    95,
+    95
+   ],
+   "tests_status": "passed",
+   "calls_status": "clean",
+   "calls_recorded": 83,
+   "calls_comparable": 83,
+   "calls_changed": 0,
+   "kind": "library"
+  },
+  {
+   "id": "mdformat-markdown-it",
+   "repository": "https://github.com/hukkin/mdformat",
+   "commit": "56b24ef0c6cfdab501844925971204f858185547",
+   "package": "markdown-it-py",
+   "from": "2.2.0",
+   "to": "3.0.0",
+   "verdict": "verified",
+   "tests": [
+    4287,
+    4287
+   ],
+   "tests_status": "passed",
+   "calls_status": "clean",
+   "calls_recorded": 621,
+   "calls_comparable": 535,
+   "calls_changed": 0,
+   "kind": "library"
+  },
+  {
+   "id": "sqlite-utils-dateutil",
+   "repository": "https://github.com/simonw/sqlite-utils",
+   "commit": "74c0b6cdce3e9234cdbcc0e3fcb339d950f04f19",
+   "package": "python-dateutil",
+   "from": "2.9.0.post0",
+   "to": "4.0.0",
+   "verdict": "verified",
+   "tests": [
+    1647,
+    1647
+   ],
+   "tests_status": "passed",
+   "calls_status": "clean",
+   "calls_recorded": 634,
+   "calls_comparable": 628,
+   "calls_changed": 0,
+   "kind": "library"
+  },
+  {
+   "id": "sqlite-utils-tabulate",
+   "repository": "https://github.com/simonw/sqlite-utils",
+   "commit": "74c0b6cdce3e9234cdbcc0e3fcb339d950f04f19",
+   "package": "tabulate",
+   "from": "0.8.10",
+   "to": "0.9.0",
+   "verdict": "verified",
+   "tests": [
+    1647,
+    1647
+   ],
+   "tests_status": "passed",
+   "calls_status": "clean",
+   "calls_recorded": 634,
+   "calls_comparable": 628,
+   "calls_changed": 0,
+   "kind": "library"
+  },
+  {
+   "id": "user-agents-ua-parser",
+   "repository": "https://github.com/selwin/python-user-agents",
+   "commit": "5f2d80ab7f9833481089813f48241098679f5f05",
+   "package": "ua-parser",
+   "from": "0.10.0",
+   "to": "0.18.0",
+   "verdict": "regression",
+   "tests": [
+    55,
+    1
+   ],
+   "tests_status": "regression",
+   "calls_status": "drifted",
+   "calls_recorded": 92,
+   "calls_comparable": 92,
+   "calls_changed": 20,
+   "kind": "library"
+  }
+ ]
+}

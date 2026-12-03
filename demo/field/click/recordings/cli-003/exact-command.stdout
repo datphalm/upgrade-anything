@@ -1,0 +1,11 @@
+Usage: naval ship [OPTIONS] COMMAND [ARGS]...
+
+  Manages ships.
+
+Options:
+  --help  Show this message and exit.
+
+Commands:
+  move   Moves SHIP to the new location X,Y.
+  new    Creates a new ship.
+  shoot  Makes SHIP fire to X,Y.

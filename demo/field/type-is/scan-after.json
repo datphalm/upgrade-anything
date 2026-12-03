@@ -1,0 +1,52 @@
+{
+  "schema": "upgrade-anything/scan@1",
+  "rung": "mime-types@3",
+  "package": "mime-types",
+  "target_version": "3.0.2",
+  "detected_version": "3.0.2",
+  "coverage": {
+    "uses": 5,
+    "resolved": 5,
+    "unresolved": 0,
+    "parse_errors": 0
+  },
+  "uses": [
+    {
+      "file": "index.js",
+      "line": 17,
+      "module": "mime-types",
+      "symbol": null,
+      "status": "available"
+    },
+    {
+      "file": "index.js",
+      "line": 205,
+      "module": "mime-types",
+      "symbol": "lookup",
+      "status": "available"
+    },
+    {
+      "file": "test/mime-types.js",
+      "line": 4,
+      "module": "mime-types",
+      "symbol": null,
+      "status": "available"
+    },
+    {
+      "file": "test/mime-types.js",
+      "line": 26,
+      "module": "mime-types",
+      "symbol": "lookup",
+      "status": "available"
+    },
+    {
+      "file": "test/mime-types.js",
+      "line": 43,
+      "module": "mime-types",
+      "symbol": "lookup",
+      "status": "available"
+    }
+  ],
+  "at_risk": [],
+  "parse_errors": []
+}

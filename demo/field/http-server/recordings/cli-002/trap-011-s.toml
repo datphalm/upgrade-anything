@@ -1,0 +1,4 @@
+bin.name = "cli"
+args = ["-S", "-C", "İstanbul"]
+status.code = 0
+fs.sandbox = true

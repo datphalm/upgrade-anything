@@ -1,0 +1,85 @@
+{
+  "schema": "upgrade-anything/status@1",
+  "plan": {
+    "schema": "upgrade-anything/plan@1",
+    "inventory": {
+      "schema": "upgrade-anything/inventory@1",
+      "ecosystems": [
+        {
+          "ecosystem": "python",
+          "packages": [
+            {
+              "name": "Flask",
+              "spec": ">=1.0.4",
+              "manifest": "setup.py",
+              "section": "install_requires"
+            },
+            {
+              "name": "Werkzeug",
+              "spec": ">=1.0.1",
+              "manifest": "setup.py",
+              "section": "install_requires"
+            }
+          ],
+          "runtime": {
+            "spec": ">= 3.7",
+            "manifest": "setup.cfg",
+            "field": "python_requires"
+          },
+          "lockfile": null
+        }
+      ]
+    },
+    "starting_versions": [
+      {
+        "query": {
+          "ecosystem": "python",
+          "kind": "package",
+          "name": "flask"
+        },
+        "specs": [
+          ">=1.0.4"
+        ],
+        "version": "1.1.4"
+      }
+    ],
+    "rungs": [
+      {
+        "id": "flask@2",
+        "query": {
+          "ecosystem": "python",
+          "kind": "package",
+          "name": "flask"
+        },
+        "from": "1.1.4",
+        "to": "2.3.3",
+        "release_notes_url": "https://flask.palletsprojects.com/page/changes/"
+      },
+      {
+        "id": "flask@3",
+        "query": {
+          "ecosystem": "python",
+          "kind": "package",
+          "name": "flask"
+        },
+        "from": "2.3.3",
+        "to": "3.0.3",
+        "release_notes_url": "https://flask.palletsprojects.com/page/changes/"
+      }
+    ]
+  },
+  "rungs": [
+    {
+      "id": "flask@2",
+      "state": "pending",
+      "branch": null,
+      "worktree": null
+    },
+    {
+      "id": "flask@3",
+      "state": "failed:needs-review",
+      "branch": "upgrade-anything/flask@3",
+      "worktree": "/work/upgrade-anything/.field/m27-flask-login/.upgrade/worktrees/flask@3"
+    }
+  ]
+}

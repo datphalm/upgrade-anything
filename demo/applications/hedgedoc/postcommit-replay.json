@@ -1,0 +1,54 @@
+{
+  "build": [
+    "node",
+    "/work/upgrade-anything/demo/applications/hedgedoc/server.cjs",
+    ".",
+    "{port}"
+  ],
+  "failures": [
+    {
+      "args": [
+        "GET",
+        "/"
+      ],
+      "case": "example-001-get-root",
+      "problems": [
+        {
+          "at": {
+            "actual_len": 15679,
+            "channel": "body",
+            "column": 222,
+            "context": {
+              "actual": "\u2026c/hedgedoc/tree/\u27e8c\u27e999b1110d0c514c43\u2026",
+              "expected": "\u2026c/hedgedoc/tree/\u27e8f\u27e952475dc4f3e3e279\u2026"
+            },
+            "expected_len": 15679,
+            "kind": "text",
+            "line": 164,
+            "offset": {
+              "byte": 9762,
+              "char": 9758
+            }
+          },
+          "detail": "  \u22ee\n                  <div class=\"inner\">\n                      <select class=\"ui-locale\"></select>\n                      <p>\n-                         Powered by <a href=\"https://hedgedoc.org\">HedgeDoc</a> | <a href=\"http://localhost/s/release-notes\" target=\"_blank\" rel=\"noopener\">Releases</a> | <a href=\"https://github.com/hedgedoc/hedgedoc/tree/f52475dc4f3e3e27927a073754ff86fe6ff1e01a\" target=\"_blank\" rel=\"noopener\">Source Code</a>\n+                         Powered by <a href=\"https://hedgedoc.org\">HedgeDoc</a> | <a href=\"http://localhost/s/release-notes\" target=\"_blank\" rel=\"noopener\">Releases</a> | <a href=\"https://github.com/hedgedoc/hedgedoc/tree/c99b1110d0c514c4375f150f434f23ab390febb1\" target=\"_blank\" rel=\"noopener\">Source Code</a>\n                      </p>\n                      <h6 class=\"social-foot\">\n                          Follow us on <a href=\"https://github.com/hedgedoc/hedgedoc\" target=\"_blank\" rel=\"noopener\"><i class=\"fa fa-github\"></i> GitHub</a>, <a href=\"https://community.hedgedoc.org\" target=\"_blank\" rel=\"noopener\"><i class=\"fa fa-users\" aria-hidden=\"true\"></i> Discourse</a>, <a href=\"https://chat.hedgedoc.org\" target=\"_blank\" rel=\"noopener\"><i class=\"fa fa-comments\"></i> Matrix</a>, <a href=\"https://social.hedgedoc.org/mastodon\" target=\"_blank\" rel=\"noopener\"><i class=\"fa fa-mastodon\"></i> Mastodon</a>, and <a href=\"https://translate.hedgedoc.org\" target=\"_blank\" rel=\"noopener\"><i class=\"fa fa-globe\"></i> POEditor</a>.\n  \u22ee\n",
+          "field": "body"
+        }
+      ]
+    }
+  ],
+  "fallback": null,
+  "groups": [
+    {
+      "cases": 1,
+      "channel": "body",
+      "example": "example-001-get-root",
+      "id": "6b521040",
+      "kind": "text"
+    }
+  ],
+  "passed": 1,
+  "report": "/work/upgrade-anything/.field/m31-detail-project/rust/app-cases/replay-report.md",
+  "schema": "upgrade-anything/application-replay@1",
+  "skipped": 0,
+  "total": 2
+}

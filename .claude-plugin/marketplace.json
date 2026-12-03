@@ -1,0 +1,15 @@
+{
+  "name": "upgrade-anything",
+  "description": "Claude Code plugin for upgrade-anything: dependency upgrades with test and behavior verification.",
+  "owner": {
+    "name": "DatPhalm",
+    "url": "https://github.com/datphalm"
+  },
+  "plugins": [
+    {
+      "name": "upgrade-anything",
+      "source": "./integrations/claude-code",
+      "description": "Upgrade Python and Node packages in isolated worktrees with test and behavior verification."
+    }
+  ]
+}

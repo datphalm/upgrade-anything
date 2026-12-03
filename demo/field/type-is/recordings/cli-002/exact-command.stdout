@@ -1,0 +1,1 @@
+{"schema":"upgrade-anything/type-is-behavior@1","case":"suffix","output":{"json":"application/problem+json","xml":"application/atom+xml","wildcard":"image/svg+xml","mismatch":false}}

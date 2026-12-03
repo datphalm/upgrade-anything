@@ -1,0 +1,4 @@
+bin.name = "cases"
+args = ["-S", "-C", "a b"]
+status.code = 0
+fs.sandbox = true

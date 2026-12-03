@@ -1,0 +1,1986 @@
+{
+  "baseline_sha256": "fb79b5bfc741f666bc2319749345a301c0f6bb86f6c4f2ebc057a24353d76f6b",
+  "schema": "upgrade-anything/field-baseline-summary@1",
+  "test": {
+    "command": ".venv/bin/python -m pytest -q",
+    "exit_code": 0,
+    "outcomes": [
+      {
+        "name": "tests.argparse.test_actions::test_deep_unrecognised_args",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_actions::test_invalid_command",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_actions::test_unrecognised_args",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_actions::test_valid_command",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_01-argument_field0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_02-argument_field1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_03-argument_field2]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_04-argument_field3]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_05-argument_field4]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_06-argument_field5]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_07-argument_field6]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_08-argument_field7]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_09-argument_field8]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_10-argument_field9]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_11-argument_field10]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_12-argument_field11]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_13-argument_field12]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_14-argument_field13]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_15-argument_field14]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_16-argument_field15]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_17-argument_field16]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_18-argument_field17]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_19-argument_field18]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_20-argument_field19]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_21-argument_field20]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_22-argument_field21]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_23-argument_field22]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_24-argument_field23]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_25-argument_field24]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_26-argument_field25]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_27-argument_field26]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_28-argument_field27]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_29-argument_field28]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_30-argument_field29]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_31-argument_field30]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_32-argument_field31]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_33-argument_field32]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_34-argument_field33]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_35-argument_field34]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_36-argument_field35]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_37-argument_field36]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_38-argument_field37]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_39-argument_field38]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_40-argument_field39]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_41-argument_field40]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_42-argument_field41]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_43-argument_field42]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_44-argument_field43]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_45-argument_field44]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_46-argument_field45]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_47-argument_field46]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_48-argument_field47]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_49-argument_field48]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_50-argument_field49]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_51-argument_field50]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_52-argument_field51]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_53-argument_field52]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_54-argument_field53]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_55-argument_field54]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_56-argument_field55]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_57-argument_field56]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_58-argument_field57]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_59-argument_field58]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_60-argument_field59]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_61-argument_field60]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_62-argument_field61]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_63-argument_field62]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_64-argument_field63]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_65-argument_field64]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_argument_descriptions[arg_66-argument_field65]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-False-DD-CC-BB-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-False-DD-CC-BB-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-False-DD-CC-None-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-False-DD-CC-None-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-False-DD-None-BB-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-False-DD-None-BB-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-False-DD-None-None-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-False-DD-None-None-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-False-None-CC-BB-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-False-None-CC-BB-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-False-None-CC-None-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-False-None-CC-None-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-False-None-None-BB-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-False-None-None-BB-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-False-None-None-None-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-False-None-None-None-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-True-DD-CC-BB-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-True-DD-CC-BB-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-True-DD-CC-None-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-True-DD-CC-None-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-True-DD-None-BB-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-True-DD-None-BB-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-True-DD-None-None-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-True-DD-None-None-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-True-None-CC-BB-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-True-None-CC-BB-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-True-None-CC-None-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-True-None-CC-None-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-True-None-None-BB-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-True-None-None-BB-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-True-None-None-None-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[False-True-None-None-None-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-False-DD-CC-BB-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-False-DD-CC-BB-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-False-DD-CC-None-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-False-DD-CC-None-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-False-DD-None-BB-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-False-DD-None-BB-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-False-DD-None-None-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-False-DD-None-None-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-False-None-CC-BB-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-False-None-CC-BB-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-False-None-CC-None-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-False-None-CC-None-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-False-None-None-BB-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-False-None-None-BB-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-False-None-None-None-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-False-None-None-None-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-True-DD-CC-BB-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-True-DD-CC-BB-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-True-DD-CC-None-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-True-DD-CC-None-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-True-DD-None-BB-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-True-DD-None-BB-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-True-DD-None-None-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-True-DD-None-None-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-True-None-CC-BB-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-True-None-CC-BB-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-True-None-CC-None-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-True-None-CC-None-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-True-None-None-BB-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-True-None-None-BB-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-True-None-None-None-AA]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_create_argparser[True-True-None-None-None-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_help_message",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Deque-argument_default25---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Deque-argument_default43-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Deque-argument_default6---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Dict-argument_default26---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Dict-argument_default44-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Dict-argument_default7---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-FrozenSet-argument_default24---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-FrozenSet-argument_default42-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-FrozenSet-argument_default5---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-List-argument_default2---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-List-argument_default21---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-List-argument_default39-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Literal-argument_default13---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Literal-argument_default14---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Literal-argument_default31---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Literal-argument_default32---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Literal-argument_default50-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Literal-argument_default51-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test invalid0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test invalid10]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test invalid11]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test invalid12]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test invalid13]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test invalid14]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test invalid15]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test invalid16]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test invalid1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test invalid2]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test invalid3]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test invalid4]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test invalid5]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test invalid6]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test invalid7]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test invalid8]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test invalid9]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test10]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test11]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test12]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test13]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test14]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test15]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test2]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test3]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test4]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test5]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test6]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test7]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test8]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-None---test9]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-argument_default91-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-argument_default92-invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-argument_default93-test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Optional-argument_default94-test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Set-argument_default23---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Set-argument_default4---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Set-argument_default41-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-TestCommand-argument_default87-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-TestCommand-argument_default88-invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-TestCommands-argument_default89-test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-TestCommands-argument_default90-test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-TestEnum-argument_default16---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-TestEnum-argument_default34---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-TestEnum-argument_default53-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-TestEnumSingle-argument_default15---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-TestEnumSingle-argument_default33---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-TestEnumSingle-argument_default52-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Tuple-argument_default22---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Tuple-argument_default3---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-Tuple-argument_default40-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-bool-argument_default12---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-bool-argument_default49-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-bytes-argument_default20---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-bytes-argument_default38-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-date-argument_default27---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-date-argument_default45-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-date-argument_default8---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-datetime-argument_default28---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-datetime-argument_default46-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-datetime-argument_default9---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-float-argument_default1---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-float-argument_default18---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-float-argument_default36-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-int-argument_default0---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-int-argument_default17---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-int-argument_default35-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-str-argument_default19---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-str-argument_default37-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-time-argument_default10---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-time-argument_default29---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-time-argument_default47-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-timedelta-argument_default11---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-timedelta-argument_default30---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[False-ArgumentError-timedelta-argument_default48-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Deque-argument_default25---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Deque-argument_default43-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Deque-argument_default6---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Dict-argument_default26---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Dict-argument_default44-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Dict-argument_default7---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-FrozenSet-argument_default24---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-FrozenSet-argument_default42-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-FrozenSet-argument_default5---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-List-argument_default2---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-List-argument_default21---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-List-argument_default39-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Literal-argument_default13---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Literal-argument_default14---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Literal-argument_default31---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Literal-argument_default32---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Literal-argument_default50-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Literal-argument_default51-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test invalid0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test invalid10]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test invalid11]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test invalid12]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test invalid13]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test invalid14]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test invalid15]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test invalid16]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test invalid1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test invalid2]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test invalid3]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test invalid4]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test invalid5]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test invalid6]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test invalid7]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test invalid8]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test invalid9]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test10]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test11]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test12]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test13]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test14]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test15]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test2]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test3]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test4]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test5]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test6]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test7]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test8]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-None---test9]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-argument_default91-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-argument_default92-invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-argument_default93-test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Optional-argument_default94-test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Set-argument_default23---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Set-argument_default4---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Set-argument_default41-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-TestCommand-argument_default87-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-TestCommand-argument_default88-invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-TestCommands-argument_default89-test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-TestCommands-argument_default90-test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-TestEnum-argument_default16---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-TestEnum-argument_default34---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-TestEnum-argument_default53-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-TestEnumSingle-argument_default15---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-TestEnumSingle-argument_default33---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-TestEnumSingle-argument_default52-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Tuple-argument_default22---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Tuple-argument_default3---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-Tuple-argument_default40-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-bool-argument_default12---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-bool-argument_default49-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-bytes-argument_default20---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-bytes-argument_default38-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-date-argument_default27---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-date-argument_default45-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-date-argument_default8---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-datetime-argument_default28---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-datetime-argument_default46-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-datetime-argument_default9---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-float-argument_default1---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-float-argument_default18---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-float-argument_default36-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-int-argument_default0---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-int-argument_default17---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-int-argument_default35-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-str-argument_default19---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-str-argument_default37-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-time-argument_default10---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-time-argument_default29---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-time-argument_default47-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-timedelta-argument_default11---test invalid]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-timedelta-argument_default30---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_invalid_arguments[True-SystemExit-timedelta-argument_default48-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Deque-argument_default28---test a b c-result28]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Deque-argument_default48--result48]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Deque-argument_default8---test a b c-result8]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Dict-argument_default29---test {'a':2}-result29]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Dict-argument_default49--result49]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Dict-argument_default9---test {'a':2}-result9]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[FrozenSet-argument_default27---test a b c-result27]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[FrozenSet-argument_default47--result47]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[FrozenSet-argument_default7---test a b c-result7]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[List-argument_default24---test a b c-result24]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[List-argument_default4---test a b c-result4]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[List-argument_default44--result44]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Literal-A---test 1-1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Literal-A---test-A]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Literal-A--A0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Literal-A--A1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Literal-argument_default16---test A-A]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Literal-argument_default17---test 1-1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-A---no-test-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-A--A]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None---test 1-1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None---test 123-123]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None---test 12:34-result72]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None---test 2021-12-25-result70]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None---test 2021-12-25T12:34-result71]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None---test 4.56-4.56]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None---test C-TestEnum.C]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None---test PT12H-result73]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None---test a b c-result64]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None---test a b c-result65]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None---test a b c-result66]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None---test a b c-result67]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None---test a b c-result68]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None---test bytes-bytes]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None---test hello-hello]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None---test {'a':2}-result69]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None---test-A]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None---test-TestEnumSingle.D]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None---test-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None--None0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None--None10]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None--None11]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None--None12]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None--None13]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None--None14]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None--None15]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None--None16]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None--None17]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None--None18]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None--None1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None--None2]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None--None3]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None--None4]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None--None5]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None--None6]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None--None7]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None--None8]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-None--None9]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-TestEnumSingle.D---no-test-None]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-TestEnumSingle.D--TestEnumSingle.D]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-argument_default109-test-result109]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-argument_default110-test cmd_01-result110]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-argument_default111-test cmd_02-result111]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-argument_default112-test cmd_03-result112]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-argument_default113-test cmd_01 --flag-result113]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-argument_default114-test cmd_02 --flag-result114]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Optional-argument_default115-test cmd_03 --flag-result115]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Set-argument_default26---test a b c-result26]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Set-argument_default46--result46]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Set-argument_default6---test a b c-result6]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[TestCommand-argument_default102-test-result102]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[TestCommands-argument_default103-test cmd_01-result103]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[TestCommands-argument_default104-test cmd_02-result104]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[TestCommands-argument_default105-test cmd_03-result105]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[TestCommands-argument_default106-test cmd_01 --flag-result106]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[TestCommands-argument_default107-test cmd_02 --flag-result107]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[TestCommands-argument_default108-test cmd_03 --flag-result108]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[TestEnum-TestEnum.B---test C-TestEnum.C]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[TestEnum-TestEnum.B--TestEnum.B]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[TestEnum-argument_default19---test C-TestEnum.C]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[TestEnumSingle-TestEnumSingle.D---test-TestEnumSingle.D]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[TestEnumSingle-TestEnumSingle.D--TestEnumSingle.D]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[TestEnumSingle-argument_default18---test D-TestEnumSingle.D]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Tuple-argument_default25---test a b c-result25]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Tuple-argument_default45--result45]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[Tuple-argument_default5---test a b c-result5]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[bool-False---test-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[bool-False--False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[bool-True---no-test-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[bool-True--True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[bool-argument_default14---test-True]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[bool-argument_default15---no-test-False]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[bytes-argument_default3---test bytes-bytes]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[bytes-bits---test bytes-bytes]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[bytes-bits--bits]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[date-argument_default10---test 2021-12-25-result10]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[date-argument_default30---test 2021-12-25-result30]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[date-argument_default50--result50]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[datetime-argument_default11---test 2021-12-25T12:34-result11]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[datetime-argument_default31---test 2021-04-03T02:00-result31]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[datetime-argument_default51--result51]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[float-1.23---test 4.56-4.56]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[float-1.23--1.23]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[float-argument_default1---test 4.56-4.56]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[int-456---test 123-123]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[int-456--456]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[int-argument_default0---test 123-123]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[str-argument_default2---test hello-hello]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[str-world---test hello-hello]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[str-world--world]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[time-argument_default12---test 12:34-result12]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[time-argument_default32---test 12:34-result32]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[time-argument_default52--result52]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[timedelta-argument_default13---test PT12H-result13]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[timedelta-argument_default33---test PT12H-result33]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_valid_arguments[timedelta-argument_default53--result53]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.argparse.test_parser::test_version_message",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_argument_description[A-5-A (default: 5)]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_argument_description[A-A-A (default: A)]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_argument_description[A-MISSING-A]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_argument_description[A-None-A (default: None)]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_argument_description[None-5-(default: 5)]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_argument_description[None-A-(default: A)]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_argument_description[None-MISSING-]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_argument_description[None-None-(default: None)]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_argument_name[test---test]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_argument_name[test_two---test-two]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[Deque-Container0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[Deque-Container1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[Deque-deque0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[Deque-deque1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[Dict-Mapping0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[Dict-Mapping1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[Dict-dict0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[Dict-dict1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[FrozenSet-Container0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[FrozenSet-Container1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[FrozenSet-frozenset0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[FrozenSet-frozenset1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[List-Container0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[List-Container1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[List-list0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[List-list1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[Literal-Literal0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[Literal-Literal1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[Set-Container0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[Set-Container1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[Set-set0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[Set-set1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[TestCommand-BaseModel]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[TestCommands-BaseModel]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[TestEnum-Enum]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[TestEnumSingle-Enum]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[Tuple-Container0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[Tuple-Container1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[Tuple-tuple0]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[Tuple-tuple1]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[bool-bool]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[bytes-bytes]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[float-float]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[int-int]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_is_field_a[str-str]",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_namespace_to_dict",
+        "outcome": "passed"
+      },
+      {
+        "name": "tests.utils.test_utils::test_type_caster",
+        "outcome": "passed"
+      }
+    ],
+    "output_tail": [
+      "============================= test session starts ==============================",
+      "platform linux -- Python 3.10.19, pytest-7.2.2, pluggy-1.7.0",
+      "rootdir: /work/upgrade-anything/.field/m33/pydantic-argparse-09/repo, configfile: pyproject.toml",
+      "collected 489 items",
+      "tests/argparse/test_actions.py ....                                      [  0%]",
+      "tests/argparse/test_parser.py .......................................... [  9%]",
+      "........................................................................ [ 24%]",
+      "........................................................................ [ 38%]",
+      "........................................................................ [ 53%]",
+      "........................................................................ [ 68%]",
+      "........................................................................ [ 83%]",
+      "....................................                                     [ 90%]",
+      "tests/utils/test_utils.py .............................................. [ 99%]",
+      ".                                                                        [100%]",
+      "- generated xml file: /work/upgrade-anything/.field/m33/pydantic-argparse-09/repo/.upgrade/baseline/junit.xml -",
+      "============================= 489 passed in 1.05s =============================="
+    ]
+  },
+  "test_files": 4,
+  "test_identities": 15
+}

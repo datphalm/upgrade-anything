@@ -1,0 +1,22 @@
+{
+  "agent_timeout_seconds": 60,
+  "attempt": 6,
+  "commit": "f37f8b5",
+  "effective_reasoning_effort": "unverified",
+  "from": "1.10.27",
+  "milestone": "M33",
+  "model": "baseline-model",
+  "python": "3.10.19",
+  "release": "v0.7.0",
+  "repository": "https://github.com/SupImDos/pydantic-argparse",
+  "requested_variant": "default",
+  "rounds": 1,
+  "rung": "pydantic@2",
+  "schema": "upgrade-anything/field-attempt-config@1",
+  "subject": "pydantic-argparse",
+  "support_pins": [
+    "pytest==7.2.2"
+  ],
+  "test_command": ".venv/bin/python -m pytest -q",
+  "to": "2.12.5"
+}

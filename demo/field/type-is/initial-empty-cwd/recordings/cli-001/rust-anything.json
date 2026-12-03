@@ -1,0 +1,13 @@
+{
+  "schema": "rust-anything/app-cases@1",
+  "name": "cases",
+  "run": [
+    "node",
+    "/work/upgrade-anything/demo/field/type-is/cases.cjs",
+    "matching"
+  ],
+  "timeout_secs": 1800,
+  "recorded": [
+    "exact-command"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "changed_files": [
+    "pyproject.toml"
+  ],
+  "date": "2026-12-01",
+  "license": "MIT",
+  "non_target_packages_unchanged": true,
+  "original_commit": "6d30ad0f30028210124c149811cbbe2b183711f9",
+  "original_tracked_files_unchanged": true,
+  "repair_rounds": 0,
+  "repository": "https://github.com/Textualize/rich",
+  "rung": "markdown-it-py@3",
+  "schema": "upgrade-anything/field-metadata@1",
+  "tag": "v13.3.5",
+  "test_inventory": {
+    "assertions": 1189,
+    "files": 62,
+    "test_functions": 652
+  },
+  "upgrade_committed": false,
+  "upgraded_head": "6d30ad0f30028210124c149811cbbe2b183711f9",
+  "verdict": "unverified"
+}

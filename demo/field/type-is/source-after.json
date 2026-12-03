@@ -1,0 +1,17 @@
+{
+  "files": {
+    ".eslintignore": "0b2e7bd6fe8e195b1b6eea336b8bf52a906125a75a799e1bfa3b7cf6d918efe7",
+    ".eslintrc.yml": "472abeea8f591af5cdf1a34622ac9b8019b0b1f33bfac3eeb26811061a83039e",
+    ".gitignore": "eadbe96b9d2a77fddd0528dbd1f2864a22c39f298efab427d1e1502a14bc61ab",
+    ".travis.yml": "511b5a54c010a3fccb0dd53e322b88871f59ba41659ca27cdd2734d11aab6e8e",
+    "HISTORY.md": "b32b37e94681b90954e8e6d29caef74a6b864055292634c36fb58fb50a9bddae",
+    "LICENSE": "23d466b1b134b415b66fa50c6526b4cf3e7b9258554da88d3abb371721e7ce68",
+    "README.md": "ffcb49607e72eba2ed8b37c854762381e7d2df2714cbda5b921ced25841581ad",
+    "index.js": "4a94338bd746c6b17dd8681f21124f84ed2cdd4a16022849d28900d5e568642a",
+    "package.json": "87917e3dda1080179447633c3edff7e4b917d62b463893c88cef5be0b2babc63",
+    "test/.eslintrc.yml": "d5191500ede898e4317a74798ecefe46d3db55185bdeadc49bded8d02e1722e5",
+    "test/test.js": "311a8bb6150155fc6a911b569731bd07b8ba70094e91cbc35be11f07508e182e"
+  },
+  "head": "bfebe3d4ac312debccb7dbbc79242e2581dea5f0",
+  "schema": "upgrade-anything/field-source@1"
+}

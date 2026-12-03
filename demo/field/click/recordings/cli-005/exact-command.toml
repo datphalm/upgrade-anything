@@ -1,0 +1,4 @@
+bin.name = '''naval.py")["cli"](prog_name="naval")'\'' '\''ship'\'' '\''move'\'' '\''sea wolf'\'' '\''1.5'\'' '\''2'''
+args = []
+status.code = 0
+fs.sandbox = true

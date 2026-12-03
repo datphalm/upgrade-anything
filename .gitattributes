@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.tgz binary
+*.whl binary
+# Recorded patches retain context-line spaces for byte-identical replay.
+demo/**/agent.diff -whitespace
+# Captured task/report diffs also retain their literal context-line markers.
+demo/field/flask-login/TASK.md -whitespace
+demo/field/flask-login/report.* -whitespace
+demo/field/flask-login/upgrade.patch -whitespace
+demo/field/yamllint/upgrade.diff -whitespace

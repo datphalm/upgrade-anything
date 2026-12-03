@@ -1,0 +1,4 @@
+bin.name = "cli"
+args = ["straße"]
+status.code = 0
+fs.sandbox = true

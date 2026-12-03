@@ -1,0 +1,1 @@
+exports.finalValue = () => 'same';

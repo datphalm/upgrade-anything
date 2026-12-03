@@ -1,0 +1,21 @@
+{
+  "schema": "upgrade-anything/run@1",
+  "rung": {
+    "id": "mime@2",
+    "query": {
+      "ecosystem": "node",
+      "kind": "package",
+      "name": "mime"
+    },
+    "from": "1.6.0",
+    "to": "2.6.0",
+    "release_notes_url": "https://github.com/broofa/mime"
+  },
+  "state": "in-progress",
+  "branch": "upgrade-anything/mime@2",
+  "worktree": "/work/upgrade-anything/.field/m27-http-server/.upgrade/worktrees/mime@2",
+  "bumped": true,
+  "rounds_started": 0,
+  "base_head": "af0ac3e4b9bd5fff55337aee32bf37f6116c7b4f",
+  "evaluations": []
+}

@@ -1,0 +1,225 @@
+diff --git a/lib/core/index.js b/lib/core/index.js
+index 920e55b..5de8964 100644
+--- a/lib/core/index.js
++++ b/lib/core/index.js
+@@ -8,6 +8,7 @@ const url = require('url');
+ const { Readable } = require('stream');
+ const buffer = require('buffer');
+ const mime = require('mime');
++const loadMimeTypes = require('./load-mime-types');
+ const urlJoin = require('url-join');
+ const showDir = require('./show-dir');
+ const version = require('../../package.json').version;
+@@ -126,9 +127,9 @@ module.exports = function createMiddleware(_dir, _options) {
+       // swallow parse errors, treat this as a string mimetype input
+     }
+     if (typeof opts.mimeTypes === 'string') {
+-      mime.load(opts.mimeTypes);
++      loadMimeTypes(opts.mimeTypes);
+     } else if (typeof opts.mimeTypes === 'object') {
+-      mime.define(opts.mimeTypes);
++      mime.define(opts.mimeTypes, true);
+     }
+   }
+ 
+@@ -230,7 +231,7 @@ module.exports = function createMiddleware(_dir, _options) {
+       // Do a MIME lookup, fall back to octet-stream and handle gzip
+       // and brotli special case.
+       const defaultType = opts.contentType || 'application/octet-stream';
+-      let contentType = mime.lookup(file, defaultType);
++      let contentType = mime.getType(file) || defaultType;
+       const range = (req.headers && req.headers.range);
+       const lastModified = (new Date(stat.mtime)).toUTCString();
+       const etag = generateEtag(stat, weakEtags);
+@@ -253,11 +254,11 @@ module.exports = function createMiddleware(_dir, _options) {
+       if (file === gzippedFile) { // is .gz picked up
+         res.setHeader('Content-Encoding', 'gzip');
+         // strip gz ending and lookup mime type
+-        contentType = mime.lookup(path.basename(file, '.gz'), defaultType);
++        contentType = mime.getType(path.basename(file, '.gz')) || defaultType;
+       } else if (file === brotliFile) { // is .br picked up
+         res.setHeader('Content-Encoding', 'br');
+         // strip br ending and lookup mime type
+-        contentType = mime.lookup(path.basename(file, '.br'), defaultType);
++        contentType = mime.getType(path.basename(file, '.br')) || defaultType;
+       }
+ 
+       if (typeof cacheControl === 'function') {
+diff --git a/package-lock.json b/package-lock.json
+index f538d53..085c13f 100644
+--- a/package-lock.json
++++ b/package-lock.json
+@@ -15,7 +15,7 @@
+         "he": "^1.2.0",
+         "html-encoding-sniffer": "^3.0.0",
+         "http-proxy": "^1.18.1",
+-        "mime": "^1.6.0",
++        "mime": "2.6.0",
+         "minimist": "^1.2.6",
+         "opener": "^1.5.1",
+         "portfinder": "^1.0.28",
+@@ -3322,13 +3322,15 @@
+       }
+     },
+     "node_modules/mime": {
+-      "version": "1.6.0",
+-      "integrity": "sha512-x0Vn8spI+wuJ1O6S7gnbaQg8Pxh4NNHb7KSINmEWKiPE4RKOplvijn+NkmYmmRgP68mc70j2EbeTFRsrswaQeg==",
++      "version": "2.6.0",
++      "resolved": "https://registry.npmjs.org/mime/-/mime-2.6.0.tgz",
++      "integrity": "sha512-USPkMeET31rOMiarsBNIHZKLGgvKc/LrjofAnBlOttf5ajRvqiRA8QsenbcooctK6d6Ts6aqZXBA+XbkKthiQg==",
++      "license": "MIT",
+       "bin": {
+         "mime": "cli.js"
+       },
+       "engines": {
+-        "node": ">=4"
++        "node": ">=4.0.0"
+       }
+     },
+     "node_modules/mime-db": {
+@@ -4369,6 +4371,19 @@
+         "node": ">= 0.8.0"
+       }
+     },
++    "node_modules/send/node_modules/mime": {
++      "version": "1.6.0",
++      "resolved": "https://registry.npmjs.org/mime/-/mime-1.6.0.tgz",
++      "integrity": "sha512-x0Vn8spI+wuJ1O6S7gnbaQg8Pxh4NNHb7KSINmEWKiPE4RKOplvijn+NkmYmmRgP68mc70j2EbeTFRsrswaQeg==",
++      "dev": true,
++      "license": "MIT",
++      "bin": {
++        "mime": "cli.js"
++      },
++      "engines": {
++        "node": ">=4"
++      }
++    },
+     "node_modules/send/node_modules/ms": {
+       "version": "2.1.1",
+       "integrity": "sha512-tgp+dl5cGk28utYktBsrFqA7HKgrhgPsg6Z/EfhWI4gl1Hwq8B/GmY/0oXZ6nF8hDVesS/FpnYaD/kOWhYQvyg==",
+@@ -9575,8 +9590,9 @@
+       "dev": true
+     },
+     "mime": {
+-      "version": "1.6.0",
+-      "integrity": "sha512-x0Vn8spI+wuJ1O6S7gnbaQg8Pxh4NNHb7KSINmEWKiPE4RKOplvijn+NkmYmmRgP68mc70j2EbeTFRsrswaQeg=="
++      "version": "2.6.0",
++      "resolved": "https://registry.npmjs.org/mime/-/mime-2.6.0.tgz",
++      "integrity": "sha512-USPkMeET31rOMiarsBNIHZKLGgvKc/LrjofAnBlOttf5ajRvqiRA8QsenbcooctK6d6Ts6aqZXBA+XbkKthiQg=="
+     },
+     "mime-db": {
+       "version": "1.50.0",
+@@ -10393,6 +10409,12 @@
+         "statuses": "~1.5.0"
+       },
+       "dependencies": {
++        "mime": {
++          "version": "1.6.0",
++          "resolved": "https://registry.npmjs.org/mime/-/mime-1.6.0.tgz",
++          "integrity": "sha512-x0Vn8spI+wuJ1O6S7gnbaQg8Pxh4NNHb7KSINmEWKiPE4RKOplvijn+NkmYmmRgP68mc70j2EbeTFRsrswaQeg==",
++          "dev": true
++        },
+         "ms": {
+           "version": "2.1.1",
+           "integrity": "sha512-tgp+dl5cGk28utYktBsrFqA7HKgrhgPsg6Z/EfhWI4gl1Hwq8B/GmY/0oXZ6nF8hDVesS/FpnYaD/kOWhYQvyg==",
+diff --git a/package.json b/package.json
+index 7316ac9..7879ed8 100644
+--- a/package.json
++++ b/package.json
+@@ -91,7 +91,7 @@
+     "he": "^1.2.0",
+     "html-encoding-sniffer": "^3.0.0",
+     "http-proxy": "^1.18.1",
+-    "mime": "^1.6.0",
++    "mime": "2.6.0",
+     "minimist": "^1.2.6",
+     "opener": "^1.5.1",
+     "portfinder": "^1.0.28",
+diff --git a/test/mime.test.js b/test/mime.test.js
+index 466a8a2..48e9fee 100644
+--- a/test/mime.test.js
++++ b/test/mime.test.js
+@@ -2,17 +2,18 @@
+ 
+ const test = require('tap').test;
+ const mime = require('mime');
++const loadMimeTypes = require('../lib/core/load-mime-types');
+ 
+ test('mime package lookup', (t) => {
+   t.plan(7);
+ 
+-  t.equal(mime.lookup('/path/to/file.css'), 'text/css');
+-  t.equal(mime.lookup('/path/to/file.js'), 'application/javascript');
+-  t.equal(mime.lookup('/path/to/file.mjs'), 'application/javascript');
+-  t.equal(mime.lookup('/path/to/file.txt'), 'text/plain');
+-  t.equal(mime.lookup('file.txt'), 'text/plain');
+-  t.equal(mime.lookup('.TXT'), 'text/plain');
+-  t.equal(mime.lookup('htm'), 'text/html');
++  t.equal(mime.getType('/path/to/file.css'), 'text/css');
++  t.equal(mime.getType('/path/to/file.js'), 'application/javascript');
++  t.equal(mime.getType('/path/to/file.mjs'), 'application/javascript');
++  t.equal(mime.getType('/path/to/file.txt'), 'text/plain');
++  t.equal(mime.getType('file.txt'), 'text/plain');
++  t.equal(mime.getType('.TXT'), 'text/plain');
++  t.equal(mime.getType('htm'), 'text/html');
+ 
+   t.end();
+ });
+@@ -22,8 +23,8 @@ test('custom definition of mime-type with the mime package', (t) => {
+ 
+   mime.define({
+     'application/xml': ['opml'],
+-  });
+-  t.equal(mime.lookup('.opml'), 'application/xml');
++  }, true);
++  t.equal(mime.getType('.opml'), 'application/xml');
+ 
+   t.end();
+ });
+@@ -32,15 +33,15 @@ test('custom definition of mime-type with a .types file', (t) => {
+   t.plan(2);
+ 
+   try {
+-    mime.load('test/public/custom_mime_type.types');
++    loadMimeTypes('test/public/custom_mime_type.types');
+   } catch (e) {
+     t.fail(e.message);
+     t.end();
+   }
+ 
+-  t.equal(mime.lookup('.opml'), 'application/foo'); // see public/custom_mime_type.types
++  t.equal(mime.getType('.opml'), 'application/foo'); // see public/custom_mime_type.types
+ 
+-  t.throws(mime.load.bind(mime, 'public/this_file_does_not_exist.types'));
++  t.throws(loadMimeTypes.bind(null, 'public/this_file_does_not_exist.types'));
+ 
+   t.end();
+ });
+diff --git a/lib/core/load-mime-types.js b/lib/core/load-mime-types.js
+new file mode 100644
+index 0000000..1cc5870
+--- /dev/null
++++ b/lib/core/load-mime-types.js
+@@ -0,0 +1,22 @@
++'use strict';
++
++const fs = require('fs');
++const mime = require('mime');
++
++module.exports = function loadMimeTypes(file) {
++  const typeMap = {};
++
++  fs.readFileSync(file, 'ascii').toString().split(/[\r\n]+/).forEach((line) => {
++    const match = line.match(/\s*([^#;\s]+)\s*(.*?)\s*(?:#.*)?$/);
++    if (!match) {
++      return;
++    }
++
++    const extensions = match[2].match(/\S+/g);
++    if (extensions) {
++      typeMap[match[1]] = extensions;
++    }
++  });
++
++  mime.define(typeMap, true);
++};

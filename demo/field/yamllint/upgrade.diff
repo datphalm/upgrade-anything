@@ -1,0 +1,85 @@
+diff --git a/pyproject.toml b/pyproject.toml
+index 95bd8e8..5853725 100644
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -18,7 +18,7 @@ classifiers = [
+     "Topic :: Software Development :: Testing",
+ ]
+ dependencies = [
+-    "pathspec >= 0.5.3",
++    "pathspec==1.1.1",
+     "pyyaml",
+ ]
+ dynamic = ["version"]
+diff --git a/yamllint/config.py b/yamllint/config.py
+index 9ce6254..1f80b6f 100644
+--- a/yamllint/config.py
++++ b/yamllint/config.py
+@@ -17,6 +17,7 @@ import fileinput
+ import os.path
+ 
+ import pathspec
++from pathspec.patterns.gitignore.spec import GitIgnoreSpecPattern
+ import yaml
+ 
+ import yamllint.rules
+@@ -33,7 +34,7 @@ class YamlLintConfig:
+         self.ignore = None
+ 
+         self.yaml_files = pathspec.PathSpec.from_lines(
+-            'gitwildmatch', ['*.yaml', '*.yml', '.yamllint'])
++            GitIgnoreSpecPattern, ['*.yaml', '*.yml', '.yamllint'])
+ 
+         self.locale = None
+ 
+@@ -110,15 +111,16 @@ class YamlLintConfig:
+                     'invalid config: ignore-from-file should contain '
+                     'filename(s), either as a list or string')
+             with fileinput.input(conf['ignore-from-file']) as f:
+-                self.ignore = pathspec.PathSpec.from_lines('gitwildmatch', f)
++                self.ignore = pathspec.PathSpec.from_lines(
++                    GitIgnoreSpecPattern, f)
+         elif 'ignore' in conf:
+             if isinstance(conf['ignore'], str):
+                 self.ignore = pathspec.PathSpec.from_lines(
+-                    'gitwildmatch', conf['ignore'].splitlines())
++                    GitIgnoreSpecPattern, conf['ignore'].splitlines())
+             elif (isinstance(conf['ignore'], list) and
+                     all(isinstance(line, str) for line in conf['ignore'])):
+                 self.ignore = pathspec.PathSpec.from_lines(
+-                    'gitwildmatch', conf['ignore'])
++                    GitIgnoreSpecPattern, conf['ignore'])
+             else:
+                 raise YamlLintConfigError(
+                     'invalid config: ignore should contain file patterns')
+@@ -129,8 +131,8 @@ class YamlLintConfig:
+                 raise YamlLintConfigError(
+                     'invalid config: yaml-files '
+                     'should be a list of file patterns')
+-            self.yaml_files = pathspec.PathSpec.from_lines('gitwildmatch',
+-                                                           conf['yaml-files'])
++            self.yaml_files = pathspec.PathSpec.from_lines(
++                GitIgnoreSpecPattern, conf['yaml-files'])
+ 
+         if 'locale' in conf:
+             if not isinstance(conf['locale'], str):
+@@ -165,16 +167,16 @@ def validate_rule_conf(rule, conf):
+                     'valid filename(s), either as a list or string')
+             with fileinput.input(conf['ignore-from-file']) as f:
+                 conf['ignore'] = pathspec.PathSpec.from_lines(
+-                    'gitwildmatch', f)
++                    GitIgnoreSpecPattern, f)
+         elif ('ignore' in conf and not isinstance(
+                 conf['ignore'], pathspec.pathspec.PathSpec)):
+             if isinstance(conf['ignore'], str):
+                 conf['ignore'] = pathspec.PathSpec.from_lines(
+-                    'gitwildmatch', conf['ignore'].splitlines())
++                    GitIgnoreSpecPattern, conf['ignore'].splitlines())
+             elif (isinstance(conf['ignore'], list) and
+                     all(isinstance(line, str) for line in conf['ignore'])):
+                 conf['ignore'] = pathspec.PathSpec.from_lines(
+-                    'gitwildmatch', conf['ignore'])
++                    GitIgnoreSpecPattern, conf['ignore'])
+             else:
+                 raise YamlLintConfigError(
+                     'invalid config: ignore should contain file patterns')

@@ -1,0 +1,61 @@
+{
+  "schema": "upgrade-anything/oracle-recording@1",
+  "targets": [
+    {
+      "id": "cli-001",
+      "kind": "cli",
+      "command": ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")'",
+      "cases": 1,
+      "examples": 0,
+      "recorded_path": "oracle/cli-001/project/rust/app-cases"
+    },
+    {
+      "id": "cli-002",
+      "kind": "cli",
+      "command": ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' --help",
+      "cases": 1,
+      "examples": 0,
+      "recorded_path": "oracle/cli-002/project/rust/app-cases"
+    },
+    {
+      "id": "cli-003",
+      "kind": "cli",
+      "command": ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' ship --help",
+      "cases": 1,
+      "examples": 0,
+      "recorded_path": "oracle/cli-003/project/rust/app-cases"
+    },
+    {
+      "id": "cli-004",
+      "kind": "cli",
+      "command": ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' ship new 'Sea Wolf'",
+      "cases": 1,
+      "examples": 0,
+      "recorded_path": "oracle/cli-004/project/rust/app-cases"
+    },
+    {
+      "id": "cli-005",
+      "kind": "cli",
+      "command": ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' ship move 'Sea Wolf' 1.5 2.5 --speed 12",
+      "cases": 1,
+      "examples": 0,
+      "recorded_path": "oracle/cli-005/project/rust/app-cases"
+    },
+    {
+      "id": "cli-006",
+      "kind": "cli",
+      "command": ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' mine set 3 4 --drifting",
+      "cases": 1,
+      "examples": 0,
+      "recorded_path": "oracle/cli-006/project/rust/app-cases"
+    },
+    {
+      "id": "cli-007",
+      "kind": "cli",
+      "command": ".venv/bin/python -c 'import runpy; runpy.run_path(\"examples/naval/naval.py\")[\"cli\"](prog_name=\"naval\")' ship move 'Sea Wolf' invalid 2",
+      "cases": 1,
+      "examples": 0,
+      "recorded_path": "oracle/cli-007/project/rust/app-cases"
+    }
+  ]
+}

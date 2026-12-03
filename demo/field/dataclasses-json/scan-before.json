@@ -1,0 +1,129 @@
+{
+  "schema": "upgrade-anything/scan@1",
+  "rung": "marshmallow@4",
+  "package": "marshmallow",
+  "target_version": "4.0.1",
+  "detected_version": "3.20.1",
+  "coverage": {
+    "uses": 16,
+    "resolved": 0,
+    "unresolved": 16,
+    "parse_errors": 0
+  },
+  "uses": [
+    {
+      "file": "dataclasses_json/cfg.py",
+      "line": 5,
+      "module": "marshmallow.fields",
+      "symbol": "Field",
+      "status": "unresolved"
+    },
+    {
+      "file": "dataclasses_json/mm.py",
+      "line": 16,
+      "module": "marshmallow",
+      "symbol": "Schema",
+      "status": "unresolved"
+    },
+    {
+      "file": "dataclasses_json/mm.py",
+      "line": 16,
+      "module": "marshmallow",
+      "symbol": "fields",
+      "status": "unresolved"
+    },
+    {
+      "file": "dataclasses_json/mm.py",
+      "line": 16,
+      "module": "marshmallow",
+      "symbol": "post_load",
+      "status": "unresolved"
+    },
+    {
+      "file": "dataclasses_json/mm.py",
+      "line": 17,
+      "module": "marshmallow.exceptions",
+      "symbol": "ValidationError",
+      "status": "unresolved"
+    },
+    {
+      "file": "dataclasses_json/undefined.py",
+      "line": 9,
+      "module": "marshmallow.exceptions",
+      "symbol": "ValidationError",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/entities.py",
+      "line": 24,
+      "module": "marshmallow",
+      "symbol": "fields",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_enum.py",
+      "line": 10,
+      "module": "marshmallow.exceptions",
+      "symbol": "ValidationError",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_metadata.py",
+      "line": 6,
+      "module": "marshmallow",
+      "symbol": "ValidationError",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_metadata.py",
+      "line": 6,
+      "module": "marshmallow",
+      "symbol": "fields",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_schema.py",
+      "line": 1,
+      "module": "marshmallow",
+      "symbol": null,
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_schema.py",
+      "line": 32,
+      "module": "marshmallow",
+      "symbol": "ValidationError",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_time.py",
+      "line": 5,
+      "module": "marshmallow",
+      "symbol": "fields",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_undefined_parameters.py",
+      "line": 5,
+      "module": "marshmallow",
+      "symbol": null,
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_undefined_parameters.py",
+      "line": 182,
+      "module": "marshmallow",
+      "symbol": "exceptions",
+      "status": "unresolved"
+    },
+    {
+      "file": "tests/test_union.py",
+      "line": 5,
+      "module": "marshmallow",
+      "symbol": "ValidationError",
+      "status": "unresolved"
+    }
+  ],
+  "at_risk": [],
+  "parse_errors": []
+}

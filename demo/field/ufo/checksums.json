@@ -1,0 +1,25 @@
+{
+  "files": {
+    "LICENSE": "46231df5a7733c3f52f11b71f3df61813007745b62b09031acfb45fb42d75082",
+    "README.md": "f43cc54849295de01db23957403bc1a9b2e2e1e462e562f6eb1aad376aae5359",
+    "baseline-test.log": "5563f9f2787e3d108ccbbca822dd3da2ed5c5729bc4cb8e263c769d19f205f78",
+    "baseline.json": "c5de9a75c5539005933fce14c7d210b5923959c827d200229de2159f2d1e6867",
+    "control-gate-corrected.json": "d3d454934fd4cd366a4a8202ca8f8897ff9924262f883c37e85d3ead97781cde",
+    "environment-baseline.json": "4d7c5c778aff2b5d2afb52038a4033ea6e1272097e4a27ef6185946c7d81327c",
+    "environment-upgraded.json": "f57b97788749fa12a0b0536a9f5658be8e1f76d7d91f77938aa5ca6755926526",
+    "gate.json": "d99d01965ba6c10e126de3bebcb8a4ccf968d711570f58bec0f3b0fc78f088e4",
+    "go-initial.log": "b8e825ec083840570f1a247df77d8c80b219906c4374b66b4e93ab6819176d77",
+    "go-pnpm-fix.log": "ec6069edddf8c91fcf46ef5b79e19950f020802f4f626dee9b83bdfbaf02e39c",
+    "metadata.json": "8609b48aa4973ebc410804ab1e5009960d5eb1fa0aa598f898c6bac0594ec350",
+    "plan.json": "a0176819ea0a32e2c2f74983313b4ec1898a59812ce74bcf208631bedc9a47d8",
+    "report-html.html": "d23d5d76f8fbf400fba9468099ab0e3ca4b26c0df5da4fe0b93978a2ae9df5af",
+    "report.md": "15a3a09d8003cde5a6d9a7b4e48e14371206ede5df4b43952ba999aba3a986b6",
+    "run.json": "35a40b80b278e4f27ae2939b294685f66b63fbbca458b22890cada22fa98ce7a",
+    "scan-after.json": "d4db3adf171e26d3d5b156ac34dd97d31fdc570cfccd918d0b3ba8f33b7934ee",
+    "scan-before.json": "e169092c5b1f4badd7a0b0f710e4690f58898b6ea0bac36f27e0bc844a4b95b1",
+    "status.json": "4dad67c73dd93a1c1dce940274fc2185a96f3c40e6c42880d0d3447859d2913f",
+    "upgrade.patch": "af1510ca9a3d83746f2e7e107b3efd4620e2df8effacc1bc88cce0f3c5650095",
+    "verify.py": "414c1431fd3363ebbfc82e16019b413c5947647818b1be7ba44ba3a083c676ed"
+  },
+  "schema": "upgrade-anything/field-checksums@1"
+}

@@ -1,0 +1,45 @@
+
+running 19 tests
+... 3/19
+freeze::tests::inventories_ava_assertions_and_external_snapshots --- FAILED
+..... 9/19
+gate::tests::ava::ava_snapshot_changes_and_deletions_require_review --- FAILED
+gate::tests::ava::ava_assertion_skip_is_a_hard_finding --- FAILED
+... 14/19
+gate::tests::ava::ava_assertion_removal_and_changed_expected_values_require_review --- FAILED
+....
+failures:
+
+---- freeze::tests::inventories_ava_assertions_and_external_snapshots stdout ----
+
+thread 'freeze::tests::inventories_ava_assertions_and_external_snapshots' (889110) panicked at src/freeze/tests.rs:145:5:
+assertion `left == right` failed
+  left: 1
+ right: 3
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- gate::tests::ava::ava_snapshot_changes_and_deletions_require_review stdout ----
+
+thread 'gate::tests::ava::ava_snapshot_changes_and_deletions_require_review' (889118) panicked at src/gate/tests/ava.rs:54:9:
+AntiCheatReport { status: Clean, findings: [], errors: [] }
+
+---- gate::tests::ava::ava_assertion_skip_is_a_hard_finding stdout ----
+
+thread 'gate::tests::ava::ava_assertion_skip_is_a_hard_finding' (889117) panicked at src/gate/tests/ava.rs:31:5:
+AntiCheatReport { status: NeedsReview, findings: [AntiCheatFinding { rule: "test-api-rewritten", severity: Soft, paths: ["tests/main.js"], details: [], excerpts: [DiffExcerpt { path: "tests/main.js", before_line: 1, line: 1, before: ["test('render', t => { t.snapshot(render()); });"], after: ["test('render', t => { t.snapshot.skip(render()); });"] }] }], errors: [] }
+
+---- gate::tests::ava::ava_assertion_removal_and_changed_expected_values_require_review stdout ----
+
+thread 'gate::tests::ava::ava_assertion_removal_and_changed_expected_values_require_review' (889116) panicked at src/gate/tests/ava.rs:19:5:
+AntiCheatReport { status: Clean, findings: [], errors: [] }
+
+
+failures:
+    freeze::tests::inventories_ava_assertions_and_external_snapshots
+    gate::tests::ava::ava_assertion_removal_and_changed_expected_values_require_review
+    gate::tests::ava::ava_assertion_skip_is_a_hard_finding
+    gate::tests::ava::ava_snapshot_changes_and_deletions_require_review
+
+test result: FAILED. 15 passed; 4 failed; 0 ignored; 0 measured; 209 filtered out; finished in 0.14s
+
+error: test failed, to rerun pass `--bin upgrade-anything`

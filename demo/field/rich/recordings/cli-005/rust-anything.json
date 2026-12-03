@@ -1,0 +1,14 @@
+{
+  "schema": "rust-anything/app-cases@1",
+  "name": "cases",
+  "run": [
+    "sh",
+    "-c",
+    "exec '/work/upgrade-anything/.field/m27-rich/.upgrade/baseline/oracle/cli-005/project/.venv/bin/python' '/work/upgrade-anything/demo/field/rich/cases.py' 'table' \"$@\"",
+    "upgrade-anything-oracle"
+  ],
+  "timeout_secs": 1800,
+  "recorded": [
+    "exact-command"
+  ]
+}

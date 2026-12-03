@@ -1,0 +1,222 @@
+{
+  "commands": {
+    "baseline-test": {
+      "arguments": [
+        "npm",
+        "test",
+        "--",
+        "--no-coverage",
+        "--jobs=1",
+        "--timeout=20"
+      ],
+      "exit": 0,
+      "seconds": 14.34
+    },
+    "control-gate": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "gate",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-http-server",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 20.287
+    },
+    "final-resume": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "go",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-http-server",
+        "--rung",
+        "mime@2",
+        "--rounds",
+        "0",
+        "--agent",
+        "python3 /work/upgrade-anything/.field/m27-http-agent.py {task}",
+        "--resume"
+      ],
+      "exit": 1,
+      "seconds": 32.655
+    },
+    "freeze": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "freeze",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-http-server",
+        "--test-cmd",
+        "npm test -- --no-coverage --jobs=1 --timeout=20",
+        "--force",
+        "--cli",
+        "node /work/upgrade-anything/demo/field/http-server/cli.cjs help",
+        "--cli",
+        "node /work/upgrade-anything/demo/field/http-server/cli.cjs version",
+        "--cli",
+        "node --no-deprecation /work/upgrade-anything/demo/field/http-server/cases.cjs defaults",
+        "--cli",
+        "node --no-deprecation /work/upgrade-anything/demo/field/http-server/cases.cjs custom-file",
+        "--cli",
+        "node --no-deprecation /work/upgrade-anything/demo/field/http-server/cases.cjs custom-object",
+        "--http",
+        "node --no-deprecation bin/http-server /work/upgrade-anything/demo/field/http-server/public -a 127.0.0.1 -p '{port}' -s -c-1"
+      ],
+      "exit": 0,
+      "seconds": 23.464
+    },
+    "gate": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "gate",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-http-server",
+        "--worktree",
+        "/work/upgrade-anything/.field/m27-http-server/.upgrade/worktrees/mime@2",
+        "--json"
+      ],
+      "exit": 1,
+      "seconds": 20.389
+    },
+    "go": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "go",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-http-server",
+        "--rung",
+        "mime@2",
+        "--rounds",
+        "1",
+        "--agent",
+        "python3 /work/upgrade-anything/.field/m27-http-agent.py {task}"
+      ],
+      "exit": 1,
+      "seconds": 56.045
+    },
+    "plan": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "plan",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-http-server",
+        "--only",
+        "mime",
+        "--to",
+        "mime@2.6.0",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.217
+    },
+    "report": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "report",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-http-server",
+        "--rung",
+        "mime@2",
+        "--format",
+        "md"
+      ],
+      "exit": 0,
+      "seconds": 0.004
+    },
+    "report-html": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "report",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-http-server",
+        "--rung",
+        "mime@2",
+        "--format",
+        "html"
+      ],
+      "exit": 0,
+      "seconds": 0.004
+    },
+    "resume": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "go",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-http-server",
+        "--rung",
+        "mime@2",
+        "--rounds",
+        "1",
+        "--agent",
+        "python3 /work/upgrade-anything/.field/m27-http-agent.py {task}",
+        "--resume"
+      ],
+      "exit": 1,
+      "seconds": 770.159
+    },
+    "scan-after": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "plan",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-http-server",
+        "--rung",
+        "mime@2",
+        "--scan",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.065
+    },
+    "scan-before": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "plan",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-http-server",
+        "--rung",
+        "mime@2",
+        "--scan",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.065
+    },
+    "status": {
+      "arguments": [
+        "/work/upgrade-anything/target/debug/upgrade-anything",
+        "status",
+        "--repo",
+        "/work/upgrade-anything/.field/m27-http-server",
+        "--json"
+      ],
+      "exit": 0,
+      "seconds": 0.033
+    },
+    "upgrade-diff": {
+      "arguments": [
+        "git",
+        "-C",
+        "/work/upgrade-anything/.field/m27-http-server/.upgrade/worktrees/mime@2",
+        "diff",
+        "--binary",
+        "af0ac3e4b9bd5fff55337aee32bf37f6116c7b4f"
+      ],
+      "exit": 0,
+      "seconds": 0.008
+    },
+    "upgrade-diff-untracked-0": {
+      "arguments": [
+        "git",
+        "diff",
+        "--binary",
+        "--no-index",
+        "/dev/null",
+        "lib/core/load-mime-types.js"
+      ],
+      "exit": 1,
+      "seconds": 0.002
+    }
+  },
+  "schema": "upgrade-anything/field-commands@1"
+}
